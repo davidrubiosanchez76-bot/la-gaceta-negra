@@ -1,7 +1,523 @@
 {
   "mes": "2026-11",
-  "total": 298,
+  "total": 320,
   "noticias": [
+    {
+      "id": "4f44e7a21a93a670",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Detienen nuevamente al médico Polanco Sanz por otra denuncia de presunta agresión sexual en República Dominicana",
+      "titular_original": "Detienen nuevamente al médico Polanco Sanz por otra denuncia de presunta agresión sexual en República Dominicana",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T19:41:23+00:00",
+      "actualizado": "2026-11-28T19:41:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/republica-dominicana/2026/11/28/detienen-nuevamente-al-medico-polanco-sanz-por-otra-denuncia-de-presunta-agresion-sexual-en-republica-dominicana",
+          "fecha": "2026-11-28T19:41:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "756328e52e2f58e0",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Asesinan a exagente de la Policía Nacional de Honduras: era padre de subinspector acribillado en septiembre",
+      "titular_original": "Asesinan a exagente de la Policía Nacional de Honduras: era padre de subinspector acribillado en septiembre",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T19:40:37+00:00",
+      "actualizado": "2026-11-28T19:40:37+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/honduras/2026/11/28/asesinan-a-exagente-de-la-policia-nacional-de-honduras-era-padre-de-subinspector-acribillado-en-septiembre",
+          "fecha": "2026-11-28T19:40:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e15195e91e206731",
+      "medio_titular": "20minutos",
+      "titular": "Ingresa en prisión el varón detenido en Bilbao por la muerte de su expareja",
+      "titular_original": "Ingresa en prisión el varón detenido en Bilbao por la muerte de su expareja",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T19:30:54+00:00",
+      "actualizado": "2026-11-28T19:30:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/pais-vasco/ingresa-prision-varon-detenido-bilbao-por-muerte-su-expareja_7067121_0.html",
+          "fecha": "2026-11-28T19:30:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c802f19d14111ee6",
+      "medio_titular": "Infobae — RSS",
+      "titular": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 28 de noviembre: Cae La Chefona y tres cómplices en Querétaro y Tijuana, traficaban migrantes de Brasil a EEUU",
+      "titular_original": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 28 de noviembre: Cae La Chefona y tres cómplices en Querétaro y Tijuana, traficaban migrantes de Brasil a EEUU",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T19:07:07+00:00",
+      "actualizado": "2026-11-28T19:07:07+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/11/28/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-28-de-noviembre-trasladan-en-ambulancia-a-el-r2-al-penal-de-puente-grande",
+          "fecha": "2026-11-28T19:07:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1b8d56af01f29bad",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Doble crimen en Entre Ríos: encontraron muertos a dos hombres dentro de un auto",
+      "titular_original": "Doble crimen en Entre Ríos: encontraron muertos a dos hombres dentro de un auto",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T19:04:29+00:00",
+      "actualizado": "2026-11-28T19:04:29+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/11/28/doble-crimen-en-entre-rios-encontraron-muertos-a-dos-hombres-dentro-de-un-auto",
+          "fecha": "2026-11-28T19:04:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c35e15eb01fc6269",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Cientos de personas recorren Bilbao en protesta por el asesinato de Biansi Nadieska",
+      "titular_original": "Cientos de personas recorren Bilbao en protesta por el asesinato de Biansi Nadieska",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T19:01:46+00:00",
+      "actualizado": "2026-11-28T19:01:46+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/28/cientos-de-personas-recorren-bilbao-en-protesta-por-el-asesinato-de-biansi-nadieska",
+          "fecha": "2026-11-28T19:01:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2cb0866b475b74bd",
+      "medio_titular": "20minutos",
+      "titular": "Un migrante es detenido por el ICE en EEUU días después de ganar un millón de dólares en la lotería: \"La suerte se le terminó\"",
+      "titular_original": "Un migrante es detenido por el ICE en EEUU días después de ganar un millón de dólares en la lotería: \"La suerte se le terminó\"",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T18:22:15+00:00",
+      "actualizado": "2026-11-28T18:22:15+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/un-migrante-es-detenido-por-ice-eeuu-dias-despues-ganar-un-millon-dolares-loteria-suerte-se-le-termino_7067106_0.html",
+          "fecha": "2026-11-28T18:22:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "25b3d64759d8da99",
+      "medio_titular": "elDiario.es",
+      "titular": "Envían a prisión preventiva al hombre detenido en Bilbao por el asesinato de su expareja",
+      "titular_original": "Envían a prisión preventiva al hombre detenido en Bilbao por el asesinato de su expareja",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T18:08:45+00:00",
+      "actualizado": "2026-11-28T18:08:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/euskadi/envian-prision-preventiva-hombre-detenido-bilbao-asesinato-expareja_1_13701720.html",
+          "fecha": "2026-11-28T18:08:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6c1736899067221f",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "Afganistán: Varios muertos en explosión cerca de la escuela secundaria",
+      "titular_original": "Afghanistan: Several killed in blast near middle school",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-28T17:35:00+00:00",
+      "actualizado": "2026-11-28T17:35:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-11-28T17:35:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "54e2b08e9880b7d8",
+      "medio_titular": "The Guardian — UK",
+      "titular": "Los jueces “deben siempre” decirles a los jurados que ignoren los mitos de violación, nueva guía para Inglaterra y Gales dice",
+      "titular_original": "Judges ‘should always’ tell jurors to disregard rape myths, new guidance for England and Wales says",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-28T16:00:43+00:00",
+      "actualizado": "2026-11-28T16:00:43+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "REINO UNIDO",
+      "temas": [
+        "Agresiones sexuales"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/law/2026/nov/28/judges-updated-guidance-rape-myths-jurors-trials",
+          "fecha": "2026-11-28T16:00:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "176021019103851d",
+      "medio_titular": "20minutos",
+      "titular": "Ofrecen 400 euros de recompensa por Lili, una cabra enana desaparecida: \"No es apta para consumo\"",
+      "titular_original": "Ofrecen 400 euros de recompensa por Lili, una cabra enana desaparecida: \"No es apta para consumo\"",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T15:27:23+00:00",
+      "actualizado": "2026-11-28T15:27:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/castilla-y-leon/burgos/ofrecen-euros-recompensa-lili-cabra-enana-desaparecida-no-apta-consumo-humano_7067061_0.html",
+          "fecha": "2026-11-28T15:27:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2d8a3b79d058dea8",
+      "medio_titular": "20minutos",
+      "titular": "Detenidos los pilotos de dos embarcaciones que llevaban a 21 migrantes en aguas del Estrecho",
+      "titular_original": "Detenidos los pilotos de dos embarcaciones que llevaban a 21 migrantes en aguas del Estrecho",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T15:03:52+00:00",
+      "actualizado": "2026-11-28T15:03:52+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/ceuta/detenidos-los-pilotos-dos-embarcaciones-que-transportaban-21-migrantes-aguas-estrecho_7067060_0.html",
+          "fecha": "2026-11-28T15:03:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6330de5979501451",
+      "medio_titular": "elDiario.es",
+      "titular": "Una pelea nocturna en Jaca con la edil de Vox involucrada se salda con denuncias cruzadas y una detenida por agredirla",
+      "titular_original": "Una pelea nocturna en Jaca con la edil de Vox involucrada se salda con denuncias cruzadas y una detenida por agredirla",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T14:51:00+00:00",
+      "actualizado": "2026-11-28T14:51:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/aragon/politica/pelea-nocturna-jaca-edil-vox-involucrada-salda-denuncias-cruzadas-detenida-agredirla_1_13701423.html",
+          "fecha": "2026-11-28T14:51:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7752b2ffcfa50438",
+      "medio_titular": "20minutos",
+      "titular": "Detenida una joven de 22 años por dar un puñetazo a la concejal de Vox en Jaca al grito de \"fascista\"",
+      "titular_original": "Detenida una joven de 22 años por dar un puñetazo a la concejal de Vox en Jaca al grito de \"fascista\"",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T14:14:42+00:00",
+      "actualizado": "2026-11-28T14:14:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/aragon/huesca/detenida-una-joven-22-anos-por-dar-un-punetazo-concejal-vox-jaca-grito-fascista_7067048_0.html",
+          "fecha": "2026-11-28T14:14:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1f893181c4ccf07a",
+      "medio_titular": "20minutos",
+      "titular": "Evacuados 84 pasajeros de un tren detenido en Aldaba tras detectarse olor a humo en su interior",
+      "titular_original": "Evacuados 84 pasajeros de un tren detenido en Aldaba tras detectarse olor a humo en su interior",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T14:06:53+00:00",
+      "actualizado": "2026-11-28T14:06:53+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/navarra/evacuados-84-pasajeros-un-tren-detenido-aldaba-tras-detectarse-olor-humo-su-interior_7067047_0.html",
+          "fecha": "2026-11-28T14:06:53+00:00"
+        },
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/11/28/6b0adabffc6c8333218b45af.html",
+          "fecha": "2026-11-28T14:01:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7c2252c97fa2e755",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Detenida una joven en Jaca (Huesca) por agredir a una concejal de Vox",
+      "titular_original": "Detenida una joven en Jaca (Huesca) por agredir a una concejal de Vox",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T13:33:01+00:00",
+      "actualizado": "2026-11-28T13:33:01+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/20261128/detenida-joven-jaca-huesca-agredir-concejal-vox_486236.html",
+          "fecha": "2026-11-28T13:33:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1c9b2217a6551394",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Conozca las biografías de los once nuevos beatos, asesinados en la Guerra Civil",
+      "titular_original": "Conozca las biografías de los once nuevos beatos, asesinados en la Guerra Civil",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T12:17:19+00:00",
+      "actualizado": "2026-11-28T12:17:19+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/religion/20261128/conozca-biografias-once-nuevos-beatos_486220.html",
+          "fecha": "2026-11-28T12:17:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8749090c42bcf198",
+      "medio_titular": "The Guardian — World",
+      "titular": "Dos funcionarios de Médecins Sans Frontières asesinados por la huelga israelí en Gaza, dice caridad",
+      "titular_original": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-28T12:14:49+00:00",
+      "actualizado": "2026-11-28T12:14:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+          "fecha": "2026-11-28T12:14:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e674f8912c69823e",
+      "medio_titular": "The Guardian — World",
+      "titular": "Tratar con Epstein abogado y contador podría bloquear otras reclamaciones de las víctimas, expertos advierten",
+      "titular_original": "Deal with Epstein lawyer and accountant could block victims’ other claims, experts warn",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-28T12:00:39+00:00",
+      "actualizado": "2026-11-28T12:00:39+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/us-news/2026/nov/28/epstein-lawyer-accountant-settlement",
+          "fecha": "2026-11-28T12:00:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3ff7cc3329bb7146",
+      "medio_titular": "El Debate — Portada",
+      "titular": "La forense del mártir Ángel Trapero: «Murió por los disparos, de una manera súbita»",
+      "titular_original": "La forense del mártir Ángel Trapero: «Murió por los disparos, de una manera súbita»",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T10:53:08+00:00",
+      "actualizado": "2026-11-28T10:53:08+00:00",
+      "categoria": "CRIME SCENE",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Criminalística"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/religion/20261128/forense-martirangel-trapero-murio-disparos-manera-subita_486195.html",
+          "fecha": "2026-11-28T10:53:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "90d8ffe96d052192",
+      "medio_titular": "BBC News — World",
+      "titular": "Dos funcionarios muertos en huelga israelí en la clínica médica de Gaza, dice MSF",
+      "titular_original": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-28T10:34:58+00:00",
+      "actualizado": "2026-11-28T10:34:58+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-11-28T10:34:58+00:00"
+        }
+      ]
+    },
     {
       "id": "63cb2b094c541031",
       "medio_titular": "Infobae — RSS",
@@ -14,9 +530,9 @@
       "region": "ESPAÑA",
       "pais": "ESPAÑA",
       "temas": [
+        "Robos y atracos",
         "Estafas y fraudes",
-        "Investigación policial",
-        "Robos y atracos"
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -112,8 +628,8 @@
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
-        "Investigación policial",
-        "Narcotráfico"
+        "Narcotráfico",
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -146,6 +662,30 @@
           "medio": "elDiario.es",
           "url": "https://www.eldiario.es/spin/zapato-recuperado-fondo-mar-conectar-barco-hundido-historia-gobernador-asesinado-pm_1_13687845.html",
           "fecha": "2026-11-28T09:00:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "523ebbf3f1193d1d",
+      "medio_titular": "elDiario.es",
+      "titular": "Cóctel sonoro de elDiario.es (V): una selección de podcasts sobre violencia de género",
+      "titular_original": "Cóctel sonoro de elDiario.es (V): una selección de podcasts sobre violencia de género",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T08:00:00+00:00",
+      "actualizado": "2026-11-28T08:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/dale-al-play/coctel-sonoro-eldiario-v-seleccion-podcasts-violencia-genero_132_13698307.html",
+          "fecha": "2026-11-28T08:00:00+00:00"
         }
       ]
     },
@@ -607,8 +1147,8 @@
       "categoria": "TRUE CRIME",
       "region": "ESPAÑA",
       "temas": [
-        "Investigación policial",
-        "Narcotráfico"
+        "Narcotráfico",
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -989,7 +1529,7 @@
     {
       "id": "6c5266196c509c55",
       "medio_titular": "The Guardian — World",
-      "titular": "Grace. Tame llama al ex ejecutivo de los medios de comunicación de Murdoch que dijo que “debe estar buscando ser violada de nuevo”",
+      "titular": "Grace. Tame llama al ex ejecutivo de los medios de comunicación de Murdoch que dijo que ‘debe estar buscando ser violada de nuevo’",
       "titular_original": "Grace Tame calls out ex-Murdoch media executive who said she ‘must be looking to be raped again’",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-27T06:54:59+00:00",
@@ -1021,8 +1561,8 @@
       "categoria": "TRUE CRIME",
       "region": "ESPAÑA",
       "temas": [
-        "Homicidios y asesinatos",
-        "Violencia en la pareja"
+        "Violencia en la pareja",
+        "Homicidios y asesinatos"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -1244,8 +1784,8 @@
       "categoria": "TRUE CRIME",
       "region": "ESTADOS UNIDOS",
       "temas": [
-        "Investigación policial",
-        "Robos y atracos"
+        "Robos y atracos",
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -1686,7 +2226,7 @@
     {
       "id": "79582c328d349801",
       "medio_titular": "Forensic Focus",
-      "titular": "Automatización de flujos de trabajo forenses: Atola TaskForce 2 API web + Autopsia",
+      "titular": "Automatización de flujos de trabajo forenses: Atola TaskForce 2 Web API + Autopsia",
       "titular_original": "Automating Forensic Workflows: Atola TaskForce 2 Web API + Autopsy",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T12:31:26+00:00",
@@ -1711,7 +2251,7 @@
     {
       "id": "f7d44997e7272390",
       "medio_titular": "BBC News — World",
-      "titular": "Las autoridades egipcias detienen a motorista sobre un accidente de tanque que mató a 31",
+      "titular": "Las autoridades egipcias detienen a motorista sobre el accidente de tanque que mató a 31",
       "titular_original": "Egyptian authorities arrest motorist over tanker crash that killed 31",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T12:16:06+00:00",
@@ -1786,7 +2326,7 @@
     {
       "id": "deb2d0b9b0c2fe2d",
       "medio_titular": "ANSA — English",
-      "titular": "Hombre asesinos compañero entonces se tira de viaducto usado en femicidios pasados",
+      "titular": "Hombre asesinos compañero entonces se tira de viaducto usado en femicidio pasado",
       "titular_original": "Man murders partner then throws himself off viaduct used in past femicide",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T11:06:02+00:00",
@@ -1810,7 +2350,7 @@
     {
       "id": "050a7bbb98880cbe",
       "medio_titular": "Meduza — English",
-      "titular": "Comandante Adjunto de las Fuerzas Aeroespaciales de Rusia arrestado por cargos de soborno en medio de una represión continua contra altos funcionarios militares",
+      "titular": "Comandante Adjunto de las Fuerzas Aeroespaciales de Rusia arrestado por cargos de soborno en medio de represión continua contra altos funcionarios militares",
       "titular_original": "Deputy commander of Russia’s Aerospace Forces arrested on bribery charges amid ongoing crackdown on senior military officials",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T10:32:09+00:00",
@@ -2566,7 +3106,7 @@
     {
       "id": "5c5850aadf3f9341",
       "medio_titular": "The Guardian — UK",
-      "titular": "Turista suizo asesinado y británico y americanos heridos por elefantes en Camerún",
+      "titular": "Turista suizo asesinado y británicos y estadounidenses heridos por elefantes en Camerún",
       "titular_original": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-25T14:03:18+00:00",
@@ -2590,7 +3130,7 @@
     {
       "id": "f1ef09b3d88a7679",
       "medio_titular": "The Guardian — World",
-      "titular": "Número de mujeres asesinadas por hombres en Irlanda casi se duplican en un año",
+      "titular": "Número de mujeres asesinadas por hombres en Irlanda casi duplica en un año",
       "titular_original": "Number of women killed by men in Ireland almost doubles in a year",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-25T13:28:39+00:00",
@@ -3085,7 +3625,7 @@
     {
       "id": "0dd6e1cdb53ecacf",
       "medio_titular": "BBC News — World",
-      "titular": "Lies, un disfraz y bolsas de surf: cómo un policía celoso de Sydney trató de encubrir el doble asesinato",
+      "titular": "Lies, un disfraz y bolsas de surf: cómo un policía celoso de Sydney trató de cubrir el doble asesinato",
       "titular_original": "Lies, a disguise and surfboard bags: how a jealous Sydney policeman tried to cover up double murder",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-25T01:51:43+00:00",
@@ -3134,7 +3674,7 @@
     {
       "id": "8e9c790a528c5870",
       "medio_titular": "CrimeReads",
-      "titular": "La Marina de los Estados Unidos retira el pavo real, el tipo que Robert Redford llevaba en tres días del Cóndor",
+      "titular": "La Marina de los Estados Unidos retira el pavo real, el tipo que Robert Redford usó en tres días del Cóndor",
       "titular_original": "The U.S. Navy is retiring the peacoat—the kind that Robert Redford wore in Three Days of the Condor",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-24T22:50:48+00:00",
@@ -3568,7 +4108,7 @@
     {
       "id": "17784998fd4d157d",
       "medio_titular": "The Guardian — UK",
-      "titular": "Dos detenidos después del presunto robo en casa de Prince y Princess of Wales",
+      "titular": "Dos detenidos después de presuntos robos en casa de Prince y Princess of Wales",
       "titular_original": "Two arrested after suspected burglary at home of Prince and Princess of Wales",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-24T15:43:25+00:00",
@@ -3910,7 +4450,7 @@
     {
       "id": "9a45202faa71997a",
       "medio_titular": "ANSA — English",
-      "titular": "'Inicio' estudiante maduro encontrado muerto en tienda en la Universidad La Sapienza de Roma",
+      "titular": "'Inicio' estudiante maduro encontrado muerto en tienda en la Universidad de La Sapienza de Roma",
       "titular_original": "'Homeless' mature student found dead in tent at Rome's La Sapienza University",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-24T08:50:15+00:00",
@@ -4673,7 +5213,7 @@
     {
       "id": "6bca7cd3efc630a7",
       "medio_titular": "CrimeReads",
-      "titular": "Sara Paretsky en idiomas inventando y sintiendo parentesco con personajes mayores",
+      "titular": "Sara Paretsky en el invento de idiomas y el sentimiento de parentesco con personajes mayores",
       "titular_original": "Sara Paretsky on inventing languages and feeling kinship with older characters",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-23T09:09:20+00:00",
@@ -4721,7 +5261,7 @@
     {
       "id": "84cde718517c078d",
       "medio_titular": "The Guardian — World",
-      "titular": "El amor hizo un tonto de Beau Lamarre-Condon pero no lo hizo un asesino, la defensa argumenta",
+      "titular": "El amor hizo un tonto de Beau Lamarre-Condon pero no lo convirtió en un asesino, la defensa argumenta",
       "titular_original": "Love made a fool of Beau Lamarre-Condon but did not make him a murderer, defence argues",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-23T04:34:11+00:00",
@@ -5277,9 +5817,9 @@
       "categoria": "TRUE CRIME",
       "region": "ESTADOS UNIDOS",
       "temas": [
+        "Violencia en la pareja",
         "Homicidios y asesinatos",
-        "Juicios",
-        "Violencia en la pareja"
+        "Juicios"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -5671,9 +6211,9 @@
       "categoria": "TRUE CRIME",
       "region": "ESTADOS UNIDOS",
       "temas": [
+        "Violencia en la pareja",
         "Homicidios y asesinatos",
-        "Juicios",
-        "Violencia en la pareja"
+        "Juicios"
       ],
       "expedientes": [],
       "fuentes": [
