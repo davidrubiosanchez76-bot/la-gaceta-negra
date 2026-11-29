@@ -1,54 +1,245 @@
 {
-  "actualizado": "2026-11-28T20:09:09+00:00",
-  "total": 259,
+  "actualizado": "2026-11-29T08:25:27+00:00",
+  "total": 269,
   "noticias": [
     {
-      "id": "4f44e7a21a93a670",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Detienen nuevamente al médico Polanco Sanz por otra denuncia de presunta agresión sexual en República Dominicana",
-      "titular_original": "Detienen nuevamente al médico Polanco Sanz por otra denuncia de presunta agresión sexual en República Dominicana",
+      "id": "9395595a7e818192",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "El expresidente de Filipinas Rodrigo Duterte se mide al TPI en un histórico juicio por crímenes de lesa humanidad",
+      "titular_original": "El expresidente de Filipinas Rodrigo Duterte se mide al TPI en un histórico juicio por crímenes de lesa humanidad",
       "metodo_titular": "original",
-      "fecha": "2026-11-28T19:41:23+00:00",
-      "actualizado": "2026-11-28T19:41:23+00:00",
+      "fecha": "2026-11-29T07:22:51+00:00",
+      "actualizado": "2026-11-29T07:22:51+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Agresiones sexuales",
-        "Investigación policial"
+        "Juicios"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/republica-dominicana/2026/11/28/detienen-nuevamente-al-medico-polanco-sanz-por-otra-denuncia-de-presunta-agresion-sexual-en-republica-dominicana",
-          "fecha": "2026-11-28T19:41:23+00:00"
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-expresidente-filipinas-rodrigo-duterte-mide-tpi-historico-juicio-crimenes-lesa-humanidad-20261129082251.html",
+          "fecha": "2026-11-29T07:22:51+00:00"
         }
       ]
     },
     {
-      "id": "756328e52e2f58e0",
+      "id": "6eeae552c57bb4e0",
       "medio_titular": "Infobae — RSS",
-      "titular": "Asesinan a exagente de la Policía Nacional de Honduras: era padre de subinspector acribillado en septiembre",
-      "titular_original": "Asesinan a exagente de la Policía Nacional de Honduras: era padre de subinspector acribillado en septiembre",
+      "titular": "Irán informa de un desaparecido tras un ataque de EEUU contra un pesquero en Ormuz",
+      "titular_original": "Irán informa de un desaparecido tras un ataque de EEUU contra un pesquero en Ormuz",
       "metodo_titular": "original",
-      "fecha": "2026-11-28T19:40:37+00:00",
-      "actualizado": "2026-11-28T19:40:37+00:00",
+      "fecha": "2026-11-29T07:15:32+00:00",
+      "actualizado": "2026-11-29T07:15:32+00:00",
       "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
       "temas": [
-        "Homicidios y asesinatos",
-        "Investigación policial"
+        "Desapariciones"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/honduras/2026/11/28/asesinan-a-exagente-de-la-policia-nacional-de-honduras-era-padre-de-subinspector-acribillado-en-septiembre",
-          "fecha": "2026-11-28T19:40:37+00:00"
+          "url": "https://www.infobae.com/america/agencias/2026/11/29/iran-informa-de-un-desaparecido-tras-un-ataque-de-eeuu-contra-un-pesquero-en-ormuz",
+          "fecha": "2026-11-29T07:15:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "053ed9c31c4c2409",
+      "medio_titular": "The Guardian — UK",
+      "titular": "'Algo para ti' ... cómo los criminales están fingiendo la tarjeta de entrega perdida de Royal Mail",
+      "titular_original": "‘Something for you’ … how criminals are faking Royal Mail’s missed delivery card",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-29T07:00:02+00:00",
+      "actualizado": "2026-11-29T07:00:02+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/money/2026/nov/29/something-for-you-how-criminals-are-faking-royal-mails-missed-delivery-card",
+          "fecha": "2026-11-29T07:00:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "58b3a73adc739a0d",
+      "medio_titular": "Infobae — RSS",
+      "titular": "El ajuste de cuentas narco que terminó con cuatro colombianos asesinados por la banda chilena que los había contratado",
+      "titular_original": "El ajuste de cuentas narco que terminó con cuatro colombianos asesinados por la banda chilena que los había contratado",
+      "metodo_titular": "original",
+      "fecha": "2026-11-29T07:00:00+00:00",
+      "actualizado": "2026-11-29T07:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/america-latina/2026/11/29/el-ajuste-de-cuentas-narco-que-termino-con-cuatro-colombianos-asesinados-por-la-banda-chilena-que-los-habia-contratado",
+          "fecha": "2026-11-29T07:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6a323e81040a3523",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Claves de la popularidad de Duterte, juzgado en la CPI por crímenes de lesa humanidad",
+      "titular_original": "Claves de la popularidad de Duterte, juzgado en la CPI por crímenes de lesa humanidad",
+      "metodo_titular": "original",
+      "fecha": "2026-11-29T06:45:37+00:00",
+      "actualizado": "2026-11-29T06:45:37+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/11/29/claves-de-la-popularidad-de-duterte-juzgado-en-la-cpi-por-crimenes-de-lesa-humanidad",
+          "fecha": "2026-11-29T06:45:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bd910ae3a88353dd",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "Radiografía de la corrupción en la era Sánchez: guía para votar con conocimiento de causa",
+      "titular_original": "Radiografía de la corrupción en la era Sánchez: guía para votar con conocimiento de causa",
+      "metodo_titular": "original",
+      "fecha": "2026-11-29T04:25:00+00:00",
+      "actualizado": "2026-11-29T04:25:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/2026-11-29/radiografia-corrupcion-sanchez-conocimiento-causa",
+          "fecha": "2026-11-29T04:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b15f70f1a9dbc685",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "Bono se inmola para salvar de la corrupción con bulos a Sánchez y a sí mismo",
+      "titular_original": "Bono se inmola para salvar de la corrupción con bulos a Sánchez y a sí mismo",
+      "metodo_titular": "original",
+      "fecha": "2026-11-29T04:25:00+00:00",
+      "actualizado": "2026-11-29T04:25:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/politica/2026-11-29/bono-se-inmola-para-salvar-de-la-corrupcion-bulos-a-sanchez-y-a-si-mismo",
+          "fecha": "2026-11-29T04:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8f1abf7e75019bed",
+      "medio_titular": "El Debate — Portada",
+      "titular": "La Guardia Civil detiene a un conductor por llevar en el coche un aparato sospechoso que no habían visto nunca",
+      "titular_original": "La Guardia Civil detiene a un conductor por llevar en el coche un aparato sospechoso que no habían visto nunca",
+      "metodo_titular": "original",
+      "fecha": "2026-11-29T03:30:00+00:00",
+      "actualizado": "2026-11-29T03:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/motor/20261129/guardia-civil-detiene-conductor-llevar-coche-aparato-sospechoso-no-habian-visto-nunca_486046.html",
+          "fecha": "2026-11-29T03:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "47a5342e80adfee5",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Inmaculada González, terapeuta familiar: «Tus hijos te cuidarán mañana según cómo cuidas hoy a tus padres»",
+      "titular_original": "Inmaculada González, terapeuta familiar: «Tus hijos te cuidarán mañana según cómo cuidas hoy a tus padres»",
+      "metodo_titular": "original",
+      "fecha": "2026-11-29T03:30:00+00:00",
+      "actualizado": "2026-11-29T03:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/familia/20261129/inmaculada-gonzalez-terapeuta-familiar-tus-hijos-te-cuidaran-manana-segun-como-cuidas-hoy-tus-padres_486084.html",
+          "fecha": "2026-11-29T03:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "783c3d953efe1841",
+      "medio_titular": "BBC News — World",
+      "titular": "'Seguiron matando': El juicio de asesinato del ex presidente para reabrir recuerdos de la guerra violenta contra las drogas",
+      "titular_original": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-28T23:14:55+00:00",
+      "actualizado": "2026-11-28T23:14:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-11-28T23:14:55+00:00"
         }
       ]
     },
@@ -64,8 +255,8 @@
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
-        "Violencia en la pareja",
-        "Investigación policial"
+        "Investigación policial",
+        "Violencia en la pareja"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -74,30 +265,6 @@
           "medio": "20minutos",
           "url": "https://www.20minutos.es/pais-vasco/ingresa-prision-varon-detenido-bilbao-por-muerte-su-expareja_7067121_0.html",
           "fecha": "2026-11-28T19:30:54+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c802f19d14111ee6",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 28 de noviembre: Cae La Chefona y tres cómplices en Querétaro y Tijuana, traficaban migrantes de Brasil a EEUU",
-      "titular_original": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 28 de noviembre: Cae La Chefona y tres cómplices en Querétaro y Tijuana, traficaban migrantes de Brasil a EEUU",
-      "metodo_titular": "original",
-      "fecha": "2026-11-28T19:07:07+00:00",
-      "actualizado": "2026-11-28T19:07:07+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
-      "pais": null,
-      "temas": [
-        "Narcotráfico"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/11/28/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-28-de-noviembre-trasladan-en-ambulancia-a-el-r2-al-penal-de-puente-grande",
-          "fecha": "2026-11-28T19:07:07+00:00"
         }
       ]
     },
@@ -137,9 +304,9 @@
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
-        "Violencia en la pareja",
         "Homicidios y asesinatos",
-        "Investigación policial"
+        "Investigación policial",
+        "Violencia en la pareja"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -272,30 +439,6 @@
       ]
     },
     {
-      "id": "1c9b2217a6551394",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Conozca las biografías de los once nuevos beatos, asesinados en la Guerra Civil",
-      "titular_original": "Conozca las biografías de los once nuevos beatos, asesinados en la Guerra Civil",
-      "metodo_titular": "original",
-      "fecha": "2026-11-28T12:17:19+00:00",
-      "actualizado": "2026-11-28T12:17:19+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/religion/20261128/conozca-biografias-once-nuevos-beatos_486220.html",
-          "fecha": "2026-11-28T12:17:19+00:00"
-        }
-      ]
-    },
-    {
       "id": "8749090c42bcf198",
       "medio_titular": "The Guardian — World",
       "titular": "Dos funcionarios de Médecins Sans Frontières asesinados por la huelga israelí en Gaza, dice caridad",
@@ -342,6 +485,104 @@
           "medio": "The Guardian — World",
           "url": "https://www.theguardian.com/us-news/2026/nov/28/epstein-lawyer-accountant-settlement",
           "fecha": "2026-11-28T12:00:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4f44e7a21a93a670",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Detienen nuevamente al médico Polanco Sanz por otra denuncia de presunta agresión sexual en República Dominicana",
+      "titular_original": "Detienen nuevamente al médico Polanco Sanz por otra denuncia de presunta agresión sexual en República Dominicana",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T19:41:23+00:00",
+      "actualizado": "2026-11-28T19:41:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/republica-dominicana/2026/11/28/detienen-nuevamente-al-medico-polanco-sanz-por-otra-denuncia-de-presunta-agresion-sexual-en-republica-dominicana",
+          "fecha": "2026-11-28T19:41:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "756328e52e2f58e0",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Asesinan a exagente de la Policía Nacional de Honduras: era padre de subinspector acribillado en septiembre",
+      "titular_original": "Asesinan a exagente de la Policía Nacional de Honduras: era padre de subinspector acribillado en septiembre",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T19:40:37+00:00",
+      "actualizado": "2026-11-28T19:40:37+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/honduras/2026/11/28/asesinan-a-exagente-de-la-policia-nacional-de-honduras-era-padre-de-subinspector-acribillado-en-septiembre",
+          "fecha": "2026-11-28T19:40:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c802f19d14111ee6",
+      "medio_titular": "Infobae — RSS",
+      "titular": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 28 de noviembre: Cae La Chefona y tres cómplices en Querétaro y Tijuana, traficaban migrantes de Brasil a EEUU",
+      "titular_original": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 28 de noviembre: Cae La Chefona y tres cómplices en Querétaro y Tijuana, traficaban migrantes de Brasil a EEUU",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T19:07:07+00:00",
+      "actualizado": "2026-11-28T19:07:07+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/11/28/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-28-de-noviembre-trasladan-en-ambulancia-a-el-r2-al-penal-de-puente-grande",
+          "fecha": "2026-11-28T19:07:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1c9b2217a6551394",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Conozca las biografías de los once nuevos beatos, asesinados en la Guerra Civil",
+      "titular_original": "Conozca las biografías de los once nuevos beatos, asesinados en la Guerra Civil",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T12:17:19+00:00",
+      "actualizado": "2026-11-28T12:17:19+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/religion/20261128/conozca-biografias-once-nuevos-beatos_486220.html",
+          "fecha": "2026-11-28T12:17:19+00:00"
         }
       ]
     },
@@ -442,59 +683,6 @@
       ]
     },
     {
-      "id": "2da4e9770e7c1edc",
-      "medio_titular": "The Guardian — UK",
-      "titular": "The Com: the global cibercrime network posing a ‘chilling threat’ to children",
-      "titular_original": "The Com: the global cybercrime network posing a ‘chilling threat’ to children",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-11-27T17:53:30+00:00",
-      "actualizado": "2026-11-27T17:53:30+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": null,
-      "temas": [
-        "Actualidad criminal",
-        "Extremismo nihilista violento"
-      ],
-      "expedientes": [
-        "extremismo-nihilista-violento"
-      ],
-      "etiquetas_de_deteccion": [
-        "nve"
-      ],
-      "fuentes": [
-        {
-          "medio": "The Guardian — UK",
-          "url": "https://www.theguardian.com/technology/2026/nov/27/the-com-global-cybercrime-network-posing-chilling-threat-to-children",
-          "fecha": "2026-11-27T17:53:30+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e42abe0b4b41d4c6",
-      "medio_titular": "BBC News — World",
-      "titular": "Kenian Doomsday cult leader convicted over further 123 deaths",
-      "titular_original": "Kenyan doomsday cult leader convicted over further 123 deaths",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-11-27T17:19:31+00:00",
-      "actualizado": "2026-11-27T17:19:31+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "temas": [
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
-          "fecha": "2026-11-27T17:19:31+00:00"
-        }
-      ],
-      "pais": null
-    },
-    {
       "id": "d45744a8276052c5",
       "medio_titular": "elDiario.es",
       "titular": "Llevo años estudiando el crimen de genocidio y esta es la razón por la que el fallo contra Myanmar es un hito",
@@ -543,6 +731,35 @@
       "pais": null
     },
     {
+      "id": "2da4e9770e7c1edc",
+      "medio_titular": "The Guardian — UK",
+      "titular": "The Com: the global cibercrime network posing a ‘chilling threat’ to children",
+      "titular_original": "The Com: the global cybercrime network posing a ‘chilling threat’ to children",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-27T17:53:30+00:00",
+      "actualizado": "2026-11-27T17:53:30+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal",
+        "Extremismo nihilista violento"
+      ],
+      "expedientes": [
+        "extremismo-nihilista-violento"
+      ],
+      "etiquetas_de_deteccion": [
+        "nve"
+      ],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/technology/2026/nov/27/the-com-global-cybercrime-network-posing-chilling-threat-to-children",
+          "fecha": "2026-11-27T17:53:30+00:00"
+        }
+      ]
+    },
+    {
       "id": "50fcbda37f60ff3d",
       "medio_titular": "20minutos",
       "titular": "Detenido el alcalde de Orón por un supuesto caso de agresión sexual a una menor",
@@ -563,6 +780,30 @@
           "medio": "20minutos",
           "url": "https://www.20minutos.es/castilla-y-leon/burgos/detenido-alcalde-oron-por-un-supuesto-caso-agresion-sexual-una-menor_7066892_0.html",
           "fecha": "2026-11-27T17:40:25+00:00"
+        }
+      ],
+      "pais": null
+    },
+    {
+      "id": "e42abe0b4b41d4c6",
+      "medio_titular": "BBC News — World",
+      "titular": "Kenian Doomsday cult leader convicted over further 123 deaths",
+      "titular_original": "Kenyan doomsday cult leader convicted over further 123 deaths",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-27T17:19:31+00:00",
+      "actualizado": "2026-11-27T17:19:31+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "temas": [
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-11-27T17:19:31+00:00"
         }
       ],
       "pais": null
@@ -642,7 +883,7 @@
     {
       "id": "30ba162ec0f7fbce",
       "medio_titular": "NPR — Noticias",
-      "titular": "La estrella del cine francés Gérard Depardieu ordenó ser juzgada por violación y agresión sexual",
+      "titular": "La estrella del cine francés Gérard Depardieu ordenó someterse a juicio por violación y agresión sexual",
       "titular_original": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-27T11:49:50+00:00",
@@ -887,7 +1128,7 @@
     {
       "id": "6c5266196c509c55",
       "medio_titular": "The Guardian — World",
-      "titular": "Grace. Tame llama al ex ejecutivo de los medios de comunicación de Murdoch que dijo que ‘debe estar buscando ser violada de nuevo’",
+      "titular": "Grace. Tame llama al ex ejecutivo de los medios de comunicación de Murdoch que dijo que “debe estar buscando ser violada de nuevo”",
       "titular_original": "Grace Tame calls out ex-Murdoch media executive who said she ‘must be looking to be raped again’",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-27T06:54:59+00:00",
@@ -936,7 +1177,7 @@
     {
       "id": "becee24b00b3625f",
       "medio_titular": "The Guardian — World",
-      "titular": "Ex piloto de la RAAF condenado por asesinato después de la muerte de su esposa en un accidente de cortacéspedes",
+      "titular": "El ex piloto de la RAAF condenado por asesinato después de la muerte de su esposa como accidente de cortacéspedes",
       "titular_original": "Former RAAF pilot convicted of murder after staging wife’s death as lawnmower accident",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-27T04:56:32+00:00",
@@ -1410,7 +1651,7 @@
     {
       "id": "f7d44997e7272390",
       "medio_titular": "BBC News — World",
-      "titular": "Las autoridades egipcias detienen a motorista sobre el accidente de tanque que mató a 31",
+      "titular": "Las autoridades egipcias detienen a motorista sobre un accidente de tanque que mató a 31",
       "titular_original": "Egyptian authorities arrest motorist over tanker crash that killed 31",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T12:16:06+00:00",
@@ -2240,7 +2481,7 @@
     {
       "id": "f1ef09b3d88a7679",
       "medio_titular": "The Guardian — World",
-      "titular": "Número de mujeres asesinadas por hombres en Irlanda casi duplica en un año",
+      "titular": "Número de mujeres asesinadas por hombres en Irlanda casi se duplican en un año",
       "titular_original": "Number of women killed by men in Ireland almost doubles in a year",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-25T13:28:39+00:00",
@@ -2537,7 +2778,7 @@
     {
       "id": "0dd6e1cdb53ecacf",
       "medio_titular": "BBC News — World",
-      "titular": "Lies, un disfraz y bolsas de surf: cómo un policía celoso de Sydney trató de cubrir el doble asesinato",
+      "titular": "Lies, un disfraz y bolsas de surf: cómo un policía celoso de Sydney trató de encubrir el doble asesinato",
       "titular_original": "Lies, a disguise and surfboard bags: how a jealous Sydney policeman tried to cover up double murder",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-25T01:51:43+00:00",
@@ -2562,7 +2803,7 @@
     {
       "id": "8e9c790a528c5870",
       "medio_titular": "CrimeReads",
-      "titular": "La Marina de los Estados Unidos retira el pavo real, el tipo que Robert Redford usó en tres días del Cóndor",
+      "titular": "La Marina de los Estados Unidos retira el pavo real, el tipo que Robert Redford llevaba en tres días del Cóndor",
       "titular_original": "The U.S. Navy is retiring the peacoat—the kind that Robert Redford wore in Three Days of the Condor",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-24T22:50:48+00:00",
@@ -3169,7 +3410,7 @@
     {
       "id": "9a45202faa71997a",
       "medio_titular": "ANSA — English",
-      "titular": "'Inicio' estudiante maduro encontrado muerto en tienda en la Universidad de La Sapienza de Roma",
+      "titular": "'Inicio' estudiante maduro encontrado muerto en tienda en la Universidad La Sapienza de Roma",
       "titular_original": "'Homeless' mature student found dead in tent at Rome's La Sapienza University",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-24T08:50:15+00:00",
@@ -3784,7 +4025,7 @@
     {
       "id": "6bca7cd3efc630a7",
       "medio_titular": "CrimeReads",
-      "titular": "Sara Paretsky en el invento de idiomas y el sentimiento de parentesco con personajes mayores",
+      "titular": "Sara Paretsky en idiomas inventando y sintiendo parentesco con personajes mayores",
       "titular_original": "Sara Paretsky on inventing languages and feeling kinship with older characters",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-23T09:09:20+00:00",
@@ -3808,7 +4049,7 @@
     {
       "id": "f47bca55e94b1adf",
       "medio_titular": "The Guardian — World",
-      "titular": "Al menos 24 muertos y docenas desaparecidos en el fuego de fábrica de confitería en Indonesia",
+      "titular": "Al menos 24 muertos y decenas desaparecidos en el fuego de fábrica de confitería en Indonesia",
       "titular_original": "At least 24 killed and dozens missing in confectionery factory fire in Indonesia",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-23T05:45:12+00:00",
