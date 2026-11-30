@@ -1,39 +1,64 @@
 {
-  "actualizado": "2026-11-29T20:10:28+00:00",
-  "total": 275,
+  "actualizado": "2026-11-30T08:59:26+00:00",
+  "total": 285,
   "noticias": [
     {
-      "id": "cbcc53aac96ddbae",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 29 de noviembre: Cercan al Cártel de Los Reyes en Michoacán",
-      "titular_original": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 29 de noviembre: Cercan al Cártel de Los Reyes en Michoacán",
-      "metodo_titular": "original",
-      "fecha": "2026-11-29T20:07:23+00:00",
-      "actualizado": "2026-11-29T20:07:23+00:00",
+      "id": "4a171a308c3ce1f1",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "El ex presidente filipino Duterte se enfrenta al juicio de la Corte Penal Internacional por asesinatos durante su guerra contra las drogas",
+      "titular_original": "Former Philippine President Duterte faces ICC trial over killings during his war on drugs",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-30T08:47:00+00:00",
+      "actualizado": "2026-11-30T08:47:00+00:00",
       "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
+      "region": "EUROPA",
+      "pais": null,
       "temas": [
-        "Narcotráfico"
+        "Homicidios y asesinatos",
+        "Juicios"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/11/29/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-29-de-noviembre",
-          "fecha": "2026-11-29T20:07:23+00:00"
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/former-philippine-president-duterte-faces-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-11-30T08:47:00+00:00"
         }
       ]
     },
     {
-      "id": "12af6735f35caaa2",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Piura: Detienen a chofer ebrio por romper tuberías para drenar aguas de inundaciones por el fenómeno El Niño",
-      "titular_original": "Piura: Detienen a chofer ebrio por romper tuberías para drenar aguas de inundaciones por el fenómeno El Niño",
+      "id": "633b60fd0fd39e5a",
+      "medio_titular": "20minutos",
+      "titular": "La decepción de Alcaraz tras perder la final de la Davis: \"Sientes que has defraudado a todo el pueblo español\"",
+      "titular_original": "La decepción de Alcaraz tras perder la final de la Davis: \"Sientes que has defraudado a todo el pueblo español\"",
       "metodo_titular": "original",
-      "fecha": "2026-11-29T19:49:29+00:00",
-      "actualizado": "2026-11-29T19:49:29+00:00",
+      "fecha": "2026-11-30T07:33:13+00:00",
+      "actualizado": "2026-11-30T07:33:13+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/deportes/tenis/decepcion-carlos-alcaraz-tras-perder-final-copa-davis-duele-mucho-sientes-que-has-defraudado-todo-pueblo-espanol_7067404_0.html",
+          "fecha": "2026-11-30T07:33:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4c9264684e19b1de",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Más de 170 detenidos en Indonesia por altercados violentos tras muerte de una adolescente",
+      "titular_original": "Más de 170 detenidos en Indonesia por altercados violentos tras muerte de una adolescente",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T07:31:00+00:00",
+      "actualizado": "2026-11-30T07:31:00+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
@@ -45,8 +70,203 @@
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/peru/2026/11/29/piura-detienen-a-chofer-ebrio-por-romper-tuberias-para-drenar-aguas-de-inundaciones-por-el-fenomeno-el-nino",
-          "fecha": "2026-11-29T19:49:29+00:00"
+          "url": "https://www.infobae.com/america/agencias/2026/11/30/mas-de-170-detenidos-en-indonesia-por-altercados-violentos-tras-muerte-de-una-adolescente",
+          "fecha": "2026-11-30T07:31:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d33c6f00e418149b",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Justicia rusa detiene a cuatro adolescentes que preparaban atentados terroristas en Rusia",
+      "titular_original": "Justicia rusa detiene a cuatro adolescentes que preparaban atentados terroristas en Rusia",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T07:30:44+00:00",
+      "actualizado": "2026-11-30T07:30:44+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Terrorismo y extremismo"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/11/30/justicia-rusa-detiene-a-cuatro-adolescentes-que-preparaban-atentados-terroristas-en-rusia",
+          "fecha": "2026-11-30T07:30:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d25c8bfb912fd460",
+      "medio_titular": "Infobae — RSS",
+      "titular": "La ONU advierte sobre la llegada a América Latina de 'scam centers' con víctimas de trata",
+      "titular_original": "La ONU advierte sobre la llegada a América Latina de 'scam centers' con víctimas de trata",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T07:16:48+00:00",
+      "actualizado": "2026-11-30T07:16:48+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/11/30/la-onu-advierte-sobre-la-llegada-a-america-latina-de-scam-centers-con-victimas-de-trata",
+          "fecha": "2026-11-30T07:16:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ecc5e83238ea039c",
+      "medio_titular": "Meduza — English",
+      "titular": "Los drones ucranianos golpean instalaciones industriales en la ciudad rusa de Kaluga, matando a una persona, dice gobernador",
+      "titular_original": "Ukrainian drones strike industrial facility in Russian city of Kaluga, killing one person, governor says",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-30T07:09:23+00:00",
+      "actualizado": "2026-11-30T07:09:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/news/2026/11/30/ukrainian-drones-strike-industrial-facility-in-russian-city-of-kaluga-killing-one-person-governor-says",
+          "fecha": "2026-11-30T07:09:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "daf65d517498682c",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "Las fuerzas de seguridad han detenido ya 115 yihadistas este año, la mayor cifra desde 2004",
+      "titular_original": "Las fuerzas de seguridad han detenido ya 115 yihadistas este año, la mayor cifra desde 2004",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T04:25:00+00:00",
+      "actualizado": "2026-11-30T04:25:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Terrorismo y extremismo",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/2026-11-30/fuerzas-seguridad-115-yihadistas-mayor-cifra-2004",
+          "fecha": "2026-11-30T04:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "71fc6df8ee5f667d",
+      "medio_titular": "El Debate — Portada",
+      "titular": "El CNI ultima dos nuevos catálogos para blindar frente a ciberataques los coches conectados y las fábricas",
+      "titular_original": "El CNI ultima dos nuevos catálogos para blindar frente a ciberataques los coches conectados y las fábricas",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T03:25:00+00:00",
+      "actualizado": "2026-11-30T03:25:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/defensa/20261130/cni-ultima-dos-nuevos-catalogos-blindar-frente-ciberataques-coches-conectados-fabricas_486433.html",
+          "fecha": "2026-11-30T03:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c8838ae2da0cc2a0",
+      "medio_titular": "El Debate — Portada",
+      "titular": "La verdad sobre la teoría de que Linterna Verde estuvo inspirado en un actor de cine negro",
+      "titular_original": "La verdad sobre la teoría de que Linterna Verde estuvo inspirado en un actor de cine negro",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T02:40:24+00:00",
+      "actualizado": "2026-11-30T02:40:24+00:00",
+      "categoria": "FICCIÓN NEGROCRIMINAL",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Adaptaciones y pantallas",
+        "Ficción negrocriminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/cine-tv-series/20261130/verdad-sobre-teoria-linterna-verde-estuvo-inspirado-actor-cine-negro_484489.html",
+          "fecha": "2026-11-30T02:40:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1855b00ae1f884e7",
+      "medio_titular": "El Debate — Portada",
+      "titular": "El insólito secuestro de Fangio antes de un Gran Premio de Fórmula 1 por los hombres de Fidel Castro",
+      "titular_original": "El insólito secuestro de Fangio antes de un Gran Premio de Fórmula 1 por los hombres de Fidel Castro",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T01:54:37+00:00",
+      "actualizado": "2026-11-30T01:54:37+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/historia/20261130/insolito-secuestro-fangio-antes-gran-premio-formula-1-hombres-fidel-castro_485959.html",
+          "fecha": "2026-11-30T01:54:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8c7eb63c2d0c5410",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Presidente Feijóo: «Hemos derribado el muro, ahora gobernaré para todos y no les defraudaré»",
+      "titular_original": "Presidente Feijóo: «Hemos derribado el muro, ahora gobernaré para todos y no les defraudaré»",
+      "metodo_titular": "original",
+      "fecha": "2026-11-29T22:58:29+00:00",
+      "actualizado": "2026-11-29T22:58:29+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/presidente-feijoo-hemos-derribado-muro-ahora-gobernare-todos-no-les-defraudare-21304298",
+          "fecha": "2026-11-29T22:58:29+00:00"
         }
       ]
     },
@@ -123,30 +343,6 @@
       ]
     },
     {
-      "id": "ba1cab9e0535ff86",
-      "medio_titular": "20minutos",
-      "titular": "Detenidos 14 corredores franceses en Chile por daños a un monumento preincaico en Atacama",
-      "titular_original": "Detenidos 14 corredores franceses en Chile por daños a un monumento preincaico en Atacama",
-      "metodo_titular": "original",
-      "fecha": "2026-11-29T15:57:59+00:00",
-      "actualizado": "2026-11-29T15:57:59+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/deportes/detenidos-14-corredores-franceses-chile-por-presuntos-danos-un-monumento-preincaico-atacama_7067256_0.html",
-          "fecha": "2026-11-29T15:57:59+00:00"
-        }
-      ]
-    },
-    {
       "id": "44ed02bc61808a03",
       "medio_titular": "The Guardian — World",
       "titular": "Mamdani hace avances en los esfuerzos de justicia penal – después de la crítica de la izquierda",
@@ -177,7 +373,7 @@
       "titular_original": "El expresidente de Filipinas Rodrigo Duterte se mide al TPI en un histórico juicio por crímenes de lesa humanidad",
       "metodo_titular": "original",
       "fecha": "2026-11-29T07:22:51+00:00",
-      "actualizado": "2026-11-29T07:22:51+00:00",
+      "actualizado": "2026-11-30T07:31:01+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
@@ -191,37 +387,18 @@
           "medio": "Europa Press — Internacional",
           "url": "https://www.europapress.es/internacional/noticia-expresidente-filipinas-rodrigo-duterte-mide-tpi-historico-juicio-crimenes-lesa-humanidad-20261129082251.html",
           "fecha": "2026-11-29T07:22:51+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6eeae552c57bb4e0",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Irán informa de un desaparecido tras un ataque de EEUU contra un pesquero en Ormuz",
-      "titular_original": "Irán informa de un desaparecido tras un ataque de EEUU contra un pesquero en Ormuz",
-      "metodo_titular": "original",
-      "fecha": "2026-11-29T07:15:32+00:00",
-      "actualizado": "2026-11-29T07:15:32+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
-      "pais": "ESTADOS UNIDOS",
-      "temas": [
-        "Desapariciones"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
+        },
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/agencias/2026/11/29/iran-informa-de-un-desaparecido-tras-un-ataque-de-eeuu-contra-un-pesquero-en-ormuz",
-          "fecha": "2026-11-29T07:15:32+00:00"
+          "url": "https://www.infobae.com/america/agencias/2026/11/30/el-expresidente-rodrigo-duterte-se-mide-al-tpi-en-un-historico-juicio-por-crimenes-de-lesa-humanidad",
+          "fecha": "2026-11-30T07:31:01+00:00"
         }
       ]
     },
     {
       "id": "053ed9c31c4c2409",
       "medio_titular": "The Guardian — UK",
-      "titular": "'Algo para ti' ... cómo los criminales están fingiendo la tarjeta de entrega perdida de Royal Mail",
+      "titular": "Algo para ti ... cómo los criminales están fingiendo la tarjeta de entrega de Royal Mail",
       "titular_original": "‘Something for you’ … how criminals are faking Royal Mail’s missed delivery card",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-29T07:00:02+00:00",
@@ -315,6 +492,102 @@
       ]
     },
     {
+      "id": "cbcc53aac96ddbae",
+      "medio_titular": "Infobae — RSS",
+      "titular": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 29 de noviembre: Cercan al Cártel de Los Reyes en Michoacán",
+      "titular_original": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 29 de noviembre: Cercan al Cártel de Los Reyes en Michoacán",
+      "metodo_titular": "original",
+      "fecha": "2026-11-29T20:07:23+00:00",
+      "actualizado": "2026-11-29T20:07:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/11/29/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-29-de-noviembre",
+          "fecha": "2026-11-29T20:07:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "12af6735f35caaa2",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Piura: Detienen a chofer ebrio por romper tuberías para drenar aguas de inundaciones por el fenómeno El Niño",
+      "titular_original": "Piura: Detienen a chofer ebrio por romper tuberías para drenar aguas de inundaciones por el fenómeno El Niño",
+      "metodo_titular": "original",
+      "fecha": "2026-11-29T19:49:29+00:00",
+      "actualizado": "2026-11-29T19:49:29+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/peru/2026/11/29/piura-detienen-a-chofer-ebrio-por-romper-tuberias-para-drenar-aguas-de-inundaciones-por-el-fenomeno-el-nino",
+          "fecha": "2026-11-29T19:49:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ba1cab9e0535ff86",
+      "medio_titular": "20minutos",
+      "titular": "Detenidos 14 corredores franceses en Chile por daños a un monumento preincaico en Atacama",
+      "titular_original": "Detenidos 14 corredores franceses en Chile por daños a un monumento preincaico en Atacama",
+      "metodo_titular": "original",
+      "fecha": "2026-11-29T15:57:59+00:00",
+      "actualizado": "2026-11-29T15:57:59+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/deportes/detenidos-14-corredores-franceses-chile-por-presuntos-danos-un-monumento-preincaico-atacama_7067256_0.html",
+          "fecha": "2026-11-29T15:57:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6eeae552c57bb4e0",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Irán informa de un desaparecido tras un ataque de EEUU contra un pesquero en Ormuz",
+      "titular_original": "Irán informa de un desaparecido tras un ataque de EEUU contra un pesquero en Ormuz",
+      "metodo_titular": "original",
+      "fecha": "2026-11-29T07:15:32+00:00",
+      "actualizado": "2026-11-29T07:15:32+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/11/29/iran-informa-de-un-desaparecido-tras-un-ataque-de-eeuu-contra-un-pesquero-en-ormuz",
+          "fecha": "2026-11-29T07:15:32+00:00"
+        }
+      ]
+    },
+    {
       "id": "8f1abf7e75019bed",
       "medio_titular": "El Debate — Portada",
       "titular": "La Guardia Civil detiene a un conductor por llevar en el coche un aparato sospechoso que no habían visto nunca",
@@ -384,104 +657,6 @@
           "medio": "BBC News — World",
           "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
           "fecha": "2026-11-28T23:14:55+00:00"
-        }
-      ]
-    },
-    {
-      "id": "25b3d64759d8da99",
-      "medio_titular": "elDiario.es",
-      "titular": "Envían a prisión preventiva al hombre detenido en Bilbao por el asesinato de su expareja",
-      "titular_original": "Envían a prisión preventiva al hombre detenido en Bilbao por el asesinato de su expareja",
-      "metodo_titular": "original",
-      "fecha": "2026-11-28T18:08:45+00:00",
-      "actualizado": "2026-11-28T18:08:45+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos",
-        "Investigación policial",
-        "Violencia en la pareja"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/euskadi/envian-prision-preventiva-hombre-detenido-bilbao-asesinato-expareja_1_13701720.html",
-          "fecha": "2026-11-28T18:08:45+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6c1736899067221f",
-      "medio_titular": "Deutsche Welle — English",
-      "titular": "Afganistán: Varios muertos en explosión cerca de la escuela secundaria",
-      "titular_original": "Afghanistan: Several killed in blast near middle school",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-11-28T17:35:00+00:00",
-      "actualizado": "2026-11-28T17:35:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Deutsche Welle — English",
-          "url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
-          "fecha": "2026-11-28T17:35:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "54e2b08e9880b7d8",
-      "medio_titular": "The Guardian — UK",
-      "titular": "Los jueces “deben siempre” decirles a los jurados que ignoren los mitos de violación, nueva guía para Inglaterra y Gales dice",
-      "titular_original": "Judges ‘should always’ tell jurors to disregard rape myths, new guidance for England and Wales says",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-11-28T16:00:43+00:00",
-      "actualizado": "2026-11-28T16:00:43+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "REINO UNIDO",
-      "temas": [
-        "Agresiones sexuales"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — UK",
-          "url": "https://www.theguardian.com/law/2026/nov/28/judges-updated-guidance-rape-myths-jurors-trials",
-          "fecha": "2026-11-28T16:00:43+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6330de5979501451",
-      "medio_titular": "elDiario.es",
-      "titular": "Una pelea nocturna en Jaca con la edil de Vox involucrada se salda con denuncias cruzadas y una detenida por agredirla",
-      "titular_original": "Una pelea nocturna en Jaca con la edil de Vox involucrada se salda con denuncias cruzadas y una detenida por agredirla",
-      "metodo_titular": "original",
-      "fecha": "2026-11-28T14:51:00+00:00",
-      "actualizado": "2026-11-28T14:51:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/aragon/politica/pelea-nocturna-jaca-edil-vox-involucrada-salda-denuncias-cruzadas-detenida-agredirla_1_13701423.html",
-          "fecha": "2026-11-28T14:51:00+00:00"
         }
       ]
     },
@@ -609,6 +784,80 @@
       ]
     },
     {
+      "id": "25b3d64759d8da99",
+      "medio_titular": "elDiario.es",
+      "titular": "Envían a prisión preventiva al hombre detenido en Bilbao por el asesinato de su expareja",
+      "titular_original": "Envían a prisión preventiva al hombre detenido en Bilbao por el asesinato de su expareja",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T18:08:45+00:00",
+      "actualizado": "2026-11-28T18:08:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial",
+        "Violencia en la pareja"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/euskadi/envian-prision-preventiva-hombre-detenido-bilbao-asesinato-expareja_1_13701720.html",
+          "fecha": "2026-11-28T18:08:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6c1736899067221f",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "Afganistán: Varios muertos en explosión cerca de la escuela secundaria",
+      "titular_original": "Afghanistan: Several killed in blast near middle school",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-28T17:35:00+00:00",
+      "actualizado": "2026-11-28T17:35:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-11-28T17:35:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "54e2b08e9880b7d8",
+      "medio_titular": "The Guardian — UK",
+      "titular": "Los jueces “deben siempre” decirles a los jurados que ignoren los mitos de violación, nueva guía para Inglaterra y Gales dice",
+      "titular_original": "Judges ‘should always’ tell jurors to disregard rape myths, new guidance for England and Wales says",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-28T16:00:43+00:00",
+      "actualizado": "2026-11-28T16:00:43+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "REINO UNIDO",
+      "temas": [
+        "Agresiones sexuales"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/law/2026/nov/28/judges-updated-guidance-rape-myths-jurors-trials",
+          "fecha": "2026-11-28T16:00:43+00:00"
+        }
+      ]
+    },
+    {
       "id": "176021019103851d",
       "medio_titular": "20minutos",
       "titular": "Ofrecen 400 euros de recompensa por Lili, una cabra enana desaparecida: \"No es apta para consumo\"",
@@ -629,6 +878,30 @@
           "medio": "20minutos",
           "url": "https://www.20minutos.es/castilla-y-leon/burgos/ofrecen-euros-recompensa-lili-cabra-enana-desaparecida-no-apta-consumo-humano_7067061_0.html",
           "fecha": "2026-11-28T15:27:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6330de5979501451",
+      "medio_titular": "elDiario.es",
+      "titular": "Una pelea nocturna en Jaca con la edil de Vox involucrada se salda con denuncias cruzadas y una detenida por agredirla",
+      "titular_original": "Una pelea nocturna en Jaca con la edil de Vox involucrada se salda con denuncias cruzadas y una detenida por agredirla",
+      "metodo_titular": "original",
+      "fecha": "2026-11-28T14:51:00+00:00",
+      "actualizado": "2026-11-28T14:51:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/aragon/politica/pelea-nocturna-jaca-edil-vox-involucrada-salda-denuncias-cruzadas-detenida-agredirla_1_13701423.html",
+          "fecha": "2026-11-28T14:51:00+00:00"
         }
       ]
     },
@@ -1272,7 +1545,7 @@
     {
       "id": "6c5266196c509c55",
       "medio_titular": "The Guardian — World",
-      "titular": "Grace. Tame llama al ex ejecutivo de los medios de comunicación de Murdoch que dijo que “debe estar buscando ser violada de nuevo”",
+      "titular": "Grace. Tame llama al ex ejecutivo de los medios de comunicación de Murdoch que dijo que ‘debe estar buscando ser violada de nuevo’",
       "titular_original": "Grace Tame calls out ex-Murdoch media executive who said she ‘must be looking to be raped again’",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-27T06:54:59+00:00",
@@ -1770,7 +2043,7 @@
     {
       "id": "79582c328d349801",
       "medio_titular": "Forensic Focus",
-      "titular": "Automatización de flujos de trabajo forenses: Atola TaskForce 2 API web + Autopsia",
+      "titular": "Automatización de flujos de trabajo forenses: Atola TaskForce 2 Web API + Autopsia",
       "titular_original": "Automating Forensic Workflows: Atola TaskForce 2 Web API + Autopsy",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T12:31:26+00:00",
@@ -1795,7 +2068,7 @@
     {
       "id": "f7d44997e7272390",
       "medio_titular": "BBC News — World",
-      "titular": "Las autoridades egipcias detienen a motorista sobre un accidente de tanque que mató a 31",
+      "titular": "Las autoridades egipcias detienen a motorista sobre el accidente de tanque que mató a 31",
       "titular_original": "Egyptian authorities arrest motorist over tanker crash that killed 31",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T12:16:06+00:00",
@@ -1870,7 +2143,7 @@
     {
       "id": "deb2d0b9b0c2fe2d",
       "medio_titular": "ANSA — English",
-      "titular": "Hombre asesinos compañero entonces se tira de viaducto usado en femicidios pasados",
+      "titular": "Hombre asesinos compañero entonces se tira de viaducto usado en femicidio pasado",
       "titular_original": "Man murders partner then throws himself off viaduct used in past femicide",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T11:06:02+00:00",
@@ -1894,7 +2167,7 @@
     {
       "id": "050a7bbb98880cbe",
       "medio_titular": "Meduza — English",
-      "titular": "Comandante Adjunto de las Fuerzas Aeroespaciales de Rusia arrestado por cargos de soborno en medio de una represión continua contra altos funcionarios militares",
+      "titular": "Comandante Adjunto de las Fuerzas Aeroespaciales de Rusia arrestado por cargos de soborno en medio de represión continua contra altos funcionarios militares",
       "titular_original": "Deputy commander of Russia’s Aerospace Forces arrested on bribery charges amid ongoing crackdown on senior military officials",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T10:32:09+00:00",
@@ -2601,7 +2874,7 @@
     {
       "id": "5c5850aadf3f9341",
       "medio_titular": "The Guardian — UK",
-      "titular": "Turista suizo asesinado y británico y americanos heridos por elefantes en Camerún",
+      "titular": "Turista suizo asesinado y británicos y estadounidenses heridos por elefantes en Camerún",
       "titular_original": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-25T14:03:18+00:00",
@@ -2625,7 +2898,7 @@
     {
       "id": "f1ef09b3d88a7679",
       "medio_titular": "The Guardian — World",
-      "titular": "Número de mujeres asesinadas por hombres en Irlanda casi se duplican en un año",
+      "titular": "Número de mujeres asesinadas por hombres en Irlanda casi duplica en un año",
       "titular_original": "Number of women killed by men in Ireland almost doubles in a year",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-25T13:28:39+00:00",
@@ -2922,7 +3195,7 @@
     {
       "id": "0dd6e1cdb53ecacf",
       "medio_titular": "BBC News — World",
-      "titular": "Lies, un disfraz y bolsas de surf: cómo un policía celoso de Sydney trató de encubrir el doble asesinato",
+      "titular": "Lies, un disfraz y bolsas de surf: cómo un policía celoso de Sydney trató de cubrir el doble asesinato",
       "titular_original": "Lies, a disguise and surfboard bags: how a jealous Sydney policeman tried to cover up double murder",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-25T01:51:43+00:00",
@@ -2947,7 +3220,7 @@
     {
       "id": "8e9c790a528c5870",
       "medio_titular": "CrimeReads",
-      "titular": "La Marina de los Estados Unidos retira el pavo real, el tipo que Robert Redford llevaba en tres días del Cóndor",
+      "titular": "La Marina de los Estados Unidos retira el pavo real, el tipo que Robert Redford usó en tres días del Cóndor",
       "titular_original": "The U.S. Navy is retiring the peacoat—the kind that Robert Redford wore in Three Days of the Condor",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-24T22:50:48+00:00",
@@ -3309,7 +3582,7 @@
     {
       "id": "17784998fd4d157d",
       "medio_titular": "The Guardian — UK",
-      "titular": "Dos detenidos después del presunto robo en casa de Prince y Princess of Wales",
+      "titular": "Dos detenidos después de presuntos robos en casa de Prince y Princess of Wales",
       "titular_original": "Two arrested after suspected burglary at home of Prince and Princess of Wales",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-24T15:43:25+00:00",
@@ -3554,7 +3827,7 @@
     {
       "id": "9a45202faa71997a",
       "medio_titular": "ANSA — English",
-      "titular": "'Inicio' estudiante maduro encontrado muerto en tienda en la Universidad La Sapienza de Roma",
+      "titular": "'Inicio' estudiante maduro encontrado muerto en tienda en la Universidad de La Sapienza de Roma",
       "titular_original": "'Homeless' mature student found dead in tent at Rome's La Sapienza University",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-24T08:50:15+00:00",
@@ -4169,7 +4442,7 @@
     {
       "id": "6bca7cd3efc630a7",
       "medio_titular": "CrimeReads",
-      "titular": "Sara Paretsky en idiomas inventando y sintiendo parentesco con personajes mayores",
+      "titular": "Sara Paretsky en el invento de idiomas y el sentimiento de parentesco con personajes mayores",
       "titular_original": "Sara Paretsky on inventing languages and feeling kinship with older characters",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-23T09:09:20+00:00",
@@ -4217,7 +4490,7 @@
     {
       "id": "84cde718517c078d",
       "medio_titular": "The Guardian — World",
-      "titular": "El amor hizo un tonto de Beau Lamarre-Condon pero no lo hizo un asesino, la defensa argumenta",
+      "titular": "El amor hizo un tonto de Beau Lamarre-Condon pero no lo convirtió en un asesino, la defensa argumenta",
       "titular_original": "Love made a fool of Beau Lamarre-Condon but did not make him a murderer, defence argues",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-23T04:34:11+00:00",
@@ -6751,32 +7024,6 @@
           "medio": "Associated Press",
           "url": "https://apnews.com/article/701b424d38c5c0fcfe5f82d296cf2548",
           "fecha": "2026-10-02T00:00:00+00:00"
-        }
-      ],
-      "pais": null
-    },
-    {
-      "id": "nve-2026-10-01-13",
-      "titular": "Un estudio del IEEE analiza el auge del extremismo nihilista violento y sus comunidades digitales",
-      "titular_original": "El auge del extremismo nihilista violento en la era digital",
-      "metodo_titular": "editorial",
-      "origen": "hemeroteca_manual",
-      "fecha": "2026-10-01T00:00:00+00:00",
-      "actualizado": "2026-10-01T00:00:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "temas": [
-        "Extremismo nihilista violento",
-        "Análisis criminológico"
-      ],
-      "expedientes": [
-        "extremismo-nihilista-violento"
-      ],
-      "fuentes": [
-        {
-          "medio": "IEEE / Ministerio de Defensa",
-          "url": "https://www.defensa.gob.es/ceseden/-/ieee-2026-auge-extremismo-nihilista-violento-en-era-digital",
-          "fecha": "2026-10-01T00:00:00+00:00"
         }
       ],
       "pais": null
