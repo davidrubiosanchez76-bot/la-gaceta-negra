@@ -1,7 +1,843 @@
 {
   "mes": "2026-11",
-  "total": 351,
+  "total": 384,
   "noticias": [
+    {
+      "id": "e8ea06f36dae538c",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Asesinato en Surco: empresario que murió baleado dentro de su auto ya había sobrevivido a otro atentado en 2023",
+      "titular_original": "Asesinato en Surco: empresario que murió baleado dentro de su auto ya había sobrevivido a otro atentado en 2023",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T20:11:06+00:00",
+      "actualizado": "2026-11-30T20:11:06+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Terrorismo y extremismo",
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/peru/2026/11/30/asesinato-en-surco-empresario-que-murio-baleado-dentro-de-su-auto-ya-habia-sobrevivido-a-otro-atentado-en-2023",
+          "fecha": "2026-11-30T20:11:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "abd0aff526436e9f",
+      "medio_titular": "Infobae — RSS",
+      "titular": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 30 de noviembre: detienen en EEUU a presunto lavador de dinero del CJNG y Cártel de Sinaloa",
+      "titular_original": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 30 de noviembre: detienen en EEUU a presunto lavador de dinero del CJNG y Cártel de Sinaloa",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T20:02:54+00:00",
+      "actualizado": "2026-11-30T20:02:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Investigación policial",
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/11/30/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-30-de-noviembre-detienen-en-mazatlan-a-flavio-yunniel-n-alias-el-doctor-presunto-jefe-de-celula-de-los-chapitos-ligado-a-homicidios-y-extorsiones",
+          "fecha": "2026-11-30T20:02:54+00:00"
+        },
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/11/30/detienen-en-eeuu-a-presunto-lavador-de-dinero-del-cjng-y-cartel-de-sinaloa",
+          "fecha": "2026-11-30T19:59:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e0b57ddcad152634",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Madres buscadoras y estudiantes realizan pega de boletines de desaparecidos en México",
+      "titular_original": "Madres buscadoras y estudiantes realizan pega de boletines de desaparecidos en México",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T20:01:23+00:00",
+      "actualizado": "2026-11-30T20:01:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/11/30/madres-buscadoras-y-estudiantes-realizan-pega-de-boletines-de-desaparecidos-en-mexico",
+          "fecha": "2026-11-30T20:01:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4d6b5353b2a22a24",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Detienen al exalcalde de Tlaquilpa por el asesinato de una regidora y su esposo en Veracruz",
+      "titular_original": "Detienen al exalcalde de Tlaquilpa por el asesinato de una regidora y su esposo en Veracruz",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T19:57:46+00:00",
+      "actualizado": "2026-11-30T19:57:46+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/11/30/detienen-al-exalcalde-de-tlaquilpa-por-el-asesinato-de-una-regidora-y-su-esposo-en-veracruz",
+          "fecha": "2026-11-30T19:57:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1f0c65309faccd51",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Las llamativas confesiones de la figura del fútbol europeo que está en prisión por narcotráfico y apuñalar a su primo: “No gané un centavo”",
+      "titular_original": "Las llamativas confesiones de la figura del fútbol europeo que está en prisión por narcotráfico y apuñalar a su primo: “No gané un centavo”",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T19:49:06+00:00",
+      "actualizado": "2026-11-30T19:49:06+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/deportes/2026/11/30/las-llamativas-confesiones-de-la-figura-del-futbol-europeo-que-esta-en-prision-por-narcotrafico-y-apunalar-a-su-primo-no-gane-un-centavo",
+          "fecha": "2026-11-30T19:49:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "90f79526148bcfe3",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Al menos un muerto, 15 heridos y seis desaparecidos por una explosión en un buque cisterna en Colombia",
+      "titular_original": "Al menos un muerto, 15 heridos y seis desaparecidos por una explosión en un buque cisterna en Colombia",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T19:46:20+00:00",
+      "actualizado": "2026-11-30T19:46:20+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "COLOMBIA",
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/11/30/al-menos-un-muerto-15-heridos-y-seis-desaparecidos-por-una-explosion-en-un-buque-cisterna-en-colombia",
+          "fecha": "2026-11-30T19:46:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "73264a896a04e5a8",
+      "medio_titular": "The Guardian — World",
+      "titular": "Dos niños encontrados muertos en Sydney después del cuerpo de la mujer tirado del agua cerca de Wedding Cake Rock",
+      "titular_original": "Two children found dead in Sydney after woman’s body pulled from water near Wedding Cake Rock",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-30T19:46:17+00:00",
+      "actualizado": "2026-11-30T19:46:17+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/01/woman-dead-sydney-wedding-cake-rock-two-children-deceased-riverwood-ntwnfb",
+          "fecha": "2026-11-30T19:46:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "02d1ea8139d23174",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Un juez bloquea por 96 horas el traslado o la deportación del salvadoreño detenido  luego de ganar un millón de dólares en la lotería",
+      "titular_original": "Un juez bloquea por 96 horas el traslado o la deportación del salvadoreño detenido  luego de ganar un millón de dólares en la lotería",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T19:36:48+00:00",
+      "actualizado": "2026-11-30T19:36:48+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/el-salvador/2026/11/30/un-juez-bloquea-por-96-horas-el-traslado-o-la-deportacion-del-salvadoreno-detenido-luego-de-ganar-un-millon-de-dolares-en-la-loteria",
+          "fecha": "2026-11-30T19:36:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c330c0d98558e2cf",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Detienen en República Dominicana a acusado de narcotráfico pedido en extradición por EEUU",
+      "titular_original": "Detienen en República Dominicana a acusado de narcotráfico pedido en extradición por EEUU",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T19:16:31+00:00",
+      "actualizado": "2026-11-30T19:16:31+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Narcotráfico",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/11/30/detienen-en-republica-dominicana-a-acusado-de-narcotrafico-pedido-en-extradicion-por-eeuu",
+          "fecha": "2026-11-30T19:16:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "30cffa3d9d0ad4d7",
+      "medio_titular": "20minutos",
+      "titular": "La Audiencia Nacional no ve corrupción en la fortuna oculta de los Pujol, pero descarta que fuera fruto de la herencia del abuelo",
+      "titular_original": "La Audiencia Nacional no ve corrupción en la fortuna oculta de los Pujol, pero descarta que fuera fruto de la herencia del abuelo",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T18:58:48+00:00",
+      "actualizado": "2026-11-30T18:58:48+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cataluna/audiencia-nacional-no-ve-corrupcion-fortuna-oculta-los-pujol-pero-descarta-que-fuera-fruto-herencia-abuelo_7067840_0.html",
+          "fecha": "2026-11-30T18:58:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b989bb1075849689",
+      "medio_titular": "Meduza — English",
+      "titular": "Rusia deja caer casi un caso de una década contra las hermanas Khachaturyan acusadas de matar a un padre que las abusó durante años",
+      "titular_original": "Russia drops nearly decade-old case against Khachaturyan sisters accused of killing father who abused them for years",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-30T18:37:22+00:00",
+      "actualizado": "2026-11-30T18:37:22+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/news/2026/11/30/russia-drops-nearly-decade-old-case-against-khachaturyan-sisters-accused-of-killing-father-who-abused-them-for-years",
+          "fecha": "2026-11-30T18:37:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "235fba0b0262ecba",
+      "medio_titular": "20minutos",
+      "titular": "La Policía investiga si El Ruso intentaba matar a su pareja con la bomba en el edificio de Oviedo",
+      "titular_original": "La Policía investiga si El Ruso intentaba matar a su pareja con la bomba en el edificio de Oviedo",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T18:35:54+00:00",
+      "actualizado": "2026-11-30T18:35:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/asturias/policia-investiga-si-ruso-intentaba-matar-su-pareja-con-bomba-oviedo-coloco-justo-debajo-su-casa_7067822_0.html",
+          "fecha": "2026-11-30T18:35:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "aae862913695db57",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Bruselas retiene 627 millones a España por fracasar con la corrupción o la ayuda a las víctimas de violencia sexual",
+      "titular_original": "Bruselas retiene 627 millones a España por fracasar con la corrupción o la ayuda a las víctimas de violencia sexual",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T17:31:23+00:00",
+      "actualizado": "2026-11-30T17:31:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/economia/20261130/bruselas-retiene-627-millones-espana-fracasar-corrupcion-ayuda-victimas-violencia-sexual_487017.html",
+          "fecha": "2026-11-30T17:31:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c9c8acbadf562108",
+      "medio_titular": "Law & Crime",
+      "titular": "Mientras su niño de 3 años miraba, un hombre apuñaló a su novia embarazada 34 veces con un cuchillo que encontró en el lavavajillas",
+      "titular_original": "While his 3-year-old watched, a man stabbed his pregnant girlfriend 34 times with a knife he found in the dishwasher",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-30T17:28:04+00:00",
+      "actualizado": "2026-11-30T17:28:04+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Law & Crime",
+          "url": "https://lawandcrime.com/crime/while-his-3-year-old-watched-a-man-stabbed-his-pregnant-girlfriend-34-times-with-a-knife-he-found-in-the-dishwasher",
+          "fecha": "2026-11-30T17:28:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fb6d189d1a0e4de7",
+      "medio_titular": "elDiario.es",
+      "titular": "Detenido el rapero JC Reyes en un bar de Dos Hermanas por una reclamación judicial",
+      "titular_original": "Detenido el rapero JC Reyes en un bar de Dos Hermanas por una reclamación judicial",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T17:07:44+00:00",
+      "actualizado": "2026-11-30T17:07:44+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/andalucia/detenido-rapero-jc-reyes-pub-dos-hermanas-21310759",
+          "fecha": "2026-11-30T16:35:00+00:00"
+        },
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/andalucia/detenido-rapero-jc-reyes-bar-hermanas-reclamacion-judicial_1_13706227.html",
+          "fecha": "2026-11-30T17:07:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "022211f617e2ab99",
+      "medio_titular": "20minutos",
+      "titular": "Detienen al rapero JC Reyes en un bar en Sevilla por una reclamación judicial",
+      "titular_original": "Detienen al rapero JC Reyes en un bar en Sevilla por una reclamación judicial",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T16:23:16+00:00",
+      "actualizado": "2026-11-30T16:23:16+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Agresiones sexuales",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/gente/detienen-rapero-jc-reyes-un-bar-sevilla_7067747_0.html",
+          "fecha": "2026-11-30T16:23:16+00:00"
+        }
+      ]
+    },
+    {
+      "id": "aa4849c75878d6d3",
+      "medio_titular": "20minutos",
+      "titular": "Detenido un menor por una agresión homófoba a dos personas en Palma",
+      "titular_original": "Detenido un menor por una agresión homófoba a dos personas en Palma",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T16:12:47+00:00",
+      "actualizado": "2026-11-30T16:12:47+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/baleares/detenido-un-menor-por-una-agresion-homofoba-dos-personas-palma-con-piedras-botellas-cristal_7067736_0.html",
+          "fecha": "2026-11-30T16:12:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a275ac73047cda60",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Condenan por malversación de fondos públicos al campeón olímpico de 50km marcha en los Juegos de Barcelona '92",
+      "titular_original": "Condenan por malversación de fondos públicos al campeón olímpico de 50km marcha en los Juegos de Barcelona '92",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T16:10:46+00:00",
+      "actualizado": "2026-11-30T16:10:46+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Corrupción",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/deportes/20261130/condenan-malversacion-fondos-publicos-campeon-olimpico-50km-marcha-juegos-barcelona-92_486959.html",
+          "fecha": "2026-11-30T16:10:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "714282778f929276",
+      "medio_titular": "20minutos",
+      "titular": "Detenido en Colombia un español fugado tras una carrera ilegal en la M-30 en la que murió un médico",
+      "titular_original": "Detenido en Colombia un español fugado tras una carrera ilegal en la M-30 en la que murió un médico",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T15:55:01+00:00",
+      "actualizado": "2026-11-30T15:55:01+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "COLOMBIA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/detenido-colombia-un-espanol-fugado-tras-una-carrera-ilegal-m-30-madrid-que-murio-un-medico_7067731_0.html",
+          "fecha": "2026-11-30T15:55:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b5cf7c730b2af636",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "La Audiencia ve \"sospechas de corrupción\" en las cuentas de los Pujol en Andorra pero rechaza la asociación ilícita y solo condena a dos de ellos por fraude fiscal",
+      "titular_original": "La Audiencia ve \"sospechas de corrupción\" en las cuentas de los Pujol en Andorra pero rechaza la asociación ilícita y solo condena a dos de ellos por fraude fiscal",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T14:58:04+00:00",
+      "actualizado": "2026-11-30T14:58:04+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Corrupción",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/11/30/6b0d76ebfc6c83d4518b45a7.html",
+          "fecha": "2026-11-30T14:58:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "961f3ec514ccd430",
+      "medio_titular": "The Guardian — UK",
+      "titular": "El gerente de hipoteca escocés advierte sobre las afirmaciones ‘fraudulent’ que está en liquidación",
+      "titular_original": "Scottish Mortgage manager warns over ‘fraudulent’ claims it is in liquidation",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-30T14:47:56+00:00",
+      "actualizado": "2026-11-30T14:47:56+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/business/2026/nov/30/baillie-gifford-scottish-mortgage-investment-trust-false-claims-baillie-gifford",
+          "fecha": "2026-11-30T14:47:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6bfda61e6ca468cd",
+      "medio_titular": "The Guardian — UK",
+      "titular": "Los receptores de beneficios advirtieron sobre el riesgo de fraude en medio del hackeo DWP",
+      "titular_original": "Benefits recipients warned about fraud risk amid DWP hack",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-30T14:38:01+00:00",
+      "actualizado": "2026-11-30T14:38:01+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/society/2026/nov/30/benefits-recipients-warned-about-risk-amid-dwp-hack",
+          "fecha": "2026-11-30T14:38:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c0dfe9b2a8fece4c",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "Condenada a una pena de seis meses de cárcel la eurodiputada Rima Hassan por apología del terrorismo",
+      "titular_original": "Condenada a una pena de seis meses de cárcel la eurodiputada Rima Hassan por apología del terrorismo",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T14:26:20+00:00",
+      "actualizado": "2026-11-30T20:01:21+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Juicios",
+        "Terrorismo y extremismo"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-condenada-pena-suspendida-seis-meses-carcel-eurodiputada-francesa-rima-hassan-apologia-terrorismo-20261130152620.html",
+          "fecha": "2026-11-30T14:26:20+00:00"
+        },
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/11/30/condenada-a-una-pena-de-seis-meses-de-carcel-la-eurodiputada-rima-hassan-por-apologia-del-terrorismo",
+          "fecha": "2026-11-30T20:01:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1055253af90fbb32",
+      "medio_titular": "elDiario.es",
+      "titular": "Hacienda propone elevar a Aldama la petición de cárcel por un fraude fiscal agravado en el caso de los hidrocarburos",
+      "titular_original": "Hacienda propone elevar a Aldama la petición de cárcel por un fraude fiscal agravado en el caso de los hidrocarburos",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T14:10:00+00:00",
+      "actualizado": "2026-11-30T14:10:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/hacienda-propone-elevar-aldama-peticion-carcel-fraude-fiscal-agravado-caso-hidrocarburos_1_13705794.html",
+          "fecha": "2026-11-30T14:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1b6cf4480b4e55c5",
+      "medio_titular": "20minutos",
+      "titular": "Detenido en Alicante por seis robos en vehículos y cuatro estafas con tarjetas de banco que había sustraído",
+      "titular_original": "Detenido en Alicante por seis robos en vehículos y cuatro estafas con tarjetas de banco que había sustraído",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T12:31:03+00:00",
+      "actualizado": "2026-11-30T12:31:03+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Robos y atracos",
+        "Estafas y fraudes",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/comunidad-valenciana/alicante/guardia-civil-detiene-un-hombre-alicante-por-seis-robos-vehiculos-cuatro-estafas-con-tarjetas-banco-sustraidas_7067612_0.html",
+          "fecha": "2026-11-30T12:31:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3fd660a030ef24d7",
+      "medio_titular": "BBC News — World",
+      "titular": "Turista ruso asesinado en Sudáfrica hipopótamo ataque",
+      "titular_original": "Russian tourist killed in South Africa hippo attack",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-30T12:09:09+00:00",
+      "actualizado": "2026-11-30T19:32:09+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/news/2026/11/30/russian-tourist-killed-by-hippo-in-south-africa",
+          "fecha": "2026-11-30T19:32:09+00:00"
+        },
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-11-30T12:09:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f652a7ebd8145fdd",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Atacan la sede de Periodista Digital: pintadas rojas de «Fascistas asesinos» en sus cristales",
+      "titular_original": "Atacan la sede de Periodista Digital: pintadas rojas de «Fascistas asesinos» en sus cristales",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T12:05:07+00:00",
+      "actualizado": "2026-11-30T12:05:07+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/atacan-sede-periodista-digital-pintadas-rojas-fascistas-asesinos-sus-cristales-21307030",
+          "fecha": "2026-11-30T12:05:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "06f0618ae1a5425c",
+      "medio_titular": "The Guardian — World",
+      "titular": "El juicio de Rodrigo Duterte comienza en el ICC sobre asesinatos durante la ‘guerra contra las drogas’ de Filipinas",
+      "titular_original": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-30T12:03:53+00:00",
+      "actualizado": "2026-11-30T12:03:53+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+          "fecha": "2026-11-30T12:03:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "85f9de1a68147d73",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Una eurodiputada de La Francia Insumisa de Mélenchon, condenada a 6 meses por enaltecimiento del terrorismo",
+      "titular_original": "Una eurodiputada de La Francia Insumisa de Mélenchon, condenada a 6 meses por enaltecimiento del terrorismo",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T11:07:30+00:00",
+      "actualizado": "2026-11-30T11:07:30+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "FRANCIA",
+      "temas": [
+        "Terrorismo y extremismo",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/internacional/20261130/eurodiputada-francia-insumisa-melenchon-condenada-6-meses-enaltecimiento-terrorismo_486756.html",
+          "fecha": "2026-11-30T11:07:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2f8a09aeb9a3638c",
+      "medio_titular": "ANSA — English",
+      "titular": "Los fiscales de Milán tratan de absolver a Stasi del asesinato de Garlasco",
+      "titular_original": "Milan prosecutors seek to have Stasi acquitted of Garlasco murder",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-30T11:01:03+00:00",
+      "actualizado": "2026-11-30T11:01:03+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "ITALIA",
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "ANSA — English",
+          "url": "https://www.ansa.it/english/news/general_news/2026/11/30/milan-prosecutors-seek-to-have-stasi-acquitted-of-garlasco-murder_0497cf8c-9740-4612-bcb3-9fac8a187609.html",
+          "fecha": "2026-11-30T11:01:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "34cc298203052c1e",
+      "medio_titular": "20minutos",
+      "titular": "Detenidos en Valencia tres menores por apuñalar gravemente a otro durante una pelea tumultuaria",
+      "titular_original": "Detenidos en Valencia tres menores por apuñalar gravemente a otro durante una pelea tumultuaria",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T10:35:17+00:00",
+      "actualizado": "2026-11-30T10:35:17+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/comunidad-valenciana/valencia/detenidos-valencia-tres-menores-por-apunalar-gravemente-otro-durante-una-pelea-tumultuaria_7067513_0.html",
+          "fecha": "2026-11-30T10:35:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ddf138bc417caeea",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "Expresidente filipino Rodrigo Duterte se declara no culpable de crímenes contra la humanidad ante el TPI",
+      "titular_original": "Expresidente filipino Rodrigo Duterte se declara no culpable de crímenes contra la humanidad ante el TPI",
+      "metodo_titular": "original",
+      "fecha": "2026-11-30T10:10:02+00:00",
+      "actualizado": "2026-11-30T10:22:58+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-expresidente-filipino-rodrigo-duterte-declara-no-culpable-crimenes-contra-humanidad-tpi-20261130111002.html",
+          "fecha": "2026-11-30T10:10:02+00:00"
+        },
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/expresidente-filipino-duterte-se-declara-no-culpable-los-crimenes-lesa-humanidad-que-le-imputa-corte-penal-internacional_7067491_0.html",
+          "fecha": "2026-11-30T10:22:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0949007b0d948210",
+      "medio_titular": "The Moscow Times — English",
+      "titular": "Los investigadores abandonan la sonda criminal de las hermanas Khachaturyan",
+      "titular_original": "Investigators Drop Criminal Probe of Khachaturyan Sisters",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-11-30T09:53:16+00:00",
+      "actualizado": "2026-11-30T09:53:16+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Moscow Times — English",
+          "url": "https://www.themoscowtimes.com/2026/11/30/investigators-drop-criminal-probe-of-khachaturyan-sisters-a812406",
+          "fecha": "2026-11-30T09:53:16+00:00"
+        }
+      ]
+    },
     {
       "id": "4a171a308c3ce1f1",
       "medio_titular": "Deutsche Welle — English",
@@ -23,6 +859,11 @@
         {
           "medio": "Deutsche Welle — English",
           "url": "https://www.dw.com/en/former-philippine-president-duterte-faces-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-11-30T08:47:00+00:00"
+        },
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf",
           "fecha": "2026-11-30T08:47:00+00:00"
         }
       ]
@@ -818,8 +1659,8 @@
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
-        "Investigación policial",
-        "Violencia en la pareja"
+        "Violencia en la pareja",
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -939,9 +1780,9 @@
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
+        "Violencia en la pareja",
         "Homicidios y asesinatos",
-        "Investigación policial",
-        "Violencia en la pareja"
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -5508,9 +6349,9 @@
       "categoria": "TRUE CRIME",
       "region": "ESTADOS UNIDOS",
       "temas": [
+        "Violencia en la pareja",
         "Homicidios y asesinatos",
-        "Investigación policial",
-        "Violencia en la pareja"
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -6047,8 +6888,8 @@
       "categoria": "TRUE CRIME",
       "region": "ESTADOS UNIDOS",
       "temas": [
-        "Juicios",
-        "Violencia en la pareja"
+        "Violencia en la pareja",
+        "Juicios"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
