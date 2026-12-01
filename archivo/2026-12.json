@@ -1,0 +1,932 @@
+{
+  "mes": "2026-12",
+  "total": 37,
+  "noticias": [
+    {
+      "id": "1876c33610e89ecc",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Detenidos tras hacer creer a extranjeros que vendían legalmente marihuana y hachís",
+      "titular_original": "Detenidos tras hacer creer a extranjeros que vendían legalmente marihuana y hachís",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:47:07+00:00",
+      "actualizado": "2026-12-01T09:47:07+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/01/detenidos-tras-hacer-creer-a-extranjeros-que-vendian-legalmente-marihuana-y-hachis",
+          "fecha": "2026-12-01T09:47:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2bc70611ef73ea84",
+      "medio_titular": "20minutos",
+      "titular": "La familia Pujol dice que \"no se ha podido demostrar la gran trama de corrupción que durante años parecía sentenciada\"",
+      "titular_original": "La familia Pujol dice que \"no se ha podido demostrar la gran trama de corrupción que durante años parecía sentenciada\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:45:00+00:00",
+      "actualizado": "2026-12-01T09:45:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cataluna/familia-pujol-dice-que-no-se-ha-podido-demostrar-gran-trama-corrupcion-que-durante-anos-parecia-sentenciada_7067995_0.html",
+          "fecha": "2026-12-01T09:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ce68001304a23f9a",
+      "medio_titular": "20minutos",
+      "titular": "Dos detenidos y cuatro investigados por un punto de venta de droga que simulaba ser una asociación cannábica legal en Alicante",
+      "titular_original": "Dos detenidos y cuatro investigados por un punto de venta de droga que simulaba ser una asociación cannábica legal en Alicante",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:40:58+00:00",
+      "actualizado": "2026-12-01T09:45:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/comunidad-valenciana/alicante/dos-detenidos-cuatro-investigados-por-un-punto-venta-droga-que-simulaba-ser-una-asociacion-cannabica-legal-alicante_7067997_0.html",
+          "fecha": "2026-12-01T09:40:58+00:00"
+        },
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/01/dos-detenidos-y-cuatro-investigados-por-un-punto-de-venta-de-droga-camuflado-de-asociacion-cannabica",
+          "fecha": "2026-12-01T09:45:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e27df0e6f0d7b24c",
+      "medio_titular": "Infobae — RSS",
+      "titular": "23 detenidos de una red que explotaba sexualmente a migrantes de origen sudamericano",
+      "titular_original": "23 detenidos de una red que explotaba sexualmente a migrantes de origen sudamericano",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:32:03+00:00",
+      "actualizado": "2026-12-01T09:32:03+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/01/23-detenidos-de-una-red-que-explotaba-sexualmente-a-migrantes-de-origen-sudamericano",
+          "fecha": "2026-12-01T09:32:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "399d02dcb8d40add",
+      "medio_titular": "elDiario.es",
+      "titular": "Detenido un hombre de 27 años en La Rioja por intentar matar a su expareja mientras se encontraba con su hijo de un año",
+      "titular_original": "Detenido un hombre de 27 años en La Rioja por intentar matar a su expareja mientras se encontraba con su hijo de un año",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:32:02+00:00",
+      "actualizado": "2026-12-01T09:32:02+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/la-rioja/detenido-hombre-27-anos-rioja-matar-expareja-encontraba-hijo-ano_1_13707186.html",
+          "fecha": "2026-12-01T09:32:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "111c0be73696284a",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Familias armenias buscan a sus desaparecidos mientras avanza la paz con Azerbaiyán",
+      "titular_original": "Familias armenias buscan a sus desaparecidos mientras avanza la paz con Azerbaiyán",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:31:13+00:00",
+      "actualizado": "2026-12-01T09:31:13+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/01/familias-armenias-buscan-a-sus-desaparecidos-mientras-avanza-la-paz-con-azerbaiyan",
+          "fecha": "2026-12-01T09:31:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9e178740a66b4b28",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Blanca Cuesta, silencio sepulcral ante la preocupación por la baronesa Thyssen, 'desaparecida' desde hace 220 días",
+      "titular_original": "Blanca Cuesta, silencio sepulcral ante la preocupación por la baronesa Thyssen, 'desaparecida' desde hace 220 días",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:30:49+00:00",
+      "actualizado": "2026-12-01T09:30:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/01/blanca-cuesta-silencio-sepulcral-ante-la-preocupacion-por-la-baronesa-thyssen-desaparecida-desde-hace-220-dias",
+          "fecha": "2026-12-01T09:30:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bbdee10f5302de44",
+      "medio_titular": "20minutos",
+      "titular": "Detenidas 23 personas por explotar sexualmente a mujeres migrantes en prostíbulos de Madrid, Barcelona y Tenerife",
+      "titular_original": "Detenidas 23 personas por explotar sexualmente a mujeres migrantes en prostíbulos de Madrid, Barcelona y Tenerife",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:25:12+00:00",
+      "actualizado": "2026-12-01T09:25:12+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/madrid/detenidas-23-personas-por-explotar-sexualmente-migrantes-prostibulos-madrid-barcelona-tenerife_7067978_0.html",
+          "fecha": "2026-12-01T09:25:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d47a1f84086f6afc",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "El Consell de Mallorca se persona en la causa por malversación contra el líder insular de Vox",
+      "titular_original": "El Consell de Mallorca se persona en la causa por malversación contra el líder insular de Vox",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:24:36+00:00",
+      "actualizado": "2026-12-01T09:24:36+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/01/consell-de-mallorca-se-persona-en-la-causa-por-malversacion-contra-el-lider-insular-de-vox",
+          "fecha": "2026-12-01T09:18:27+00:00"
+        },
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/tribunales/2026-12-01/consell-mallorca-causa-malversacion-lider-vox",
+          "fecha": "2026-12-01T09:24:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "910981ed7af435f4",
+      "medio_titular": "20minutos",
+      "titular": "La Policía investiga una posible injerencia de Rabat para facilitar el voto en Melilla de personas residentes en Marruecos",
+      "titular_original": "La Policía investiga una posible injerencia de Rabat para facilitar el voto en Melilla de personas residentes en Marruecos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:22:27+00:00",
+      "actualizado": "2026-12-01T09:22:27+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/melilla/policia-investiga-una-posible-injerencia-rabat-para-facilitar-voto-melilla-personas-residentes-marruecos_7067964_0.html",
+          "fecha": "2026-12-01T09:22:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "991c566782ecea9f",
+      "medio_titular": "Europa Press — España",
+      "titular": "La denuncia de migrantes víctimas de trata deja 23 detenidos en prostíbulos de Madrid, Barcelona y Tenerife",
+      "titular_original": "La denuncia de migrantes víctimas de trata deja 23 detenidos en prostíbulos de Madrid, Barcelona y Tenerife",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:22:05+00:00",
+      "actualizado": "2026-12-01T09:22:05+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — España",
+          "url": "https://www.europapress.es/nacional/noticia-denuncia-migrantes-victimas-trata-deja-23-detenidos-prostibulos-madrid-barcelona-tenerife-20261201102205.html",
+          "fecha": "2026-12-01T09:22:05+00:00"
+        }
+      ]
+    },
+    {
+      "id": "96ba8ee88a114fed",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Diecinueve detenidos por un fraude de 153 millones de euros en el sector de hidrocarburos",
+      "titular_original": "Diecinueve detenidos por un fraude de 153 millones de euros en el sector de hidrocarburos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:18:43+00:00",
+      "actualizado": "2026-12-01T09:18:43+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/01/diecinueve-detenidos-por-un-fraude-de-153-millones-de-euros-en-el-sector-de-hidrocarburos",
+          "fecha": "2026-12-01T09:18:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3cc16097a0b7f6ea",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Descubren que el detenido por matar a un hombre en Nochebuena envenenó a su padre",
+      "titular_original": "Descubren que el detenido por matar a un hombre en Nochebuena envenenó a su padre",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:17:54+00:00",
+      "actualizado": "2026-12-01T09:17:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/01/descubren-que-el-detenido-por-matar-a-un-hombre-en-nochebuena-enveneno-a-su-padre",
+          "fecha": "2026-12-01T09:17:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7bfab3a06fad3ab8",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Un informe de la ONU acusa a Israel de crímenes de guerra y lesa humanidad en Líbano",
+      "titular_original": "Un informe de la ONU acusa a Israel de crímenes de guerra y lesa humanidad en Líbano",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:17:20+00:00",
+      "actualizado": "2026-12-01T09:17:20+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/01/un-informe-de-la-onu-acusa-a-israel-de-crimenes-de-guerra-y-lesa-humanidad-en-libano",
+          "fecha": "2026-12-01T09:17:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "30ba8f5d80870020",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Detenido en España un argentino acusado de abusar de dos menores en Buenos Aires",
+      "titular_original": "Detenido en España un argentino acusado de abusar de dos menores en Buenos Aires",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:16:54+00:00",
+      "actualizado": "2026-12-01T09:16:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/2026/12/01/detenido-en-espana-un-argentino-acusado-de-abusar-de-dos-menores-en-buenos-aires",
+          "fecha": "2026-12-01T09:16:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d21a3b0c8fd447ae",
+      "medio_titular": "Infobae — RSS",
+      "titular": "La Gendarmería de Senegal detiene a 96 personas que querían migrar de manera irregular",
+      "titular_original": "La Gendarmería de Senegal detiene a 96 personas que querían migrar de manera irregular",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:16:48+00:00",
+      "actualizado": "2026-12-01T09:16:48+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/01/la-gendarmeria-de-senegal-detiene-a-96-personas-que-querian-migrar-de-manera-irregular",
+          "fecha": "2026-12-01T09:16:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1cd85b8ed75c09fe",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Detenido en España un acusado de abusar sexualmente de dos menores en Argentina",
+      "titular_original": "Detenido en España un acusado de abusar sexualmente de dos menores en Argentina",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:16:31+00:00",
+      "actualizado": "2026-12-01T09:16:31+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/01/detenido-en-espana-un-acusado-de-abusar-sexualmente-de-dos-menores-en-argentina",
+          "fecha": "2026-12-01T09:16:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d1437d0b0cb6665e",
+      "medio_titular": "Infobae — RSS",
+      "titular": "La oposición israelí tacha de \"terrorismo\" la quema de iglesias católicas por colonos",
+      "titular_original": "La oposición israelí tacha de \"terrorismo\" la quema de iglesias católicas por colonos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:15:34+00:00",
+      "actualizado": "2026-12-01T09:15:34+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Terrorismo y extremismo"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/01/la-oposicion-israeli-tacha-de-terrorismo-la-quema-de-iglesias-catolicas-por-colonos",
+          "fecha": "2026-12-01T09:15:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fb591396b677ee05",
+      "medio_titular": "20minutos",
+      "titular": "Detenido un hombre en Madrid por intentar matar a su padre con veneno en la comida siguiendo los consejos de una IA",
+      "titular_original": "Detenido un hombre en Madrid por intentar matar a su padre con veneno en la comida siguiendo los consejos de una IA",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:14:13+00:00",
+      "actualizado": "2026-12-01T09:25:13+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/madrid/detenido-un-hombre-madrid-por-intentar-matar-su-padre-con-veneno-comida-siguiendo-consejos-una-ia_7067980_0.html",
+          "fecha": "2026-12-01T09:14:13+00:00"
+        },
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/madrid/20261201/detenido-madrid-hombre-intentar-matar-padre-veneno-comida-aconsejado-ia_487135.html",
+          "fecha": "2026-12-01T09:25:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2fd3b7c5a470364d",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Libertad sin fianza para el detenido por la muerte de un alcalde leonés durante una cacería de jabalíes",
+      "titular_original": "Libertad sin fianza para el detenido por la muerte de un alcalde leonés durante una cacería de jabalíes",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:12:43+00:00",
+      "actualizado": "2026-12-01T09:12:43+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/castilla-y-leon/20261201/libertad-fianza-detenido-muerte-alcalde-leones-durante-caceria-jabalies_487132.html",
+          "fecha": "2026-12-01T09:12:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8d117bbcb4f92f33",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "La UCO destapa un fraude de 153 millones de euros en el sector de los hidrocarburos",
+      "titular_original": "La UCO destapa un fraude de 153 millones de euros en el sector de los hidrocarburos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:09:31+00:00",
+      "actualizado": "2026-12-01T09:09:31+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/tribunales/2026-12-01/uco-fraude-153-millones-hidrocarburos",
+          "fecha": "2026-12-01T09:09:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2540ed6189a8aa52",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Detenido en Navarra un hombre reclamado internacionalmente por delitos sexuales contra menores en Argentina",
+      "titular_original": "Detenido en Navarra un hombre reclamado internacionalmente por delitos sexuales contra menores en Argentina",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T09:01:55+00:00",
+      "actualizado": "2026-12-01T09:01:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ARGENTINA",
+      "temas": [
+        "Agresiones sexuales",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/01/detenido-en-navarra-un-hombre-reclamado-internacionalmente-por-delitos-sexuales-contra-menores-en-argentina",
+          "fecha": "2026-12-01T09:01:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ccb643d816fac494",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Secuestro del Mayo Zambada abrió puerta al destierro de 92 narcos a EEUU, acusa su abogado: “México fue pasivo”",
+      "titular_original": "Secuestro del Mayo Zambada abrió puerta al destierro de 92 narcos a EEUU, acusa su abogado: “México fue pasivo”",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T08:55:22+00:00",
+      "actualizado": "2026-12-01T08:55:22+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/01/secuestro-del-mayo-zambada-abrio-puerta-al-destierro-de-92-narcos-a-eeuu-acusa-su-abogado-mexico-fue-pasivo",
+          "fecha": "2026-12-01T08:55:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "baf5d710bc5ce40f",
+      "medio_titular": "20minutos",
+      "titular": "Tres detenidos por robar alimentos por un valor de 1.500€ en supermercados de Arcos de la Frontera",
+      "titular_original": "Tres detenidos por robar alimentos por un valor de 1.500€ en supermercados de Arcos de la Frontera",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T08:49:35+00:00",
+      "actualizado": "2026-12-01T08:49:35+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/cadiz/tres-detenidos-por-robar-alimentos-por-un-valor-1-500-euros-supermercados-arcos-frontera-cadiz_7067968_0.html",
+          "fecha": "2026-12-01T08:49:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d9f29ca7bc8d114e",
+      "medio_titular": "elDiario.es",
+      "titular": "Las nuevas bajas por patologías asociadas a menopausia y violencia de género entran en vigor este martes",
+      "titular_original": "Las nuevas bajas por patologías asociadas a menopausia y violencia de género entran en vigor este martes",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T08:48:58+00:00",
+      "actualizado": "2026-12-01T09:06:35+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/salud/las-nuevas-bajas-por-patologias-asociadas-menopausia-violencia-genero-entran-vigor-hoy-asi-seran-las-prestaciones_7067972_0.html",
+          "fecha": "2026-12-01T09:06:35+00:00"
+        },
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/nuevas-bajas-patologias-asociadas-menopausia-violencia-genero-entran-vigor-martes_1_13707050.html",
+          "fecha": "2026-12-01T08:48:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0cfa0a7c690645bc",
+      "medio_titular": "20minutos",
+      "titular": "Cinco detenidos en Valencia por comerciar con marihuana y hachís bajo la etiqueta de CBD",
+      "titular_original": "Cinco detenidos en Valencia por comerciar con marihuana y hachís bajo la etiqueta de CBD",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T08:44:42+00:00",
+      "actualizado": "2026-12-01T08:44:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/comunidad-valenciana/valencia/cinco-detenidos-valencia-por-comerciar-con-marihuana-hachis-bajo-etiqueta-cbd_7067956_0.html",
+          "fecha": "2026-12-01T08:44:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9e1f182a8fc89665",
+      "medio_titular": "20minutos",
+      "titular": "Desarticulada una organización criminal por un fraude de 153 millones en el sector de hidrocarburos",
+      "titular_original": "Desarticulada una organización criminal por un fraude de 153 millones en el sector de hidrocarburos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T08:41:29+00:00",
+      "actualizado": "2026-12-01T08:41:29+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Crimen organizado",
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/nacional/desarticulada-una-organizacion-criminal-internacional-por-un-fraude-153-millones-euros-sector-los-hidrocarburos_7067962_0.html",
+          "fecha": "2026-12-01T08:41:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2bef99815e72ff0e",
+      "medio_titular": "Meduza — English",
+      "titular": "El FSB de Rusia dice que mató a un hombre que sospecha de volar un puente ferroviario y descarrilar 12 coches de carga",
+      "titular_original": "Russia’s FSB says it killed a man it suspects of blowing up a railway bridge and derailing 12 freight cars",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-01T08:03:54+00:00",
+      "actualizado": "2026-12-01T08:03:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/news/2026/12/01/russia-s-fsb-says-it-killed-a-man-it-links-to-a-railway-bridge-bombing-the-collapse-derailed-12-freight-cars",
+          "fecha": "2026-12-01T08:03:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "61639036a1a2f6fd",
+      "medio_titular": "elDiario.es",
+      "titular": "Unas monedas galas y fragmentos de restos humanos encontrados en Francia apuntan a un posible santuario de hace más de 2.000 años",
+      "titular_original": "Unas monedas galas y fragmentos de restos humanos encontrados en Francia apuntan a un posible santuario de hace más de 2.000 años",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T08:00:36+00:00",
+      "actualizado": "2026-12-01T08:00:36+00:00",
+      "categoria": "CRIME SCENE",
+      "region": "EUROPA",
+      "pais": "FRANCIA",
+      "temas": [
+        "Criminalística"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/spin/monedas-galas-fragmentos-craneos-humanos-encontrados-francia-apuntan-posible-santuario-2-000-anos-pm_1_13705745.html",
+          "fecha": "2026-12-01T08:00:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5248c12e1f8f8f62",
+      "medio_titular": "20minutos",
+      "titular": "Canadá detecta un posible ciberataque con IA: podría desconectar webs y servicios públicos",
+      "titular_original": "Canadá detecta un posible ciberataque con IA: podría desconectar webs y servicios públicos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T07:26:01+00:00",
+      "actualizado": "2026-12-01T07:26:01+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/ciberseguridad/canada-detecta-posible-ciberataque-ia-advierte-podria-desconectar-webs-servicios-publicos_7067920_0.html",
+          "fecha": "2026-12-01T07:26:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fc322f87ff152398",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Unos 1.000 policías se despliegan contra un grupo criminal dedicado al narcotráfico con sede en Barcelona",
+      "titular_original": "Unos 1.000 policías se despliegan contra un grupo criminal dedicado al narcotráfico con sede en Barcelona",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T06:46:33+00:00",
+      "actualizado": "2026-12-01T06:46:33+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Narcotráfico",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/cataluna/barcelona/20261201/1000-policias-despliegan-contra-grupo-criminal-dedicado-narcotrafico-sede-barcelona_487096.html",
+          "fecha": "2026-12-01T06:46:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c9b94417313beaa3",
+      "medio_titular": "20minutos",
+      "titular": "Macrooperación contra el narcotráfico: 1.000 agentes de Mossos y Guardia Civil realizan más de 35 registros en Barcelona y Madrid",
+      "titular_original": "Macrooperación contra el narcotráfico: 1.000 agentes de Mossos y Guardia Civil realizan más de 35 registros en Barcelona y Madrid",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T06:16:53+00:00",
+      "actualizado": "2026-12-01T06:16:53+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Narcotráfico",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/nacional/macrooperacion-contra-narcotrafico-1-000-agentes-realizan-mas-35-registros-barcelona-madrid_7067910_0.html",
+          "fecha": "2026-12-01T06:16:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e3903cd60fa7ed89",
+      "medio_titular": "elDiario.es",
+      "titular": "Macrooperación de los Mossos y la Guardia Civil en Barcelona y Madrid contra el narcotráfico con mil agentes desplegados",
+      "titular_original": "Macrooperación de los Mossos y la Guardia Civil en Barcelona y Madrid contra el narcotráfico con mil agentes desplegados",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T06:16:20+00:00",
+      "actualizado": "2026-12-01T07:16:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial",
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/mil-agentes-mossos-guardia-civil-aduanas-desarrollan-macrooperacion-contra-narcotrafico-barcelona-madrid-21313468",
+          "fecha": "2026-12-01T07:16:25+00:00"
+        },
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/catalunya/millar-agentes-mossos-guardia-civil-despliegan-madrid-barcelona-operacion-crimen-organizado_1_13706928.html",
+          "fecha": "2026-12-01T06:16:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "aed81c978bd2df85",
+      "medio_titular": "The Guardian — World",
+      "titular": "Dezi Freeman: ocho personas acusadas en tres estados por supuesta ayuda para matar fugitivo",
+      "titular_original": "Dezi Freeman: eight people charged in three states over alleged help to slain fugitive",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-01T05:56:01+00:00",
+      "actualizado": "2026-12-01T05:56:01+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/01/dezi-freeman-investigation-eight-people-arrested-wa-nsw-victoria-ntwnfb",
+          "fecha": "2026-12-01T05:56:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3a76858d0a0bb9d4",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "Irán compara a Bessent con Hitler y denuncia el \"terrorismo económico\" de EEUU tras sus burlas por la caída del rial",
+      "titular_original": "Irán compara a Bessent con Hitler y denuncia el \"terrorismo económico\" de EEUU tras sus burlas por la caída del rial",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T04:49:34+00:00",
+      "actualizado": "2026-12-01T04:49:34+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Terrorismo y extremismo"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-iran-compara-bessent-hitler-denuncia-terrorismo-economico-eeuu-burlas-caida-rial-20261201054934.html",
+          "fecha": "2026-12-01T04:49:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "264576a134b5ee2f",
+      "medio_titular": "The Guardian — World",
+      "titular": "El conductor estadounidense se declara culpable de matar a la estrella del NHL Johnny Gaudreau y hermano",
+      "titular_original": "US driver pleads guilty to killing NHL star Johnny Gaudreau and brother",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-01T01:56:47+00:00",
+      "actualizado": "2026-12-01T01:56:47+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/driver-new-jersey-johnny-gaudreau-crash-guilty",
+          "fecha": "2026-12-01T01:56:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3bd1463ebfe3e440",
+      "medio_titular": "Meduza — English",
+      "titular": "El ‘Turbo Sacerdote’ de Rusia está suspendido del ministerio después de un accidente que mató a una estrella TikTok de 22 años",
+      "titular_original": "Russia’s powerlifting ‘Turbo Priest’ is suspended from ministry after a crash that killed a 22-year-old TikTok star",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-01T00:53:47+00:00",
+      "actualizado": "2026-12-01T00:53:47+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/feature/2026/12/01/russia-s-powerlifting-turbo-priest-is-suspended-from-ministry-after-a-crash-that-killed-a-22-year-old-tiktok-star",
+          "fecha": "2026-12-01T00:53:47+00:00"
+        }
+      ]
+    }
+  ]
+}

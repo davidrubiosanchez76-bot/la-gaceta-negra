@@ -1,8 +1,41 @@
 {
   "meses": [
     {
+      "mes": "2026-12",
+      "total": 37,
+      "expedientes": [],
+      "temas": [
+        "Actualidad criminal",
+        "Agresiones sexuales",
+        "Ciberdelincuencia",
+        "Corrupción",
+        "Crimen organizado",
+        "Criminalística",
+        "Desapariciones",
+        "Estafas y fraudes",
+        "Homicidios y asesinatos",
+        "Investigación policial",
+        "Juicios",
+        "Narcotráfico",
+        "Terrorismo y extremismo",
+        "Violencia en la pareja"
+      ],
+      "regiones": [
+        "ESPAÑA",
+        "ESTADOS UNIDOS",
+        "EUROPA",
+        "MUNDO"
+      ],
+      "paises": [
+        "ARGENTINA",
+        "ESPAÑA",
+        "ESTADOS UNIDOS",
+        "FRANCIA"
+      ]
+    },
+    {
       "mes": "2026-11",
-      "total": 384,
+      "total": 387,
       "expedientes": [
         "caso-epstein",
         "extremismo-nihilista-violento",
