@@ -1,68 +1,143 @@
 {
-  "actualizado": "2026-12-01T10:00:07+00:00",
-  "total": 323,
+  "actualizado": "2026-12-01T21:16:15+00:00",
+  "total": 332,
   "noticias": [
     {
-      "id": "1876c33610e89ecc",
+      "id": "ce24e0210098b4e5",
       "medio_titular": "Infobae — RSS",
-      "titular": "Detenidos tras hacer creer a extranjeros que vendían legalmente marihuana y hachís",
-      "titular_original": "Detenidos tras hacer creer a extranjeros que vendían legalmente marihuana y hachís",
+      "titular": "Asesinan a balazos al tiktoker “Roma” en Culiacán, Sinaloa",
+      "titular_original": "Asesinan a balazos al tiktoker “Roma” en Culiacán, Sinaloa",
       "metodo_titular": "original",
-      "fecha": "2026-12-01T09:47:07+00:00",
-      "actualizado": "2026-12-01T09:47:07+00:00",
+      "fecha": "2026-12-01T21:14:12+00:00",
+      "actualizado": "2026-12-01T21:14:12+00:00",
       "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
+      "region": "EUROPA",
+      "pais": "ITALIA",
       "temas": [
-        "Investigación policial"
+        "Homicidios y asesinatos"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/01/detenidos-tras-hacer-creer-a-extranjeros-que-vendian-legalmente-marihuana-y-hachis",
-          "fecha": "2026-12-01T09:47:07+00:00"
+          "url": "https://www.infobae.com/mexico/2026/12/01/asesinan-a-balazos-al-tiktoker-roma-en-culiacan-sinaloa",
+          "fecha": "2026-12-01T21:14:12+00:00"
         }
       ]
     },
     {
-      "id": "2bc70611ef73ea84",
-      "medio_titular": "20minutos",
-      "titular": "La familia Pujol dice que \"no se ha podido demostrar la gran trama de corrupción que durante años parecía sentenciada\"",
-      "titular_original": "La familia Pujol dice que \"no se ha podido demostrar la gran trama de corrupción que durante años parecía sentenciada\"",
+      "id": "73be69a6464cf16b",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Israel traslada al primer preso palestino al corredor de la muerte en pleno juicio por asesinato",
+      "titular_original": "Israel traslada al primer preso palestino al corredor de la muerte en pleno juicio por asesinato",
       "metodo_titular": "original",
-      "fecha": "2026-12-01T09:45:00+00:00",
-      "actualizado": "2026-12-01T09:45:00+00:00",
+      "fecha": "2026-12-01T21:00:54+00:00",
+      "actualizado": "2026-12-01T21:00:54+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Corrupción",
+        "Homicidios y asesinatos",
         "Juicios"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/cataluna/familia-pujol-dice-que-no-se-ha-podido-demostrar-gran-trama-corrupcion-que-durante-anos-parecia-sentenciada_7067995_0.html",
-          "fecha": "2026-12-01T09:45:00+00:00"
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/01/israel-traslada-al-primer-preso-palestino-al-corredor-de-la-muerte-en-pleno-juicio-por-asesinato",
+          "fecha": "2026-12-01T21:00:54+00:00"
         }
       ]
     },
     {
-      "id": "ce68001304a23f9a",
-      "medio_titular": "20minutos",
-      "titular": "Dos detenidos y cuatro investigados por un punto de venta de droga que simulaba ser una asociación cannábica legal en Alicante",
-      "titular_original": "Dos detenidos y cuatro investigados por un punto de venta de droga que simulaba ser una asociación cannábica legal en Alicante",
+      "id": "5916df0028246254",
+      "medio_titular": "Infobae — RSS",
+      "titular": "“Alerta, asesino prófugo”: buscan intensamente a un hombre condenado por matar a su pareja que se escapó tras obtener la domiciliaria",
+      "titular_original": "“Alerta, asesino prófugo”: buscan intensamente a un hombre condenado por matar a su pareja que se escapó tras obtener la domiciliaria",
       "metodo_titular": "original",
-      "fecha": "2026-12-01T09:40:58+00:00",
-      "actualizado": "2026-12-01T09:45:49+00:00",
+      "fecha": "2026-12-01T20:53:11+00:00",
+      "actualizado": "2026-12-01T20:53:11+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/01/alerta-asesino-profugo-buscan-intensamente-a-un-hombre-condenado-por-matar-a-su-pareja-que-se-escapo-tras-obtener-la-domiciliaria",
+          "fecha": "2026-12-01T20:53:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1fc90646af753272",
+      "medio_titular": "Meduza — English",
+      "titular": "Rusia condena a Daniel Grekin, quien vivió en Finlandia y luchó por Ucrania, a cadena perpetua por traición. Dice que fue secuestrado en Burkina Faso, llevado en secreto a Rusia y torturado",
+      "titular_original": "Russia sentences Daniel Grekin, who lived in Finland and fought for Ukraine, to life imprisonment for treason. He says he was kidnapped in Burkina Faso, secretly taken to Russia, and tortured.",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-01T20:09:41+00:00",
+      "actualizado": "2026-12-01T20:09:41+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/feature/2026/12/01/russia-sentences-daniel-grekin-who-lived-in-finland-and-fought-for-ukraine-to-life-imprisonment-for-treason-he-says-he-was-kidnapped-in-burkina-faso-secretly-taken-to-russia-and-tortured",
+          "fecha": "2026-12-01T20:09:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5e885f908a0ef6dc",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Suben a más de 150 los muertos y desaparecidos en la travesía de una barcaza que había zarpado hace días de Senegal hacia Canarias",
+      "titular_original": "Suben a más de 150 los muertos y desaparecidos en la travesía de una barcaza que había zarpado hace días de Senegal hacia Canarias",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T19:39:04+00:00",
+      "actualizado": "2026-12-01T19:39:04+00:00",
       "categoria": "TRUE CRIME",
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/01/6b0ef90afc6c8394348b459b.html",
+          "fecha": "2026-12-01T19:39:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ec81289290aebcac",
+      "medio_titular": "20minutos",
+      "titular": "La Guardia Civil echa el cierre en cinco gasolineras low-cost que vendían carburante proveniente del narcotráfico",
+      "titular_original": "La Guardia Civil echa el cierre en cinco gasolineras low-cost que vendían carburante proveniente del narcotráfico",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T19:00:00+00:00",
+      "actualizado": "2026-12-01T19:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Narcotráfico",
         "Investigación policial"
       ],
       "expedientes": [],
@@ -70,24 +145,44 @@
       "fuentes": [
         {
           "medio": "20minutos",
-          "url": "https://www.20minutos.es/comunidad-valenciana/alicante/dos-detenidos-cuatro-investigados-por-un-punto-venta-droga-que-simulaba-ser-una-asociacion-cannabica-legal-alicante_7067997_0.html",
-          "fecha": "2026-12-01T09:40:58+00:00"
-        },
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/agencias/2026/12/01/dos-detenidos-y-cuatro-investigados-por-un-punto-de-venta-de-droga-camuflado-de-asociacion-cannabica",
-          "fecha": "2026-12-01T09:45:49+00:00"
+          "url": "https://www.20minutos.es/motor/actualidad/guardia-civil-echa-cierre-cinco-gasolineras-low-cost-que-vendian-carburante-proveniente-narcotrafico_7066286_0.html",
+          "fecha": "2026-12-01T19:00:00+00:00"
         }
       ]
     },
     {
-      "id": "e27df0e6f0d7b24c",
-      "medio_titular": "Infobae — RSS",
-      "titular": "23 detenidos de una red que explotaba sexualmente a migrantes de origen sudamericano",
-      "titular_original": "23 detenidos de una red que explotaba sexualmente a migrantes de origen sudamericano",
+      "id": "e84cca7f3ba16b43",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Detenido el jefe de Policía de Mijas por una trama de corrupción durante los gobiernos municipales del PSOE y Ciudadanos",
+      "titular_original": "Detenido el jefe de Policía de Mijas por una trama de corrupción durante los gobiernos municipales del PSOE y Ciudadanos",
       "metodo_titular": "original",
-      "fecha": "2026-12-01T09:32:03+00:00",
-      "actualizado": "2026-12-01T09:32:03+00:00",
+      "fecha": "2026-12-01T18:38:21+00:00",
+      "actualizado": "2026-12-01T18:38:21+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Corrupción",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/detenido-jefe-policia-mijas-trama-corrupcion-durante-gobiernos-municipales-del-psoe-ciudadanos-21320491",
+          "fecha": "2026-12-01T18:38:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7270f118be5f13c1",
+      "medio_titular": "20minutos",
+      "titular": "Detienen a la exprimera dama de Paraguay y esposa de Santiago Peña por el caso de Ueno Bank",
+      "titular_original": "Detienen a la exprimera dama de Paraguay y esposa de Santiago Peña por el caso de Ueno Bank",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T17:55:21+00:00",
+      "actualizado": "2026-12-01T17:55:21+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
@@ -98,20 +193,44 @@
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/01/23-detenidos-de-una-red-que-explotaba-sexualmente-a-migrantes-de-origen-sudamericano",
-          "fecha": "2026-12-01T09:32:03+00:00"
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/detienen-exprimera-dama-paraguay-esposa-santiago-pena-por-caso-ueno-bank_7068368_0.html",
+          "fecha": "2026-12-01T17:55:21+00:00"
         }
       ]
     },
     {
-      "id": "399d02dcb8d40add",
-      "medio_titular": "elDiario.es",
-      "titular": "Detenido un hombre de 27 años en La Rioja por intentar matar a su expareja mientras se encontraba con su hijo de un año",
-      "titular_original": "Detenido un hombre de 27 años en La Rioja por intentar matar a su expareja mientras se encontraba con su hijo de un año",
+      "id": "15895409e9bc8679",
+      "medio_titular": "Meduza — English",
+      "titular": "Rusia abre un caso criminal contra el actor siberiano acusado de acosar a estudiantes adolescentes",
+      "titular_original": "Russia opens criminal case against Siberian actor accused of grooming and harassing teenage students",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-01T17:11:39+00:00",
+      "actualizado": "2026-12-01T17:11:39+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/news/2026/12/01/russia-opens-criminal-case-against-siberian-actor-accused-of-grooming-teenage-students",
+          "fecha": "2026-12-01T17:11:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a5df1b56f55bf694",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Detenido un hombre en Vigo acusado de matar a su expareja de 61 años en su domicilio",
+      "titular_original": "Detenido un hombre en Vigo acusado de matar a su expareja de 61 años en su domicilio",
       "metodo_titular": "original",
-      "fecha": "2026-12-01T09:32:02+00:00",
-      "actualizado": "2026-12-01T09:32:02+00:00",
+      "fecha": "2026-12-01T17:00:30+00:00",
+      "actualizado": "2026-12-01T17:00:30+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
@@ -124,44 +243,68 @@
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/la-rioja/detenido-hombre-27-anos-rioja-matar-expareja-encontraba-hijo-ano_1_13707186.html",
-          "fecha": "2026-12-01T09:32:02+00:00"
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/galicia/20261201/detenido-hombre-vigo-acusado-matar-expareja-mujer-61-anos-hallada-muerta-domicilio_487453.html",
+          "fecha": "2026-12-01T17:00:30+00:00"
         }
       ]
     },
     {
-      "id": "111c0be73696284a",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Familias armenias buscan a sus desaparecidos mientras avanza la paz con Azerbaiyán",
-      "titular_original": "Familias armenias buscan a sus desaparecidos mientras avanza la paz con Azerbaiyán",
+      "id": "faefa2ce8b015e87",
+      "medio_titular": "20minutos",
+      "titular": "Detenido de nuevo un presunto agresor sexual en La Bisbal d'Empordà con cuatro denuncias",
+      "titular_original": "Detenido de nuevo un presunto agresor sexual en La Bisbal d'Empordà con cuatro denuncias",
       "metodo_titular": "original",
-      "fecha": "2026-12-01T09:31:13+00:00",
-      "actualizado": "2026-12-01T09:31:13+00:00",
+      "fecha": "2026-12-01T16:53:06+00:00",
+      "actualizado": "2026-12-01T16:53:06+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Desapariciones"
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/agencias/2026/12/01/familias-armenias-buscan-a-sus-desaparecidos-mientras-avanza-la-paz-con-azerbaiyan",
-          "fecha": "2026-12-01T09:31:13+00:00"
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cataluna/girona/detenido-nuevo-un-presunto-agresor-sexual-bisbal-d-emporda-con-cuatro-denuncias_7068327_0.html",
+          "fecha": "2026-12-01T16:53:06+00:00"
         }
       ]
     },
     {
-      "id": "bbdee10f5302de44",
-      "medio_titular": "20minutos",
-      "titular": "Detenidas 23 personas por explotar sexualmente a mujeres migrantes en prostíbulos de Madrid, Barcelona y Tenerife",
-      "titular_original": "Detenidas 23 personas por explotar sexualmente a mujeres migrantes en prostíbulos de Madrid, Barcelona y Tenerife",
+      "id": "a4f45a29d12b7e90",
+      "medio_titular": "elDiario.es",
+      "titular": "Asesinada en Vigo una mujer de 61 años",
+      "titular_original": "Asesinada en Vigo una mujer de 61 años",
       "metodo_titular": "original",
-      "fecha": "2026-12-01T09:25:12+00:00",
-      "actualizado": "2026-12-01T09:25:12+00:00",
+      "fecha": "2026-12-01T16:34:10+00:00",
+      "actualizado": "2026-12-01T16:34:10+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/galicia/asesinada-vigo-mujer-61-anos_1_13708957.html",
+          "fecha": "2026-12-01T16:34:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b83aebef205264e9",
+      "medio_titular": "El Debate — Portada",
+      "titular": "La Guardia Civil desmantela un punto de venta de droga en Benavente (Zamora) y detiene a tres personas",
+      "titular_original": "La Guardia Civil desmantela un punto de venta de droga en Benavente (Zamora) y detiene a tres personas",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T16:16:48+00:00",
+      "actualizado": "2026-12-01T16:16:48+00:00",
       "categoria": "TRUE CRIME",
       "region": "ESPAÑA",
       "pais": "ESPAÑA",
@@ -172,9 +315,178 @@
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/madrid/detenidas-23-personas-por-explotar-sexualmente-migrantes-prostibulos-madrid-barcelona-tenerife_7067978_0.html",
-          "fecha": "2026-12-01T09:25:12+00:00"
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/castilla-y-leon/20261201/guardia-civil-desmantela-punto-venta-droga-benavente-zamora-detiene-tres-personas_487416.html",
+          "fecha": "2026-12-01T16:16:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "936eaa508cf65bd8",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "La Guardia Civil detiene al jefe de la Policía Local de Mijas (Málaga)",
+      "titular_original": "La Guardia Civil detiene al jefe de la Policía Local de Mijas (Málaga)",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T15:56:50+00:00",
+      "actualizado": "2026-12-01T15:56:50+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/andalucia/guardia-civil-detiene-jefe-policia-local-mijas-malaga-21318366",
+          "fecha": "2026-12-01T15:56:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "379ce1dcfa87ff51",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "Rusia lanza un ataque masivo de misiles contra Ucrania, matando a cinco y golpeando puente clave",
+      "titular_original": "Russia launches massive missile attack on Ukraine, killing five and hitting key bridge",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-01T14:01:00+00:00",
+      "actualizado": "2026-12-01T14:01:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/russia-launches-massive-missile-attack-on-ukraine-killing-five-and-hitting-key-bridge/a-80107531?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-12-01T14:01:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b0be09569c1210ff",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "Alemania cobra 2 con espionaje al ejecutivo de drones para Rusia, preparándose para el asesinato",
+      "titular_original": "Germany charges 2 with spying on drone executive for Russia, preparing for assassination",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-01T13:50:00+00:00",
+      "actualizado": "2026-12-01T13:50:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "ALEMANIA",
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/germany-charges-2-with-spying-on-drone-executive-for-russia-preparing-for-assassination/a-80107788?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-12-01T13:50:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1e8f8c2a3030da3d",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Detenido el líder de una organización criminal dedicada a robar en viviendas en Sevilla",
+      "titular_original": "Detenido el líder de una organización criminal dedicada a robar en viviendas en Sevilla",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T12:52:32+00:00",
+      "actualizado": "2026-12-01T12:52:32+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Crimen organizado",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/andalucia/detenido-lider-organizacion-criminal-dedicada-robar-viviendas-sevilla-21316893",
+          "fecha": "2026-12-01T12:52:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "558d768eaa60236f",
+      "medio_titular": "ANSA — English",
+      "titular": "Revisión de la condena de Stasi por asesinato de Garlasco para comenzar en Brescia en marzo",
+      "titular_original": "Review of Stasi's conviction for Garlasco murder to start in Brescia in March",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-01T11:38:10+00:00",
+      "actualizado": "2026-12-01T11:38:10+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "ANSA — English",
+          "url": "https://www.ansa.it/english/news/general_news/2026/12/01/review-of-stasis-conviction-for-garlasco-murder-to-start-in-brescia-in-march_b806689e-5919-4216-adc4-a1f621a82462.html",
+          "fecha": "2026-12-01T11:38:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "98f5a65e8b29fe45",
+      "medio_titular": "elDiario.es",
+      "titular": "La Guardia Civil detiene al Intendente de la Policía Local de Mijas tras registrar la Jefatura y varios domicilios particulares",
+      "titular_original": "La Guardia Civil detiene al Intendente de la Policía Local de Mijas tras registrar la Jefatura y varios domicilios particulares",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T11:02:36+00:00",
+      "actualizado": "2026-12-01T11:02:36+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/andalucia/malaga/guardia-civil-registra-jefatura-policia-local-mijas_1_13707390.html",
+          "fecha": "2026-12-01T11:02:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1833424e6bcc329f",
+      "medio_titular": "elDiario.es",
+      "titular": "Modelos de corrupción para el futuro Gobierno de Alberto Núñez Feijóo",
+      "titular_original": "Modelos de corrupción para el futuro Gobierno de Alberto Núñez Feijóo",
+      "metodo_titular": "original",
+      "fecha": "2026-12-01T10:30:01+00:00",
+      "actualizado": "2026-12-01T10:30:01+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/modelos-corrupcion-futuro-gobierno-alberto-nunez-feijoo_129_13707115.html",
+          "fecha": "2026-12-01T10:30:01+00:00"
         }
       ]
     },
@@ -280,35 +592,6 @@
       ]
     },
     {
-      "id": "d9f29ca7bc8d114e",
-      "medio_titular": "elDiario.es",
-      "titular": "Las nuevas bajas por patologías asociadas a menopausia y violencia de género entran en vigor este martes",
-      "titular_original": "Las nuevas bajas por patologías asociadas a menopausia y violencia de género entran en vigor este martes",
-      "metodo_titular": "original",
-      "fecha": "2026-12-01T08:48:58+00:00",
-      "actualizado": "2026-12-01T09:06:35+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Violencia en la pareja"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/salud/las-nuevas-bajas-por-patologias-asociadas-menopausia-violencia-genero-entran-vigor-hoy-asi-seran-las-prestaciones_7067972_0.html",
-          "fecha": "2026-12-01T09:06:35+00:00"
-        },
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/economia/nuevas-bajas-patologias-asociadas-menopausia-violencia-genero-entran-vigor-martes_1_13707050.html",
-          "fecha": "2026-12-01T08:48:58+00:00"
-        }
-      ]
-    },
-    {
       "id": "2bef99815e72ff0e",
       "medio_titular": "Meduza — English",
       "titular": "El FSB de Rusia dice que mató a un hombre que sospecha de volar un puente ferroviario y descarrilar 12 coches de carga",
@@ -329,55 +612,6 @@
           "medio": "Meduza — English",
           "url": "https://meduza.io/en/news/2026/12/01/russia-s-fsb-says-it-killed-a-man-it-links-to-a-railway-bridge-bombing-the-collapse-derailed-12-freight-cars",
           "fecha": "2026-12-01T08:03:54+00:00"
-        }
-      ]
-    },
-    {
-      "id": "61639036a1a2f6fd",
-      "medio_titular": "elDiario.es",
-      "titular": "Unas monedas galas y fragmentos de restos humanos encontrados en Francia apuntan a un posible santuario de hace más de 2.000 años",
-      "titular_original": "Unas monedas galas y fragmentos de restos humanos encontrados en Francia apuntan a un posible santuario de hace más de 2.000 años",
-      "metodo_titular": "original",
-      "fecha": "2026-12-01T08:00:36+00:00",
-      "actualizado": "2026-12-01T08:00:36+00:00",
-      "categoria": "CRIME SCENE",
-      "region": "EUROPA",
-      "pais": "FRANCIA",
-      "temas": [
-        "Criminalística"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/spin/monedas-galas-fragmentos-craneos-humanos-encontrados-francia-apuntan-posible-santuario-2-000-anos-pm_1_13705745.html",
-          "fecha": "2026-12-01T08:00:36+00:00"
-        }
-      ]
-    },
-    {
-      "id": "fc322f87ff152398",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Unos 1.000 policías se despliegan contra un grupo criminal dedicado al narcotráfico con sede en Barcelona",
-      "titular_original": "Unos 1.000 policías se despliegan contra un grupo criminal dedicado al narcotráfico con sede en Barcelona",
-      "metodo_titular": "original",
-      "fecha": "2026-12-01T06:46:33+00:00",
-      "actualizado": "2026-12-01T06:46:33+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Narcotráfico",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/cataluna/barcelona/20261201/1000-policias-despliegan-contra-grupo-criminal-dedicado-narcotrafico-sede-barcelona_487096.html",
-          "fecha": "2026-12-01T06:46:33+00:00"
         }
       ]
     },
@@ -452,30 +686,6 @@
           "medio": "The Guardian — World",
           "url": "https://www.theguardian.com/us-news/2026/nov/30/driver-new-jersey-johnny-gaudreau-crash-guilty",
           "fecha": "2026-12-01T01:56:47+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3bd1463ebfe3e440",
-      "medio_titular": "Meduza — English",
-      "titular": "El ‘Turbo Sacerdote’ de Rusia está suspendido del ministerio después de un accidente que mató a una estrella TikTok de 22 años",
-      "titular_original": "Russia’s powerlifting ‘Turbo Priest’ is suspended from ministry after a crash that killed a 22-year-old TikTok star",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-01T00:53:47+00:00",
-      "actualizado": "2026-12-01T00:53:47+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Meduza — English",
-          "url": "https://meduza.io/en/feature/2026/12/01/russia-s-powerlifting-turbo-priest-is-suspended-from-ministry-after-a-crash-that-killed-a-22-year-old-tiktok-star",
-          "fecha": "2026-12-01T00:53:47+00:00"
         }
       ]
     },
@@ -786,7 +996,7 @@
       "fecha": "2026-11-30T17:07:44+00:00",
       "actualizado": "2026-11-30T17:07:44+00:00",
       "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
+      "region": "MUNDO",
       "pais": null,
       "temas": [
         "Agresiones sexuales",
@@ -995,7 +1205,7 @@
       "fecha": "2026-11-30T12:09:09+00:00",
       "actualizado": "2026-11-30T19:32:09+00:00",
       "categoria": "TRUE CRIME",
-      "region": "EUROPA",
+      "region": "MUNDO",
       "pais": "RUSIA",
       "temas": [
         "Homicidios y asesinatos"
@@ -1170,7 +1380,7 @@
     {
       "id": "4a171a308c3ce1f1",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "El ex presidente filipino Duterte se enfrenta al juicio de la Corte Penal Internacional por asesinatos durante su guerra contra las drogas",
+      "titular": "El ex Presidente Filipino Duterte se enfrenta al juicio de la Corte Penal Internacional por asesinatos durante su guerra contra las drogas",
       "titular_original": "Former Philippine President Duterte faces ICC trial over killings during his war on drugs",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-30T08:47:00+00:00",
@@ -2301,7 +2511,7 @@
     {
       "id": "30ba162ec0f7fbce",
       "medio_titular": "NPR — Noticias",
-      "titular": "La estrella del cine francés Gérard Depardieu ordenó someterse a juicio por violación y agresión sexual",
+      "titular": "La estrella del cine francés Gérard Depardieu ordenó ser juzgada por violación y agresión sexual",
       "titular_original": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-27T11:49:50+00:00",
@@ -2595,7 +2805,7 @@
     {
       "id": "becee24b00b3625f",
       "medio_titular": "The Guardian — World",
-      "titular": "El ex piloto de la RAAF condenado por asesinato después de la muerte de su esposa como accidente de cortacéspedes",
+      "titular": "Ex piloto de la RAAF condenado por asesinato después de la muerte de su esposa en un accidente de cortacéspedes",
       "titular_original": "Former RAAF pilot convicted of murder after staging wife’s death as lawnmower accident",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-27T04:56:32+00:00",
@@ -3044,7 +3254,7 @@
     {
       "id": "79582c328d349801",
       "medio_titular": "Forensic Focus",
-      "titular": "Automatización de flujos de trabajo forenses: Atola TaskForce 2 Web API + Autopsia",
+      "titular": "Automatización de flujos de trabajo forenses: Atola TaskForce 2 API web + Autopsia",
       "titular_original": "Automating Forensic Workflows: Atola TaskForce 2 Web API + Autopsy",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T12:31:26+00:00",
@@ -3144,7 +3354,7 @@
     {
       "id": "deb2d0b9b0c2fe2d",
       "medio_titular": "ANSA — English",
-      "titular": "Hombre asesinos compañero entonces se tira de viaducto usado en femicidio pasado",
+      "titular": "Hombre asesinos compañero entonces se tira de viaducto usado en femicidios pasados",
       "titular_original": "Man murders partner then throws himself off viaduct used in past femicide",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T11:06:02+00:00",
@@ -3168,7 +3378,7 @@
     {
       "id": "050a7bbb98880cbe",
       "medio_titular": "Meduza — English",
-      "titular": "Comandante Adjunto de las Fuerzas Aeroespaciales de Rusia arrestado por cargos de soborno en medio de represión continua contra altos funcionarios militares",
+      "titular": "Comandante Adjunto de las Fuerzas Aeroespaciales de Rusia arrestado por cargos de soborno en medio de una represión continua contra altos funcionarios militares",
       "titular_original": "Deputy commander of Russia’s Aerospace Forces arrested on bribery charges amid ongoing crackdown on senior military officials",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T10:32:09+00:00",
@@ -3875,7 +4085,7 @@
     {
       "id": "5c5850aadf3f9341",
       "medio_titular": "The Guardian — UK",
-      "titular": "Turista suizo asesinado y británicos y estadounidenses heridos por elefantes en Camerún",
+      "titular": "Turista suizo asesinado y británico y americanos heridos por elefantes en Camerún",
       "titular_original": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-25T14:03:18+00:00",
@@ -4583,7 +4793,7 @@
     {
       "id": "17784998fd4d157d",
       "medio_titular": "The Guardian — UK",
-      "titular": "Dos detenidos después de presuntos robos en casa de Prince y Princess of Wales",
+      "titular": "Dos detenidos después del presunto robo en casa de Prince y Princess of Wales",
       "titular_original": "Two arrested after suspected burglary at home of Prince and Princess of Wales",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-24T15:43:25+00:00",
@@ -5467,7 +5677,7 @@
     {
       "id": "f47bca55e94b1adf",
       "medio_titular": "The Guardian — World",
-      "titular": "Al menos 24 muertos y decenas desaparecidos en el fuego de fábrica de confitería en Indonesia",
+      "titular": "Al menos 24 muertos y docenas desaparecidos en el fuego de fábrica de confitería en Indonesia",
       "titular_original": "At least 24 killed and dozens missing in confectionery factory fire in Indonesia",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-23T05:45:12+00:00",
@@ -5491,7 +5701,7 @@
     {
       "id": "84cde718517c078d",
       "medio_titular": "The Guardian — World",
-      "titular": "El amor hizo un tonto de Beau Lamarre-Condon pero no lo convirtió en un asesino, la defensa argumenta",
+      "titular": "El amor hizo un tonto de Beau Lamarre-Condon pero no lo hizo un asesino, la defensa argumenta",
       "titular_original": "Love made a fool of Beau Lamarre-Condon but did not make him a murderer, defence argues",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-23T04:34:11+00:00",

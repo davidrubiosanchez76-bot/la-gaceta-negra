@@ -2,7 +2,7 @@
   "meses": [
     {
       "mes": "2026-12",
-      "total": 37,
+      "total": 63,
       "expedientes": [],
       "temas": [
         "Actualidad criminal",
@@ -27,10 +27,13 @@
         "MUNDO"
       ],
       "paises": [
+        "ALEMANIA",
         "ARGENTINA",
         "ESPAÑA",
         "ESTADOS UNIDOS",
-        "FRANCIA"
+        "FRANCIA",
+        "ITALIA",
+        "MÉXICO"
       ]
     },
     {
