@@ -2,7 +2,7 @@
   "meses": [
     {
       "mes": "2026-12",
-      "total": 76,
+      "total": 112,
       "expedientes": [
         "caso-epstein"
       ],
@@ -16,9 +16,11 @@
         "Desapariciones",
         "Estafas y fraudes",
         "Homicidios y asesinatos",
+        "Informática forense",
         "Investigación policial",
         "Juicios",
         "Narcotráfico",
+        "Robos y atracos",
         "Terrorismo y extremismo",
         "Violencia en la pareja"
       ],
@@ -36,7 +38,8 @@
         "ESTADOS UNIDOS",
         "FRANCIA",
         "ITALIA",
-        "MÉXICO"
+        "MÉXICO",
+        "RUSIA"
       ]
     },
     {
