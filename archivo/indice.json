@@ -2,8 +2,10 @@
   "meses": [
     {
       "mes": "2026-12",
-      "total": 63,
-      "expedientes": [],
+      "total": 76,
+      "expedientes": [
+        "caso-epstein"
+      ],
       "temas": [
         "Actualidad criminal",
         "Agresiones sexuales",
@@ -29,6 +31,7 @@
       "paises": [
         "ALEMANIA",
         "ARGENTINA",
+        "CHINA",
         "ESPAÑA",
         "ESTADOS UNIDOS",
         "FRANCIA",
