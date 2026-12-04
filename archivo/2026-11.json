@@ -562,8 +562,8 @@
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
-        "Corrupción",
         "Estafas y fraudes",
+        "Corrupción",
         "Juicios"
       ],
       "expedientes": [],
@@ -3556,9 +3556,9 @@
       "categoria": "TRUE CRIME",
       "region": "ESTADOS UNIDOS",
       "temas": [
+        "Violencia en la pareja",
         "Homicidios y asesinatos",
-        "Investigación policial",
-        "Violencia en la pareja"
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -3630,10 +3630,10 @@
       "categoria": "TRUE CRIME",
       "region": "ESTADOS UNIDOS",
       "temas": [
+        "Violencia en la pareja",
         "Homicidios y asesinatos",
-        "Investigación policial",
         "Juicios",
-        "Violencia en la pareja"
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],

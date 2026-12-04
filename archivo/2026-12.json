@@ -1,7 +1,1016 @@
 {
   "mes": "2026-12",
-  "total": 112,
+  "total": 153,
   "noticias": [
+    {
+      "id": "b752003804379c76",
+      "medio_titular": "Infobae — RSS",
+      "titular": "EEUU aseguró que el corresponsal ruso detenido trabaja para un medio “sancionado” y tenía a “antecedentes penales”",
+      "titular_original": "EEUU aseguró que el corresponsal ruso detenido trabaja para un medio “sancionado” y tenía a “antecedentes penales”",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T06:02:34+00:00",
+      "actualizado": "2026-12-04T06:02:34+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/04/eeuu-aseguro-que-el-corresponsal-ruso-detenido-trabaja-para-un-medio-sancionado-y-tenia-a-antecedentes-penales",
+          "fecha": "2026-12-04T06:02:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b700391aa891d8cf",
+      "medio_titular": "Infobae — RSS",
+      "titular": "“Estamos muertas en vida”: las madres del triple crimen narco pidieron justicia en el cumpleaños 17 de Lara Gutiérrez",
+      "titular_original": "“Estamos muertas en vida”: las madres del triple crimen narco pidieron justicia en el cumpleaños 17 de Lara Gutiérrez",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T05:59:47+00:00",
+      "actualizado": "2026-12-04T05:59:47+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/04/estamos-muertas-en-vida-las-madres-del-triple-crimen-narco-pidieron-justicia-en-el-cumpleanos-17-de-lara-gutierrez",
+          "fecha": "2026-12-04T05:59:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b607421048b4cae8",
+      "medio_titular": "The Guardian — World",
+      "titular": "La corte de Hong Kong encuentra ex marido y suegros culpables del asesinato de Abby Choi",
+      "titular_original": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-04T05:24:48+00:00",
+      "actualizado": "2026-12-04T05:24:48+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+          "fecha": "2026-12-04T05:24:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d75698bad0bef713",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Zudikey Rodríguez: así la secuestró La Nueva Familia Michoacana para dejarle la alcaldía de Valle de Bravo a Michelle Núñez Ponce",
+      "titular_original": "Zudikey Rodríguez: así la secuestró La Nueva Familia Michoacana para dejarle la alcaldía de Valle de Bravo a Michelle Núñez Ponce",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T05:15:58+00:00",
+      "actualizado": "2026-12-04T05:15:58+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/04/zudikey-rodriguez-asi-la-secuestro-la-nueva-familia-michoacana-para-dejarle-la-alcaldia-de-valle-de-bravo-a-michelle-nunez-ponce",
+          "fecha": "2026-12-04T05:15:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b73afbc89cda85e8",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Jurado en Hong Kong declara culpables a tres familiares de asesinar a la modelo Abby Choi",
+      "titular_original": "Jurado en Hong Kong declara culpables a tres familiares de asesinar a la modelo Abby Choi",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T05:15:39+00:00",
+      "actualizado": "2026-12-04T05:15:39+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/04/jurado-en-hong-kong-declara-culpables-a-tres-familiares-de-asesinar-a-la-modelo-abby-choi",
+          "fecha": "2026-12-04T05:15:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3844b6b67a19effc",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Asesinó a su madre, luego a otras seis mujeres y a veintiún personas más en un solo día: a 40 años de la masacre de Pozzetto",
+      "titular_original": "Asesinó a su madre, luego a otras seis mujeres y a veintiún personas más en un solo día: a 40 años de la masacre de Pozzetto",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T05:12:35+00:00",
+      "actualizado": "2026-12-04T05:12:35+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/historias/2026/12/04/asesino-a-su-madre-luego-a-otras-seis-mujeres-y-a-veintiun-personas-mas-en-un-solo-dia-a-40-anos-de-la-masacre-de-pozzetto",
+          "fecha": "2026-12-04T05:12:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "60532d207448fb8c",
+      "medio_titular": "The Guardian — Caso Epstein",
+      "titular": "Trump enfrenta los archivos de Epstein ... de nuevo – podcast",
+      "titular_original": "Trump faces the Epstein files … again – podcast",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-04T05:00:36+00:00",
+      "actualizado": "2026-12-04T05:00:36+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — Caso Epstein",
+          "url": "https://www.theguardian.com/politics/audio/2026/dec/04/trump-faces-the-epstein-files-again-podcast",
+          "fecha": "2026-12-04T05:00:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4a98f1b23e1a9e5e",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Un jefe policial de Córdoba está detenido por cobrar a narcos por protección: recibió más de $100 millones",
+      "titular_original": "Un jefe policial de Córdoba está detenido por cobrar a narcos por protección: recibió más de $100 millones",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T04:48:25+00:00",
+      "actualizado": "2026-12-04T04:48:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/04/un-jefe-policial-de-cordoba-esta-detenido-por-cobrar-a-narcos-por-proteccion-recibio-mas-de-100-millones",
+          "fecha": "2026-12-04T04:48:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e60bc2fada0468d3",
+      "medio_titular": "BBC News — World",
+      "titular": "El ex marido de Abby Choi y sus suegros condenados por su asesinato",
+      "titular_original": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-04T04:38:48+00:00",
+      "actualizado": "2026-12-04T04:38:48+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-04T04:38:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e54578568fd5671a",
+      "medio_titular": "The Guardian — World",
+      "titular": "Hombre muerto en el pub suburbano de Sydney",
+      "titular_original": "Man shot dead at suburban Sydney pub",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-04T04:36:55+00:00",
+      "actualizado": "2026-12-04T04:36:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/04/sydney-pub-shooting-canley-heights-man-shot-dead-ntwnfb",
+          "fecha": "2026-12-04T04:36:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e1c589356e35e08c",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Se hacían pasar por inspectores para estafar a supermercados chinos y fueron detenidos en Córdoba",
+      "titular_original": "Se hacían pasar por inspectores para estafar a supermercados chinos y fueron detenidos en Córdoba",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T04:34:32+00:00",
+      "actualizado": "2026-12-04T04:34:32+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/04/se-hacian-pasar-por-inspectores-para-estafar-a-supermercados-chinos-y-fueron-detenidos-en-cordoba",
+          "fecha": "2026-12-04T04:34:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b35be546d8d9cd7b",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "La Policía investiga un plan del PSOE para expulsar al PP del poder en Melilla",
+      "titular_original": "La Policía investiga un plan del PSOE para expulsar al PP del poder en Melilla",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T04:25:00+00:00",
+      "actualizado": "2026-12-04T04:25:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/politica/2026-12-04/policia-plan-psoe-melilla-pp",
+          "fecha": "2026-12-04T04:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "be141ae5fc207cdd",
+      "medio_titular": "20minutos",
+      "titular": "Inhabilitación, devolver lo robado, cárcel... Lo que los lectores de '20minutos' proponen para combatir la corrupción en España",
+      "titular_original": "Inhabilitación, devolver lo robado, cárcel... Lo que los lectores de '20minutos' proponen para combatir la corrupción en España",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T04:01:37+00:00",
+      "actualizado": "2026-12-04T04:01:37+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/nacional/inhabilitacion-devolver-robado-carcel-todo-que-lectores-20minutos-proponen-para-combatir-corrupcion-espana_7069045_0.html",
+          "fecha": "2026-12-04T04:01:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e3c5f436ff4cb32d",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Canadá no descarta una respuesta «con sus capacidades cibernéticas ofensivas» por los ciberataques sufridos",
+      "titular_original": "Canadá no descarta una respuesta «con sus capacidades cibernéticas ofensivas» por los ciberataques sufridos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T03:52:27+00:00",
+      "actualizado": "2026-12-04T03:52:27+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/internacional/20261204/canada-no-descarta-respuesta-capacidades-ciberneticas-ofensivas-ciberataques-sufridos_488461.html",
+          "fecha": "2026-12-04T03:52:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f65aea13561340c2",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Detenidos Alcasec y Anas Andaloussi, colaborador de 'El Hormiguero', por narcotráfico, blanqueo y organización criminal",
+      "titular_original": "Detenidos Alcasec y Anas Andaloussi, colaborador de 'El Hormiguero', por narcotráfico, blanqueo y organización criminal",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T00:18:43+00:00",
+      "actualizado": "2026-12-04T00:18:43+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Narcotráfico",
+        "Crimen organizado",
+        "Estafas y fraudes",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/04/6b119cccfdddff60658b45cb.html",
+          "fecha": "2026-12-04T00:18:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cd8e41630300aa76",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "EEUU tacha de \"extranjero ilegal\" al periodista ruso detenido en Virginia y confirma que será deportado del país",
+      "titular_original": "EEUU tacha de \"extranjero ilegal\" al periodista ruso detenido en Virginia y confirma que será deportado del país",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T00:01:26+00:00",
+      "actualizado": "2026-12-04T00:01:26+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-eeuu-tacha-extranjero-ilegal-periodista-ruso-detenido-virginia-confirma-sera-deportado-pais-20261204010126.html",
+          "fecha": "2026-12-04T00:01:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "80c770856bf0dd19",
+      "medio_titular": "BBC News — World",
+      "titular": "Grace Tame dice que la renuncia del sobrino Murdoch después de comentarios de violación es 'vindicación'",
+      "titular_original": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-03T23:15:32+00:00",
+      "actualizado": "2026-12-03T23:15:32+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-03T23:15:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5991fa3e6d3a2f3e",
+      "medio_titular": "The Guardian — UK",
+      "titular": "Russell Brand para apelar contra la condena por violación y agresión sexual",
+      "titular_original": "Russell Brand to appeal against conviction for rape and sexual assault",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-03T23:00:11+00:00",
+      "actualizado": "2026-12-04T04:54:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/uk-russell-brand-to-appeal-rape-sexual-assault-convictions/a-80137557?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-12-04T04:54:00+00:00"
+        },
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/news/2026/dec/03/russell-brand-lodges-appeal-against-conviction-for-and-sexual-assault",
+          "fecha": "2026-12-03T23:00:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fa213b78c36af438",
+      "medio_titular": "Meduza — English",
+      "titular": "Estados Unidos se traslada a Deport Mikhail Akinchenko, el corresponsal detenido del Canal Uno controlado por el estado de Rusia, llamándolo “inmigrante ilegal con antecedentes penales”",
+      "titular_original": "U.S. moves to deport Mikhail Akinchenko, the detained correspondent for Russia’s state-controlled Channel One, calling him ‘an illegal immigrant with a criminal history’",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-03T21:45:37+00:00",
+      "actualizado": "2026-12-03T21:45:37+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/news/2026/12/04/u-s-moves-to-deport-mikhail-akinchenko-the-detained-correspondent-for-russia-s-state-controlled-channel-one-calling-him-an-illegal-immigrant-with-a-criminal-history",
+          "fecha": "2026-12-03T21:45:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9c72ab51f4a8e534",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Así operaban los estafadores de compraventa de coches de Torrejón de Ardoz que suman 70 denuncias",
+      "titular_original": "Así operaban los estafadores de compraventa de coches de Torrejón de Ardoz que suman 70 denuncias",
+      "metodo_titular": "original",
+      "fecha": "2026-12-03T20:52:13+00:00",
+      "actualizado": "2026-12-03T20:52:13+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/madrid/20261203/asi-operaban-estafadores-compraventa-coches-torrejon-ardoz-suman-70-denuncias_488448.html",
+          "fecha": "2026-12-03T20:52:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8fed7f44067c4eaf",
+      "medio_titular": "Meduza — English",
+      "titular": "Durante ocho años, sólo podían verse en la corte. Ahora las hermanas Khachaturyan —que mataron a su padre abusivo en defensa propia— son libres, y juntos de nuevo",
+      "titular_original": "For eight years, they could see one another only in court. Now the Khachaturyan sisters — who killed their abusive father in self-defense — are free, and together again.",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-03T20:38:15+00:00",
+      "actualizado": "2026-12-03T20:38:15+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/news/2026/12/03/for-eight-years-they-could-see-one-another-only-in-court-now-the-khachaturyan-sisters-who-killed-their-abusive-father-in-self-defense-are-free-and-together-again",
+          "fecha": "2026-12-03T20:38:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "253bfed2c4e52e3c",
+      "medio_titular": "Meduza — English",
+      "titular": "Tocó en la orquesta de la Ópera Nacional de Ucrania durante 46 años. Un ataque ruso contra Kiev lo mató a los 80",
+      "titular_original": "He played in Ukraine’s National Opera orchestra for 46 years. A Russian attack on Kyiv killed him at 80.",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-03T19:17:26+00:00",
+      "actualizado": "2026-12-03T19:17:26+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/feature/2026/12/03/he-played-in-ukraine-s-national-opera-orchestra-for-46-years-a-russian-attack-on-kyiv-killed-him-at-80",
+          "fecha": "2026-12-03T19:17:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0b9c9638c785a457",
+      "medio_titular": "BBC News — World",
+      "titular": "El jefe naval fue asesinado durante el ejercicio saudí, dice Siria, como Houthis afirma ataque",
+      "titular_original": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-03T19:10:57+00:00",
+      "actualizado": "2026-12-03T19:10:57+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-03T19:10:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0d5d04a8eaf8bba8",
+      "medio_titular": "The Guardian — UK",
+      "titular": "Browns restaurateur y la hermana despejaron de intentar asesinar a su madre",
+      "titular_original": "Browns restaurateur and sister cleared of attempting to murder their mother",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-03T18:10:09+00:00",
+      "actualizado": "2026-12-03T18:10:09+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/03/browns-restaurateur-jeremy-mogford-and-sister-cleared-of-attempting-to-murder-their-mother",
+          "fecha": "2026-12-03T18:10:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7b7ad8918c769693",
+      "medio_titular": "The Guardian — World",
+      "titular": "Grupos de drogas criminales reforzándose en la Amazonía brasileña, informe encuentra",
+      "titular_original": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-03T17:27:47+00:00",
+      "actualizado": "2026-12-03T17:27:47+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
+          "fecha": "2026-12-03T17:27:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "da5d6a130810345e",
+      "medio_titular": "elDiario.es",
+      "titular": "Ingresan en prisión el jefe de la Policía Local de Mijas y otros dos detenidos por el caso de las oposiciones",
+      "titular_original": "Ingresan en prisión el jefe de la Policía Local de Mijas y otros dos detenidos por el caso de las oposiciones",
+      "metodo_titular": "original",
+      "fecha": "2026-12-03T16:41:43+00:00",
+      "actualizado": "2026-12-03T16:41:43+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/andalucia/ingresa-prision-jefe-policia-local-mijas-detenidos-caso-oposiciones_1_13715012.html",
+          "fecha": "2026-12-03T16:41:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9ef0f41e671a5fdf",
+      "medio_titular": "20minutos",
+      "titular": "El teléfono del acusado de matar a un niño en Almería revela fotos de presuntos maltratos antes del crimen",
+      "titular_original": "El teléfono del acusado de matar a un niño en Almería revela fotos de presuntos maltratos antes del crimen",
+      "metodo_titular": "original",
+      "fecha": "2026-12-03T16:33:11+00:00",
+      "actualizado": "2026-12-03T16:33:11+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/almeria/telefono-acusado-matar-un-nino-localidad-almeriense-garrucha-revela-fotos-presuntos-maltratos-antes-crimen_7069419_0.html",
+          "fecha": "2026-12-03T16:33:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6c3cfb86f30e12fe",
+      "medio_titular": "20minutos",
+      "titular": "El presunto asesino de Irene, última víctima de violencia de género, le robó y se gastó su dinero en prostíbulos",
+      "titular_original": "El presunto asesino de Irene, última víctima de violencia de género, le robó y se gastó su dinero en prostíbulos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-03T16:03:48+00:00",
+      "actualizado": "2026-12-03T16:03:48+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Homicidios y asesinatos",
+        "Robos y atracos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/galicia/pontevedra/presunto-asesino-irene-ultima-victima-violencia-genero-le-robo-se-gasto-su-dinero-prostibulos-portugal_7069382_0.html",
+          "fecha": "2026-12-03T16:03:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2ac12b1ad8c84154",
+      "medio_titular": "The Guardian — Caso Epstein",
+      "titular": "Jimmy Kimmel en nuevos archivos de Epstein actúan: \"El DoJ trata estos como tarjetas de Navidad de un compañero de trabajo\"",
+      "titular_original": "Jimmy Kimmel on new Epstein files act: ‘The DoJ treats these like Christmas cards from a co-worker’",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-03T15:45:21+00:00",
+      "actualizado": "2026-12-03T15:45:21+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — Caso Epstein",
+          "url": "https://www.theguardian.com/culture/2026/dec/03/jimmy-kimmel-epstein-files-trump",
+          "fecha": "2026-12-03T15:45:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "335f2317a218858e",
+      "medio_titular": "The Guardian — UK",
+      "titular": "Crecimiento rápido en las casas infantiles en Inglaterra atraen a ‘mundo sombrío’ de bandas criminales",
+      "titular_original": "Rapid growth in children’s homes in England attracting ‘shady world’ of criminal gangs",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-03T14:39:38+00:00",
+      "actualizado": "2026-12-03T14:39:38+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "REINO UNIDO",
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/education/2026/dec/03/childrens-homes-illegal-england-criminal-gangs-ofsted",
+          "fecha": "2026-12-03T14:39:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "834aa4ac4848d0e8",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "La UE dice que Meta no detectó anuncios de IA en Facebook e Instagram",
+      "titular_original": "EU says Meta failed to spot scam AI ads on Facebook and Instagram",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-03T14:29:00+00:00",
+      "actualizado": "2026-12-03T14:29:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/eu-says-meta-failed-to-spot-scam-ai-ads-on-facebook-and-instagram/a-80129793?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-12-03T14:29:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6033c9cd8b1f44ca",
+      "medio_titular": "The Guardian — World",
+      "titular": "Al menos 38 muertos en Papúa de Indonesia en medio de la violencia vinculada a las protestas del aniversario de independencia",
+      "titular_original": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-03T13:55:56+00:00",
+      "actualizado": "2026-12-03T13:55:56+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+          "fecha": "2026-12-03T13:55:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8a06adcaf1178b5e",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Anticorrupción pide tomar declaración a Cerdán, la 'fontanera' del PSOE y Dolset antes de decidir sobre Sánchez",
+      "titular_original": "Anticorrupción pide tomar declaración a Cerdán, la 'fontanera' del PSOE y Dolset antes de decidir sobre Sánchez",
+      "metodo_titular": "original",
+      "fecha": "2026-12-03T13:18:37+00:00",
+      "actualizado": "2026-12-03T13:18:37+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/03/6b115f05fdddffe8358b45a6.html",
+          "fecha": "2026-12-03T13:18:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "938fca6347fefed4",
+      "medio_titular": "Europa Press — España",
+      "titular": "Anticorrupción pide al juez interrogar a Cerdán, Leire Díez y Dolset antes de decidir sobre investigar a Sánchez",
+      "titular_original": "Anticorrupción pide al juez interrogar a Cerdán, Leire Díez y Dolset antes de decidir sobre investigar a Sánchez",
+      "metodo_titular": "original",
+      "fecha": "2026-12-03T12:47:42+00:00",
+      "actualizado": "2026-12-03T12:47:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Corrupción",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — España",
+          "url": "https://www.europapress.es/nacional/noticia-anticorrupcion-pide-juez-tome-declaracion-cerdan-leire-diez-perez-dolset-antes-decidir-sanchez-20261203134742.html",
+          "fecha": "2026-12-03T12:47:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7868cf5ca578f3b9",
+      "medio_titular": "20minutos",
+      "titular": "Erik Von Detten, el actor de 'Princesa por sorpresa', acusado de \"fraude y abuso de personas mayores\"",
+      "titular_original": "Erik Von Detten, el actor de 'Princesa por sorpresa', acusado de \"fraude y abuso de personas mayores\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-03T10:53:42+00:00",
+      "actualizado": "2026-12-03T10:53:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/gente/erik-von-detten-actor-princesa-por-sorpresa-acusado-fraude-abuso-economico-personas-mayores_7065380_0.html",
+          "fecha": "2026-12-03T10:53:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0bc6a2c7c6c08236",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Detenidas siete personas por robo de gasolina y tráfico de drogas en Lora y Utrera, Sevilla",
+      "titular_original": "Detenidas siete personas por robo de gasolina y tráfico de drogas en Lora y Utrera, Sevilla",
+      "metodo_titular": "original",
+      "fecha": "2026-12-03T10:23:57+00:00",
+      "actualizado": "2026-12-03T10:23:57+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Narcotráfico",
+        "Robos y atracos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/andalucia/detenidas-siete-personas-robo-gasolina-trafico-drogas-lora-utrera-sevilla-21332275",
+          "fecha": "2026-12-03T10:23:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d073f718516b85e7",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Detenidas 58 personas por una estafa bancaria que originó 47 denuncias solo en Alicante",
+      "titular_original": "Detenidas 58 personas por una estafa bancaria que originó 47 denuncias solo en Alicante",
+      "metodo_titular": "original",
+      "fecha": "2026-12-03T10:15:20+00:00",
+      "actualizado": "2026-12-03T10:15:20+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/comunidad-valenciana/detenidas-58-personas-estafa-bancaria-que-origino-47-denuncias-solo-alicante-21332210",
+          "fecha": "2026-12-03T10:15:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1abd48875b46cb5e",
+      "medio_titular": "Meduza — English",
+      "titular": "Huelga rusa golpea el centro comercial Kyiv, matando a cuatro e hiriendo a siete",
+      "titular_original": "Russian strike hits Kyiv shopping center, killing four and injuring seven",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-03T08:38:25+00:00",
+      "actualizado": "2026-12-03T08:38:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/news/2026/12/03/russian-strike-hits-kyiv-shopping-center-killing-four-and-injuring-seven",
+          "fecha": "2026-12-03T08:38:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dbb77ff6cba8a929",
+      "medio_titular": "The Guardian — World",
+      "titular": "Un erizo en NZ asaltó un récord de 4 km en una noche ... y eso es una gran preocupación",
+      "titular_original": "A hedgehog in NZ scampered a record-breaking 4km in one night ... and that’s a big worry",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-03T02:19:42+00:00",
+      "actualizado": "2026-12-03T02:19:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/environment/2026/dec/03/this-nz-hedgehog-scampered-a-record-breaking-4km-in-one-night-and-thats-a-big-worry",
+          "fecha": "2026-12-03T02:19:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "55206023be7aa742",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Tezanos se va rodeado de acusaciones de malversación y tras dilapidar el prestigio del CIS",
+      "titular_original": "Tezanos se va rodeado de acusaciones de malversación y tras dilapidar el prestigio del CIS",
+      "metodo_titular": "original",
+      "fecha": "2026-12-02T23:58:15+00:00",
+      "actualizado": "2026-12-02T23:58:15+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/03/6b10674721efa0d66a8b4571.html",
+          "fecha": "2026-12-02T23:58:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "955a94e326c2525b",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "La UCO recopila 22 indicios contra el presidente y pide al juez que se le investigue por liderar una \"organización criminal\"",
+      "titular_original": "La UCO recopila 22 indicios contra el presidente y pide al juez que se le investigue por liderar una \"organización criminal\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-02T21:56:49+00:00",
+      "actualizado": "2026-12-02T21:56:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Crimen organizado"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/02/6b105f46e9cf4a2b6f8b45ca.html",
+          "fecha": "2026-12-02T21:56:49+00:00"
+        }
+      ]
+    },
     {
       "id": "3374627a254ea9b9",
       "medio_titular": "The Guardian — Caso Epstein",
@@ -247,7 +1256,7 @@
     },
     {
       "id": "edb5bba039f21840",
-      "medio_titular": "The Guardian — World",
+      "medio_titular": "The Guardian — Caso Epstein",
       "titular": "El Senado de EE.UU. aprueba por unanimidad la ley relacionada con Epstein y la envía a Trump",
       "titular_original": "US Senate unanimously passes Epstein-related bill and sends it to Trump",
       "metodo_titular": "traduccion_automatica",
@@ -265,7 +1274,7 @@
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "The Guardian — World",
+          "medio": "The Guardian — Caso Epstein",
           "url": "https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii",
           "fecha": "2026-12-02T19:43:21+00:00"
         }
@@ -318,32 +1327,6 @@
           "medio": "Meduza — English",
           "url": "https://meduza.io/en/feature/2026/12/02/russian-youtuber-and-musician-eldar-dzharakhov-faces-rape-accusations-over-a-2018-story-about-sex-with-a-drunk-vomiting-fan",
           "fecha": "2026-12-02T19:40:36+00:00"
-        }
-      ]
-    },
-    {
-      "id": "24e475884e1dccb9",
-      "medio_titular": "NPR — Noticias",
-      "titular": "El segundo proyecto de ley de transparencia de Epstein se dirige a Trump después de un voto unánime del Senado",
-      "titular_original": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-02T19:11:42+00:00",
-      "actualizado": "2026-12-02T19:11:42+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
-      "pais": null,
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [
-        "caso-epstein"
-      ],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "NPR — Noticias",
-          "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
-          "fecha": "2026-12-02T19:11:42+00:00"
         }
       ]
     },
@@ -458,8 +1441,8 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Informática forense",
-        "Criminalística"
+        "Criminalística",
+        "Informática forense"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -758,6 +1741,30 @@
           "medio": "20minutos",
           "url": "https://www.20minutos.es/andalucia/sevilla/detienen-un-hombre-por-estafar-mas-un-millon-euros-hoteles-sevillanos-traves-pago-falso-impuestos_7068704_0.html",
           "fecha": "2026-12-02T13:25:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "41763d48213512a2",
+      "medio_titular": "20minutos",
+      "titular": "Crítica de 'Burundanga': una comedia divertida, amena, romántica, teatral y sí, sobre terrorismo",
+      "titular_original": "Crítica de 'Burundanga': una comedia divertida, amena, romántica, teatral y sí, sobre terrorismo",
+      "metodo_titular": "original",
+      "fecha": "2026-12-02T13:00:00+00:00",
+      "actualizado": "2026-12-02T13:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Terrorismo y extremismo"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cinemania/criticas/critica-burundanga-comedia-divertida-amena-romantica-teatral-terrorismo_7068198_3.html",
+          "fecha": "2026-12-02T13:00:00+00:00"
         }
       ]
     },
