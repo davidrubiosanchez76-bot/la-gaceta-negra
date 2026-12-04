@@ -1,7 +1,707 @@
 {
   "mes": "2026-12",
-  "total": 153,
+  "total": 182,
   "noticias": [
+    {
+      "id": "c2ae470485a475c3",
+      "medio_titular": "20minutos",
+      "titular": "Dos detenidos en Barcelona por esconder casi un kilo de anfetaminas dentro de un generador eléctrico",
+      "titular_original": "Dos detenidos en Barcelona por esconder casi un kilo de anfetaminas dentro de un generador eléctrico",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T15:50:02+00:00",
+      "actualizado": "2026-12-04T15:50:02+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cataluna/barcelona/dos-detenidos-barcelona-por-esconder-casi-un-kilo-anfetaminas-dentro-un-generador-electrico_7069957_0.html",
+          "fecha": "2026-12-04T15:50:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0997ba05b2877ae1",
+      "medio_titular": "20minutos",
+      "titular": "Cinco detenidos en León pertenecientes a un grupo criminal dedicado a robos en viviendas, vehículos y obras para su venta",
+      "titular_original": "Cinco detenidos en León pertenecientes a un grupo criminal dedicado a robos en viviendas, vehículos y obras para su venta",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T15:34:39+00:00",
+      "actualizado": "2026-12-04T15:34:39+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Robos y atracos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/castilla-y-leon/leon/cinco-detenidos-leon-pertenecientes-un-grupo-criminal-dedicado-robos-viviendas-vehiculos-obras-para-su-venta_7069952_0.html",
+          "fecha": "2026-12-04T15:34:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "530bc386a1ad80fa",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Detienen al patrón de una patera que trasladó desde Marruecos a Lanzarote a 52 inmigrantes",
+      "titular_original": "Detienen al patrón de una patera que trasladó desde Marruecos a Lanzarote a 52 inmigrantes",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T15:31:45+00:00",
+      "actualizado": "2026-12-04T15:31:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/04/detienen-al-patron-de-una-patera-que-traslado-desde-marruecos-a-lanzarote-a-52-inmigrantes",
+          "fecha": "2026-12-04T15:31:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "35373a82edefcfb6",
+      "medio_titular": "The Guardian — UK",
+      "titular": "Estudiante obsesionado con Dexter de la TV encarcelado por asesinato de joven mujer",
+      "titular_original": "Student obsessed with TV’s Dexter jailed for murder of young woman",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-04T15:29:43+00:00",
+      "actualizado": "2026-12-04T15:29:43+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/04/student-jailed-for-at-least-25-years-over-kill-room-of-woman",
+          "fecha": "2026-12-04T15:29:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3f8603b2a29ae58e",
+      "medio_titular": "Infobae — RSS",
+      "titular": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 4 de diciembre: hallan asesinada a niña de siete años en Puebla",
+      "titular_original": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 4 de diciembre: hallan asesinada a niña de siete años en Puebla",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T15:21:30+00:00",
+      "actualizado": "2026-12-04T15:21:30+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Narcotráfico",
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/04/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-4-de-diciembre",
+          "fecha": "2026-12-04T15:21:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5693070f2baf4f6c",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Cada día 5.000 personas esperan un trasplante en España: la lista nunca va a desaparecer",
+      "titular_original": "Cada día 5.000 personas esperan un trasplante en España: la lista nunca va a desaparecer",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T15:18:13+00:00",
+      "actualizado": "2026-12-04T15:18:13+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/sociedad/20261204/cada-dia-5000-personas-esperan-trasplante-espana-lista-nunca-desaparecer_488734.html",
+          "fecha": "2026-12-04T15:18:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d1889ba535a05364",
+      "medio_titular": "El Debate — Portada",
+      "titular": "La unidad de desaparecidos de los Mossos se unirá a la investigación del caso Andic",
+      "titular_original": "La unidad de desaparecidos de los Mossos se unirá a la investigación del caso Andic",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T15:15:59+00:00",
+      "actualizado": "2026-12-04T15:15:59+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Desapariciones",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/cataluna/20261204/unidad-desaparecidos-mossos-unira-investigacion-caso-andic_488742.html",
+          "fecha": "2026-12-04T15:15:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "59da0acc5447d98c",
+      "medio_titular": "20minutos",
+      "titular": "A prisión una detenida en Puente Genil con una orden internacional de arresto por ocultar y destruir armas",
+      "titular_original": "A prisión una detenida en Puente Genil con una orden internacional de arresto por ocultar y destruir armas",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T15:10:44+00:00",
+      "actualizado": "2026-12-04T15:10:44+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/cordoba/prision-una-detenida-puente-genil-con-una-orden-internacional-detencion-por-destruir-armas_7069940_0.html",
+          "fecha": "2026-12-04T15:10:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "72b7019623d696dd",
+      "medio_titular": "20minutos",
+      "titular": "El Gobierno Vasco da el tercer grado a la exetarra Ainhoa Múgica, condenada a 1.253 años de cárcel",
+      "titular_original": "El Gobierno Vasco da el tercer grado a la exetarra Ainhoa Múgica, condenada a 1.253 años de cárcel",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T15:03:40+00:00",
+      "actualizado": "2026-12-04T15:40:56+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Juicios",
+        "Terrorismo y extremismo"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/pais-vasco/gobierno-vasco-concede-tercer-grado-exdirigente-eta-ainhoa-mugica-condenada-1-253-anos-carcel_7069934_0.html",
+          "fecha": "2026-12-04T15:03:40+00:00"
+        },
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/pais-vasco/20261204/gobierno-vasco-concede-tercer-grado-etarra-ainhoa-mugica-condenada-1253-anos-atentado-vallecas_488752.html",
+          "fecha": "2026-12-04T15:40:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7f6c70bedc94fe90",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Detenidos en Valencia cuatro rumanos de una banda que reventaba cajas registradoras y puertas de comercios para robar",
+      "titular_original": "Detenidos en Valencia cuatro rumanos de una banda que reventaba cajas registradoras y puertas de comercios para robar",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T14:00:25+00:00",
+      "actualizado": "2026-12-04T14:00:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/comunidad-valenciana/detenidos-valencia-cuatro-rumanos-banda-que-reventaba-cajas-registradoras-puertas-comercios-robar-21343038",
+          "fecha": "2026-12-04T14:00:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "51549b14f4afaa7a",
+      "medio_titular": "The Guardian — World",
+      "titular": "Cinco muertos en llamas en el centro ruso de investigación nuclear",
+      "titular_original": "Five killed in fire at Russian nuclear research centre",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-04T13:27:38+00:00",
+      "actualizado": "2026-12-04T13:27:38+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "RUSIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+          "fecha": "2026-12-04T13:27:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "20f2b013625e2dfc",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "La Audiencia asume la querella de Vox contra Leire por la presunta corrupción en Correos",
+      "titular_original": "La Audiencia asume la querella de Vox contra Leire por la presunta corrupción en Correos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T13:25:28+00:00",
+      "actualizado": "2026-12-04T13:25:28+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/tribunales/2026-12-04/audiencia-querella-vox-leire-corrupcion-correos",
+          "fecha": "2026-12-04T13:25:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3bdc656ca200fca2",
+      "medio_titular": "ANSA — English",
+      "titular": "El coronel Carabinieri se desplomó sobre el manejo del asesinato de Garlasco por la unidad RIS",
+      "titular_original": "Carabinieri colonel probed over RIS unit's handling of Garlasco murder",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-04T13:14:03+00:00",
+      "actualizado": "2026-12-04T13:14:03+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "ANSA — English",
+          "url": "https://www.ansa.it/english/news/general_news/2026/12/04/carabinieri-colonel-probed-over-ris-units-handling-of-garlasco-murder_9c405528-86fd-4198-bce1-ee8f8608811d.html",
+          "fecha": "2026-12-04T13:14:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5b5e234cb358fc5f",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Desarticulada una banda vinculada a los 'Ñetas' en Puente de Vallecas con 12 detenidos y dos armas incautadas",
+      "titular_original": "Desarticulada una banda vinculada a los 'Ñetas' en Puente de Vallecas con 12 detenidos y dos armas incautadas",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T13:04:46+00:00",
+      "actualizado": "2026-12-04T13:04:46+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/madrid/20261204/desarticulada-banda-vinculada-netas-puente-vallecas-12-detenidos-dos-armas-incautadas_488557.html",
+          "fecha": "2026-12-04T13:04:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "18b3d3f979e4700b",
+      "medio_titular": "El Debate — Portada",
+      "titular": "El alcalde de Orense llama «etarras» al BNG y «puteros» al PSOE en un mismo pleno",
+      "titular_original": "El alcalde de Orense llama «etarras» al BNG y «puteros» al PSOE en un mismo pleno",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T12:34:52+00:00",
+      "actualizado": "2026-12-04T12:34:52+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/galicia/orense/20261204/alcalde-orense-llama-etarras-mierda-bng-puteros-psoe-mismo-pleno_488635.html",
+          "fecha": "2026-12-04T12:34:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8015d40b1a76de48",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Otegi augura que Sánchez acabará procesado y en prisión por haber «ido más allá de los márgenes pactados en el 78»",
+      "titular_original": "Otegi augura que Sánchez acabará procesado y en prisión por haber «ido más allá de los márgenes pactados en el 78»",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T12:20:27+00:00",
+      "actualizado": "2026-12-04T12:20:27+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/pais-vasco/20261204/otegi-augura-sanchez-acabara-procesado-prision-haber-ido-alla-margenes-pactados-78_488642.html",
+          "fecha": "2026-12-04T12:20:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3c0ec1a22066d10b",
+      "medio_titular": "20minutos",
+      "titular": "La Audiencia de Barcelona avala que la Unidad de Desaparecidos de Mossos investigue el caso Andic",
+      "titular_original": "La Audiencia de Barcelona avala que la Unidad de Desaparecidos de Mossos investigue el caso Andic",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T12:03:33+00:00",
+      "actualizado": "2026-12-04T12:03:33+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Desapariciones",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cataluna/barcelona/audiencia-barcelona-avala-que-unidad-desaparecidos-mossos-investigue-caso-andic_7069801_0.html",
+          "fecha": "2026-12-04T12:03:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1856f3f0441287b0",
+      "medio_titular": "Departamento de Justicia EE. UU. — Expedientes",
+      "titular": "MEDIA ADVISORY: Menor Defendant se declara culpable de amenazas interestatales federales relacionadas con la actividad del grupo Nihilistic Violent Extremist (NVE)",
+      "titular_original": "MEDIA ADVISORY: Juvenile Defendant to plead guilty to federal interstate threats related to Nihilistic Violent Extremist (NVE) group activity.",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-04T12:00:00+00:00",
+      "actualizado": "2026-12-04T12:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal",
+        "Extremismo nihilista violento"
+      ],
+      "expedientes": [
+        "extremismo-nihilista-violento"
+      ],
+      "etiquetas_de_deteccion": [
+        "nve"
+      ],
+      "fuentes": [
+        {
+          "medio": "Departamento de Justicia EE. UU. — Expedientes",
+          "url": "https://www.justice.gov/usao-edky/pr/media-advisory-juvenile-defendant-plead-guilty-federal-interstate-threats-related",
+          "fecha": "2026-12-04T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1c7295a2e0fa39e9",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Tres detenidos por una agresión grupal y un intento de robo a la salida de una discoteca en Valladolid",
+      "titular_original": "Tres detenidos por una agresión grupal y un intento de robo a la salida de una discoteca en Valladolid",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T11:54:40+00:00",
+      "actualizado": "2026-12-04T11:54:40+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Robos y atracos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/04/6b12a6cae85ece742f8b4586.html",
+          "fecha": "2026-12-04T11:54:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1cf12292d1b66e71",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Qué es 'The Com', la nueva amenaza que capta y extorsiona a menores en internet",
+      "titular_original": "Qué es 'The Com', la nueva amenaza que capta y extorsiona a menores en internet",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T11:33:43+00:00",
+      "actualizado": "2026-12-04T11:33:43+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal",
+        "Extremismo nihilista violento"
+      ],
+      "expedientes": [
+        "extremismo-nihilista-violento"
+      ],
+      "etiquetas_de_deteccion": [
+        "nve"
+      ],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/sociedad/20261204/the-com-nueva-amenaza-capta-extorsiona-menores-internet_488590.html",
+          "fecha": "2026-12-04T11:33:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5f2f5cce226d065e",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "Indonesia: Más de 60 muertos en disturbios de la región de Papua",
+      "titular_original": "Indonesia: Over 60 killed in Papua region riots",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-04T11:11:00+00:00",
+      "actualizado": "2026-12-04T11:11:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-12-04T11:11:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bcb3a118cf26d699",
+      "medio_titular": "20minutos",
+      "titular": "Anas Andaloussi desmiente su arresto tras ser acusado de narcotráfico: \"No sabía que estaba jugando al 'GTA\"",
+      "titular_original": "Anas Andaloussi desmiente su arresto tras ser acusado de narcotráfico: \"No sabía que estaba jugando al 'GTA\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T10:46:50+00:00",
+      "actualizado": "2026-12-04T10:46:50+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/gente/anas-andaloussi-desmiente-su-detencion-tras-ser-acusado-narcotrafico-blanqueo-dinero-no-sabia-que-estaba-jugando-gta_7069700_0.html",
+          "fecha": "2026-12-04T10:46:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7835f549f934da71",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Quiénes son Anas Andaloussi y Alcasec, detenidos en la trama de droga y documentos falsos con IA",
+      "titular_original": "Quiénes son Anas Andaloussi y Alcasec, detenidos en la trama de droga y documentos falsos con IA",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T10:35:42+00:00",
+      "actualizado": "2026-12-04T10:35:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/cine-tv-series/20261204/quienes-son-anas-andaloussi-alcasec-detenidos-trama-droga-documentos-falsos-ia-cns_488547.html",
+          "fecha": "2026-12-04T10:35:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ff960b29724012d2",
+      "medio_titular": "Europa Press — España",
+      "titular": "Detenido el hacker 'Alcasec' y el 'influencer' Anas Andaloussi por tráfico de drogas y blanqueo",
+      "titular_original": "Detenido el hacker 'Alcasec' y el 'influencer' Anas Andaloussi por tráfico de drogas y blanqueo",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T09:42:02+00:00",
+      "actualizado": "2026-12-04T09:42:02+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Narcotráfico",
+        "Estafas y fraudes",
+        "Ciberdelincuencia",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — España",
+          "url": "https://www.europapress.es/nacional/noticia-detenido-hacker-alcasec-influencer-anas-andaloussi-operacion-trafico-drogas-20261204104202.html",
+          "fecha": "2026-12-04T09:42:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "038011e33f1f7d3b",
+      "medio_titular": "elDiario.es",
+      "titular": "La Audiencia Nacional abre una nueva investigación contra el hacker Alcasec por narcotráfico y falsedad documental",
+      "titular_original": "La Audiencia Nacional abre una nueva investigación contra el hacker Alcasec por narcotráfico y falsedad documental",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T09:35:47+00:00",
+      "actualizado": "2026-12-04T09:35:47+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Narcotráfico",
+        "Ciberdelincuencia",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/audiencia-nacional-abre-nueva-investigacion-hacker-alcasec-narcotrafico-falsedad-documental_1_13716134.html",
+          "fecha": "2026-12-04T09:35:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "928dd31d732cee23",
+      "medio_titular": "20minutos",
+      "titular": "Detenidos el hacker Alcasec y el empresario Andaloussi en una operación ligada al blanqueo de capitales",
+      "titular_original": "Detenidos el hacker Alcasec y el empresario Andaloussi en una operación ligada al blanqueo de capitales",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T09:26:27+00:00",
+      "actualizado": "2026-12-04T09:26:27+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Ciberdelincuencia",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/nacional/detenidos-hacker-alcasec-empresario-andaloussi-una-operacion-relacionada-con-blanqueo-dinero-narcotrafico_7069651_0.html",
+          "fecha": "2026-12-04T09:26:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b35d78edaa5f0a86",
+      "medio_titular": "Meduza — English",
+      "titular": "Cinco muertos en fuego en el centro de armas nucleares más grande de Rusia",
+      "titular_original": "Five killed in fire at Russia’s largest nuclear weapons center",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-04T09:04:51+00:00",
+      "actualizado": "2026-12-04T09:04:51+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/news/2026/12/04/five-killed-in-fire-at-russia-s-largest-nuclear-weapons-center",
+          "fecha": "2026-12-04T09:04:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a7370f017030bc66",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Detenidas ocho personas implicadas en la fábrica y tráfico de medicamentos ilegales por todo el país",
+      "titular_original": "Detenidas ocho personas implicadas en la fábrica y tráfico de medicamentos ilegales por todo el país",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T08:29:44+00:00",
+      "actualizado": "2026-12-04T08:29:44+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/04/6b127979e85ecef4078b4591.html",
+          "fecha": "2026-12-04T08:29:44+00:00"
+        }
+      ]
+    },
     {
       "id": "b752003804379c76",
       "medio_titular": "Infobae — RSS",
@@ -62,9 +762,9 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Violencia en la pareja",
         "Homicidios y asesinatos",
-        "Juicios"
+        "Juicios",
+        "Violencia en la pareja"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -156,7 +856,7 @@
       "titular_original": "Trump faces the Epstein files … again – podcast",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-04T05:00:36+00:00",
-      "actualizado": "2026-12-04T05:00:36+00:00",
+      "actualizado": "2026-12-04T12:00:53+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
@@ -172,6 +872,11 @@
           "medio": "The Guardian — Caso Epstein",
           "url": "https://www.theguardian.com/politics/audio/2026/dec/04/trump-faces-the-epstein-files-again-podcast",
           "fecha": "2026-12-04T05:00:36+00:00"
+        },
+        {
+          "medio": "The Guardian — Caso Epstein",
+          "url": "https://www.theguardian.com/politics/video/2026/dec/04/trump-faces-the-epstein-files-again-politics-weekly-america",
+          "fecha": "2026-12-04T12:00:53+00:00"
         }
       ]
     },
@@ -211,9 +916,9 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Violencia en la pareja",
         "Homicidios y asesinatos",
-        "Juicios"
+        "Juicios",
+        "Violencia en la pareja"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -232,12 +937,13 @@
       "titular_original": "Man shot dead at suburban Sydney pub",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-04T04:36:55+00:00",
-      "actualizado": "2026-12-04T04:36:55+00:00",
+      "actualizado": "2026-12-04T07:08:07+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Homicidios y asesinatos"
+        "Homicidios y asesinatos",
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -347,25 +1053,54 @@
       ]
     },
     {
+      "id": "ec2b613e881679ec",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Golpe a la cúpula de los Ñetas en Puente de Vallecas: 12 detenidos y requisadas armas de fuego y droga",
+      "titular_original": "Golpe a la cúpula de los Ñetas en Puente de Vallecas: 12 detenidos y requisadas armas de fuego y droga",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T00:41:35+00:00",
+      "actualizado": "2026-12-04T00:41:35+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/madrid/2026/12/04/6b119deee4d4d84e468b459e.html",
+          "fecha": "2026-12-04T00:41:35+00:00"
+        }
+      ]
+    },
+    {
       "id": "f65aea13561340c2",
       "medio_titular": "EL MUNDO — España",
       "titular": "Detenidos Alcasec y Anas Andaloussi, colaborador de 'El Hormiguero', por narcotráfico, blanqueo y organización criminal",
       "titular_original": "Detenidos Alcasec y Anas Andaloussi, colaborador de 'El Hormiguero', por narcotráfico, blanqueo y organización criminal",
       "metodo_titular": "original",
       "fecha": "2026-12-04T00:18:43+00:00",
-      "actualizado": "2026-12-04T00:18:43+00:00",
+      "actualizado": "2026-12-04T10:12:03+00:00",
       "categoria": "TRUE CRIME",
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
-        "Narcotráfico",
         "Crimen organizado",
         "Estafas y fraudes",
-        "Investigación policial"
+        "Investigación policial",
+        "Narcotráfico"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/madrid/20261204/detenidos-alcasec-anas-andaloussi-colaborador-hormiguero-narcotrafico-blanqueo-organizacion-criminal_488534.html",
+          "fecha": "2026-12-04T10:12:03+00:00"
+        },
         {
           "medio": "EL MUNDO — España",
           "url": "https://www.elmundo.es/espana/2026/12/04/6b119cccfdddff60658b45cb.html",

@@ -2,9 +2,10 @@
   "meses": [
     {
       "mes": "2026-12",
-      "total": 153,
+      "total": 182,
       "expedientes": [
-        "caso-epstein"
+        "caso-epstein",
+        "extremismo-nihilista-violento"
       ],
       "temas": [
         "Actualidad criminal",
@@ -15,6 +16,7 @@
         "Criminalística",
         "Desapariciones",
         "Estafas y fraudes",
+        "Extremismo nihilista violento",
         "Homicidios y asesinatos",
         "Informática forense",
         "Investigación policial",
