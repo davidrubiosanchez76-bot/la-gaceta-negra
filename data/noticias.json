@@ -1,68 +1,44 @@
 {
-  "actualizado": "2026-12-04T16:01:33+00:00",
-  "total": 418,
+  "actualizado": "2026-12-05T01:54:01+00:00",
+  "total": 428,
   "noticias": [
     {
-      "id": "c2ae470485a475c3",
-      "medio_titular": "20minutos",
-      "titular": "Dos detenidos en Barcelona por esconder casi un kilo de anfetaminas dentro de un generador eléctrico",
-      "titular_original": "Dos detenidos en Barcelona por esconder casi un kilo de anfetaminas dentro de un generador eléctrico",
-      "metodo_titular": "original",
-      "fecha": "2026-12-04T15:50:02+00:00",
-      "actualizado": "2026-12-04T15:50:02+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/cataluna/barcelona/dos-detenidos-barcelona-por-esconder-casi-un-kilo-anfetaminas-dentro-un-generador-electrico_7069957_0.html",
-          "fecha": "2026-12-04T15:50:02+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0997ba05b2877ae1",
-      "medio_titular": "20minutos",
-      "titular": "Cinco detenidos en León pertenecientes a un grupo criminal dedicado a robos en viviendas, vehículos y obras para su venta",
-      "titular_original": "Cinco detenidos en León pertenecientes a un grupo criminal dedicado a robos en viviendas, vehículos y obras para su venta",
-      "metodo_titular": "original",
-      "fecha": "2026-12-04T15:34:39+00:00",
-      "actualizado": "2026-12-04T15:34:39+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Robos y atracos",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/castilla-y-leon/leon/cinco-detenidos-leon-pertenecientes-un-grupo-criminal-dedicado-robos-viviendas-vehiculos-obras-para-su-venta_7069952_0.html",
-          "fecha": "2026-12-04T15:34:39+00:00"
-        }
-      ]
-    },
-    {
-      "id": "530bc386a1ad80fa",
+      "id": "38989aff5af9693f",
       "medio_titular": "Infobae — RSS",
-      "titular": "Detienen al patrón de una patera que trasladó desde Marruecos a Lanzarote a 52 inmigrantes",
-      "titular_original": "Detienen al patrón de una patera que trasladó desde Marruecos a Lanzarote a 52 inmigrantes",
+      "titular": "Sicarios atacan a fuerzas de seguridad y queman vehículos en Tlaltenango, Zacatecas",
+      "titular_original": "Sicarios atacan a fuerzas de seguridad y queman vehículos en Tlaltenango, Zacatecas",
       "metodo_titular": "original",
-      "fecha": "2026-12-04T15:31:45+00:00",
-      "actualizado": "2026-12-04T15:31:45+00:00",
+      "fecha": "2026-12-05T01:47:36+00:00",
+      "actualizado": "2026-12-05T01:47:36+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
       "temas": [
+        "Crimen organizado"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/05/sicarios-atacan-a-fuerzas-de-seguridad-y-queman-vehiculos-en-tlaltenango-zacatecas",
+          "fecha": "2026-12-05T01:47:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6a92a3a440bb40bb",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Autoridades detienen por presunto fraude a expresidente de Tim Hortons en México",
+      "titular_original": "Autoridades detienen por presunto fraude a expresidente de Tim Hortons en México",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T01:16:35+00:00",
+      "actualizado": "2026-12-05T01:16:35+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Estafas y fraudes",
         "Investigación policial"
       ],
       "expedientes": [],
@@ -70,8 +46,324 @@
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/agencias/2026/12/04/detienen-al-patron-de-una-patera-que-traslado-desde-marruecos-a-lanzarote-a-52-inmigrantes",
-          "fecha": "2026-12-04T15:31:45+00:00"
+          "url": "https://www.infobae.com/america/agencias/2026/12/05/autoridades-detienen-por-presunto-fraude-a-expresidente-de-tim-hortons-en-mexico",
+          "fecha": "2026-12-05T01:16:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6d5ee859001ade78",
+      "medio_titular": "Infobae — RSS",
+      "titular": "El Ministerio de Salud de Guatemala reporta 175 denuncias por corrupción vinculadas con unos 104,5 millones de dólares",
+      "titular_original": "El Ministerio de Salud de Guatemala reporta 175 denuncias por corrupción vinculadas con unos 104,5 millones de dólares",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T00:31:03+00:00",
+      "actualizado": "2026-12-05T00:31:03+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/guatemala/2026/12/05/el-ministerio-de-salud-de-guatemala-reporta-175-denuncias-por-corrupcion-vinculadas-con-unos-1045-millones-de-dolares",
+          "fecha": "2026-12-05T00:31:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "670570cf4ffcc5f2",
+      "medio_titular": "The Guardian — Caso Epstein",
+      "titular": "Trump dice que “no se enfocaría en” archivos de Epstein mientras revisa la factura buscando su liberación",
+      "titular_original": "Trump says he’d ‘rather not focus on’ Epstein files as he reviews bill seeking their release",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-04T21:31:20+00:00",
+      "actualizado": "2026-12-04T21:31:20+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — Caso Epstein",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-bill-epstein-files",
+          "fecha": "2026-12-04T21:31:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3784732210309df7",
+      "medio_titular": "BBC News — World",
+      "titular": "Pasó millones en su ex marido y su familia - entonces la mataron brutalmente",
+      "titular_original": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-04T19:02:19+00:00",
+      "actualizado": "2026-12-04T19:02:19+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-04T19:02:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c19fd8f26faa3e8f",
+      "medio_titular": "20minutos",
+      "titular": "Detenido en Cádiz por grabar con cámaras ocultas a familias que alquilaban su apartamento turístico",
+      "titular_original": "Detenido en Cádiz por grabar con cámaras ocultas a familias que alquilaban su apartamento turístico",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T19:00:30+00:00",
+      "actualizado": "2026-12-04T19:00:30+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/cadiz/detenido-cadiz-por-grabar-con-camaras-ocultas-familias-que-alquilaban-su-apartamento-turistico_7070048_0.html",
+          "fecha": "2026-12-04T19:00:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bf1a3e53f91ad7bf",
+      "medio_titular": "Meduza — English",
+      "titular": "La policía ucraniana sospecha que algunos de los 44 soldados que murieron por envenenamiento fueron asesinados por mujeres (algunos menores) reclutadas por la inteligencia rusa",
+      "titular_original": "Ukrainian police suspect that some of the 44 soldiers who died of poisoning were killed by women (some minors) recruited by Russian intelligence",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-04T18:49:10+00:00",
+      "actualizado": "2026-12-04T18:49:10+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/feature/2026/12/04/ukrainian-police-suspect-that-some-of-the-44-soldiers-who-died-of-poisoning-were-killed-by-women-some-minors-recruited-by-russian-intelligence",
+          "fecha": "2026-12-04T18:49:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "143e39805233aca1",
+      "medio_titular": "20minutos",
+      "titular": "Los intentos de ataque contra sistemas de IA se multiplican por 9: así utilizan ya sus propios agentes los cibercriminales",
+      "titular_original": "Los intentos de ataque contra sistemas de IA se multiplican por 9: así utilizan ya sus propios agentes los cibercriminales",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T18:30:00+00:00",
+      "actualizado": "2026-12-04T18:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-inteligencia-artificial-multiplican-nueve-agentes-ia-aws-madpot_7070081_0.html",
+          "fecha": "2026-12-04T18:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e59acc6a86395ce4",
+      "medio_titular": "20minutos",
+      "titular": "Bill Gates avisa de que habrá ciberataques masivos cada semana: \"Me sorprendería que no fuera así\"",
+      "titular_original": "Bill Gates avisa de que habrá ciberataques masivos cada semana: \"Me sorprendería que no fuera así\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T18:15:58+00:00",
+      "actualizado": "2026-12-04T18:15:58+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/bill-gates-fundador-microsoft-avisa-habra-ciberataques-masivos-cada-semana_7070025_0.html",
+          "fecha": "2026-12-04T18:15:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3c6b89c2a9452099",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "Covite acusa al Gobierno vasco de «incumplir la ley» por conceder semilibertades a etarras",
+      "titular_original": "Covite acusa al Gobierno vasco de «incumplir la ley» por conceder semilibertades a etarras",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T17:48:03+00:00",
+      "actualizado": "2026-12-04T17:48:03+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/politica/2026-12-04/covite-gobierno-vasco-incumplir-ley-semilibertades-etarras",
+          "fecha": "2026-12-04T17:48:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cab733166e639e0e",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Bronca en la Asamblea después de que un diputado del PSOE acuse a Vox de ser «los herederos de los asesinos de Lorca»",
+      "titular_original": "Bronca en la Asamblea después de que un diputado del PSOE acuse a Vox de ser «los herederos de los asesinos de Lorca»",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T16:50:59+00:00",
+      "actualizado": "2026-12-04T16:50:59+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/madrid/20261204/bronca-asamblea-despues-diputado-psoe-acuse-vox-herederos-asesinos-lorca_488800.html",
+          "fecha": "2026-12-04T16:50:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3b4650f2577b63ba",
+      "medio_titular": "Meduza — English",
+      "titular": "El primer laboratorio de armas nucleares de Rusia dice que la explosión que mató a cinco trabajadores fue una carga de pólvora que se autodetonó",
+      "titular_original": "Russia’s top nuclear weapons lab says the blast that killed five workers was a gunpowder charge that self-detonated",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-04T16:40:23+00:00",
+      "actualizado": "2026-12-04T16:40:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/news/2026/12/04/russia-s-top-nuclear-weapons-lab-says-the-blast-that-killed-five-workers-was-a-gunpowder-charge-that-self-detonated",
+          "fecha": "2026-12-04T16:40:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "aaa2e9538713a936",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "La Policía detiene al presunto patrón de una embarcación que trasladó ilegalmente a 52 inmigrantes desde Marruecos hasta Lanzarote",
+      "titular_original": "La Policía detiene al presunto patrón de una embarcación que trasladó ilegalmente a 52 inmigrantes desde Marruecos hasta Lanzarote",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T16:32:11+00:00",
+      "actualizado": "2026-12-04T16:32:11+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/policia-detiene-presunto-patron-embarcacion-que-traslado-ilegalmente-52-inmigrantes-desde-marruecos-hasta-lanzarote-21345050",
+          "fecha": "2026-12-04T16:32:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "131d28b75cd1d7ae",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Prisión provisional para el acusado de asesinar a su exmujer en Vigo y esconderla en un canapé",
+      "titular_original": "Prisión provisional para el acusado de asesinar a su exmujer en Vigo y esconderla en un canapé",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T16:29:55+00:00",
+      "actualizado": "2026-12-04T16:29:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/galicia/pontevedra/20261204/prision-provisional-acusado-asesinar-exmujer-vigo-esconderla-canape_488782.html",
+          "fecha": "2026-12-04T16:29:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0891018e8b67496f",
+      "medio_titular": "elDiario.es",
+      "titular": "El alcalde Jácome tilda de \"puteros\" al PSOE y de \"etarras de mierda\" al BNG y ambos grupos abandonan el pleno en Ourense",
+      "titular_original": "El alcalde Jácome tilda de \"puteros\" al PSOE y de \"etarras de mierda\" al BNG y ambos grupos abandonan el pleno en Ourense",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T15:36:07+00:00",
+      "actualizado": "2026-12-04T15:36:07+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/galicia/alcalde-jacome-tilda-puteros-psoe-etarras-mierda-bng-grupos-abandonan-pleno-ourense_1_13717769.html",
+          "fecha": "2026-12-04T15:36:07+00:00"
         }
       ]
     },
@@ -100,31 +392,6 @@
       ]
     },
     {
-      "id": "3f8603b2a29ae58e",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 4 de diciembre: hallan asesinada a niña de siete años en Puebla",
-      "titular_original": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 4 de diciembre: hallan asesinada a niña de siete años en Puebla",
-      "metodo_titular": "original",
-      "fecha": "2026-12-04T15:21:30+00:00",
-      "actualizado": "2026-12-04T15:21:30+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Narcotráfico",
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/04/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-4-de-diciembre",
-          "fecha": "2026-12-04T15:21:30+00:00"
-        }
-      ]
-    },
-    {
       "id": "5693070f2baf4f6c",
       "medio_titular": "El Debate — Portada",
       "titular": "Cada día 5.000 personas esperan un trasplante en España: la lista nunca va a desaparecer",
@@ -145,55 +412,6 @@
           "medio": "El Debate — Portada",
           "url": "https://www.eldebate.com/sociedad/20261204/cada-dia-5000-personas-esperan-trasplante-espana-lista-nunca-desaparecer_488734.html",
           "fecha": "2026-12-04T15:18:13+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d1889ba535a05364",
-      "medio_titular": "El Debate — Portada",
-      "titular": "La unidad de desaparecidos de los Mossos se unirá a la investigación del caso Andic",
-      "titular_original": "La unidad de desaparecidos de los Mossos se unirá a la investigación del caso Andic",
-      "metodo_titular": "original",
-      "fecha": "2026-12-04T15:15:59+00:00",
-      "actualizado": "2026-12-04T15:15:59+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Desapariciones",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/cataluna/20261204/unidad-desaparecidos-mossos-unira-investigacion-caso-andic_488742.html",
-          "fecha": "2026-12-04T15:15:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "59da0acc5447d98c",
-      "medio_titular": "20minutos",
-      "titular": "A prisión una detenida en Puente Genil con una orden internacional de arresto por ocultar y destruir armas",
-      "titular_original": "A prisión una detenida en Puente Genil con una orden internacional de arresto por ocultar y destruir armas",
-      "metodo_titular": "original",
-      "fecha": "2026-12-04T15:10:44+00:00",
-      "actualizado": "2026-12-04T15:10:44+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/andalucia/cordoba/prision-una-detenida-puente-genil-con-una-orden-internacional-detencion-por-destruir-armas_7069940_0.html",
-          "fecha": "2026-12-04T15:10:44+00:00"
         }
       ]
     },
@@ -228,7 +446,7 @@
       "titular_original": "Five killed in fire at Russian nuclear research centre",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-04T13:27:38+00:00",
-      "actualizado": "2026-12-04T13:27:38+00:00",
+      "actualizado": "2026-12-04T16:07:39+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": "RUSIA",
@@ -270,9 +488,58 @@
       ]
     },
     {
+      "id": "530bc386a1ad80fa",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Detienen al patrón de una patera que trasladó desde Marruecos a Lanzarote a 52 inmigrantes",
+      "titular_original": "Detienen al patrón de una patera que trasladó desde Marruecos a Lanzarote a 52 inmigrantes",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T15:31:45+00:00",
+      "actualizado": "2026-12-04T15:31:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/04/detienen-al-patron-de-una-patera-que-traslado-desde-marruecos-a-lanzarote-a-52-inmigrantes",
+          "fecha": "2026-12-04T15:31:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3f8603b2a29ae58e",
+      "medio_titular": "Infobae — RSS",
+      "titular": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 4 de diciembre: hallan asesinada a niña de siete años en Puebla",
+      "titular_original": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 4 de diciembre: hallan asesinada a niña de siete años en Puebla",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T15:21:30+00:00",
+      "actualizado": "2026-12-05T01:30:18+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Homicidios y asesinatos",
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/04/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-4-de-diciembre",
+          "fecha": "2026-12-04T15:21:30+00:00"
+        }
+      ]
+    },
+    {
       "id": "3bdc656ca200fca2",
       "medio_titular": "ANSA — English",
-      "titular": "El coronel Carabinieri se desplomó sobre el manejo del asesinato de Garlasco por la unidad RIS",
+      "titular": "El coronel Carabinieri se apoderó del asesinato de Garlasco",
       "titular_original": "Carabinieri colonel probed over RIS unit's handling of Garlasco murder",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-04T13:14:03+00:00",
@@ -290,30 +557,6 @@
           "medio": "ANSA — English",
           "url": "https://www.ansa.it/english/news/general_news/2026/12/04/carabinieri-colonel-probed-over-ris-units-handling-of-garlasco-murder_9c405528-86fd-4198-bce1-ee8f8608811d.html",
           "fecha": "2026-12-04T13:14:03+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5b5e234cb358fc5f",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Desarticulada una banda vinculada a los 'Ñetas' en Puente de Vallecas con 12 detenidos y dos armas incautadas",
-      "titular_original": "Desarticulada una banda vinculada a los 'Ñetas' en Puente de Vallecas con 12 detenidos y dos armas incautadas",
-      "metodo_titular": "original",
-      "fecha": "2026-12-04T13:04:46+00:00",
-      "actualizado": "2026-12-04T13:04:46+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/madrid/20261204/desarticulada-banda-vinculada-netas-puente-vallecas-12-detenidos-dos-armas-incautadas_488557.html",
-          "fecha": "2026-12-04T13:04:46+00:00"
         }
       ]
     },
@@ -358,8 +601,8 @@
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
-        "Robos y atracos",
-        "Investigación policial"
+        "Investigación policial",
+        "Robos y atracos"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -434,9 +677,9 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Narcotráfico",
         "Ciberdelincuencia",
-        "Investigación policial"
+        "Investigación policial",
+        "Narcotráfico"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -589,9 +832,9 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
+        "Violencia en la pareja",
         "Homicidios y asesinatos",
-        "Juicios",
-        "Violencia en la pareja"
+        "Juicios"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -999,7 +1242,7 @@
     {
       "id": "2ac12b1ad8c84154",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Jimmy Kimmel en nuevos archivos de Epstein actúan: \"El DoJ trata estos como tarjetas de Navidad de un compañero de trabajo\"",
+      "titular": "Jimmy Kimmel en los nuevos archivos de Epstein actúan: ‘El DoJ trata estos como tarjetas de Navidad de un compañero de trabajo’",
       "titular_original": "Jimmy Kimmel on new Epstein files act: ‘The DoJ treats these like Christmas cards from a co-worker’",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-03T15:45:21+00:00",
@@ -1025,7 +1268,7 @@
     {
       "id": "335f2317a218858e",
       "medio_titular": "The Guardian — UK",
-      "titular": "Crecimiento rápido en las casas infantiles en Inglaterra atraen a ‘mundo sombrío’ de bandas criminales",
+      "titular": "Crecimiento rápido en las casas infantiles en Inglaterra atraen ‘mundo sombrío’ de bandas criminales",
       "titular_original": "Rapid growth in children’s homes in England attracting ‘shady world’ of criminal gangs",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-03T14:39:38+00:00",
@@ -1514,7 +1757,7 @@
     {
       "id": "869fdffac7796cbf",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "Congreso de EE.UU. busca más liberación de archivos Epstein",
+      "titular": "Congreso de EE.UU. busca más liberación de archivos de Epstein",
       "titular_original": "US Congress seeks further 'Epstein files' release",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-02T19:43:00+00:00",
@@ -1784,7 +2027,7 @@
     {
       "id": "54c1c6931eb1038d",
       "medio_titular": "BBC News — World",
-      "titular": "La policía de Sudáfrica investiga el fraude del salón fúnebre después de 122 cadáveres encontrados en Ciudad del Cabo",
+      "titular": "La policía de Sudáfrica investiga el fraude del salón de funerales después de 122 cadáveres encontrados en Ciudad del Cabo",
       "titular_original": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-02T14:53:53+00:00",
@@ -3015,7 +3258,7 @@
     {
       "id": "b989bb1075849689",
       "medio_titular": "Meduza — English",
-      "titular": "Rusia deja caer casi un caso de una década contra las hermanas Khachaturyan acusadas de matar a un padre que los abusó durante años",
+      "titular": "Rusia deja caer casi un caso de una década contra las hermanas Khachaturyan acusadas de matar a un padre que las abusó durante años",
       "titular_original": "Russia drops nearly decade-old case against Khachaturyan sisters accused of killing father who abused them for years",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-30T18:37:22+00:00",
@@ -3098,8 +3341,8 @@
       "region": "ESTADOS UNIDOS",
       "pais": null,
       "temas": [
-        "Homicidios y asesinatos",
-        "Violencia en la pareja"
+        "Violencia en la pareja",
+        "Homicidios y asesinatos"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -3504,7 +3747,7 @@
     {
       "id": "4a171a308c3ce1f1",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "El ex Presidente Filipino Duterte se enfrenta al juicio de la Corte Penal Internacional por asesinatos durante su guerra contra las drogas",
+      "titular": "El ex presidente filipino Duterte se enfrenta al juicio de la Corte Penal Internacional por asesinatos durante su guerra contra las drogas",
       "titular_original": "Former Philippine President Duterte faces ICC trial over killings during his war on drugs",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-30T08:47:00+00:00",
@@ -3829,7 +4072,7 @@
     {
       "id": "053ed9c31c4c2409",
       "medio_titular": "The Guardian — UK",
-      "titular": "'Algo para ti' ... cómo los criminales están fingiendo la tarjeta de entrega perdida de Royal Mail",
+      "titular": "Algo para ti ... cómo los criminales están fingiendo la tarjeta de entrega de Royal Mail",
       "titular_original": "‘Something for you’ … how criminals are faking Royal Mail’s missed delivery card",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-29T07:00:02+00:00",
@@ -4880,7 +5123,7 @@
     {
       "id": "6c5266196c509c55",
       "medio_titular": "The Guardian — World",
-      "titular": "Grace. Tame llama al ex ejecutivo de los medios de comunicación de Murdoch que dijo que “debe estar buscando ser violada de nuevo”",
+      "titular": "Grace. Tame llama al ex ejecutivo de los medios de comunicación de Murdoch que dijo que ‘debe estar buscando ser violada de nuevo’",
       "titular_original": "Grace Tame calls out ex-Murdoch media executive who said she ‘must be looking to be raped again’",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-27T06:54:59+00:00",
@@ -5378,7 +5621,7 @@
     {
       "id": "79582c328d349801",
       "medio_titular": "Forensic Focus",
-      "titular": "Automatización de flujos de trabajo forenses: Atola TaskForce 2 API web + Autopsia",
+      "titular": "Automatización de flujos de trabajo forenses: Atola TaskForce 2 Web API + Autopsia",
       "titular_original": "Automating Forensic Workflows: Atola TaskForce 2 Web API + Autopsy",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T12:31:26+00:00",
@@ -5403,7 +5646,7 @@
     {
       "id": "f7d44997e7272390",
       "medio_titular": "BBC News — World",
-      "titular": "Las autoridades egipcias detienen a motorista sobre un accidente de tanque que mató a 31",
+      "titular": "Las autoridades egipcias detienen a motorista sobre el accidente de tanque que mató a 31",
       "titular_original": "Egyptian authorities arrest motorist over tanker crash that killed 31",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T12:16:06+00:00",
@@ -5478,7 +5721,7 @@
     {
       "id": "deb2d0b9b0c2fe2d",
       "medio_titular": "ANSA — English",
-      "titular": "Hombre asesinos compañero entonces se tira de viaducto usado en femicidios pasados",
+      "titular": "Hombre asesinos compañero entonces se tira de viaducto usado en femicidio pasado",
       "titular_original": "Man murders partner then throws himself off viaduct used in past femicide",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T11:06:02+00:00",
@@ -5502,7 +5745,7 @@
     {
       "id": "050a7bbb98880cbe",
       "medio_titular": "Meduza — English",
-      "titular": "Comandante Adjunto de las Fuerzas Aeroespaciales de Rusia arrestado por cargos de soborno en medio de una represión continua contra altos funcionarios militares",
+      "titular": "Comandante Adjunto de las Fuerzas Aeroespaciales de Rusia arrestado por cargos de soborno en medio de represión continua contra altos funcionarios militares",
       "titular_original": "Deputy commander of Russia’s Aerospace Forces arrested on bribery charges amid ongoing crackdown on senior military officials",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T10:32:09+00:00",
@@ -6209,7 +6452,7 @@
     {
       "id": "5c5850aadf3f9341",
       "medio_titular": "The Guardian — UK",
-      "titular": "Turista suizo asesinado y británico y americanos heridos por elefantes en Camerún",
+      "titular": "Turista suizo asesinado y británicos y estadounidenses heridos por elefantes en Camerún",
       "titular_original": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-25T14:03:18+00:00",
@@ -6233,7 +6476,7 @@
     {
       "id": "f1ef09b3d88a7679",
       "medio_titular": "The Guardian — World",
-      "titular": "Número de mujeres asesinadas por hombres en Irlanda casi se duplican en un año",
+      "titular": "Número de mujeres asesinadas por hombres en Irlanda casi duplica en un año",
       "titular_original": "Number of women killed by men in Ireland almost doubles in a year",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-25T13:28:39+00:00",
@@ -6530,7 +6773,7 @@
     {
       "id": "0dd6e1cdb53ecacf",
       "medio_titular": "BBC News — World",
-      "titular": "Lies, un disfraz y bolsas de surf: cómo un policía celoso de Sydney trató de encubrir el doble asesinato",
+      "titular": "Lies, un disfraz y bolsas de surf: cómo un policía celoso de Sydney trató de cubrir el doble asesinato",
       "titular_original": "Lies, a disguise and surfboard bags: how a jealous Sydney policeman tried to cover up double murder",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-25T01:51:43+00:00",
@@ -6555,7 +6798,7 @@
     {
       "id": "8e9c790a528c5870",
       "medio_titular": "CrimeReads",
-      "titular": "La Marina de los Estados Unidos retira el pavo real, el tipo que Robert Redford llevaba en tres días del Cóndor",
+      "titular": "La Marina de los Estados Unidos retira el pavo real, el tipo que Robert Redford usó en tres días del Cóndor",
       "titular_original": "The U.S. Navy is retiring the peacoat—the kind that Robert Redford wore in Three Days of the Condor",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-24T22:50:48+00:00",
@@ -6917,7 +7160,7 @@
     {
       "id": "17784998fd4d157d",
       "medio_titular": "The Guardian — UK",
-      "titular": "Dos detenidos después del presunto robo en casa de Prince y Princess of Wales",
+      "titular": "Dos detenidos después de presuntos robos en casa de Prince y Princess of Wales",
       "titular_original": "Two arrested after suspected burglary at home of Prince and Princess of Wales",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-24T15:43:25+00:00",
@@ -7162,7 +7405,7 @@
     {
       "id": "9a45202faa71997a",
       "medio_titular": "ANSA — English",
-      "titular": "'Inicio' estudiante maduro encontrado muerto en tienda en la Universidad La Sapienza de Roma",
+      "titular": "'Inicio' estudiante maduro encontrado muerto en tienda en la Universidad de La Sapienza de Roma",
       "titular_original": "'Homeless' mature student found dead in tent at Rome's La Sapienza University",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-24T08:50:15+00:00",
@@ -7777,7 +8020,7 @@
     {
       "id": "6bca7cd3efc630a7",
       "medio_titular": "CrimeReads",
-      "titular": "Sara Paretsky en idiomas inventando y sintiendo parentesco con personajes mayores",
+      "titular": "Sara Paretsky en el invento de idiomas y el sentimiento de parentesco con personajes mayores",
       "titular_original": "Sara Paretsky on inventing languages and feeling kinship with older characters",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-23T09:09:20+00:00",
@@ -7825,7 +8068,7 @@
     {
       "id": "84cde718517c078d",
       "medio_titular": "The Guardian — World",
-      "titular": "El amor hizo un tonto de Beau Lamarre-Condon pero no lo hizo un asesino, la defensa argumenta",
+      "titular": "El amor hizo un tonto de Beau Lamarre-Condon pero no lo convirtió en un asesino, la defensa argumenta",
       "titular_original": "Love made a fool of Beau Lamarre-Condon but did not make him a murderer, defence argues",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-23T04:34:11+00:00",
