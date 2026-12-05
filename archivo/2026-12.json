@@ -1,7 +1,518 @@
 {
   "mes": "2026-12",
-  "total": 200,
+  "total": 222,
   "noticias": [
+    {
+      "id": "69b72697ce70f148",
+      "medio_titular": "El Debate — Portada",
+      "titular": "La Policía detiene a dos hombres y busca a un tercero por un violento asalto a una vivienda en Valladolid",
+      "titular_original": "La Policía detiene a dos hombres y busca a un tercero por un violento asalto a una vivienda en Valladolid",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T16:02:46+00:00",
+      "actualizado": "2026-12-05T16:02:46+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/castilla-y-leon/20261205/policia-detiene-dos-hombres-busca-tercero-violento-asalto-vivienda-valladolid_489035.html",
+          "fecha": "2026-12-05T16:02:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "43a8061881364d1c",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Cómo activar en Chrome la protección con Gemini contra estafas en internet",
+      "titular_original": "Cómo activar en Chrome la protección con Gemini contra estafas en internet",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T15:50:13+00:00",
+      "actualizado": "2026-12-05T15:50:13+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/tecno/2026/12/05/como-activar-en-chrome-la-proteccion-con-gemini-contra-estafas-en-internet",
+          "fecha": "2026-12-05T15:50:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fbfb59f52c633ffe",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Santi Almarcha, el estudiante detenido por el ICE en Estados Unidos, ya está de vuelta en España",
+      "titular_original": "Santi Almarcha, el estudiante detenido por el ICE en Estados Unidos, ya está de vuelta en España",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T15:47:06+00:00",
+      "actualizado": "2026-12-05T15:47:06+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/2026/12/05/santi-almarcha-el-estudiante-detenido-por-ice-en-estados-unidos-ya-esta-de-vuelta-en-espana",
+          "fecha": "2026-12-05T15:47:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "baf9f8d4c17705f5",
+      "medio_titular": "20minutos",
+      "titular": "El estudiante español detenido por ICE en Estados Unidos ya ha regresado a Cataluña",
+      "titular_original": "El estudiante español detenido por ICE en Estados Unidos ya ha regresado a Cataluña",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T14:56:08+00:00",
+      "actualizado": "2026-12-05T14:56:08+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cataluna/estudiante-catalan-detenido-por-ice-estados-unidos-ya-ha-regresado-cataluna_7070208_0.html",
+          "fecha": "2026-12-05T14:56:08+00:00"
+        },
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/cataluna/20261205/estudiante-catalan-detenido-ice-estados-unidos-regresado-cataluna_489020.html",
+          "fecha": "2026-12-05T14:14:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cf54ff5541c95f95",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "Detienen al líder de la asociación juvenil Revuelta en el aeropuerto de Barajas",
+      "titular_original": "Detienen al líder de la asociación juvenil Revuelta en el aeropuerto de Barajas",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T14:41:48+00:00",
+      "actualizado": "2026-12-05T14:41:48+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/politica/2026-12-05/lider-revuelta-detenido-aeropuerto-barajas",
+          "fecha": "2026-12-05T14:41:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ef4591f408afdd4e",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "El joven catalán detenido por el ICE en Estados Unidos regresa a Catalunya",
+      "titular_original": "El joven catalán detenido por el ICE en Estados Unidos regresa a Catalunya",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T13:39:22+00:00",
+      "actualizado": "2026-12-05T13:39:22+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/catalunya/noticia-joven-catalan-detenido-ice-estados-unidos-regresa-catalunya-20261205143922.html",
+          "fecha": "2026-12-05T13:39:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "91141c0c15010717",
+      "medio_titular": "20minutos",
+      "titular": "El trágico caso de Arsinoe, hermana de Cleopatra: asesinada y una tumba sin nombre",
+      "titular_original": "El trágico caso de Arsinoe, hermana de Cleopatra: asesinada y una tumba sin nombre",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T13:35:07+00:00",
+      "actualizado": "2026-12-05T13:35:07+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/tragico-caso-arsinoe-hermana-cleopatra-asesinada-una-tumba-sin-nombre_7070183_0.html",
+          "fecha": "2026-12-05T13:35:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "de7ab3b7216dd56f",
+      "medio_titular": "The Guardian — World",
+      "titular": "Veintiséis muertos en China después de que el camión atrape fuego en el túnel de autopistas",
+      "titular_original": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-05T13:01:34+00:00",
+      "actualizado": "2026-12-05T13:01:34+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "CHINA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+          "fecha": "2026-12-05T13:01:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e09c6a0e3a5a8c46",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Detenido un hombre por pertenencia a organización criminal, agresión sexual a menor e incitación al suicidio",
+      "titular_original": "Detenido un hombre por pertenencia a organización criminal, agresión sexual a menor e incitación al suicidio",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T12:44:54+00:00",
+      "actualizado": "2026-12-05T12:44:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales",
+        "Crimen organizado",
+        "Extremismo nihilista violento",
+        "Investigación policial"
+      ],
+      "expedientes": [
+        "extremismo-nihilista-violento"
+      ],
+      "etiquetas_de_deteccion": [
+        "nve"
+      ],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/madrid/20261205/detenido-hombre-pertenencia-organizacion-criminal-agresion-sexual-menor-e-incitacion-suicidio_488999.html",
+          "fecha": "2026-12-05T12:44:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "91065bbfaa05a2f7",
+      "medio_titular": "20minutos",
+      "titular": "Dos detenidos por la muerte de un hombre que fue tiroteado en Águilas",
+      "titular_original": "Dos detenidos por la muerte de un hombre que fue tiroteado en Águilas",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T11:30:09+00:00",
+      "actualizado": "2026-12-05T11:30:09+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/murcia/dos-detenidos-por-muerte-un-hombre-que-fue-tiroteado-aguilas_7070153_0.html",
+          "fecha": "2026-12-05T11:30:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "243ecfebaab05704",
+      "medio_titular": "The Moscow Times — English",
+      "titular": "Russian-Born Financier, Presidente FIDE enfrenta cargos de fraude en Estados Unidos",
+      "titular_original": "Russian-Born Financier, FIDE President Faces Fraud Charges in U.S.",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-05T10:56:50+00:00",
+      "actualizado": "2026-12-05T10:56:50+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "RUSIA",
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Moscow Times — English",
+          "url": "https://www.themoscowtimes.com/2026/12/05/russian-born-financier-fide-president-faces-fraud-charges-in-u-s-a812458",
+          "fecha": "2026-12-05T10:56:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "76322eadd1922e65",
+      "medio_titular": "NPR — Noticias",
+      "titular": "Funcionario paquistaní dice que 5 muertos en el ataque de campo de minas Balochistan y muchos retenidos como rehenes",
+      "titular_original": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-05T10:43:08+00:00",
+      "actualizado": "2026-12-05T10:43:08+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "NPR — Noticias",
+          "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+          "fecha": "2026-12-05T10:43:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "09848615751de3de",
+      "medio_titular": "20minutos",
+      "titular": "Abascal asegura que Sánchez habría ganado si Vox no \"hubiera detenido el fraude de la ley de nietos\"",
+      "titular_original": "Abascal asegura que Sánchez habría ganado si Vox no \"hubiera detenido el fraude de la ley de nietos\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T10:39:55+00:00",
+      "actualizado": "2026-12-05T10:39:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/nacional/abascal-asegura-que-sanchez-habria-ganado-si-vox-no-hubiera-detenido-fraude-ley-nietos_7070130_0.html",
+          "fecha": "2026-12-05T10:39:55+00:00"
+        },
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/politica/2026-12-05/abascal-vox-sanchez-fraude-ley-nietos",
+          "fecha": "2026-12-05T10:37:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ea30a429e24e60be",
+      "medio_titular": "20minutos",
+      "titular": "Detenido por una estafa bancaria de casi 65.000 euros tras conseguir el DNI y las claves de su víctima de madrugada",
+      "titular_original": "Detenido por una estafa bancaria de casi 65.000 euros tras conseguir el DNI y las claves de su víctima de madrugada",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T10:33:30+00:00",
+      "actualizado": "2026-12-05T10:33:30+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/castilla-y-leon/valladolid/detenido-por-una-estafa-bancaria-casi-65-000-euros-tras-conseguir-dni-las-claves-su-victima-madrugada_7070131_0.html",
+          "fecha": "2026-12-05T10:33:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "70d2c0f2164c3b72",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Encuentran el cadáver de María Dolores en su propio edificio tras varios días desaparecida",
+      "titular_original": "Encuentran el cadáver de María Dolores en su propio edificio tras varios días desaparecida",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T10:14:25+00:00",
+      "actualizado": "2026-12-05T10:14:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/galicia/20261205/encuentran-cadaver-maria-dolores-propio-edificio-varios-dias-desaparecida_488943.html",
+          "fecha": "2026-12-05T10:14:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c6997ce7fba18b68",
+      "medio_titular": "20minutos",
+      "titular": "Detenido en Madrid por \"extremismo violento nihilista\" el integrante de una escisión de la organización The Com",
+      "titular_original": "Detenido en Madrid por \"extremismo violento nihilista\" el integrante de una escisión de la organización The Com",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T10:14:03+00:00",
+      "actualizado": "2026-12-05T10:14:03+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Terrorismo y extremismo",
+        "Investigación policial",
+        "Extremismo nihilista violento"
+      ],
+      "expedientes": [
+        "extremismo-nihilista-violento"
+      ],
+      "etiquetas_de_deteccion": [
+        "nve"
+      ],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/madrid/detenido-madrid-por-extremismo-violento-nihilista-integrante-una-escision-organizacion-the-com_7070119_0.html",
+          "fecha": "2026-12-05T10:14:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "428f1b42f780db78",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "China: Docenas asesinadas cuando el camión atrapa fuego dentro del túnel",
+      "titular_original": "China: Dozens killed as truck catches fire inside tunnel",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-05T07:46:00+00:00",
+      "actualizado": "2026-12-05T07:46:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "CHINA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-12-05T07:46:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c0b8179593e65543",
+      "medio_titular": "20minutos",
+      "titular": "Qué fue de... José Manuel Sempere: legendario portero del Valencia que ahora es fisioterapeuta",
+      "titular_original": "Qué fue de... José Manuel Sempere: legendario portero del Valencia que ahora es fisioterapeuta",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T07:28:50+00:00",
+      "actualizado": "2026-12-05T07:28:50+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Agresiones sexuales"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/deportes/blogs/quefuede/que-fue-jose-manuel-sempere-legendario-portero-valencia-ahora-fisioterapeuta_7054675_0.html",
+          "fecha": "2026-12-05T07:28:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bc812401473e55c6",
+      "medio_titular": "20minutos",
+      "titular": "Cerco policial sobre 'The Com': así es la red ultraviolenta y nihilista que humilla, incita al suicidio y chantajea a los adolescentes",
+      "titular_original": "Cerco policial sobre 'The Com': así es la red ultraviolenta y nihilista que humilla, incita al suicidio y chantajea a los adolescentes",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T06:48:09+00:00",
+      "actualizado": "2026-12-05T06:48:09+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial",
+        "Extremismo nihilista violento"
+      ],
+      "expedientes": [
+        "extremismo-nihilista-violento"
+      ],
+      "etiquetas_de_deteccion": [
+        "nve"
+      ],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/cerco-policial-sobre-the-com-asi-es-red-ultraviolenta-nihilista-que-humilla-incita-suicidio-chantajea-los-adolescentes_7069878_0.html",
+          "fecha": "2026-12-05T06:48:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5357b2b80c11d036",
+      "medio_titular": "El Debate — Portada",
+      "titular": "El PSOE de C-LM aboga por una «conjura de unidad» en el Comité Federal para ejercer como «contrapeso» a PP y Vox",
+      "titular_original": "El PSOE de C-LM aboga por una «conjura de unidad» en el Comité Federal para ejercer como «contrapeso» a PP y Vox",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T03:30:00+00:00",
+      "actualizado": "2026-12-05T03:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/castilla-la-mancha/20261205/psoe-clm-aboga-conjura-unidad-comite-federal-ejercer-como-contrapeso-pp-vox_488807.html",
+          "fecha": "2026-12-05T03:30:00+00:00"
+        }
+      ]
+    },
     {
       "id": "38989aff5af9693f",
       "medio_titular": "Infobae — RSS",
@@ -126,6 +637,55 @@
       ]
     },
     {
+      "id": "e9774e3f25fc8e0a",
+      "medio_titular": "elDiario.es",
+      "titular": "Dos sanitarias, dos vídeos y una prueba de ADN: un año de la presunta violación de una paciente anestesiada en Murcia",
+      "titular_original": "Dos sanitarias, dos vídeos y una prueba de ADN: un año de la presunta violación de una paciente anestesiada en Murcia",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T21:14:54+00:00",
+      "actualizado": "2026-12-04T21:14:54+00:00",
+      "categoria": "CRIME SCENE",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "ADN y genética forense",
+        "Criminalística"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/murcia/sociedad/sanitarias-videos-prueba-adn-ano-presunta-violacion-paciente-anestesiada-murcia_1_13713002.html",
+          "fecha": "2026-12-04T21:14:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "626c7e086bacabc4",
+      "medio_titular": "elDiario.es",
+      "titular": "La corrupción de la democracia",
+      "titular_original": "La corrupción de la democracia",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T21:14:50+00:00",
+      "actualizado": "2026-12-04T21:14:50+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/contracorriente/corrupcion-democracia_132_13717408.html",
+          "fecha": "2026-12-04T21:14:50+00:00"
+        }
+      ]
+    },
+    {
       "id": "3784732210309df7",
       "medio_titular": "BBC News — World",
       "titular": "Pasó millones en su ex marido y su familia - entonces la mataron brutalmente",
@@ -137,8 +697,8 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Violencia en la pareja",
-        "Homicidios y asesinatos"
+        "Homicidios y asesinatos",
+        "Violencia en la pareja"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -476,8 +1036,8 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Investigación policial",
-        "Robos y atracos"
+        "Robos y atracos",
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -549,8 +1109,8 @@
       "region": "MUNDO",
       "pais": "MÉXICO",
       "temas": [
-        "Homicidios y asesinatos",
-        "Narcotráfico"
+        "Narcotráfico",
+        "Homicidios y asesinatos"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -647,8 +1207,7 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Juicios",
-        "Terrorismo y extremismo"
+        "Juicios"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -1052,9 +1611,9 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
+        "Narcotráfico",
         "Ciberdelincuencia",
-        "Investigación policial",
-        "Narcotráfico"
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
