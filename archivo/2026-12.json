@@ -1,7 +1,450 @@
 {
   "mes": "2026-12",
-  "total": 242,
+  "total": 262,
   "noticias": [
+    {
+      "id": "b7841eea0caa2d51",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Cómo detectar en Navidad estafas y ofertas falsas en Mercado Libre",
+      "titular_original": "Cómo detectar en Navidad estafas y ofertas falsas en Mercado Libre",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T16:21:11+00:00",
+      "actualizado": "2026-12-06T16:21:11+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/tecno/2026/12/06/como-detectar-en-navidad-estafas-y-ofertas-falsas-en-mercado-libre",
+          "fecha": "2026-12-06T16:21:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "638999eaa159ab14",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Detenido un hombre por agredir y arrojar a su pareja a un pozo de siete metros en Málaga",
+      "titular_original": "Detenido un hombre por agredir y arrojar a su pareja a un pozo de siete metros en Málaga",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T16:02:08+00:00",
+      "actualizado": "2026-12-06T16:02:08+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Violencia en la pareja",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/06/detenido-un-hombre-por-agredir-y-arrojar-a-su-pareja-a-un-pozo-de-siete-metros-en-malaga",
+          "fecha": "2026-12-06T16:02:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "03d261fcdd9dd0cc",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Dos migrantes detenidos tras morir una niña entre récord de llegadas en bote a Inglaterra",
+      "titular_original": "Dos migrantes detenidos tras morir una niña entre récord de llegadas en bote a Inglaterra",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T15:46:01+00:00",
+      "actualizado": "2026-12-06T15:46:01+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/06/dos-migrantes-detenidos-tras-morir-una-nina-entre-record-de-llegadas-en-bote-a-inglaterra",
+          "fecha": "2026-12-06T15:46:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f8c6e3f4c8a6dfa5",
+      "medio_titular": "Infobae — RSS",
+      "titular": "ELN es señalado de asesinar a dos soldados en una emboscada con explosivos en zona rural de Hato Corozal, Casanare",
+      "titular_original": "ELN es señalado de asesinar a dos soldados en una emboscada con explosivos en zona rural de Hato Corozal, Casanare",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T15:32:39+00:00",
+      "actualizado": "2026-12-06T15:32:39+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/colombia/2026/12/06/el-representante-diego-garcia-hizo-un-llamado-tras-presunto-ataque-del-eln-que-habria-dejado-dos-soldados-muertos-en-casanare",
+          "fecha": "2026-12-06T15:32:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d35e12611fbd72e8",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "Nigeria: Al menos 80 muertos en ataques en el estado de Plateau",
+      "titular_original": "Nigeria: At least 80 killed in attacks in Plateau State",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-06T15:23:00+00:00",
+      "actualizado": "2026-12-06T15:23:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-12-06T15:23:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "257a54b350558ca1",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Asesinato de policía en SMP: la ruta de los vehículos y la captura de uno de los implicados",
+      "titular_original": "Asesinato de policía en SMP: la ruta de los vehículos y la captura de uno de los implicados",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T15:22:22+00:00",
+      "actualizado": "2026-12-06T15:22:22+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/peru/2026/12/06/asesinato-de-policia-en-smp-la-ruta-de-los-vehiculos-y-la-captura-de-uno-de-los-implicados",
+          "fecha": "2026-12-06T15:22:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "795780845fc1e6eb",
+      "medio_titular": "elDiario.es",
+      "titular": "Los Mossos detienen a un hombre por apuñalar a su expareja en Riells i Viabrea (Girona)",
+      "titular_original": "Los Mossos detienen a un hombre por apuñalar a su expareja en Riells i Viabrea (Girona)",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T14:28:45+00:00",
+      "actualizado": "2026-12-06T16:00:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial",
+        "Violencia en la pareja"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cataluna/girona/detenido-un-hombre-tras-presuntamente-apunalar-su-expareja-riells-i-viabrea_7070368_0.html",
+          "fecha": "2026-12-06T16:00:54+00:00"
+        },
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/catalunya/mossos-detienen-hombre-apunalar-expareja-riells-i-viabrea-girona_1_13720258.html",
+          "fecha": "2026-12-06T14:28:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "30cf718147af3f3c",
+      "medio_titular": "BBC News — World",
+      "titular": "Un año después del tiroteo en Bondi Beach, Australia recuerda",
+      "titular_original": "One year on from Bondi Beach shooting, Australia remembers",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-06T13:04:25+00:00",
+      "actualizado": "2026-12-06T13:04:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-06T13:04:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6047983576a56999",
+      "medio_titular": "BBC News — World",
+      "titular": "Jefe militar de Hamás asesinado en la huelga de Gaza",
+      "titular_original": "Hamas military chief killed in overnight Gaza strike",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-06T12:17:02+00:00",
+      "actualizado": "2026-12-06T12:17:02+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-06T12:17:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3a17940169295567",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Detenidas tres personas por la muerte de un hombre a cuchilladas tras una pelea en pleno centro de Valencia",
+      "titular_original": "Detenidas tres personas por la muerte de un hombre a cuchilladas tras una pelea en pleno centro de Valencia",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T11:41:13+00:00",
+      "actualizado": "2026-12-06T11:41:13+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261206/detenidas-tres-personas-muerte-hombre-cuchilladas-pelea-pleno-centro-valencia_489149.html",
+          "fecha": "2026-12-06T11:41:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "832c8dde57de081b",
+      "medio_titular": "20minutos",
+      "titular": "El cadáver de la mujer muerta en L'Hospitalet fue hallado dentro de una nevera: su pareja está detenida",
+      "titular_original": "El cadáver de la mujer muerta en L'Hospitalet fue hallado dentro de una nevera: su pareja está detenida",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T11:19:13+00:00",
+      "actualizado": "2026-12-06T11:19:13+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cataluna/barcelona/cadaver-mujer-muerta-l-hospitalet-fue-hallado-dentro-una-nevera-su-pareja-esta-detenida_7070329_0.html",
+          "fecha": "2026-12-06T11:19:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2a8787e50eee9e16",
+      "medio_titular": "20minutos",
+      "titular": "Agentes de la policía detienen al conductor de un turismo que intentaba remolcar una excavadora con un rueda reventada",
+      "titular_original": "Agentes de la policía detienen al conductor de un turismo que intentaba remolcar una excavadora con un rueda reventada",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T11:00:00+00:00",
+      "actualizado": "2026-12-06T11:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/motor/actualidad/agentes-policia-detienen-conductor-turismo-que-intentaba-remolcar-excavadora-rueda-reventada_7067613_0.html",
+          "fecha": "2026-12-06T11:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "760ec57ebd0e3b41",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Recuperan dos cuerpos sin vida de los siete desaparecidos de la neumática rescatada en aguas de Gran Canaria",
+      "titular_original": "Recuperan dos cuerpos sin vida de los siete desaparecidos de la neumática rescatada en aguas de Gran Canaria",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T10:54:59+00:00",
+      "actualizado": "2026-12-06T10:54:59+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/sociedad/20261206/recuperan-dos-cuerpos-vida-siete-desaparecidos-neumatica-rescatada-aguas-gran-canaria_489138.html",
+          "fecha": "2026-12-06T10:54:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1203a7b1717dcb34",
+      "medio_titular": "BBC News — World",
+      "titular": "Crowds se reúnen en Bondi Beach para conmemorar el aniversario del tiroteo masivo",
+      "titular_original": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-06T10:51:18+00:00",
+      "actualizado": "2026-12-06T10:51:18+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-06T10:51:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dd928423bb83b646",
+      "medio_titular": "20minutos",
+      "titular": "Detenido un joven de 22 años por el presunto asesinato del encargado del restaurante La Ventana",
+      "titular_original": "Detenido un joven de 22 años por el presunto asesinato del encargado del restaurante La Ventana",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T09:52:00+00:00",
+      "actualizado": "2026-12-06T09:52:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cantabria/detenido-un-joven-22-anos-por-presunto-asesinato-encargado-restaurante-ventana-santander_7070308_0.html",
+          "fecha": "2026-12-06T09:52:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fc271103e26bfa71",
+      "medio_titular": "The Guardian — World",
+      "titular": "Ex soldado nombrado como rehén australiano asesinado por militantes en la mina de Pakistán",
+      "titular_original": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-06T09:43:22+00:00",
+      "actualizado": "2026-12-06T09:43:22+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+          "fecha": "2026-12-06T09:43:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5bd2164eaac5a91e",
+      "medio_titular": "NPR — Noticias",
+      "titular": "Disparos en el túnel de tráfico chino, matando 26",
+      "titular_original": "Fire breaks out in Chinese traffic tunnel, killing 26",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-06T09:20:25+00:00",
+      "actualizado": "2026-12-06T09:20:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "CHINA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "NPR — Noticias",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+          "fecha": "2026-12-06T09:20:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "da16c7449dcd45d6",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "La policía detiene a cinco personas tras el incendio que provocó 26 muertos en un túnel en el este de China",
+      "titular_original": "La policía detiene a cinco personas tras el incendio que provocó 26 muertos en un túnel en el este de China",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T05:30:18+00:00",
+      "actualizado": "2026-12-06T05:30:18+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "CHINA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-policia-detiene-cinco-personas-incendio-provoco-26-muertos-tunel-china-20261206063018.html",
+          "fecha": "2026-12-06T05:30:18+00:00"
+        }
+      ]
+    },
     {
       "id": "81f67963a9c3097f",
       "medio_titular": "Infobae — RSS",
@@ -106,7 +549,7 @@
       "titular_original": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-05T23:09:51+00:00",
-      "actualizado": "2026-12-05T23:09:51+00:00",
+      "actualizado": "2026-12-06T03:21:21+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
@@ -169,6 +612,54 @@
           "medio": "The Guardian — World",
           "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
           "fecha": "2026-12-05T22:36:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b70f6806d144dfc1",
+      "medio_titular": "elDiario.es",
+      "titular": "Caso Pujol, un fraude a la catalana",
+      "titular_original": "Caso Pujol, un fraude a la catalana",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T20:51:48+00:00",
+      "actualizado": "2026-12-05T20:51:48+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/catalunya/caso-pujol-fraude-catalana_129_13709133.html",
+          "fecha": "2026-12-05T20:51:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3c0ff813227c1cfc",
+      "medio_titular": "elDiario.es",
+      "titular": "Cuatro décadas de lucha contra la violencia de género, en riesgo",
+      "titular_original": "Cuatro décadas de lucha contra la violencia de género, en riesgo",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T20:51:44+00:00",
+      "actualizado": "2026-12-05T20:51:44+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/sociedad/cuatro-decadas-lucha-violencia-genero-riesgo_1_13717278.html",
+          "fecha": "2026-12-05T20:51:44+00:00"
         }
       ]
     },
@@ -668,7 +1159,7 @@
     {
       "id": "de7ab3b7216dd56f",
       "medio_titular": "The Guardian — World",
-      "titular": "Veintiséis muertos en China después de que el camión atrape fuego en el túnel de autopistas",
+      "titular": "Veintiséis muertos en China después de que el camión atrape fuego en túnel de autopistas",
       "titular_original": "Twenty-six killed in China after truck catches fire in expressway tunnel",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-05T13:01:34+00:00",
@@ -771,7 +1262,7 @@
     {
       "id": "76322eadd1922e65",
       "medio_titular": "NPR — Noticias",
-      "titular": "Funcionario paquistaní dice que 5 muertos en el ataque de campo de minas Balochistan y muchos retenidos como rehenes",
+      "titular": "Funcionario paquistaní dice que 5 muertos en el ataque de campo de minas Balochistan y muchos secuestrados",
       "titular_original": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-05T10:43:08+00:00",
@@ -859,8 +1350,8 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Desapariciones",
-        "Homicidios y asesinatos"
+        "Homicidios y asesinatos",
+        "Desapariciones"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -1789,7 +2280,7 @@
     {
       "id": "3bdc656ca200fca2",
       "medio_titular": "ANSA — English",
-      "titular": "El coronel Carabinieri se apoderó del asesinato de Garlasco",
+      "titular": "El coronel Carabinieri se desplomó sobre el manejo del asesinato de Garlasco por la unidad RIS",
       "titular_original": "Carabinieri colonel probed over RIS unit's handling of Garlasco murder",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-04T13:14:03+00:00",
@@ -2917,7 +3408,7 @@
     {
       "id": "2ac12b1ad8c84154",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Jimmy Kimmel en los nuevos archivos de Epstein actúan: ‘El DoJ trata estos como tarjetas de Navidad de un compañero de trabajo’",
+      "titular": "Jimmy Kimmel en nuevos archivos de Epstein actúan: \"El DoJ trata estos como tarjetas de Navidad de un compañero de trabajo\"",
       "titular_original": "Jimmy Kimmel on new Epstein files act: ‘The DoJ treats these like Christmas cards from a co-worker’",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-03T15:45:21+00:00",
@@ -2943,7 +3434,7 @@
     {
       "id": "335f2317a218858e",
       "medio_titular": "The Guardian — UK",
-      "titular": "Crecimiento rápido en las casas infantiles en Inglaterra atraen ‘mundo sombrío’ de bandas criminales",
+      "titular": "Crecimiento rápido en las casas infantiles en Inglaterra atraen a ‘mundo sombrío’ de bandas criminales",
       "titular_original": "Rapid growth in children’s homes in England attracting ‘shady world’ of criminal gangs",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-03T14:39:38+00:00",
@@ -3504,7 +3995,7 @@
     {
       "id": "869fdffac7796cbf",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "Congreso de EE.UU. busca más liberación de archivos de Epstein",
+      "titular": "Congreso de EE.UU. busca más liberación de archivos Epstein",
       "titular_original": "US Congress seeks further 'Epstein files' release",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-02T19:43:00+00:00",
@@ -3799,7 +4290,7 @@
     {
       "id": "54c1c6931eb1038d",
       "medio_titular": "BBC News — World",
-      "titular": "La policía de Sudáfrica investiga el fraude del salón de funerales después de 122 cadáveres encontrados en Ciudad del Cabo",
+      "titular": "La policía de Sudáfrica investiga el fraude del salón fúnebre después de 122 cadáveres encontrados en Ciudad del Cabo",
       "titular_original": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-02T14:53:53+00:00",

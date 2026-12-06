@@ -1,17 +1,90 @@
 {
-  "actualizado": "2026-12-06T01:01:32+00:00",
-  "total": 451,
+  "actualizado": "2026-12-06T16:26:56+00:00",
+  "total": 466,
   "noticias": [
     {
-      "id": "81f67963a9c3097f",
+      "id": "b7841eea0caa2d51",
       "medio_titular": "Infobae — RSS",
-      "titular": "Un anestésico y una carta: el plan de una mujer para matar a un hombre de su confianza e intentar desvincular a su hijo de otro crimen",
-      "titular_original": "Un anestésico y una carta: el plan de una mujer para matar a un hombre de su confianza e intentar desvincular a su hijo de otro crimen",
+      "titular": "Cómo detectar en Navidad estafas y ofertas falsas en Mercado Libre",
+      "titular_original": "Cómo detectar en Navidad estafas y ofertas falsas en Mercado Libre",
       "metodo_titular": "original",
-      "fecha": "2026-12-06T00:23:31+00:00",
-      "actualizado": "2026-12-06T00:23:31+00:00",
+      "fecha": "2026-12-06T16:21:11+00:00",
+      "actualizado": "2026-12-06T16:21:11+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/tecno/2026/12/06/como-detectar-en-navidad-estafas-y-ofertas-falsas-en-mercado-libre",
+          "fecha": "2026-12-06T16:21:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "638999eaa159ab14",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Detenido un hombre por agredir y arrojar a su pareja a un pozo de siete metros en Málaga",
+      "titular_original": "Detenido un hombre por agredir y arrojar a su pareja a un pozo de siete metros en Málaga",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T16:02:08+00:00",
+      "actualizado": "2026-12-06T16:02:08+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Violencia en la pareja",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/06/detenido-un-hombre-por-agredir-y-arrojar-a-su-pareja-a-un-pozo-de-siete-metros-en-malaga",
+          "fecha": "2026-12-06T16:02:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "03d261fcdd9dd0cc",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Dos migrantes detenidos tras morir una niña entre récord de llegadas en bote a Inglaterra",
+      "titular_original": "Dos migrantes detenidos tras morir una niña entre récord de llegadas en bote a Inglaterra",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T15:46:01+00:00",
+      "actualizado": "2026-12-06T15:46:01+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/06/dos-migrantes-detenidos-tras-morir-una-nina-entre-record-de-llegadas-en-bote-a-inglaterra",
+          "fecha": "2026-12-06T15:46:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d35e12611fbd72e8",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "Nigeria: Al menos 80 muertos en ataques en el estado de Plateau",
+      "titular_original": "Nigeria: At least 80 killed in attacks in Plateau State",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-06T15:23:00+00:00",
+      "actualizado": "2026-12-06T15:23:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
       "pais": null,
       "temas": [
         "Homicidios y asesinatos"
@@ -20,69 +93,74 @@
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/sociedad/policiales/2026/12/06/un-anestesico-y-una-carta-el-plan-de-una-mujer-para-matar-a-un-hombre-de-su-confianza-e-intentar-desvincular-a-su-hijo-de-otro-crimen",
-          "fecha": "2026-12-06T00:23:31+00:00"
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-12-06T15:23:00+00:00"
         }
       ]
     },
     {
-      "id": "2978612fee14bf74",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Prisión preventiva para “El Pistache”, líder de La Unión Tepito: Fiscalía CDMX le imputa los delitos de narcomenudeo y cohecho",
-      "titular_original": "Prisión preventiva para “El Pistache”, líder de La Unión Tepito: Fiscalía CDMX le imputa los delitos de narcomenudeo y cohecho",
+      "id": "795780845fc1e6eb",
+      "medio_titular": "elDiario.es",
+      "titular": "Los Mossos detienen a un hombre por apuñalar a su expareja en Riells i Viabrea (Girona)",
+      "titular_original": "Los Mossos detienen a un hombre por apuñalar a su expareja en Riells i Viabrea (Girona)",
       "metodo_titular": "original",
-      "fecha": "2026-12-06T00:13:03+00:00",
-      "actualizado": "2026-12-06T00:13:03+00:00",
+      "fecha": "2026-12-06T14:28:45+00:00",
+      "actualizado": "2026-12-06T16:00:54+00:00",
       "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
       "temas": [
-        "Corrupción",
-        "Juicios"
+        "Investigación policial",
+        "Violencia en la pareja"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/05/prision-preventiva-para-el-pistache-lider-de-la-union-tepito-fiscalia-cdmx-le-imputa-los-delitos-de-narcomenudeo-y-cohecho",
-          "fecha": "2026-12-06T00:13:03+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3ff68370790c7b9c",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 5 de diciembre: dictan prisión preventiva para “El Pistache”, líder de La Unión Tepito",
-      "titular_original": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 5 de diciembre: dictan prisión preventiva para “El Pistache”, líder de La Unión Tepito",
-      "metodo_titular": "original",
-      "fecha": "2026-12-05T23:49:52+00:00",
-      "actualizado": "2026-12-05T23:49:52+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Narcotráfico"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cataluna/girona/detenido-un-hombre-tras-presuntamente-apunalar-su-expareja-riells-i-viabrea_7070368_0.html",
+          "fecha": "2026-12-06T16:00:54+00:00"
+        },
         {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/05/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-5-de-diciembre",
-          "fecha": "2026-12-05T23:49:52+00:00"
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/catalunya/mossos-detienen-hombre-apunalar-expareja-riells-i-viabrea-girona_1_13720258.html",
+          "fecha": "2026-12-06T14:28:45+00:00"
         }
       ]
     },
     {
-      "id": "16a8a21b63bd3e1c",
+      "id": "30cf718147af3f3c",
       "medio_titular": "BBC News — World",
-      "titular": "Tres extranjeros entre ocho muertos en ataque militante contra la mina de Pakistán",
-      "titular_original": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "titular": "Un año después del tiroteo en Bondi Beach, Australia recuerda",
+      "titular_original": "One year on from Bondi Beach shooting, Australia remembers",
       "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-05T23:09:51+00:00",
-      "actualizado": "2026-12-05T23:09:51+00:00",
+      "fecha": "2026-12-06T13:04:25+00:00",
+      "actualizado": "2026-12-06T13:04:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-06T13:04:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6047983576a56999",
+      "medio_titular": "BBC News — World",
+      "titular": "Jefe militar de Hamás asesinado en la huelga de Gaza",
+      "titular_original": "Hamas military chief killed in overnight Gaza strike",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-06T12:17:02+00:00",
+      "actualizado": "2026-12-06T12:17:02+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
@@ -94,8 +172,227 @@
       "fuentes": [
         {
           "medio": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "fecha": "2026-12-05T23:09:51+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-06T12:17:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3a17940169295567",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Detenidas tres personas por la muerte de un hombre a cuchilladas tras una pelea en pleno centro de Valencia",
+      "titular_original": "Detenidas tres personas por la muerte de un hombre a cuchilladas tras una pelea en pleno centro de Valencia",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T11:41:13+00:00",
+      "actualizado": "2026-12-06T11:41:13+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261206/detenidas-tres-personas-muerte-hombre-cuchilladas-pelea-pleno-centro-valencia_489149.html",
+          "fecha": "2026-12-06T11:41:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "832c8dde57de081b",
+      "medio_titular": "20minutos",
+      "titular": "El cadáver de la mujer muerta en L'Hospitalet fue hallado dentro de una nevera: su pareja está detenida",
+      "titular_original": "El cadáver de la mujer muerta en L'Hospitalet fue hallado dentro de una nevera: su pareja está detenida",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T11:19:13+00:00",
+      "actualizado": "2026-12-06T11:19:13+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cataluna/barcelona/cadaver-mujer-muerta-l-hospitalet-fue-hallado-dentro-una-nevera-su-pareja-esta-detenida_7070329_0.html",
+          "fecha": "2026-12-06T11:19:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2a8787e50eee9e16",
+      "medio_titular": "20minutos",
+      "titular": "Agentes de la policía detienen al conductor de un turismo que intentaba remolcar una excavadora con un rueda reventada",
+      "titular_original": "Agentes de la policía detienen al conductor de un turismo que intentaba remolcar una excavadora con un rueda reventada",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T11:00:00+00:00",
+      "actualizado": "2026-12-06T11:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/motor/actualidad/agentes-policia-detienen-conductor-turismo-que-intentaba-remolcar-excavadora-rueda-reventada_7067613_0.html",
+          "fecha": "2026-12-06T11:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "760ec57ebd0e3b41",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Recuperan dos cuerpos sin vida de los siete desaparecidos de la neumática rescatada en aguas de Gran Canaria",
+      "titular_original": "Recuperan dos cuerpos sin vida de los siete desaparecidos de la neumática rescatada en aguas de Gran Canaria",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T10:54:59+00:00",
+      "actualizado": "2026-12-06T10:54:59+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/sociedad/20261206/recuperan-dos-cuerpos-vida-siete-desaparecidos-neumatica-rescatada-aguas-gran-canaria_489138.html",
+          "fecha": "2026-12-06T10:54:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1203a7b1717dcb34",
+      "medio_titular": "BBC News — World",
+      "titular": "Crowds se reúnen en Bondi Beach para conmemorar el aniversario del tiroteo masivo",
+      "titular_original": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-06T10:51:18+00:00",
+      "actualizado": "2026-12-06T10:51:18+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-06T10:51:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dd928423bb83b646",
+      "medio_titular": "20minutos",
+      "titular": "Detenido un joven de 22 años por el presunto asesinato del encargado del restaurante La Ventana",
+      "titular_original": "Detenido un joven de 22 años por el presunto asesinato del encargado del restaurante La Ventana",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T09:52:00+00:00",
+      "actualizado": "2026-12-06T09:52:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cantabria/detenido-un-joven-22-anos-por-presunto-asesinato-encargado-restaurante-ventana-santander_7070308_0.html",
+          "fecha": "2026-12-06T09:52:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fc271103e26bfa71",
+      "medio_titular": "The Guardian — World",
+      "titular": "Ex soldado nombrado como rehén australiano asesinado por militantes en la mina de Pakistán",
+      "titular_original": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-06T09:43:22+00:00",
+      "actualizado": "2026-12-06T09:43:22+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+          "fecha": "2026-12-06T09:43:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5bd2164eaac5a91e",
+      "medio_titular": "NPR — Noticias",
+      "titular": "Disparos en el túnel de tráfico chino, matando 26",
+      "titular_original": "Fire breaks out in Chinese traffic tunnel, killing 26",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-06T09:20:25+00:00",
+      "actualizado": "2026-12-06T09:20:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "CHINA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "NPR — Noticias",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+          "fecha": "2026-12-06T09:20:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "da16c7449dcd45d6",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "La policía detiene a cinco personas tras el incendio que provocó 26 muertos en un túnel en el este de China",
+      "titular_original": "La policía detiene a cinco personas tras el incendio que provocó 26 muertos en un túnel en el este de China",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T05:30:18+00:00",
+      "actualizado": "2026-12-06T05:30:18+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "CHINA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-policia-detiene-cinco-personas-incendio-provoco-26-muertos-tunel-china-20261206063018.html",
+          "fecha": "2026-12-06T05:30:18+00:00"
         }
       ]
     },
@@ -124,6 +421,54 @@
       ]
     },
     {
+      "id": "b70f6806d144dfc1",
+      "medio_titular": "elDiario.es",
+      "titular": "Caso Pujol, un fraude a la catalana",
+      "titular_original": "Caso Pujol, un fraude a la catalana",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T20:51:48+00:00",
+      "actualizado": "2026-12-05T20:51:48+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/catalunya/caso-pujol-fraude-catalana_129_13709133.html",
+          "fecha": "2026-12-05T20:51:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3c0ff813227c1cfc",
+      "medio_titular": "elDiario.es",
+      "titular": "Cuatro décadas de lucha contra la violencia de género, en riesgo",
+      "titular_original": "Cuatro décadas de lucha contra la violencia de género, en riesgo",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T20:51:44+00:00",
+      "actualizado": "2026-12-05T20:51:44+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/sociedad/cuatro-decadas-lucha-violencia-genero-riesgo_1_13717278.html",
+          "fecha": "2026-12-05T20:51:44+00:00"
+        }
+      ]
+    },
+    {
       "id": "a6371122259bd9e0",
       "medio_titular": "El Debate — Portada",
       "titular": "Detenido un hombre acusado de la muerte de una mujer en L'Hospitalet (Barcelona)",
@@ -144,6 +489,103 @@
           "medio": "El Debate — Portada",
           "url": "https://www.eldebate.com/espana/cataluna/20261205/detenido-hombre-acusado-muerte-mujer-lhospitalet-barcelona_489082.html",
           "fecha": "2026-12-05T20:47:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3ff68370790c7b9c",
+      "medio_titular": "Infobae — RSS",
+      "titular": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 5 de diciembre: dictan prisión preventiva para “El Pistache”, líder de La Unión Tepito",
+      "titular_original": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 5 de diciembre: dictan prisión preventiva para “El Pistache”, líder de La Unión Tepito",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T23:49:52+00:00",
+      "actualizado": "2026-12-05T23:49:52+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/05/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-5-de-diciembre",
+          "fecha": "2026-12-05T23:49:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "95a42236b8401d18",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Iván Cepeda puso en alerta a los ministros de Abelardo de la Espriella: advirtió que podrían enfrentar delitos por omitir presuntos nexos criminales",
+      "titular_original": "Iván Cepeda puso en alerta a los ministros de Abelardo de la Espriella: advirtió que podrían enfrentar delitos por omitir presuntos nexos criminales",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T23:11:45+00:00",
+      "actualizado": "2026-12-05T23:11:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/colombia/2026/12/05/ivan-cepeda-puso-en-alerta-a-los-ministros-de-abelardo-de-la-espriella-advirtio-que-podrian-enfrentar-delitos-por-omitir-presuntos-nexos-criminales",
+          "fecha": "2026-12-05T23:11:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "16a8a21b63bd3e1c",
+      "medio_titular": "BBC News — World",
+      "titular": "Tres extranjeros entre ocho muertos en ataque militante contra la mina de Pakistán",
+      "titular_original": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-05T23:09:51+00:00",
+      "actualizado": "2026-12-06T03:21:21+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-05T23:09:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d89259816c3316c8",
+      "medio_titular": "Infobae — RSS",
+      "titular": "PNP: Alias ‘Kevin’ cae por asesinato de policía que resguardaba empresa de transporte público El Rápido en SMP",
+      "titular_original": "PNP: Alias ‘Kevin’ cae por asesinato de policía que resguardaba empresa de transporte público El Rápido en SMP",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T22:59:19+00:00",
+      "actualizado": "2026-12-05T22:59:19+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/peru/2026/12/05/pnp-alias-kevin-cae-por-asesinato-de-policia-que-resguardaba-empresa-de-transporte-publico-el-rapido-en-smp",
+          "fecha": "2026-12-05T22:59:19+00:00"
         }
       ]
     },
@@ -241,35 +683,6 @@
           "medio": "20minutos",
           "url": "https://www.20minutos.es/internacional/archivo-desclasificado-sobre-asesinato-jfk-revela-cia-oculto-habian-investigado-fondo-lee-harvey-oswald_7070245_0.html",
           "fecha": "2026-12-05T19:11:12+00:00"
-        }
-      ]
-    },
-    {
-      "id": "cdc4e26d5cb9e07c",
-      "medio_titular": "elDiario.es",
-      "titular": "Los Mossos detienen a un hombre relacionado con la muerte de una mujer en L'Hospitalet de Llobregat",
-      "titular_original": "Los Mossos detienen a un hombre relacionado con la muerte de una mujer en L'Hospitalet de Llobregat",
-      "metodo_titular": "original",
-      "fecha": "2026-12-05T18:17:15+00:00",
-      "actualizado": "2026-12-05T20:02:53+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/cataluna/barcelona/detenido-hombre-acusado-muerte-mujer-lhospitalet_7070259_0.html",
-          "fecha": "2026-12-05T20:02:53+00:00"
-        },
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/catalunya/mossos-detienen-hombre-relacionado-muerte-mujer-l-hospitalet-llobregat_1_13719439.html",
-          "fecha": "2026-12-05T18:17:15+00:00"
         }
       ]
     },
@@ -469,7 +882,7 @@
     {
       "id": "de7ab3b7216dd56f",
       "medio_titular": "The Guardian — World",
-      "titular": "Veintiséis muertos en China después de que el camión atrape fuego en el túnel de autopistas",
+      "titular": "Veintiséis muertos en China después de que el camión atrape fuego en túnel de autopistas",
       "titular_original": "Twenty-six killed in China after truck catches fire in expressway tunnel",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-05T13:01:34+00:00",
@@ -487,55 +900,6 @@
           "medio": "The Guardian — World",
           "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
           "fecha": "2026-12-05T13:01:34+00:00"
-        }
-      ]
-    },
-    {
-      "id": "95a42236b8401d18",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Iván Cepeda puso en alerta a los ministros de Abelardo de la Espriella: advirtió que podrían enfrentar delitos por omitir presuntos nexos criminales",
-      "titular_original": "Iván Cepeda puso en alerta a los ministros de Abelardo de la Espriella: advirtió que podrían enfrentar delitos por omitir presuntos nexos criminales",
-      "metodo_titular": "original",
-      "fecha": "2026-12-05T23:11:45+00:00",
-      "actualizado": "2026-12-05T23:11:45+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/colombia/2026/12/05/ivan-cepeda-puso-en-alerta-a-los-ministros-de-abelardo-de-la-espriella-advirtio-que-podrian-enfrentar-delitos-por-omitir-presuntos-nexos-criminales",
-          "fecha": "2026-12-05T23:11:45+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d89259816c3316c8",
-      "medio_titular": "Infobae — RSS",
-      "titular": "PNP: Alias ‘Kevin’ cae por asesinato de policía que resguardaba empresa de transporte público El Rápido en SMP",
-      "titular_original": "PNP: Alias ‘Kevin’ cae por asesinato de policía que resguardaba empresa de transporte público El Rápido en SMP",
-      "metodo_titular": "original",
-      "fecha": "2026-12-05T22:59:19+00:00",
-      "actualizado": "2026-12-05T22:59:19+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/peru/2026/12/05/pnp-alias-kevin-cae-por-asesinato-de-policia-que-resguardaba-empresa-de-transporte-publico-el-rapido-en-smp",
-          "fecha": "2026-12-05T22:59:19+00:00"
         }
       ]
     },
@@ -566,7 +930,7 @@
     {
       "id": "76322eadd1922e65",
       "medio_titular": "NPR — Noticias",
-      "titular": "Funcionario paquistaní dice que 5 muertos en el ataque de campo de minas Balochistan y muchos retenidos como rehenes",
+      "titular": "Funcionario paquistaní dice que 5 muertos en el ataque de campo de minas Balochistan y muchos secuestrados",
       "titular_original": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-05T10:43:08+00:00",
@@ -1124,7 +1488,7 @@
     {
       "id": "3bdc656ca200fca2",
       "medio_titular": "ANSA — English",
-      "titular": "El coronel Carabinieri se apoderó del asesinato de Garlasco",
+      "titular": "El coronel Carabinieri se desplomó sobre el manejo del asesinato de Garlasco por la unidad RIS",
       "titular_original": "Carabinieri colonel probed over RIS unit's handling of Garlasco murder",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-04T13:14:03+00:00",
@@ -1800,7 +2164,7 @@
     {
       "id": "2ac12b1ad8c84154",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Jimmy Kimmel en los nuevos archivos de Epstein actúan: ‘El DoJ trata estos como tarjetas de Navidad de un compañero de trabajo’",
+      "titular": "Jimmy Kimmel en nuevos archivos de Epstein actúan: \"El DoJ trata estos como tarjetas de Navidad de un compañero de trabajo\"",
       "titular_original": "Jimmy Kimmel on new Epstein files act: ‘The DoJ treats these like Christmas cards from a co-worker’",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-03T15:45:21+00:00",
@@ -1826,7 +2190,7 @@
     {
       "id": "335f2317a218858e",
       "medio_titular": "The Guardian — UK",
-      "titular": "Crecimiento rápido en las casas infantiles en Inglaterra atraen ‘mundo sombrío’ de bandas criminales",
+      "titular": "Crecimiento rápido en las casas infantiles en Inglaterra atraen a ‘mundo sombrío’ de bandas criminales",
       "titular_original": "Rapid growth in children’s homes in England attracting ‘shady world’ of criminal gangs",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-03T14:39:38+00:00",
@@ -2315,7 +2679,7 @@
     {
       "id": "869fdffac7796cbf",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "Congreso de EE.UU. busca más liberación de archivos de Epstein",
+      "titular": "Congreso de EE.UU. busca más liberación de archivos Epstein",
       "titular_original": "US Congress seeks further 'Epstein files' release",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-02T19:43:00+00:00",
@@ -2585,7 +2949,7 @@
     {
       "id": "54c1c6931eb1038d",
       "medio_titular": "BBC News — World",
-      "titular": "La policía de Sudáfrica investiga el fraude del salón de funerales después de 122 cadáveres encontrados en Ciudad del Cabo",
+      "titular": "La policía de Sudáfrica investiga el fraude del salón fúnebre después de 122 cadáveres encontrados en Ciudad del Cabo",
       "titular_original": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-02T14:53:53+00:00",
@@ -3816,7 +4180,7 @@
     {
       "id": "b989bb1075849689",
       "medio_titular": "Meduza — English",
-      "titular": "Rusia deja caer casi un caso de una década contra las hermanas Khachaturyan acusadas de matar a un padre que las abusó durante años",
+      "titular": "Rusia deja caer casi un caso de una década contra las hermanas Khachaturyan acusadas de matar a un padre que los abusó durante años",
       "titular_original": "Russia drops nearly decade-old case against Khachaturyan sisters accused of killing father who abused them for years",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-30T18:37:22+00:00",
@@ -4305,7 +4669,7 @@
     {
       "id": "4a171a308c3ce1f1",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "El ex presidente filipino Duterte se enfrenta al juicio de la Corte Penal Internacional por asesinatos durante su guerra contra las drogas",
+      "titular": "El ex Presidente Filipino Duterte se enfrenta al juicio de la Corte Penal Internacional por asesinatos durante su guerra contra las drogas",
       "titular_original": "Former Philippine President Duterte faces ICC trial over killings during his war on drugs",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-30T08:47:00+00:00",
@@ -4630,7 +4994,7 @@
     {
       "id": "053ed9c31c4c2409",
       "medio_titular": "The Guardian — UK",
-      "titular": "Algo para ti ... cómo los criminales están fingiendo la tarjeta de entrega de Royal Mail",
+      "titular": "'Algo para ti' ... cómo los criminales están fingiendo la tarjeta de entrega perdida de Royal Mail",
       "titular_original": "‘Something for you’ … how criminals are faking Royal Mail’s missed delivery card",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-29T07:00:02+00:00",
@@ -5681,7 +6045,7 @@
     {
       "id": "6c5266196c509c55",
       "medio_titular": "The Guardian — World",
-      "titular": "Grace. Tame llama al ex ejecutivo de los medios de comunicación de Murdoch que dijo que ‘debe estar buscando ser violada de nuevo’",
+      "titular": "Grace. Tame llama al ex ejecutivo de los medios de comunicación de Murdoch que dijo que “debe estar buscando ser violada de nuevo”",
       "titular_original": "Grace Tame calls out ex-Murdoch media executive who said she ‘must be looking to be raped again’",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-27T06:54:59+00:00",
@@ -6179,7 +6543,7 @@
     {
       "id": "79582c328d349801",
       "medio_titular": "Forensic Focus",
-      "titular": "Automatización de flujos de trabajo forenses: Atola TaskForce 2 Web API + Autopsia",
+      "titular": "Automatización de flujos de trabajo forenses: Atola TaskForce 2 API web + Autopsia",
       "titular_original": "Automating Forensic Workflows: Atola TaskForce 2 Web API + Autopsy",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T12:31:26+00:00",
@@ -6204,7 +6568,7 @@
     {
       "id": "f7d44997e7272390",
       "medio_titular": "BBC News — World",
-      "titular": "Las autoridades egipcias detienen a motorista sobre el accidente de tanque que mató a 31",
+      "titular": "Las autoridades egipcias detienen a motorista sobre un accidente de tanque que mató a 31",
       "titular_original": "Egyptian authorities arrest motorist over tanker crash that killed 31",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T12:16:06+00:00",
@@ -6279,7 +6643,7 @@
     {
       "id": "deb2d0b9b0c2fe2d",
       "medio_titular": "ANSA — English",
-      "titular": "Hombre asesinos compañero entonces se tira de viaducto usado en femicidio pasado",
+      "titular": "Hombre asesinos compañero entonces se tira de viaducto usado en femicidios pasados",
       "titular_original": "Man murders partner then throws himself off viaduct used in past femicide",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T11:06:02+00:00",
@@ -6303,7 +6667,7 @@
     {
       "id": "050a7bbb98880cbe",
       "medio_titular": "Meduza — English",
-      "titular": "Comandante Adjunto de las Fuerzas Aeroespaciales de Rusia arrestado por cargos de soborno en medio de represión continua contra altos funcionarios militares",
+      "titular": "Comandante Adjunto de las Fuerzas Aeroespaciales de Rusia arrestado por cargos de soborno en medio de una represión continua contra altos funcionarios militares",
       "titular_original": "Deputy commander of Russia’s Aerospace Forces arrested on bribery charges amid ongoing crackdown on senior military officials",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T10:32:09+00:00",
@@ -7010,7 +7374,7 @@
     {
       "id": "5c5850aadf3f9341",
       "medio_titular": "The Guardian — UK",
-      "titular": "Turista suizo asesinado y británicos y estadounidenses heridos por elefantes en Camerún",
+      "titular": "Turista suizo asesinado y británico y americanos heridos por elefantes en Camerún",
       "titular_original": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-25T14:03:18+00:00",
@@ -7034,7 +7398,7 @@
     {
       "id": "f1ef09b3d88a7679",
       "medio_titular": "The Guardian — World",
-      "titular": "Número de mujeres asesinadas por hombres en Irlanda casi duplica en un año",
+      "titular": "Número de mujeres asesinadas por hombres en Irlanda casi se duplican en un año",
       "titular_original": "Number of women killed by men in Ireland almost doubles in a year",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-25T13:28:39+00:00",
@@ -7331,7 +7695,7 @@
     {
       "id": "0dd6e1cdb53ecacf",
       "medio_titular": "BBC News — World",
-      "titular": "Lies, un disfraz y bolsas de surf: cómo un policía celoso de Sydney trató de cubrir el doble asesinato",
+      "titular": "Lies, un disfraz y bolsas de surf: cómo un policía celoso de Sydney trató de encubrir el doble asesinato",
       "titular_original": "Lies, a disguise and surfboard bags: how a jealous Sydney policeman tried to cover up double murder",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-25T01:51:43+00:00",
@@ -7356,7 +7720,7 @@
     {
       "id": "8e9c790a528c5870",
       "medio_titular": "CrimeReads",
-      "titular": "La Marina de los Estados Unidos retira el pavo real, el tipo que Robert Redford usó en tres días del Cóndor",
+      "titular": "La Marina de los Estados Unidos retira el pavo real, el tipo que Robert Redford llevaba en tres días del Cóndor",
       "titular_original": "The U.S. Navy is retiring the peacoat—the kind that Robert Redford wore in Three Days of the Condor",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-24T22:50:48+00:00",
@@ -7718,7 +8082,7 @@
     {
       "id": "17784998fd4d157d",
       "medio_titular": "The Guardian — UK",
-      "titular": "Dos detenidos después de presuntos robos en casa de Prince y Princess of Wales",
+      "titular": "Dos detenidos después del presunto robo en casa de Prince y Princess of Wales",
       "titular_original": "Two arrested after suspected burglary at home of Prince and Princess of Wales",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-24T15:43:25+00:00",
@@ -7963,7 +8327,7 @@
     {
       "id": "9a45202faa71997a",
       "medio_titular": "ANSA — English",
-      "titular": "'Inicio' estudiante maduro encontrado muerto en tienda en la Universidad de La Sapienza de Roma",
+      "titular": "'Inicio' estudiante maduro encontrado muerto en tienda en la Universidad La Sapienza de Roma",
       "titular_original": "'Homeless' mature student found dead in tent at Rome's La Sapienza University",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-24T08:50:15+00:00",
@@ -8578,7 +8942,7 @@
     {
       "id": "6bca7cd3efc630a7",
       "medio_titular": "CrimeReads",
-      "titular": "Sara Paretsky en el invento de idiomas y el sentimiento de parentesco con personajes mayores",
+      "titular": "Sara Paretsky en idiomas inventando y sintiendo parentesco con personajes mayores",
       "titular_original": "Sara Paretsky on inventing languages and feeling kinship with older characters",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-23T09:09:20+00:00",
@@ -8626,7 +8990,7 @@
     {
       "id": "84cde718517c078d",
       "medio_titular": "The Guardian — World",
-      "titular": "El amor hizo un tonto de Beau Lamarre-Condon pero no lo convirtió en un asesino, la defensa argumenta",
+      "titular": "El amor hizo un tonto de Beau Lamarre-Condon pero no lo hizo un asesino, la defensa argumenta",
       "titular_original": "Love made a fool of Beau Lamarre-Condon but did not make him a murderer, defence argues",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-23T04:34:11+00:00",
