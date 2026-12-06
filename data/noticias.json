@@ -1,7 +1,399 @@
 {
-  "actualizado": "2026-12-05T16:26:39+00:00",
-  "total": 441,
+  "actualizado": "2026-12-06T01:01:32+00:00",
+  "total": 451,
   "noticias": [
+    {
+      "id": "81f67963a9c3097f",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Un anestésico y una carta: el plan de una mujer para matar a un hombre de su confianza e intentar desvincular a su hijo de otro crimen",
+      "titular_original": "Un anestésico y una carta: el plan de una mujer para matar a un hombre de su confianza e intentar desvincular a su hijo de otro crimen",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T00:23:31+00:00",
+      "actualizado": "2026-12-06T00:23:31+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/06/un-anestesico-y-una-carta-el-plan-de-una-mujer-para-matar-a-un-hombre-de-su-confianza-e-intentar-desvincular-a-su-hijo-de-otro-crimen",
+          "fecha": "2026-12-06T00:23:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2978612fee14bf74",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Prisión preventiva para “El Pistache”, líder de La Unión Tepito: Fiscalía CDMX le imputa los delitos de narcomenudeo y cohecho",
+      "titular_original": "Prisión preventiva para “El Pistache”, líder de La Unión Tepito: Fiscalía CDMX le imputa los delitos de narcomenudeo y cohecho",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T00:13:03+00:00",
+      "actualizado": "2026-12-06T00:13:03+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Corrupción",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/05/prision-preventiva-para-el-pistache-lider-de-la-union-tepito-fiscalia-cdmx-le-imputa-los-delitos-de-narcomenudeo-y-cohecho",
+          "fecha": "2026-12-06T00:13:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3ff68370790c7b9c",
+      "medio_titular": "Infobae — RSS",
+      "titular": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 5 de diciembre: dictan prisión preventiva para “El Pistache”, líder de La Unión Tepito",
+      "titular_original": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 5 de diciembre: dictan prisión preventiva para “El Pistache”, líder de La Unión Tepito",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T23:49:52+00:00",
+      "actualizado": "2026-12-05T23:49:52+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/05/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-5-de-diciembre",
+          "fecha": "2026-12-05T23:49:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "16a8a21b63bd3e1c",
+      "medio_titular": "BBC News — World",
+      "titular": "Tres extranjeros entre ocho muertos en ataque militante contra la mina de Pakistán",
+      "titular_original": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-05T23:09:51+00:00",
+      "actualizado": "2026-12-05T23:09:51+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-05T23:09:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6fc859801a01dc04",
+      "medio_titular": "The Guardian — World",
+      "titular": "“Su vida no era barata”: la marcha de la ciudad de Nueva York honra al chef muerto en el ataque del metro",
+      "titular_original": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-05T22:36:01+00:00",
+      "actualizado": "2026-12-05T22:36:01+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
+          "fecha": "2026-12-05T22:36:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a6371122259bd9e0",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Detenido un hombre acusado de la muerte de una mujer en L'Hospitalet (Barcelona)",
+      "titular_original": "Detenido un hombre acusado de la muerte de una mujer en L'Hospitalet (Barcelona)",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T20:47:53+00:00",
+      "actualizado": "2026-12-05T20:47:53+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/cataluna/20261205/detenido-hombre-acusado-muerte-mujer-lhospitalet-barcelona_489082.html",
+          "fecha": "2026-12-05T20:47:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8c766be1ec6c4811",
+      "medio_titular": "20minutos",
+      "titular": "Corina Machado, tras los incidentes con chavistas en Venezuela: \"Es un régimen criminal que se extingue\"",
+      "titular_original": "Corina Machado, tras los incidentes con chavistas en Venezuela: \"Es un régimen criminal que se extingue\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T20:35:26+00:00",
+      "actualizado": "2026-12-05T20:35:26+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/maria-corina-machado-tras-incidentes-chavistas-misa-venezuela-regimen-criminal-extingue_7070263_0.html",
+          "fecha": "2026-12-05T20:35:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0f2fd323da18c13c",
+      "medio_titular": "elDiario.es",
+      "titular": "Detenido en el aeropuerto de Madrid el líder de Revuelta, antigua rama juvenil de Vox",
+      "titular_original": "Detenido en el aeropuerto de Madrid el líder de Revuelta, antigua rama juvenil de Vox",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T20:25:00+00:00",
+      "actualizado": "2026-12-05T20:25:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/castilla-y-leon/politica/detenido-aeropuerto-barajas-lider-revuelta-antigua-rama-juvenil-cercana-vox_1_13719532.html",
+          "fecha": "2026-12-05T20:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "783ad9356e809278",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "Pakistán: 3 extranjeros entre 8 muertos en ataque contra minas",
+      "titular_original": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-05T20:01:00+00:00",
+      "actualizado": "2026-12-05T20:01:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-12-05T20:01:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1935769be1fa0053",
+      "medio_titular": "20minutos",
+      "titular": "Un archivo desclasificado sobre el asesinato de JFK revela que la CIA ocultó que habían investigado a fondo a Lee Harvey Oswald",
+      "titular_original": "Un archivo desclasificado sobre el asesinato de JFK revela que la CIA ocultó que habían investigado a fondo a Lee Harvey Oswald",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T19:11:12+00:00",
+      "actualizado": "2026-12-05T19:11:12+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/archivo-desclasificado-sobre-asesinato-jfk-revela-cia-oculto-habian-investigado-fondo-lee-harvey-oswald_7070245_0.html",
+          "fecha": "2026-12-05T19:11:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cdc4e26d5cb9e07c",
+      "medio_titular": "elDiario.es",
+      "titular": "Los Mossos detienen a un hombre relacionado con la muerte de una mujer en L'Hospitalet de Llobregat",
+      "titular_original": "Los Mossos detienen a un hombre relacionado con la muerte de una mujer en L'Hospitalet de Llobregat",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T18:17:15+00:00",
+      "actualizado": "2026-12-05T20:02:53+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cataluna/barcelona/detenido-hombre-acusado-muerte-mujer-lhospitalet_7070259_0.html",
+          "fecha": "2026-12-05T20:02:53+00:00"
+        },
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/catalunya/mossos-detienen-hombre-relacionado-muerte-mujer-l-hospitalet-llobregat_1_13719439.html",
+          "fecha": "2026-12-05T18:17:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "67a4f3b5611c6442",
+      "medio_titular": "El Debate — Portada",
+      "titular": "La defensa de Mangione, acusado del asesinar al director de United HealthCare, pide limitar la pena a 25 años de prisión",
+      "titular_original": "La defensa de Mangione, acusado del asesinar al director de United HealthCare, pide limitar la pena a 25 años de prisión",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T18:10:04+00:00",
+      "actualizado": "2026-12-05T18:10:04+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/internacional/20261205/defensa-mangione-acusado-asesinar-director-united-healthcare-pide-limitar-pena-25-anos-prision_489070.html",
+          "fecha": "2026-12-05T18:10:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "170b5d45a19f1a5d",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Detenido el líder de Revuelta, Pablo González Gasca, en el aeropuerto de Madrid-Barajas",
+      "titular_original": "Detenido el líder de Revuelta, Pablo González Gasca, en el aeropuerto de Madrid-Barajas",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T18:08:55+00:00",
+      "actualizado": "2026-12-05T18:08:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/05/6b14480d21efa0042e8b456f.html",
+          "fecha": "2026-12-05T18:08:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1485bdf12c8fede8",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "El estudiante catalán detenido por el ICE en EEUU vuelve a casa tras tres semanas retenido",
+      "titular_original": "El estudiante catalán detenido por el ICE en EEUU vuelve a casa tras tres semanas retenido",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T17:37:52+00:00",
+      "actualizado": "2026-12-05T17:37:52+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/internacional/2026-12-05/estudiante-catalan-detenido-ice-eeuu-regresa",
+          "fecha": "2026-12-05T17:37:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2f39c27f0214a930",
+      "medio_titular": "20minutos",
+      "titular": "Detienen en Barajas a Pablo González Gasca, líder de la organización Revuelta",
+      "titular_original": "Detienen en Barajas a Pablo González Gasca, líder de la organización Revuelta",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T17:29:55+00:00",
+      "actualizado": "2026-12-05T17:29:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/nacional/detienen-barajas-lider-revuelta-organizacion-juvenil-vinculada-vox_7070225_0.html",
+          "fecha": "2026-12-05T17:29:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "60339ea61d4c370c",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "Mangione pide limitar a 25 años de cárcel su condena por el asesinato del consejero delegado de UnitedHealtcare",
+      "titular_original": "Mangione pide limitar a 25 años de cárcel su condena por el asesinato del consejero delegado de UnitedHealtcare",
+      "metodo_titular": "original",
+      "fecha": "2026-12-05T17:10:49+00:00",
+      "actualizado": "2026-12-05T17:10:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-mangione-pide-limitar-25-anos-carcel-condena-asesinato-consejero-delegado-unitedhealtcare-20261205181049.html",
+          "fecha": "2026-12-05T17:10:49+00:00"
+        }
+      ]
+    },
     {
       "id": "69b72697ce70f148",
       "medio_titular": "El Debate — Portada",
@@ -23,83 +415,6 @@
           "medio": "El Debate — Portada",
           "url": "https://www.eldebate.com/espana/castilla-y-leon/20261205/policia-detiene-dos-hombres-busca-tercero-violento-asalto-vivienda-valladolid_489035.html",
           "fecha": "2026-12-05T16:02:46+00:00"
-        }
-      ]
-    },
-    {
-      "id": "43a8061881364d1c",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Cómo activar en Chrome la protección con Gemini contra estafas en internet",
-      "titular_original": "Cómo activar en Chrome la protección con Gemini contra estafas en internet",
-      "metodo_titular": "original",
-      "fecha": "2026-12-05T15:50:13+00:00",
-      "actualizado": "2026-12-05T15:50:13+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/tecno/2026/12/05/como-activar-en-chrome-la-proteccion-con-gemini-contra-estafas-en-internet",
-          "fecha": "2026-12-05T15:50:13+00:00"
-        }
-      ]
-    },
-    {
-      "id": "fbfb59f52c633ffe",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Santi Almarcha, el estudiante detenido por el ICE en Estados Unidos, ya está de vuelta en España",
-      "titular_original": "Santi Almarcha, el estudiante detenido por el ICE en Estados Unidos, ya está de vuelta en España",
-      "metodo_titular": "original",
-      "fecha": "2026-12-05T15:47:06+00:00",
-      "actualizado": "2026-12-05T15:47:06+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/espana/2026/12/05/santi-almarcha-el-estudiante-detenido-por-ice-en-estados-unidos-ya-esta-de-vuelta-en-espana",
-          "fecha": "2026-12-05T15:47:06+00:00"
-        }
-      ]
-    },
-    {
-      "id": "baf9f8d4c17705f5",
-      "medio_titular": "20minutos",
-      "titular": "El estudiante español detenido por ICE en Estados Unidos ya ha regresado a Cataluña",
-      "titular_original": "El estudiante español detenido por ICE en Estados Unidos ya ha regresado a Cataluña",
-      "metodo_titular": "original",
-      "fecha": "2026-12-05T14:56:08+00:00",
-      "actualizado": "2026-12-05T14:56:08+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
-      "pais": "ESTADOS UNIDOS",
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/cataluna/estudiante-catalan-detenido-por-ice-estados-unidos-ya-ha-regresado-cataluna_7070208_0.html",
-          "fecha": "2026-12-05T14:56:08+00:00"
-        },
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/cataluna/20261205/estudiante-catalan-detenido-ice-estados-unidos-regresado-cataluna_489020.html",
-          "fecha": "2026-12-05T14:14:39+00:00"
         }
       ]
     },
@@ -152,30 +467,6 @@
       ]
     },
     {
-      "id": "91141c0c15010717",
-      "medio_titular": "20minutos",
-      "titular": "El trágico caso de Arsinoe, hermana de Cleopatra: asesinada y una tumba sin nombre",
-      "titular_original": "El trágico caso de Arsinoe, hermana de Cleopatra: asesinada y una tumba sin nombre",
-      "metodo_titular": "original",
-      "fecha": "2026-12-05T13:35:07+00:00",
-      "actualizado": "2026-12-05T13:35:07+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/internacional/tragico-caso-arsinoe-hermana-cleopatra-asesinada-una-tumba-sin-nombre_7070183_0.html",
-          "fecha": "2026-12-05T13:35:07+00:00"
-        }
-      ]
-    },
-    {
       "id": "de7ab3b7216dd56f",
       "medio_titular": "The Guardian — World",
       "titular": "Veintiséis muertos en China después de que el camión atrape fuego en el túnel de autopistas",
@@ -200,57 +491,51 @@
       ]
     },
     {
-      "id": "e09c6a0e3a5a8c46",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Detenido un hombre por pertenencia a organización criminal, agresión sexual a menor e incitación al suicidio",
-      "titular_original": "Detenido un hombre por pertenencia a organización criminal, agresión sexual a menor e incitación al suicidio",
+      "id": "95a42236b8401d18",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Iván Cepeda puso en alerta a los ministros de Abelardo de la Espriella: advirtió que podrían enfrentar delitos por omitir presuntos nexos criminales",
+      "titular_original": "Iván Cepeda puso en alerta a los ministros de Abelardo de la Espriella: advirtió que podrían enfrentar delitos por omitir presuntos nexos criminales",
       "metodo_titular": "original",
-      "fecha": "2026-12-05T12:44:54+00:00",
-      "actualizado": "2026-12-05T12:44:54+00:00",
+      "fecha": "2026-12-05T23:11:45+00:00",
+      "actualizado": "2026-12-05T23:11:45+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Agresiones sexuales",
-        "Crimen organizado",
-        "Extremismo nihilista violento",
-        "Investigación policial"
+        "Actualidad criminal"
       ],
-      "expedientes": [
-        "extremismo-nihilista-violento"
-      ],
-      "etiquetas_de_deteccion": [
-        "nve"
-      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/madrid/20261205/detenido-hombre-pertenencia-organizacion-criminal-agresion-sexual-menor-e-incitacion-suicidio_488999.html",
-          "fecha": "2026-12-05T12:44:54+00:00"
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/colombia/2026/12/05/ivan-cepeda-puso-en-alerta-a-los-ministros-de-abelardo-de-la-espriella-advirtio-que-podrian-enfrentar-delitos-por-omitir-presuntos-nexos-criminales",
+          "fecha": "2026-12-05T23:11:45+00:00"
         }
       ]
     },
     {
-      "id": "91065bbfaa05a2f7",
-      "medio_titular": "20minutos",
-      "titular": "Dos detenidos por la muerte de un hombre que fue tiroteado en Águilas",
-      "titular_original": "Dos detenidos por la muerte de un hombre que fue tiroteado en Águilas",
+      "id": "d89259816c3316c8",
+      "medio_titular": "Infobae — RSS",
+      "titular": "PNP: Alias ‘Kevin’ cae por asesinato de policía que resguardaba empresa de transporte público El Rápido en SMP",
+      "titular_original": "PNP: Alias ‘Kevin’ cae por asesinato de policía que resguardaba empresa de transporte público El Rápido en SMP",
       "metodo_titular": "original",
-      "fecha": "2026-12-05T11:30:09+00:00",
-      "actualizado": "2026-12-05T11:30:09+00:00",
+      "fecha": "2026-12-05T22:59:19+00:00",
+      "actualizado": "2026-12-05T22:59:19+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
       "temas": [
+        "Homicidios y asesinatos",
         "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/murcia/dos-detenidos-por-muerte-un-hombre-que-fue-tiroteado-aguilas_7070153_0.html",
-          "fecha": "2026-12-05T11:30:09+00:00"
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/peru/2026/12/05/pnp-alias-kevin-cae-por-asesinato-de-policia-que-resguardaba-empresa-de-transporte-publico-el-rapido-en-smp",
+          "fecha": "2026-12-05T22:59:19+00:00"
         }
       ]
     },
@@ -303,31 +588,6 @@
       ]
     },
     {
-      "id": "70d2c0f2164c3b72",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Encuentran el cadáver de María Dolores en su propio edificio tras varios días desaparecida",
-      "titular_original": "Encuentran el cadáver de María Dolores en su propio edificio tras varios días desaparecida",
-      "metodo_titular": "original",
-      "fecha": "2026-12-05T10:14:25+00:00",
-      "actualizado": "2026-12-05T10:14:25+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos",
-        "Desapariciones"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/galicia/20261205/encuentran-cadaver-maria-dolores-propio-edificio-varios-dias-desaparecida_488943.html",
-          "fecha": "2026-12-05T10:14:25+00:00"
-        }
-      ]
-    },
-    {
       "id": "428f1b42f780db78",
       "medio_titular": "Deutsche Welle — English",
       "titular": "China: Docenas asesinadas cuando el camión atrapa fuego dentro del túnel",
@@ -348,30 +608,6 @@
           "medio": "Deutsche Welle — English",
           "url": "https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833?maca=en-rss-en-all-1573-rdf",
           "fecha": "2026-12-05T07:46:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "38989aff5af9693f",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Sicarios atacan a fuerzas de seguridad y queman vehículos en Tlaltenango, Zacatecas",
-      "titular_original": "Sicarios atacan a fuerzas de seguridad y queman vehículos en Tlaltenango, Zacatecas",
-      "metodo_titular": "original",
-      "fecha": "2026-12-05T01:47:36+00:00",
-      "actualizado": "2026-12-05T01:47:36+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Crimen organizado"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/05/sicarios-atacan-a-fuerzas-de-seguridad-y-queman-vehiculos-en-tlaltenango-zacatecas",
-          "fecha": "2026-12-05T01:47:36+00:00"
         }
       ]
     },
@@ -476,6 +712,30 @@
       ]
     },
     {
+      "id": "c19fd8f26faa3e8f",
+      "medio_titular": "20minutos",
+      "titular": "Detenido en Cádiz por grabar con cámaras ocultas a familias que alquilaban su apartamento turístico",
+      "titular_original": "Detenido en Cádiz por grabar con cámaras ocultas a familias que alquilaban su apartamento turístico",
+      "metodo_titular": "original",
+      "fecha": "2026-12-04T19:00:30+00:00",
+      "actualizado": "2026-12-04T19:00:30+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/cadiz/detenido-cadiz-por-grabar-con-camaras-ocultas-familias-que-alquilaban-su-apartamento-turistico_7070048_0.html",
+          "fecha": "2026-12-04T19:00:30+00:00"
+        }
+      ]
+    },
+    {
       "id": "bf1a3e53f91ad7bf",
       "medio_titular": "Meduza — English",
       "titular": "La policía ucraniana sospecha que algunos de los 44 soldados que murieron por envenenamiento fueron asesinados por mujeres (algunos menores) reclutadas por la inteligencia rusa",
@@ -497,30 +757,6 @@
           "medio": "Meduza — English",
           "url": "https://meduza.io/en/feature/2026/12/04/ukrainian-police-suspect-that-some-of-the-44-soldiers-who-died-of-poisoning-were-killed-by-women-some-minors-recruited-by-russian-intelligence",
           "fecha": "2026-12-04T18:49:10+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c19fd8f26faa3e8f",
-      "medio_titular": "20minutos",
-      "titular": "Detenido en Cádiz por grabar con cámaras ocultas a familias que alquilaban su apartamento turístico",
-      "titular_original": "Detenido en Cádiz por grabar con cámaras ocultas a familias que alquilaban su apartamento turístico",
-      "metodo_titular": "original",
-      "fecha": "2026-12-04T19:00:30+00:00",
-      "actualizado": "2026-12-04T19:00:30+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/andalucia/cadiz/detenido-cadiz-por-grabar-con-camaras-ocultas-familias-que-alquilaban-su-apartamento-turistico_7070048_0.html",
-          "fecha": "2026-12-04T19:00:30+00:00"
         }
       ]
     },
@@ -1181,8 +1417,7 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Homicidios y asesinatos",
-        "Investigación policial"
+        "Homicidios y asesinatos"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
