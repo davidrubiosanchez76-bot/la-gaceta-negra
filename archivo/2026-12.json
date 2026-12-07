@@ -1,7 +1,519 @@
 {
   "mes": "2026-12",
-  "total": 280,
+  "total": 301,
   "noticias": [
+    {
+      "id": "5ad26c877cce9a90",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Juez decide el miércoles si rapero acusado de afiliación terrorista en Perú es encarcelado",
+      "titular_original": "Juez decide el miércoles si rapero acusado de afiliación terrorista en Perú es encarcelado",
+      "metodo_titular": "original",
+      "fecha": "2026-12-07T20:46:10+00:00",
+      "actualizado": "2026-12-07T20:46:10+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "PERÚ",
+      "temas": [
+        "Agresiones sexuales",
+        "Terrorismo y extremismo"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/07/juez-decide-el-miercoles-si-rapero-acusado-de-afiliacion-terrorista-en-peru-es-encarcelado",
+          "fecha": "2026-12-07T20:46:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3d4b4ac0143ff3a8",
+      "medio_titular": "Infobae — RSS",
+      "titular": "El Consejo de DDHH de la ONU exige a Birmania que acate su condena por genocidio en la CIJ",
+      "titular_original": "El Consejo de DDHH de la ONU exige a Birmania que acate su condena por genocidio en la CIJ",
+      "metodo_titular": "original",
+      "fecha": "2026-12-07T20:45:38+00:00",
+      "actualizado": "2026-12-07T20:45:38+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/07/el-consejo-de-ddhh-de-la-onu-exige-a-birmania-que-acate-su-condena-por-genocidio-en-la-cij",
+          "fecha": "2026-12-07T20:45:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "92e97183d16c8a39",
+      "medio_titular": "Infobae — RSS",
+      "titular": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy lunes 7 de diciembre:  suspenden audiencia de Michelle Núñez, alcaldesa de Valle de Bravo acusada de extorsión",
+      "titular_original": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy lunes 7 de diciembre:  suspenden audiencia de Michelle Núñez, alcaldesa de Valle de Bravo acusada de extorsión",
+      "metodo_titular": "original",
+      "fecha": "2026-12-07T20:41:29+00:00",
+      "actualizado": "2026-12-07T20:41:29+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/07/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-lunes-7-de-diciembre-asi-impone-los-precios-la-nueva-familia-michoacana-en-las-zonas-donde-opera",
+          "fecha": "2026-12-07T20:41:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d932bb2eddce4b2d",
+      "medio_titular": "Infobae — RSS",
+      "titular": "El magnate Vincent Bolloré recibió una bofetada cuando llegaba a un tribunal de París para afrontar un juicio por corrupción",
+      "titular_original": "El magnate Vincent Bolloré recibió una bofetada cuando llegaba a un tribunal de París para afrontar un juicio por corrupción",
+      "metodo_titular": "original",
+      "fecha": "2026-12-07T20:39:01+00:00",
+      "actualizado": "2026-12-07T20:39:01+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "FRANCIA",
+      "temas": [
+        "Corrupción",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/mundo/2026/12/07/el-magnate-vincent-bollore-recibio-una-bofetada-cuando-llegaba-a-un-tribunal-de-paris-para-afrontar-un-juicio-por-corrupcion",
+          "fecha": "2026-12-07T20:39:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c1feba89f64bfbda",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Son 14 los detenidos en el operativo contra el narcotráfico en el que cayó Sito Miñanco",
+      "titular_original": "Son 14 los detenidos en el operativo contra el narcotráfico en el que cayó Sito Miñanco",
+      "metodo_titular": "original",
+      "fecha": "2026-12-07T20:32:01+00:00",
+      "actualizado": "2026-12-07T20:32:01+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Narcotráfico",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/07/son-14-los-detenidos-en-el-operativo-contra-el-narcotrafico-en-el-que-cayo-sito-minanco",
+          "fecha": "2026-12-07T20:32:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "78b7f1b5556fa48d",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Detienen a colaborador de Andrea Chávez en Chihuahua por presuntos vínculos con delincuencia organizada",
+      "titular_original": "Detienen a colaborador de Andrea Chávez en Chihuahua por presuntos vínculos con delincuencia organizada",
+      "metodo_titular": "original",
+      "fecha": "2026-12-07T20:28:45+00:00",
+      "actualizado": "2026-12-07T20:28:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/07/detienen-a-colaborador-de-andrea-chavez-en-chihuahua-por-presuntos-vinculos-con-delincuencia-organizada",
+          "fecha": "2026-12-07T20:28:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5fbd3d4f049f1855",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Sito Miñanco y otros 13 detenidos en una operación en Cambados pasarán a partir de este martes a disposición judicial",
+      "titular_original": "Sito Miñanco y otros 13 detenidos en una operación en Cambados pasarán a partir de este martes a disposición judicial",
+      "metodo_titular": "original",
+      "fecha": "2026-12-07T20:15:57+00:00",
+      "actualizado": "2026-12-07T20:15:57+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/07/sito-minanco-y-otros-13-detenidos-en-una-operacion-en-cambados-pasaran-a-partir-de-este-martes-a-disposicion-judicial",
+          "fecha": "2026-12-07T20:15:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8e9ef92369b28b35",
+      "medio_titular": "BBC News — World",
+      "titular": "Lo que sabemos sobre la muerte del metro de Nueva York del chef Liang Jie Cai",
+      "titular_original": "What we know about New York subway killing of chef Liang Jie Cai",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-07T20:04:54+00:00",
+      "actualizado": "2026-12-07T20:04:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-07T20:04:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "71b38e62c1b5279b",
+      "medio_titular": "20minutos",
+      "titular": "Continúa sin éxito la búsqueda de los migrantes desaparecidos tras saltar de una lancha en Gran Canaria",
+      "titular_original": "Continúa sin éxito la búsqueda de los migrantes desaparecidos tras saltar de una lancha en Gran Canaria",
+      "metodo_titular": "original",
+      "fecha": "2026-12-07T18:35:54+00:00",
+      "actualizado": "2026-12-07T18:35:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/canarias/continua-sin-exito-busqueda-los-cuatro-migrantes-desaparecidos-tras-saltar-una-lancha-gran-canaria_7070627_0.html",
+          "fecha": "2026-12-07T18:35:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2f2a049312cc4af7",
+      "medio_titular": "The Guardian — World",
+      "titular": "Mujer belga que mató a su marido escapa de la cárcel intercambiando ropa con hija",
+      "titular_original": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-07T18:30:23+00:00",
+      "actualizado": "2026-12-07T18:30:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter",
+          "fecha": "2026-12-07T18:30:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a233eff58102bfb6",
+      "medio_titular": "20minutos",
+      "titular": "Hallan muerto al esposo y sospechoso del crimen de la atleta Firehiwot Gesese",
+      "titular_original": "Hallan muerto al esposo y sospechoso del crimen de la atleta Firehiwot Gesese",
+      "metodo_titular": "original",
+      "fecha": "2026-12-07T17:42:45+00:00",
+      "actualizado": "2026-12-07T17:42:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/deportes/hallan-muerto-esposo-sospechoso-crimen-atleta-firehiwot-gesese-etiopia_7070619_0.html",
+          "fecha": "2026-12-07T17:42:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "791fae6b1ad4cf3f",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "China condena el asesinato del chef inmigrante Liang Jie Cai en Nueva York",
+      "titular_original": "China condemns killing of immigrant chef Liang Jie Cai in New York",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-07T17:27:00+00:00",
+      "actualizado": "2026-12-07T17:27:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-12-07T17:27:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "81fcf637aa609ce3",
+      "medio_titular": "BBC News — World",
+      "titular": "Ex estrella de fútbol sudafricana encontrada asesinada en Johannesburgo",
+      "titular_original": "Former South African football star found murdered in Johannesburg",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-07T17:16:57+00:00",
+      "actualizado": "2026-12-07T17:16:57+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-07T17:16:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c3a8f1559ae0c018",
+      "medio_titular": "BBC News — World",
+      "titular": "El asesino belga intercambia ropa con hija para escapar de la cárcel",
+      "titular_original": "Belgian murderer swaps clothes with daughter to escape prison",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-07T17:08:23+00:00",
+      "actualizado": "2026-12-07T17:08:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-07T17:08:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "470c00e5ddad4fff",
+      "medio_titular": "Meduza — English",
+      "titular": "Una estrella rusa TikTok con 5 millones de seguidores prendió fuego a tres coches de policía en Moscú. Los estafadores le habían dicho que era \"trabajo para el estado\"",
+      "titular_original": "A Russian TikTok star with 5 million followers set three police cars on fire in Moscow. Scammers had told her it was ‘work for the state.’",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-07T17:05:57+00:00",
+      "actualizado": "2026-12-07T17:05:57+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Estafas y fraudes",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/news/2026/12/07/a-russian-tiktok-star-with-5-million-followers-set-three-police-cars-on-fire-in-moscow-scammers-had-told-her-it-was-work-for-the-state",
+          "fecha": "2026-12-07T17:05:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b51594d0dd8fd133",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Ataque proetarra a la sede del PP en Baracaldo: «Muerte a la derecha, fascista muerto»",
+      "titular_original": "Ataque proetarra a la sede del PP en Baracaldo: «Muerte a la derecha, fascista muerto»",
+      "metodo_titular": "original",
+      "fecha": "2026-12-07T15:19:04+00:00",
+      "actualizado": "2026-12-07T15:19:04+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/ataque-proetarra-sede-del-pp-baracaldo-muerte-derecha-fascista-muerto-21357541",
+          "fecha": "2026-12-07T15:19:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6ae97fc680584a48",
+      "medio_titular": "elDiario.es",
+      "titular": "Un joven es asesinado en el centro de València al tratar de impedir una agresión sexual por un grupo de turistas",
+      "titular_original": "Un joven es asesinado en el centro de València al tratar de impedir una agresión sexual por un grupo de turistas",
+      "metodo_titular": "original",
+      "fecha": "2026-12-07T14:51:22+00:00",
+      "actualizado": "2026-12-07T14:51:22+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Agresiones sexuales",
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/comunitat-valenciana/valencia/joven-asesinado-centro-valencia-tratar-impedir-agresion-sexual-grupo-turistas_1_13721414.html",
+          "fecha": "2026-12-07T14:51:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1bd2346a24770a9c",
+      "medio_titular": "20minutos",
+      "titular": "La red de Sito Miñanco ya no apunta solo a Colombia: detenidos varios traficantes balcánicos en la operación",
+      "titular_original": "La red de Sito Miñanco ya no apunta solo a Colombia: detenidos varios traficantes balcánicos en la operación",
+      "metodo_titular": "original",
+      "fecha": "2026-12-07T13:40:21+00:00",
+      "actualizado": "2026-12-07T13:40:21+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "COLOMBIA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/nacional/red-sito-minanco-ya-no-apunta-solo-colombia-detenidos-varios-traficantes-balcanicos-operacion-contra-narco_7070545_0.html",
+          "fecha": "2026-12-07T13:40:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "01c6ff9303f19bf4",
+      "medio_titular": "NPR — Noticias",
+      "titular": "Juicio de pena de muerte para pistolero en el supermercado de Buffalo",
+      "titular_original": "Death penalty trial for gunman in Buffalo supermarket mass shooting begins",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-07T09:44:28+00:00",
+      "actualizado": "2026-12-07T09:44:28+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "NPR — Noticias",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6067280/death-penalty-trial-for-gunman-in-buffalo-supermarket-mass-shooting-begins",
+          "fecha": "2026-12-07T09:44:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9455f57053bea52e",
+      "medio_titular": "Solo Novela Negra",
+      "titular": "Santiago Díaz, premio Alicante Noir 2026",
+      "titular_original": "Santiago Díaz, premio Alicante Noir 2026",
+      "metodo_titular": "original",
+      "fecha": "2026-12-07T09:36:45+00:00",
+      "actualizado": "2026-12-07T09:36:45+00:00",
+      "categoria": "FICCIÓN NEGROCRIMINAL",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Premios y concursos",
+        "Ficción negrocriminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Solo Novela Negra",
+          "url": "https://www.solonovelanegra.es/santiago-diaz-premio-alicante-noir-2026",
+          "fecha": "2026-12-07T09:36:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bd07d5b17a0ef34f",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Así cayó Sito Miñanco en A Guarda: una emboscada de madrugada, cinco toneladas de cocaína y una docena de detenidos",
+      "titular_original": "Así cayó Sito Miñanco en A Guarda: una emboscada de madrugada, cinco toneladas de cocaína y una docena de detenidos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-07T08:59:27+00:00",
+      "actualizado": "2026-12-07T08:59:27+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Narcotráfico",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/galicia/20261207/asi-cayo-sito-minanco-guarda-emboscada-madrugada-cinco-toneladas-cocaina-docena-detenidos_489279.html",
+          "fecha": "2026-12-07T08:59:27+00:00"
+        }
+      ]
+    },
     {
       "id": "5d204b37e11adebd",
       "medio_titular": "Infobae — RSS",
@@ -210,8 +722,8 @@
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
-        "Narcotráfico",
-        "Investigación policial"
+        "Investigación policial",
+        "Narcotráfico"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -332,8 +844,8 @@
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
-        "Narcotráfico",
-        "Investigación policial"
+        "Investigación policial",
+        "Narcotráfico"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -405,8 +917,8 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Narcotráfico",
-        "Investigación policial"
+        "Investigación policial",
+        "Narcotráfico"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -600,8 +1112,8 @@
       "region": "ESPAÑA",
       "pais": "ESPAÑA",
       "temas": [
-        "Investigación policial",
-        "Violencia en la pareja"
+        "Violencia en la pareja",
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -707,9 +1219,9 @@
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
+        "Violencia en la pareja",
         "Homicidios y asesinatos",
-        "Investigación policial",
-        "Violencia en la pareja"
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -3185,9 +3697,9 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
+        "Violencia en la pareja",
         "Homicidios y asesinatos",
-        "Juicios",
-        "Violencia en la pareja"
+        "Juicios"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],

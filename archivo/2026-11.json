@@ -1,6 +1,6 @@
 {
   "mes": "2026-11",
-  "total": 387,
+  "total": 388,
   "noticias": [
     {
       "id": "ed8e9e1538039ef9",
@@ -4208,6 +4208,30 @@
         }
       ],
       "pais": null
+    },
+    {
+      "id": "679e00eff6765f1f",
+      "medio_titular": "elDiario.es",
+      "titular": "Protegerse ante las ciberestafas: la guía definitiva para comprar online con seguridad",
+      "titular_original": "Protegerse ante las ciberestafas: la guía definitiva para comprar online con seguridad",
+      "metodo_titular": "original",
+      "fecha": "2026-11-26T04:00:42+00:00",
+      "actualizado": "2026-11-26T04:00:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/edcreativo/protegerse-ciberestafas-guia-definitiva-comprar-online-seguridad_1_13686093.html",
+          "fecha": "2026-11-26T04:00:42+00:00"
+        }
+      ]
     },
     {
       "id": "dc7847c157c34247",

@@ -2,7 +2,7 @@
   "meses": [
     {
       "mes": "2026-12",
-      "total": 280,
+      "total": 301,
       "expedientes": [
         "caso-epstein",
         "extremismo-nihilista-violento"
@@ -18,11 +18,13 @@
         "Desapariciones",
         "Estafas y fraudes",
         "Extremismo nihilista violento",
+        "Ficción negrocriminal",
         "Homicidios y asesinatos",
         "Informática forense",
         "Investigación policial",
         "Juicios",
         "Narcotráfico",
+        "Premios y concursos",
         "Robos y atracos",
         "Terrorismo y extremismo",
         "Violencia en la pareja"
@@ -37,18 +39,20 @@
         "ALEMANIA",
         "ARGENTINA",
         "CHINA",
+        "COLOMBIA",
         "ESPAÑA",
         "ESTADOS UNIDOS",
         "FRANCIA",
         "ITALIA",
         "MÉXICO",
+        "PERÚ",
         "REINO UNIDO",
         "RUSIA"
       ]
     },
     {
       "mes": "2026-11",
-      "total": 387,
+      "total": 388,
       "expedientes": [
         "caso-epstein",
         "extremismo-nihilista-violento",
