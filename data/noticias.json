@@ -1,7 +1,538 @@
 {
-  "actualizado": "2026-12-07T20:51:17+00:00",
-  "total": 490,
+  "actualizado": "2026-12-08T19:36:46+00:00",
+  "total": 513,
   "noticias": [
+    {
+      "id": "1b8e40f86cc8f422",
+      "medio_titular": "Infobae — RSS",
+      "titular": "‘Bruno Mars The Romantic Tour’ en CDMX deja 14 detenidos por reventa de boletos y robo de celulares",
+      "titular_original": "‘Bruno Mars The Romantic Tour’ en CDMX deja 14 detenidos por reventa de boletos y robo de celulares",
+      "metodo_titular": "original",
+      "fecha": "2026-12-08T19:23:39+00:00",
+      "actualizado": "2026-12-08T19:23:39+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Robos y atracos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/08/bruno-mars-the-romantic-tour-en-cdmx-deja-14-detenidos-por-reventa-de-boletos-y-robo-de-celulares",
+          "fecha": "2026-12-08T19:23:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "30f45ba05e8410a0",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Hallan muerta a la turista argentina desaparecida en un cerro de la Patagonia",
+      "titular_original": "Hallan muerta a la turista argentina desaparecida en un cerro de la Patagonia",
+      "metodo_titular": "original",
+      "fecha": "2026-12-08T19:17:20+00:00",
+      "actualizado": "2026-12-08T19:17:20+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "ARGENTINA",
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/08/hallan-muerta-a-la-turista-argentina-desaparecida-en-un-cerro-de-la-patagonia",
+          "fecha": "2026-12-08T19:17:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "75ab043e6ec7947a",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Encontraron el cuerpo sin vida de Romina Soledad Lescano Díaz, la turista desaparecida en El Calafate",
+      "titular_original": "Encontraron el cuerpo sin vida de Romina Soledad Lescano Díaz, la turista desaparecida en El Calafate",
+      "metodo_titular": "original",
+      "fecha": "2026-12-08T19:05:15+00:00",
+      "actualizado": "2026-12-08T19:05:15+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/08/encontraron-muerta-a-la-turista-de-38-anos-que-habia-desaparecido-en-el-calafate",
+          "fecha": "2026-12-08T19:05:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7ea9066e59362dbf",
+      "medio_titular": "The Guardian — World",
+      "titular": "Abogado dice que no hay evidencia de que el asesinato del chef de Nueva York fue un crimen de odio",
+      "titular_original": "Lawyer says there’s no evidence New York chef’s subway killing was a hate crime",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-08T18:34:15+00:00",
+      "actualizado": "2026-12-08T18:34:15+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence",
+          "fecha": "2026-12-08T18:34:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3a33ade920708521",
+      "medio_titular": "Meduza — English",
+      "titular": "Durante años, los comediantes rusos bromearon sobre violación y abuso infantil en YouTube para reírse mucho. Ahora los clips están resurfacing — y costando a sus patrocinadores y shows",
+      "titular_original": "For years, Russian comedians joked about rape and child abuse on YouTube to big laughs. Now the clips are resurfacing — and costing them their sponsors and shows.",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-08T18:24:02+00:00",
+      "actualizado": "2026-12-08T18:24:02+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Agresiones sexuales",
+        "Violencia familiar"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/feature/2026/12/08/for-years-russian-comedians-joked-about-rape-and-child-abuse-on-youtube-to-big-laughs-now-the-clips-are-resurfacing-and-costing-them-their-sponsors-and-shows",
+          "fecha": "2026-12-08T18:24:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6d5bd02c0bed99be",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "Hezbolá convoca para este miércoles una huelga general contra \"la corrupción y el nepotismo\" del Gobierno libanés",
+      "titular_original": "Hezbolá convoca para este miércoles una huelga general contra \"la corrupción y el nepotismo\" del Gobierno libanés",
+      "metodo_titular": "original",
+      "fecha": "2026-12-08T17:55:48+00:00",
+      "actualizado": "2026-12-08T17:55:48+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-hezbola-convoca-miercoles-huelga-general-contra-corrupcion-nepotismo-gobierno-libanes-20261208185548.html",
+          "fecha": "2026-12-08T17:55:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "02a37a73bde4c47c",
+      "medio_titular": "The Guardian — UK",
+      "titular": "Dos arrestados por negligencia sospechosa después del cuerpo del niño de cuatro años encontrado en Guildford pond",
+      "titular_original": "Two arrested for suspected neglect after four-year-old boy’s body found in Guildford pond",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-08T17:46:45+00:00",
+      "actualizado": "2026-12-08T17:46:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/08/two-arrested-suspected-neglect-four-year-old-boy-body-found-guildford-pond",
+          "fecha": "2026-12-08T17:46:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c50ce7ef30bb4ea4",
+      "medio_titular": "20minutos",
+      "titular": "Prisión para el detenido por la muerte de un compañero de trabajo en Santander",
+      "titular_original": "Prisión para el detenido por la muerte de un compañero de trabajo en Santander",
+      "metodo_titular": "original",
+      "fecha": "2026-12-08T17:03:42+00:00",
+      "actualizado": "2026-12-08T17:03:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cantabria/prision-para-detenido-por-muerte-un-companero-trabajo-santander_7070862_0.html",
+          "fecha": "2026-12-08T17:03:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b3a2db1c2a757ee0",
+      "medio_titular": "The Guardian — UK",
+      "titular": "Boy, 14, declarado culpable de asesinar a Lilly Jones en el sur de Gales",
+      "titular_original": "Boy, 14, found guilty of murdering Lilly Jones in south Wales",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-08T16:54:39+00:00",
+      "actualizado": "2026-12-08T16:54:39+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/08/boy-14-guilty-murdering-lilly-jones-blaina-south-wales",
+          "fecha": "2026-12-08T16:54:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "56822d1b5093a708",
+      "medio_titular": "BBC News — World",
+      "titular": "Atleta etíope Frehiwot Gesese encontrado muerto en casa",
+      "titular_original": "Ethiopian athlete Frehiwot Gesese found killed at home",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-08T16:42:33+00:00",
+      "actualizado": "2026-12-08T16:42:33+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-08T16:42:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "12f84c7e6d894c5f",
+      "medio_titular": "20minutos",
+      "titular": "El joven español detenido por el ICE relata su encierro tras regresar: \"Lo peor era no saber qué iba a pasar\"",
+      "titular_original": "El joven español detenido por el ICE relata su encierro tras regresar: \"Lo peor era no saber qué iba a pasar\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-08T16:11:18+00:00",
+      "actualizado": "2026-12-08T16:11:18+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cataluna/joven-catalan-detenido-por-ice-eeuu-relata-su-encierro-tras-regresar-espana-peor-era-no-saber-que-pasaria_7070833_0.html",
+          "fecha": "2026-12-08T16:11:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b19c224343a40813",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Bofetón de escándalo al multimillonario francés Vincent Bolloré antes de un juicio por corrupción",
+      "titular_original": "Bofetón de escándalo al multimillonario francés Vincent Bolloré antes de un juicio por corrupción",
+      "metodo_titular": "original",
+      "fecha": "2026-12-08T15:00:15+00:00",
+      "actualizado": "2026-12-08T15:00:15+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/internacional/20261208/bofeton-multimillonario-frances-vincent-bollore-antes-juicio-corrupcion_489587.html",
+          "fecha": "2026-12-08T15:00:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "aea7412105143d46",
+      "medio_titular": "Meduza — English",
+      "titular": "Un edificio de apartamentos colapsó en Rusia, matando al menos cuatro personas. Las autoridades tomaron una semana para revelar el número de muertos, y los rumores son desconcertados de que un jet militar chocó contra él",
+      "titular_original": "An apartment building collapsed in Russia, killing at least four people. Authorities took a week to reveal the death toll — and rumors are swirling that a military jet crashed into it.",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-08T14:36:27+00:00",
+      "actualizado": "2026-12-08T14:36:27+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/feature/2026/12/08/an-apartment-building-collapsed-in-russia-killing-at-least-four-people-authorities-took-a-week-to-reveal-the-death-toll-and-rumors-are-swirling-that-a-military-jet-crashed-into-it",
+          "fecha": "2026-12-08T14:36:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "abba208b5f91a857",
+      "medio_titular": "BBC News — World",
+      "titular": "Cargos contra sospechosos adolescentes en el asesinato de Liang Jie Cai en Nueva York",
+      "titular_original": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-08T12:34:08+00:00",
+      "actualizado": "2026-12-08T12:34:08+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-08T12:34:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fba700bf1b3a4c55",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Ataque proetarra en Álava: lanzan petardos contra la casa de un ertzaina al grito de «¡zipaio!»",
+      "titular_original": "Ataque proetarra en Álava: lanzan petardos contra la casa de un ertzaina al grito de «¡zipaio!»",
+      "metodo_titular": "original",
+      "fecha": "2026-12-08T12:26:15+00:00",
+      "actualizado": "2026-12-08T12:26:15+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/ataque-proetarra-alava-lanzan-petardos-contra-casa-ertzaina-grito-cipayo-21360080",
+          "fecha": "2026-12-08T12:26:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "85d2c972221c76f3",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Operación Cayena: nueve detenidos en Palma por ofrecer droga a menores a cambio de sexo en un 'after' ilegal",
+      "titular_original": "Operación Cayena: nueve detenidos en Palma por ofrecer droga a menores a cambio de sexo en un 'after' ilegal",
+      "metodo_titular": "original",
+      "fecha": "2026-12-08T12:19:45+00:00",
+      "actualizado": "2026-12-08T12:19:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/baleares/20261208/operacion-cayena-nueve-detenidos-palma-ofrecer-droga-menores-cambio-sexo-after-ilegal_489558.html",
+          "fecha": "2026-12-08T12:19:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f5ff2612423ac397",
+      "medio_titular": "El Debate — Portada",
+      "titular": "El Papa alerta contra la corrupción que «deshumaniza» y apela a la «santa audacia» en la fiesta de la Inmaculada",
+      "titular_original": "El Papa alerta contra la corrupción que «deshumaniza» y apela a la «santa audacia» en la fiesta de la Inmaculada",
+      "metodo_titular": "original",
+      "fecha": "2026-12-08T11:15:16+00:00",
+      "actualizado": "2026-12-08T11:15:16+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/religion/vaticano/20261208/papa-alerta-contra-corrupcion-deshumaniza-apela-santa-audacia-fiesta-inmaculada_489534.html",
+          "fecha": "2026-12-08T11:15:16+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dc670b63c4b99cc7",
+      "medio_titular": "elDiario.es",
+      "titular": "Salvamento suspende el operativo de búsqueda de los cuatro migrantes desaparecidos en Gran Canaria",
+      "titular_original": "Salvamento suspende el operativo de búsqueda de los cuatro migrantes desaparecidos en Gran Canaria",
+      "metodo_titular": "original",
+      "fecha": "2026-12-08T10:00:26+00:00",
+      "actualizado": "2026-12-08T10:00:26+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/canariasahora/migraciones/salvamento-suspende-operativo-busqueda-cuatro-migrantes-desaparecidos-gran-canaria_1_13722290.html",
+          "fecha": "2026-12-08T10:00:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3bb0a868f6e9e9fa",
+      "medio_titular": "The Guardian — UK",
+      "titular": "Los adultos que tienen relaciones sexuales con menores de 16 años se enfrentan a cargos de violación independientemente del consentimiento",
+      "titular_original": "Adults who have sex with under-16s face rape charge regardless of consent",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-08T08:57:24+00:00",
+      "actualizado": "2026-12-08T08:57:24+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/society/2026/dec/08/adults-sex-children-under-16s-rape-charge-consent",
+          "fecha": "2026-12-08T08:57:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "106b78a551f09629",
+      "medio_titular": "20minutos",
+      "titular": "Un detenido con 18 armas de guerra destinadas a cometer 'vuelcos' de droga de varias bandas de narcos",
+      "titular_original": "Un detenido con 18 armas de guerra destinadas a cometer 'vuelcos' de droga de varias bandas de narcos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-08T08:41:41+00:00",
+      "actualizado": "2026-12-08T08:41:41+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/huelva/un-detenido-con-18-armas-guerra-118-granadas-destinadas-cometer-vuelcos-droga-otras-bandas-narcotraficantes_7070711_0.html",
+          "fecha": "2026-12-08T08:41:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5732cc34997df7ff",
+      "medio_titular": "The Guardian — World",
+      "titular": "Vietnam presenta planes para una torre Trump de 86 pisos en Hanoi, lo que lo convierte en el rascacielos más alto de la ciudad",
+      "titular_original": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-08T01:19:54+00:00",
+      "actualizado": "2026-12-08T01:19:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
+          "fecha": "2026-12-08T01:19:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5cea5fa72f557829",
+      "medio_titular": "elDiario.es",
+      "titular": "El Supremo suspende seis meses a un policía por usar una \"fuerza excesiva\" contra un detenido",
+      "titular_original": "El Supremo suspende seis meses a un policía por usar una \"fuerza excesiva\" contra un detenido",
+      "metodo_titular": "original",
+      "fecha": "2026-12-07T21:10:06+00:00",
+      "actualizado": "2026-12-07T21:10:06+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/supremo-suspende-seis-meses-policia-fuerza-excesiva-detenido_1_13668416.html",
+          "fecha": "2026-12-07T21:10:06+00:00"
+        }
+      ]
+    },
     {
       "id": "5ad26c877cce9a90",
       "medio_titular": "Infobae — RSS",
@@ -96,6 +627,30 @@
           "medio": "BBC News — World",
           "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
           "fecha": "2026-12-07T20:04:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1fc9d3417260330e",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Dos hombres mueren asesinados esta madrugada en el distrito madrileño de Tetuán, uno degollado junto a una discoteca y otro tiroteado en un piso",
+      "titular_original": "Dos hombres mueren asesinados esta madrugada en el distrito madrileño de Tetuán, uno degollado junto a una discoteca y otro tiroteado en un piso",
+      "metodo_titular": "original",
+      "fecha": "2026-12-07T19:54:03+00:00",
+      "actualizado": "2026-12-07T19:54:03+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/madrid/2026/12/07/6b16625de85ece7f7f8b4570.html",
+          "fecha": "2026-12-07T19:54:03+00:00"
         }
       ]
     },
@@ -223,7 +778,7 @@
     {
       "id": "c3a8f1559ae0c018",
       "medio_titular": "BBC News — World",
-      "titular": "El asesino belga intercambia ropa con hija para escapar de la cárcel",
+      "titular": "El asesino belga intercambia ropa con hija para escapar de la prisión",
       "titular_original": "Belgian murderer swaps clothes with daughter to escape prison",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-07T17:08:23+00:00",
@@ -378,8 +933,8 @@
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
-        "Premios y concursos",
-        "Ficción negrocriminal"
+        "Ficción negrocriminal",
+        "Premios y concursos"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -413,6 +968,31 @@
           "medio": "El Debate — Portada",
           "url": "https://www.eldebate.com/espana/galicia/20261207/asi-cayo-sito-minanco-guarda-emboscada-madrugada-cinco-toneladas-cocaina-docena-detenidos_489279.html",
           "fecha": "2026-12-07T08:59:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cd7343af69288079",
+      "medio_titular": "20minutos",
+      "titular": "Exculpada una melillense investigada por estafas tras descubrir que falsificaron su DNI con IA",
+      "titular_original": "Exculpada una melillense investigada por estafas tras descubrir que falsificaron su DNI con IA",
+      "metodo_titular": "original",
+      "fecha": "2026-12-06T21:34:16+00:00",
+      "actualizado": "2026-12-06T21:34:16+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/melilla/exculpada-melillense-investigada-estafas-juzgados-descubrir-falsificaron-dni-ia_7070418_0.html",
+          "fecha": "2026-12-06T21:34:16+00:00"
         }
       ]
     },
@@ -490,31 +1070,6 @@
       ]
     },
     {
-      "id": "cd7343af69288079",
-      "medio_titular": "20minutos",
-      "titular": "Exculpada una melillense investigada por estafas tras descubrir que falsificaron su DNI con IA",
-      "titular_original": "Exculpada una melillense investigada por estafas tras descubrir que falsificaron su DNI con IA",
-      "metodo_titular": "original",
-      "fecha": "2026-12-06T21:34:16+00:00",
-      "actualizado": "2026-12-06T21:34:16+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/melilla/exculpada-melillense-investigada-estafas-juzgados-descubrir-falsificaron-dni-ia_7070418_0.html",
-          "fecha": "2026-12-06T21:34:16+00:00"
-        }
-      ]
-    },
-    {
       "id": "d1962dbf01883203",
       "medio_titular": "OKDIARIO — España",
       "titular": "Detenido de nuevo Sito Miñanco en una macrooperación contra el narcotráfico con miles de kilos de cocaína en Galicia",
@@ -566,7 +1121,7 @@
     {
       "id": "d64e9417dc3f13ab",
       "medio_titular": "BBC News — World",
-      "titular": "Docenas asesinadas en ataques en la meseta nigeriana, dice el grupo local",
+      "titular": "Docenas muertas en ataques en la meseta nigeriana, dice el grupo local",
       "titular_original": "Dozens killed in attacks in Nigerian plateau, local group says",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-06T17:18:08+00:00",
@@ -697,8 +1252,8 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Investigación policial",
-        "Narcotráfico"
+        "Narcotráfico",
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -713,7 +1268,7 @@
     {
       "id": "ef98b1f79e19b27e",
       "medio_titular": "BBC News — World",
-      "titular": "Los neoyorquinos marchan para honrar al chef inmigrante asesinado en el ataque al metro",
+      "titular": "Los neoyorquinos marchan para honrar al chef inmigrante asesinado en el ataque del metro",
       "titular_original": "New Yorkers march to honour immigrant chef killed in subway attack",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-06T16:45:33+00:00",
@@ -888,7 +1443,7 @@
     {
       "id": "fc271103e26bfa71",
       "medio_titular": "The Guardian — World",
-      "titular": "Ex soldado nombrado como rehén australiano asesinado por militantes en la mina de Pakistán",
+      "titular": "Ex soldado nombrado como rehén australiano asesinado por militantes en la mina pakistaní",
       "titular_original": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-06T09:43:22+00:00",
@@ -1057,7 +1612,7 @@
     {
       "id": "6fc859801a01dc04",
       "medio_titular": "The Guardian — World",
-      "titular": "“Su vida no era barata”: la marcha de la ciudad de Nueva York honra al chef muerto en el ataque del metro",
+      "titular": "‘Su vida no era barata’: la marcha de la ciudad de Nueva York honra al chef muerto en el ataque del metro",
       "titular_original": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-05T22:36:01+00:00",
@@ -2530,7 +3085,7 @@
     {
       "id": "8fed7f44067c4eaf",
       "medio_titular": "Meduza — English",
-      "titular": "Durante ocho años, sólo podían verse en la corte. Ahora las hermanas Khachaturyan —que mataron a su padre abusivo en defensa propia— son libres, y juntos de nuevo",
+      "titular": "Durante ocho años, se veían solo en la corte. Ahora las hermanas Khachaturyan —que mataron a su padre abusivo en defensa propia— son libres, y juntos de nuevo",
       "titular_original": "For eight years, they could see one another only in court. Now the Khachaturyan sisters — who killed their abusive father in self-defense — are free, and together again.",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-03T20:38:15+00:00",
@@ -5230,7 +5785,7 @@
     {
       "id": "4a171a308c3ce1f1",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "El ex Presidente Filipino Duterte se enfrenta al juicio de la Corte Penal Internacional por asesinatos durante su guerra contra las drogas",
+      "titular": "El ex presidente filipino Duterte se enfrenta al juicio de la Corte Penal Internacional por asesinatos durante su guerra contra las drogas",
       "titular_original": "Former Philippine President Duterte faces ICC trial over killings during his war on drugs",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-30T08:47:00+00:00",
@@ -6361,7 +6916,7 @@
     {
       "id": "30ba162ec0f7fbce",
       "medio_titular": "NPR — Noticias",
-      "titular": "La estrella del cine francés Gérard Depardieu ordenó ser juzgada por violación y agresión sexual",
+      "titular": "La estrella del cine francés Gérard Depardieu ordenó someterse a juicio por violación y agresión sexual",
       "titular_original": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-27T11:49:50+00:00",
@@ -6655,7 +7210,7 @@
     {
       "id": "becee24b00b3625f",
       "medio_titular": "The Guardian — World",
-      "titular": "Ex piloto de la RAAF condenado por asesinato después de la muerte de su esposa en un accidente de cortacéspedes",
+      "titular": "El ex piloto de la RAAF condenado por asesinato después de la muerte de su esposa como accidente de cortacéspedes",
       "titular_original": "Former RAAF pilot convicted of murder after staging wife’s death as lawnmower accident",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-27T04:56:32+00:00",
@@ -7104,7 +7659,7 @@
     {
       "id": "79582c328d349801",
       "medio_titular": "Forensic Focus",
-      "titular": "Automatización de flujos de trabajo forenses: Atola TaskForce 2 API web + Autopsia",
+      "titular": "Automatización de flujos de trabajo forenses: Atola TaskForce 2 Web API + Autopsia",
       "titular_original": "Automating Forensic Workflows: Atola TaskForce 2 Web API + Autopsy",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T12:31:26+00:00",
@@ -7204,7 +7759,7 @@
     {
       "id": "deb2d0b9b0c2fe2d",
       "medio_titular": "ANSA — English",
-      "titular": "Hombre asesinos compañero entonces se tira de viaducto usado en femicidios pasados",
+      "titular": "Hombre asesinos compañero entonces se tira de viaducto usado en femicidio pasado",
       "titular_original": "Man murders partner then throws himself off viaduct used in past femicide",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T11:06:02+00:00",
@@ -7228,7 +7783,7 @@
     {
       "id": "050a7bbb98880cbe",
       "medio_titular": "Meduza — English",
-      "titular": "Comandante Adjunto de las Fuerzas Aeroespaciales de Rusia arrestado por cargos de soborno en medio de una represión continua contra altos funcionarios militares",
+      "titular": "Comandante Adjunto de las Fuerzas Aeroespaciales de Rusia arrestado por cargos de soborno en medio de represión continua contra altos funcionarios militares",
       "titular_original": "Deputy commander of Russia’s Aerospace Forces arrested on bribery charges amid ongoing crackdown on senior military officials",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T10:32:09+00:00",
@@ -7959,7 +8514,7 @@
     {
       "id": "5c5850aadf3f9341",
       "medio_titular": "The Guardian — UK",
-      "titular": "Turista suizo asesinado y británico y americanos heridos por elefantes en Camerún",
+      "titular": "Turista suizo asesinado y británicos y estadounidenses heridos por elefantes en Camerún",
       "titular_original": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-25T14:03:18+00:00",
@@ -8667,7 +9222,7 @@
     {
       "id": "17784998fd4d157d",
       "medio_titular": "The Guardian — UK",
-      "titular": "Dos detenidos después del presunto robo en casa de Prince y Princess of Wales",
+      "titular": "Dos detenidos después de presuntos robos en casa de Prince y Princess of Wales",
       "titular_original": "Two arrested after suspected burglary at home of Prince and Princess of Wales",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-24T15:43:25+00:00",
@@ -9551,7 +10106,7 @@
     {
       "id": "f47bca55e94b1adf",
       "medio_titular": "The Guardian — World",
-      "titular": "Al menos 24 muertos y docenas desaparecidos en el fuego de fábrica de confitería en Indonesia",
+      "titular": "Al menos 24 muertos y decenas desaparecidos en el fuego de fábrica de confitería en Indonesia",
       "titular_original": "At least 24 killed and dozens missing in confectionery factory fire in Indonesia",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-23T05:45:12+00:00",
@@ -9575,7 +10130,7 @@
     {
       "id": "84cde718517c078d",
       "medio_titular": "The Guardian — World",
-      "titular": "El amor hizo un tonto de Beau Lamarre-Condon pero no lo hizo un asesino, la defensa argumenta",
+      "titular": "El amor hizo un tonto de Beau Lamarre-Condon pero no lo convirtió en un asesino, la defensa argumenta",
       "titular_original": "Love made a fool of Beau Lamarre-Condon but did not make him a murderer, defence argues",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-23T04:34:11+00:00",
