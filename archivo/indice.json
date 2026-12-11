@@ -2,10 +2,11 @@
   "meses": [
     {
       "mes": "2026-12",
-      "total": 365,
+      "total": 404,
       "expedientes": [
         "caso-epstein",
-        "extremismo-nihilista-violento"
+        "extremismo-nihilista-violento",
+        "luigi-mangione"
       ],
       "temas": [
         "ADN y genética forense",
@@ -24,6 +25,7 @@
         "Investigación policial",
         "Juicios",
         "Narcotráfico",
+        "Novedades editoriales",
         "Premios y concursos",
         "Robos y atracos",
         "Terrorismo y extremismo",

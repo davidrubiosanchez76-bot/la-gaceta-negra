@@ -1,7 +1,767 @@
 {
-  "actualizado": "2026-12-09T22:32:05+00:00",
-  "total": 537,
+  "actualizado": "2026-12-11T00:17:28+00:00",
+  "total": 569,
   "noticias": [
+    {
+      "id": "06bc3207051b0fcd",
+      "medio_titular": "Infobae — RSS",
+      "titular": "El crimen organizado se consolida como la principal amenaza regional para la gobernabilidad, la seguridad y la inversión",
+      "titular_original": "El crimen organizado se consolida como la principal amenaza regional para la gobernabilidad, la seguridad y la inversión",
+      "metodo_titular": "original",
+      "fecha": "2026-12-11T00:02:31+00:00",
+      "actualizado": "2026-12-11T00:02:31+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Crimen organizado"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/america-latina/2026/12/11/el-crimen-organizado-se-consolida-como-la-principal-amenaza-regional-para-la-gobernabilidad-la-seguridad-y-la-inversion",
+          "fecha": "2026-12-11T00:02:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fafe7a7965d6c582",
+      "medio_titular": "Infobae — RSS",
+      "titular": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy jueves 10 de diciembre: protesta de repartidores termina con un detenido por disparar un arma de fuego",
+      "titular_original": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy jueves 10 de diciembre: protesta de repartidores termina con un detenido por disparar un arma de fuego",
+      "metodo_titular": "original",
+      "fecha": "2026-12-10T23:57:10+00:00",
+      "actualizado": "2026-12-10T23:57:10+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/10/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-jueves-10-de-diciembre",
+          "fecha": "2026-12-10T23:57:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "67fbff1e220f611b",
+      "medio_titular": "Infobae — RSS",
+      "titular": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy jueves 10 de diciembre: Fernando “N” enfrenta proceso por feminicidio en 2019, arrojó a su pareja desde un tercer piso en Cuauhtémoc",
+      "titular_original": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy jueves 10 de diciembre: Fernando “N” enfrenta proceso por feminicidio en 2019, arrojó a su pareja desde un tercer piso en Cuauhtémoc",
+      "metodo_titular": "original",
+      "fecha": "2026-12-10T23:50:58+00:00",
+      "actualizado": "2026-12-10T23:50:58+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Violencia en la pareja",
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/10/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-jueves-10-de-diciembre-estos-son-los-narcos-que-han-sido-detenidos-en-diciembre",
+          "fecha": "2026-12-10T23:50:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "31a7211e59582c46",
+      "medio_titular": "20minutos",
+      "titular": "Nestlé denuncia un ciberataque con robo de datos de empleados y consumidores",
+      "titular_original": "Nestlé denuncia un ciberataque con robo de datos de empleados y consumidores",
+      "metodo_titular": "original",
+      "fecha": "2026-12-10T20:09:04+00:00",
+      "actualizado": "2026-12-10T20:09:04+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Robos y atracos",
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/nestle-denuncia-un-ciberataque-con-robo-datos-empleados-consumidores_7071967_0.html",
+          "fecha": "2026-12-10T20:09:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3219c5d0faa86516",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Anne Carson recoge con botas de 'cowboy' el Premio Nobel de Literatura de manos del rey de Suecia",
+      "titular_original": "Anne Carson recoge con botas de 'cowboy' el Premio Nobel de Literatura de manos del rey de Suecia",
+      "metodo_titular": "original",
+      "fecha": "2026-12-10T19:12:55+00:00",
+      "actualizado": "2026-12-10T19:12:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/cultura/20261210/anne-carson-recoge-botas-cowboy-premio-nobel-literatura-manos-rey-suecia_490508.html",
+          "fecha": "2026-12-10T19:12:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f73d66bc00a052a6",
+      "medio_titular": "ANSA — English",
+      "titular": "Se confirmó la vida del ex comandante de policía en el asesinato policial",
+      "titular_original": "Life term upheld for former police commander in cop murder",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-10T18:40:33+00:00",
+      "actualizado": "2026-12-10T18:40:33+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "ANSA — English",
+          "url": "https://www.ansa.it/english/news/general_news/2026/12/10/life-term-upheld-for-former-police-commander-in-cop-murder_6d3824af-cd61-4148-bb30-c1c849609e2f.html",
+          "fecha": "2026-12-10T18:40:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a279f56b6aaae1d6",
+      "medio_titular": "20minutos",
+      "titular": "La Guardia Civil detiene en Cárcer al preso fugado de la prisión de Picassent el lunes",
+      "titular_original": "La Guardia Civil detiene en Cárcer al preso fugado de la prisión de Picassent el lunes",
+      "metodo_titular": "original",
+      "fecha": "2026-12-10T17:58:37+00:00",
+      "actualizado": "2026-12-10T17:58:37+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/comunidad-valenciana/valencia/guardia-civil-detiene-carcer-preso-fugado-prision-picassent-lunes_7071918_0.html",
+          "fecha": "2026-12-10T17:58:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4fdb4b4e11c5fc61",
+      "medio_titular": "20minutos",
+      "titular": "Detienen a 33 personas en Valencia, Oviedo y Algeciras por la presunta trama de corrupción portuaria",
+      "titular_original": "Detienen a 33 personas en Valencia, Oviedo y Algeciras por la presunta trama de corrupción portuaria",
+      "metodo_titular": "original",
+      "fecha": "2026-12-10T17:50:02+00:00",
+      "actualizado": "2026-12-10T17:50:02+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Corrupción",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/comunidad-valenciana/valencia/detenidas-33-personas-por-nueva-trama-narcotrafico-que-afecta-los-puertos-valencia-oviedo-canarias_7071903_0.html",
+          "fecha": "2026-12-10T17:50:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "adefc101e3a867a9",
+      "medio_titular": "Meduza — English",
+      "titular": "Reuters identifica a seis empleados asesinados en la explosión accidental de la semana pasada en el laboratorio de armas nucleares de Rusia. Dos científicos habían estado trabajando en sistemas experimentales para el Ministerio de Defensa",
+      "titular_original": "Reuters identifies six employees killed in last week’s accidental blast at Russia’s top nuclear weapons lab. Two scientists had been working on experimental systems for the Defense Ministry.",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-10T17:20:50+00:00",
+      "actualizado": "2026-12-10T17:20:50+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/feature/2026/12/10/reuters-identifies-six-employees-killed-in-last-week-s-accidental-blast-at-russia-s-top-nuclear-weapons-lab-two-scientists-had-been-working-on-experimental-systems-for-the-defense-ministry",
+          "fecha": "2026-12-10T17:20:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cf052e086e769f6a",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Seis años de desfalco en la sombra: detenida la secretaria de un taller de Valencia por estafar 400.000 euros",
+      "titular_original": "Seis años de desfalco en la sombra: detenida la secretaria de un taller de Valencia por estafar 400.000 euros",
+      "metodo_titular": "original",
+      "fecha": "2026-12-10T17:14:43+00:00",
+      "actualizado": "2026-12-10T17:14:43+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Estafas y fraudes",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261210/seis-anos-desfalco-sombra-detenida-secretaria-taller-valencia-estafar-400000-euros_490310.html",
+          "fecha": "2026-12-10T17:14:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a8cdcda8f84b5989",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "Detenido el ‘dos’ de la mayor naviera de China en la trama de narcos del Puerto de Valencia",
+      "titular_original": "Detenido el ‘dos’ de la mayor naviera de China en la trama de narcos del Puerto de Valencia",
+      "metodo_titular": "original",
+      "fecha": "2026-12-10T17:03:10+00:00",
+      "actualizado": "2026-12-10T17:03:10+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/comunidad-valenciana/2026-12-10/detenido-vicepresidente-cosco-narcotrafico-puerto-valencia",
+          "fecha": "2026-12-10T17:03:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8dd0b854819a3e93",
+      "medio_titular": "elDiario.es",
+      "titular": "Así cayó Sito Miñanco en A Guarda: 167 fardos de cocaína, una planeadora de 1.800 caballos y 15 detenidos",
+      "titular_original": "Así cayó Sito Miñanco en A Guarda: 167 fardos de cocaína, una planeadora de 1.800 caballos y 15 detenidos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-10T16:40:37+00:00",
+      "actualizado": "2026-12-10T16:40:37+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Narcotráfico",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/galicia/167-fardos-cocaina-planeadora-1-800-caballos-15-detenidos-cayo-sito-minanco-guarda_1_13728213.html",
+          "fecha": "2026-12-10T16:40:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e65e227b966b3f8a",
+      "medio_titular": "ANSA — English",
+      "titular": "Hombre, 21, confiesa el asesinato de un niño de 16 años en Milán",
+      "titular_original": "Man, 21, confesses to murder of 16-year-old boy in Milan",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-10T15:57:36+00:00",
+      "actualizado": "2026-12-10T15:57:36+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "ITALIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "ANSA — English",
+          "url": "https://www.ansa.it/english/news/general_news/2026/12/10/man-21-confesses-to-murder-of-16-year-old-boy-in-milan_da416f62-79f8-4bd1-aeb0-b38929813adc.html",
+          "fecha": "2026-12-10T15:57:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f36f7722f3701de5",
+      "medio_titular": "elDiario.es",
+      "titular": "El juez rechaza el argumento de la doble incriminación y permite que siga el juicio en Nueva York contra Luigi Mangione por asesinato",
+      "titular_original": "El juez rechaza el argumento de la doble incriminación y permite que siga el juicio en Nueva York contra Luigi Mangione por asesinato",
+      "metodo_titular": "original",
+      "fecha": "2026-12-10T15:12:51+00:00",
+      "actualizado": "2026-12-10T15:12:51+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [
+        "luigi-mangione"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/internacional/juez-rechaza-argumento-doble-incriminacion-permite-siga-juicio-nueva-york-luigi-mangione-asesinato_1_13727863.html",
+          "fecha": "2026-12-10T15:12:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "47c979b26f6e196a",
+      "medio_titular": "El Debate — Portada",
+      "titular": "El cardenal Ravasi recuerda que en ocasiones «es legítimo suspender cuidados» para evitar el «encarnizamiento terapéutico»",
+      "titular_original": "El cardenal Ravasi recuerda que en ocasiones «es legítimo suspender cuidados» para evitar el «encarnizamiento terapéutico»",
+      "metodo_titular": "original",
+      "fecha": "2026-12-10T14:51:06+00:00",
+      "actualizado": "2026-12-10T14:51:06+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/religion/iglesia/20261210/cardenal-ravasi-recuerda-ocasiones-legitimo-suspender-cuidados-evitar-encarnizamiento-terapeutico_490192.html",
+          "fecha": "2026-12-10T14:51:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5836af032f7f9245",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "La Fiscalía recurre el tercer grado penitenciario de la etarra Ainhoa Múgica Goñi, acusada de varios delitos de terrorismo",
+      "titular_original": "La Fiscalía recurre el tercer grado penitenciario de la etarra Ainhoa Múgica Goñi, acusada de varios delitos de terrorismo",
+      "metodo_titular": "original",
+      "fecha": "2026-12-10T14:23:11+00:00",
+      "actualizado": "2026-12-10T14:23:11+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Terrorismo y extremismo",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/10/6b1ab5cce85ece55668b45be.html",
+          "fecha": "2026-12-10T14:23:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4e7177036ed7209b",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "La Fiscalía recurre el tercer grado a la etarra Ainhoa Múgica por considerarla prematura",
+      "titular_original": "La Fiscalía recurre el tercer grado a la etarra Ainhoa Múgica por considerarla prematura",
+      "metodo_titular": "original",
+      "fecha": "2026-12-10T14:10:02+00:00",
+      "actualizado": "2026-12-10T14:10:02+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/tribunales/2026-12-10/fiscalia-recurso-tercer-grado-etarra-mugica",
+          "fecha": "2026-12-10T14:10:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dc7d470b76639da8",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "La Fiscalía alerta del aumento de la ciberdelincuencia y el narcotráfico en Andalucía",
+      "titular_original": "La Fiscalía alerta del aumento de la ciberdelincuencia y el narcotráfico en Andalucía",
+      "metodo_titular": "original",
+      "fecha": "2026-12-10T13:51:54+00:00",
+      "actualizado": "2026-12-10T13:51:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Narcotráfico",
+        "Ciberdelincuencia",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/tribunales/2026-12-10/fiscalia-aumento-ciberdelincuencia-narcotrafico-andalucia",
+          "fecha": "2026-12-10T13:51:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3f4fcb80e3fd27ac",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Detenida por encerrar a sus tres hijas sin luz ni comida, golpearlas y permitir que las agredieran sexualmente",
+      "titular_original": "Detenida por encerrar a sus tres hijas sin luz ni comida, golpearlas y permitir que las agredieran sexualmente",
+      "metodo_titular": "original",
+      "fecha": "2026-12-10T13:06:07+00:00",
+      "actualizado": "2026-12-10T13:06:07+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/10/6b1aa2cee85ece07498b4570.html",
+          "fecha": "2026-12-10T13:06:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c985d80b6f606903",
+      "medio_titular": "Forensic Focus",
+      "titular": "Belkasoft lanza DVR X para la forense de vídeo",
+      "titular_original": "Belkasoft Launches DVR X for Video Forensics",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-10T12:53:04+00:00",
+      "actualizado": "2026-12-10T12:53:04+00:00",
+      "categoria": "CRIME SCENE",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Criminalística"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Forensic Focus",
+          "url": "https://www.forensicfocus.com/news/belkasoft-launches-dvr-x-for-video-forensics",
+          "fecha": "2026-12-10T12:53:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "39f00223ce20cf0c",
+      "medio_titular": "Infobae — RSS",
+      "titular": "La dura crítica de Germán Leguía al arbitraje en la final de ida entre Universitario y Alianza Lima: “Lo del ‘Tunche’ es criminal”",
+      "titular_original": "La dura crítica de Germán Leguía al arbitraje en la final de ida entre Universitario y Alianza Lima: “Lo del ‘Tunche’ es criminal”",
+      "metodo_titular": "original",
+      "fecha": "2026-12-10T23:33:55+00:00",
+      "actualizado": "2026-12-10T23:33:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/peru/deportes/2026/12/10/la-dura-critica-de-german-leguia-al-arbitraje-en-la-final-de-ida-entre-universitario-y-alianza-lima-lo-del-tunche-es-criminal",
+          "fecha": "2026-12-10T23:33:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "640e424aaa167ea3",
+      "medio_titular": "BBC News — World",
+      "titular": "Nigeria exige justicia después de que la policía sudafricana mate a un ciudadano",
+      "titular_original": "Nigeria demands justice after citizen is shot dead by South African police",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-10T12:14:04+00:00",
+      "actualizado": "2026-12-10T12:14:04+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-10T12:14:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b98f632f8be8a13a",
+      "medio_titular": "elDiario.es",
+      "titular": "WhatsApp estrena una alerta para detectar estafas: cómo activarla y bloquear al remitente antes de responder",
+      "titular_original": "WhatsApp estrena una alerta para detectar estafas: cómo activarla y bloquear al remitente antes de responder",
+      "metodo_titular": "original",
+      "fecha": "2026-12-10T10:44:48+00:00",
+      "actualizado": "2026-12-10T10:44:48+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/consumoclaro/whatsapp-estrena-alerta-detectar-estafas-activarla-bloquear-remitente-responder_1_13726163.html",
+          "fecha": "2026-12-10T10:44:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c3ac65a248009257",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Detenidos en Ceuta tres subsaharianos acusados de agredir sexualmente a dos marroquíes",
+      "titular_original": "Detenidos en Ceuta tres subsaharianos acusados de agredir sexualmente a dos marroquíes",
+      "metodo_titular": "original",
+      "fecha": "2026-12-10T10:30:34+00:00",
+      "actualizado": "2026-12-10T10:30:34+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/10/6b1a7f1cfc6c83ed108b459b.html",
+          "fecha": "2026-12-10T10:30:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8ab6a0d8df400983",
+      "medio_titular": "The Moscow Times — English",
+      "titular": "La explosión de plantas nucleares rusas mató a científicos detrás del proyecto militar experimental – Reuters",
+      "titular_original": "Russian Nuclear Plant Blast Killed Scientists Behind Experimental Military Project – Reuters",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-10T10:03:48+00:00",
+      "actualizado": "2026-12-10T10:03:48+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Moscow Times — English",
+          "url": "https://www.themoscowtimes.com/2026/12/10/russian-nuclear-plant-blast-killed-scientists-behind-experimental-military-a812496",
+          "fecha": "2026-12-10T10:03:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5910dfaa13fe86a8",
+      "medio_titular": "Mystery Tribune",
+      "titular": "Premio de la Orquídea Negra: Ganadores, Reglas y el 2026 Hiatus",
+      "titular_original": "Black Orchid Novella Award: Winners, Rules and the 2026 Hiatus",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-10T10:00:00+00:00",
+      "actualizado": "2026-12-10T10:00:00+00:00",
+      "categoria": "FICCIÓN NEGROCRIMINAL",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Premios y concursos",
+        "Ficción negrocriminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Mystery Tribune",
+          "url": "https://mysterytribune.com/black-orchid-novella-award",
+          "fecha": "2026-12-10T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6089b170f8a89f39",
+      "medio_titular": "BBC News — World",
+      "titular": "El presidente colombiano dice que su helicóptero fue atacado por drones que mataron a una mujer",
+      "titular_original": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-10T06:07:39+00:00",
+      "actualizado": "2026-12-10T06:07:39+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-10T06:07:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "65e1ed82ec22409d",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "¿Qué papel jugó ChatGPT en el tiroteo escolar canadiense?",
+      "titular_original": "What role did ChatGPT play in Canadian school shooting?",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-10T05:43:00+00:00",
+      "actualizado": "2026-12-10T05:43:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/what-role-did-chatgpt-play-in-canadian-school-shooting/a-80184856?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-12-10T05:43:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "35ceb3a30bc47275",
+      "medio_titular": "Solo Novela Negra",
+      "titular": "Presentación de LA ÚLTIMA LUCIÉRNAGA de Noelia Lorenzo Pino por Miguel Izu",
+      "titular_original": "Presentación de LA ÚLTIMA LUCIÉRNAGA de Noelia Lorenzo Pino por Miguel Izu",
+      "metodo_titular": "original",
+      "fecha": "2026-12-10T05:29:36+00:00",
+      "actualizado": "2026-12-10T05:29:36+00:00",
+      "categoria": "FICCIÓN NEGROCRIMINAL",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Novedades editoriales",
+        "Ficción negrocriminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Solo Novela Negra",
+          "url": "https://www.solonovelanegra.es/presentacion-de-la-ultima-luciernaga-de-noelia-lorenzo-pino-por-miguel-izu",
+          "fecha": "2026-12-10T05:29:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "80d6d400ff2f8d1e",
+      "medio_titular": "BBC News — World",
+      "titular": "Los graduados chinos están pagando para asegurar trabajos de oficina - sólo para encontrar que están siendo estafados",
+      "titular_original": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-09T23:05:22+00:00",
+      "actualizado": "2026-12-09T23:05:22+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "CHINA",
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-09T23:05:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b81e1da5d967e9d2",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Detienen a un hombre en Usera que repartía caramelos de cocaína en un VTC",
+      "titular_original": "Detienen a un hombre en Usera que repartía caramelos de cocaína en un VTC",
+      "metodo_titular": "original",
+      "fecha": "2026-12-09T23:05:12+00:00",
+      "actualizado": "2026-12-09T23:05:12+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Narcotráfico",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/madrid/2026/12/10/6b19a48e21efa091648b45a5.html",
+          "fecha": "2026-12-09T23:05:12+00:00"
+        }
+      ]
+    },
     {
       "id": "388f89740330e6fe",
       "medio_titular": "Infobae — RSS",
@@ -97,6 +857,30 @@
           "medio": "20minutos",
           "url": "https://www.20minutos.es/internacional/abelardo-espriella-denuncia-un-atentado-terrorista-su-contra-una-mujer-ha-sido-asesinada-otra-persona-esta-critica_7071461_0.html",
           "fecha": "2026-12-09T22:00:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8d453f472348b67f",
+      "medio_titular": "elDiario.es",
+      "titular": "Del videoclip al Goya: por qué los raperos españoles saltan al cine",
+      "titular_original": "Del videoclip al Goya: por qué los raperos españoles saltan al cine",
+      "metodo_titular": "original",
+      "fecha": "2026-12-09T21:52:02+00:00",
+      "actualizado": "2026-12-09T21:52:02+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/cultura/cine/videoclip-goya-raperos-espanoles-saltan-cine_1_13723760.html",
+          "fecha": "2026-12-09T21:52:02+00:00"
         }
       ]
     },
@@ -273,6 +1057,31 @@
       ]
     },
     {
+      "id": "8dc127d37feb5d78",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Valencia otorgará un reconocimiento «extraordinario» a José Vicente Riba, el exmilitar asesinado al defender a una joven de un abuso sexual",
+      "titular_original": "Valencia otorgará un reconocimiento «extraordinario» a José Vicente Riba, el exmilitar asesinado al defender a una joven de un abuso sexual",
+      "metodo_titular": "original",
+      "fecha": "2026-12-09T14:26:59+00:00",
+      "actualizado": "2026-12-09T14:26:59+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Agresiones sexuales",
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261209/maria-jose-catala-anuncia-reconocimiento-extraordinario-jose-vicente-riba-exmilitar-asesinado-defender-joven-abuso-sexual_489875.html",
+          "fecha": "2026-12-09T14:26:59+00:00"
+        }
+      ]
+    },
+    {
       "id": "39ae5e82a85768c1",
       "medio_titular": "ANSA — English",
       "titular": "Niño de 16 años apuñalado a muerte en Milán",
@@ -391,30 +1200,6 @@
           "medio": "El Debate — Portada",
           "url": "https://www.eldebate.com/espana/20261209/vox-recurre-recuento-voto-exterior-todas-provincias-sospechas-fraude-cera_489767.html",
           "fecha": "2026-12-09T11:14:43+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7008963383349f4c",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Estafa a dos compradores en Granada con la venta de un mismo piso que ni siquiera era suyo",
-      "titular_original": "Estafa a dos compradores en Granada con la venta de un mismo piso que ni siquiera era suyo",
-      "metodo_titular": "original",
-      "fecha": "2026-12-09T11:06:34+00:00",
-      "actualizado": "2026-12-09T11:06:34+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/andalucia/20261209/estafa-dos-compradores-granada-venta-mismo-piso-siquiera-suyo_489758.html",
-          "fecha": "2026-12-09T11:06:34+00:00"
         }
       ]
     },
@@ -1790,8 +2575,8 @@
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
-        "Investigación policial",
-        "Narcotráfico"
+        "Narcotráfico",
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
