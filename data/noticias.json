@@ -1,28 +1,496 @@
 {
-  "actualizado": "2026-12-12T00:36:14+00:00",
-  "total": 593,
+  "actualizado": "2026-12-12T23:11:33+00:00",
+  "total": 610,
   "noticias": [
     {
-      "id": "4d5f96efa2ad1d5b",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy viernes 11 de diciembre: confirman órdenes de aprehensión contra la alcaldesa de Malinalco y el exedil de Zumpango",
-      "titular_original": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy viernes 11 de diciembre: confirman órdenes de aprehensión contra la alcaldesa de Malinalco y el exedil de Zumpango",
+      "id": "9453e2069e33651e",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "El rapero Valtònyc ha sido el conductor que ha recogido a Puigdemont del aeropuerto",
+      "titular_original": "El rapero Valtònyc ha sido el conductor que ha recogido a Puigdemont del aeropuerto",
       "metodo_titular": "original",
-      "fecha": "2026-12-12T00:28:13+00:00",
-      "actualizado": "2026-12-12T00:28:13+00:00",
+      "fecha": "2026-12-12T22:55:35+00:00",
+      "actualizado": "2026-12-12T22:55:35+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/2026-12-12/valtonyc-conductor-puigdemont-aeropuerto",
+          "fecha": "2026-12-12T22:55:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d31d7b2222678bcf",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Un jurado condenó por asesinato a un joven de 20 años acusado también de matar a un pasante del Congreso",
+      "titular_original": "Un jurado condenó por asesinato a un joven de 20 años acusado también de matar a un pasante del Congreso",
+      "metodo_titular": "original",
+      "fecha": "2026-12-12T22:50:08+00:00",
+      "actualizado": "2026-12-12T22:50:08+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
-      "pais": "MÉXICO",
+      "pais": null,
       "temas": [
-        "Narcotráfico"
+        "Homicidios y asesinatos"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/11/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-viernes-11-de-diciembre",
-          "fecha": "2026-12-12T00:28:13+00:00"
+          "url": "https://www.infobae.com/estados-unidos/2026/12/12/un-jurado-condeno-por-asesinato-a-un-joven-de-20-anos-acusado-tambien-de-matar-a-un-pasante-del-congreso",
+          "fecha": "2026-12-12T22:50:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0189248fea9572cd",
+      "medio_titular": "20minutos",
+      "titular": "El Tesoro francés es víctima de un nuevo ciberataque tras los robos de datos fiscales este verano",
+      "titular_original": "El Tesoro francés es víctima de un nuevo ciberataque tras los robos de datos fiscales este verano",
+      "metodo_titular": "original",
+      "fecha": "2026-12-12T22:45:04+00:00",
+      "actualizado": "2026-12-12T22:45:04+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia",
+        "Juicios",
+        "Robos y atracos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/tesoro-frances-victima-nuevo-ciberataque-robos-verano_7072712_0.html",
+          "fecha": "2026-12-12T22:45:04+00:00"
+        },
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/12/tesoro-frances-es-victima-de-nuevo-ciberataque-tras-robos-de-datos-fiscales-en-el-verano",
+          "fecha": "2026-12-12T22:32:16+00:00"
+        }
+      ]
+    },
+    {
+      "id": "aa17bbf154e79a69",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Una nueva jornada de protestas en Roma terminó con disturbios, policías heridos y manifestantes detenidos",
+      "titular_original": "Una nueva jornada de protestas en Roma terminó con disturbios, policías heridos y manifestantes detenidos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-12T22:44:58+00:00",
+      "actualizado": "2026-12-12T22:44:58+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "ITALIA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/mundo/2026/12/12/una-nueva-jornada-de-protestas-en-roma-termino-con-disturbios-policias-heridos-y-manifestantes-detenidos",
+          "fecha": "2026-12-12T22:44:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ded0fdc2449db594",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Detienen en Tabasco a sujeto acusado de vender material de abuso sexual infantil: Australia fue clave",
+      "titular_original": "Detienen en Tabasco a sujeto acusado de vender material de abuso sexual infantil: Australia fue clave",
+      "metodo_titular": "original",
+      "fecha": "2026-12-12T22:41:47+00:00",
+      "actualizado": "2026-12-12T22:41:47+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/12/detienen-en-tabasco-a-sujeto-acusado-de-vender-material-de-abuso-sexual-infantil-australia-fue-clave",
+          "fecha": "2026-12-12T22:41:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e1ad088a28792b31",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Trump pide cambiar rápido las leyes de justicia juvenil tras el asesinato en el metro de Nueva York",
+      "titular_original": "Trump pide cambiar rápido las leyes de justicia juvenil tras el asesinato en el metro de Nueva York",
+      "metodo_titular": "original",
+      "fecha": "2026-12-12T21:38:04+00:00",
+      "actualizado": "2026-12-12T21:38:04+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/internacional/20261212/trump-pide-cambiar-rapido-leyes-justicia-juvenil-asesinato-metro-nueva-york_491118.html",
+          "fecha": "2026-12-12T21:38:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f4416024224b33ad",
+      "medio_titular": "20minutos",
+      "titular": "Cinco detenidos en los disturbios producidos en una manifestación contra el nuevo Gobierno de Gadi Eisenkot en Tel Aviv",
+      "titular_original": "Cinco detenidos en los disturbios producidos en una manifestación contra el nuevo Gobierno de Gadi Eisenkot en Tel Aviv",
+      "metodo_titular": "original",
+      "fecha": "2026-12-12T20:59:27+00:00",
+      "actualizado": "2026-12-12T20:59:27+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/detenidos-disturbios-producidos-manifestacion-conta-nuevo-gobierno-gadi-eisenkot-tel-aviv_7072694_0.html",
+          "fecha": "2026-12-12T20:59:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ebcbc61362291a3e",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Detienen a un hombre por intentar matar a su mujer en una calle de Valladolid",
+      "titular_original": "Detienen a un hombre por intentar matar a su mujer en una calle de Valladolid",
+      "metodo_titular": "original",
+      "fecha": "2026-12-12T20:20:03+00:00",
+      "actualizado": "2026-12-12T20:20:03+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/castilla-y-leon/20261212/detienen-hombre-intentar-matar-mujer-calle-valladolid_491116.html",
+          "fecha": "2026-12-12T20:20:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "03e632209ebc3283",
+      "medio_titular": "NPR — Noticias",
+      "titular": "Rallies de todo el país para honrar a Jacky Liang, chef chino asesinado en el metro de Nueva York",
+      "titular_original": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-12T18:21:24+00:00",
+      "actualizado": "2026-12-12T18:21:24+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "NPR — Noticias",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+          "fecha": "2026-12-12T18:21:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "53f680512b9bffd7",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Se elevan a 46 los inmigrantes desaparecidos en el Mediterráneo a bordo de dos pateras",
+      "titular_original": "Se elevan a 46 los inmigrantes desaparecidos en el Mediterráneo a bordo de dos pateras",
+      "metodo_titular": "original",
+      "fecha": "2026-12-12T17:32:06+00:00",
+      "actualizado": "2026-12-12T17:32:06+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/internacional/20261212/elevan-46-inmigrantes-desaparecidos-mediterraneo-bordo-dos-pateras_491100.html",
+          "fecha": "2026-12-12T17:32:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c6c601a9da4739a1",
+      "medio_titular": "20minutos",
+      "titular": "Hallan muerta a la mujer octogenaria desaparecida en julio en Zalamea la Real",
+      "titular_original": "Hallan muerta a la mujer octogenaria desaparecida en julio en Zalamea la Real",
+      "metodo_titular": "original",
+      "fecha": "2026-12-12T16:47:13+00:00",
+      "actualizado": "2026-12-12T16:47:13+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/huelva/hallan-muerta-mujer-octogenaria-desaparecida-julio-zalamea-real_7072656_0.html",
+          "fecha": "2026-12-12T16:47:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9710f31996d2c639",
+      "medio_titular": "The Guardian — World",
+      "titular": "Los detalles emergen de disparos mortales de mezquita Milwaukee – y respuesta heroica de los guardias de seguridad",
+      "titular_original": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-12T15:26:45+00:00",
+      "actualizado": "2026-12-12T15:26:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting",
+          "fecha": "2026-12-12T15:26:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "325cfa1ba8ac7006",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "India, Canadá busca reconstruir vínculos después de 2023 muertes, escupido diplomático",
+      "titular_original": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-12T14:06:00+00:00",
+      "actualizado": "2026-12-12T14:06:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-12-12T14:06:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3a6b2bf73b30c3c4",
+      "medio_titular": "The Guardian — UK",
+      "titular": "Hombre arrestado bajo sospecha de intentar secuestrar a una niña de tres años en el sur de Londres",
+      "titular_original": "Man arrested on suspicion of trying to kidnap three-year-old girl in south London",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-12T13:56:21+00:00",
+      "actualizado": "2026-12-12T13:56:21+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "REINO UNIDO",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/12/man-arrested-on-suspicion-of-trying-to-kidnap-three-year-old-girl-in-south-london",
+          "fecha": "2026-12-12T13:56:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "55dc461aaf3ed971",
+      "medio_titular": "BBC News — World",
+      "titular": "Los médicos de Gaza salvan al bebé de la madre muerta en la huelga aérea israelí",
+      "titular_original": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-12T12:44:39+00:00",
+      "actualizado": "2026-12-12T12:44:39+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-12T12:44:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7d9b004fc500c00d",
+      "medio_titular": "elDiario.es",
+      "titular": "Once detenidos y 13 toneladas de hachís intervenidas en tres golpes consecutivos contra el narcotráfico en Huelva",
+      "titular_original": "Once detenidos y 13 toneladas de hachís intervenidas en tres golpes consecutivos contra el narcotráfico en Huelva",
+      "metodo_titular": "original",
+      "fecha": "2026-12-12T11:48:21+00:00",
+      "actualizado": "2026-12-12T11:48:21+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Narcotráfico",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/andalucia/huelva/once-detenidos-13-toneladas-hachis-intervenidas-tres-golpes-consecutivos-narcotrafico-huelva_1_13731608.html",
+          "fecha": "2026-12-12T11:48:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8a75afe16ceb8d6d",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Herida una mujer tras ser agredida con arma blanca por su ex pareja, ya detenido",
+      "titular_original": "Herida una mujer tras ser agredida con arma blanca por su ex pareja, ya detenido",
+      "metodo_titular": "original",
+      "fecha": "2026-12-12T10:23:21+00:00",
+      "actualizado": "2026-12-12T10:23:21+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/12/6b1d203ae9cf4a52148b4590.html",
+          "fecha": "2026-12-12T10:23:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "09e7e0dd801f32eb",
+      "medio_titular": "BBC News — World",
+      "titular": "Una mujer que mató a su marido escapó de la cárcel por culpar a su hija. Entonces desapareció",
+      "titular_original": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-12T00:32:35+00:00",
+      "actualizado": "2026-12-12T00:32:35+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-12T00:32:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ab2469dd446ae4bd",
+      "medio_titular": "The Guardian — World",
+      "titular": "Milwaukee Centro islámico tiroteo: una persona muerta y tirador también muerto después de “ataque contra la comunidad musulmana” – como sucedió",
+      "titular_original": "Milwaukee Islamic center shooting: one person killed and shooter also dead after ‘targeted attack on the Muslim community’ – as it happened",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-11T23:12:29+00:00",
+      "actualizado": "2026-12-11T23:12:29+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
+          "fecha": "2026-12-11T23:12:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "75300d1dd8bde1ee",
+      "medio_titular": "Meduza — English",
+      "titular": "Lenkom presidente Mark Varshaver, 79, pasos hacia abajo, citando su salud, después de que uno de los propios ejecutivos del teatro supuestamente lo acusa de fraude",
+      "titular_original": "Lenkom president Mark Varshaver, 79, steps down, citing his health, after one of the theater’s own executives reportedly accused him of fraud",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-11T22:40:39+00:00",
+      "actualizado": "2026-12-11T22:40:39+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/news/2026/12/12/lenkom-president-mark-varshaver-79-steps-down-citing-his-health-after-one-of-the-theater-s-own-executives-reportedly-accused-him-of-fraud",
+          "fecha": "2026-12-11T22:40:39+00:00"
         }
       ]
     },
@@ -77,54 +545,6 @@
       ]
     },
     {
-      "id": "ab2469dd446ae4bd",
-      "medio_titular": "The Guardian — World",
-      "titular": "Milwaukee Centro islámico tiroteo: una persona muerta y tirador también muerto después de “ataque contra la comunidad musulmana” – como sucedió",
-      "titular_original": "Milwaukee Islamic center shooting: one person killed and shooter also dead after ‘targeted attack on the Muslim community’ – as it happened",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-11T23:12:29+00:00",
-      "actualizado": "2026-12-11T23:12:29+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — World",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
-          "fecha": "2026-12-11T23:12:29+00:00"
-        }
-      ]
-    },
-    {
-      "id": "75300d1dd8bde1ee",
-      "medio_titular": "Meduza — English",
-      "titular": "Lenkom presidente Mark Varshaver, 79, pasos hacia abajo, citando su salud, después de que uno de los propios ejecutivos del teatro supuestamente lo acusa de fraude",
-      "titular_original": "Lenkom president Mark Varshaver, 79, steps down, citing his health, after one of the theater’s own executives reportedly accused him of fraud",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-11T22:40:39+00:00",
-      "actualizado": "2026-12-11T22:40:39+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Meduza — English",
-          "url": "https://meduza.io/en/news/2026/12/12/lenkom-president-mark-varshaver-79-steps-down-citing-his-health-after-one-of-the-theater-s-own-executives-reportedly-accused-him-of-fraud",
-          "fecha": "2026-12-11T22:40:39+00:00"
-        }
-      ]
-    },
-    {
       "id": "198404e7318b38f0",
       "medio_titular": "The Guardian — UK",
       "titular": "Fraudster encarcelado después de usar identidades falsas para evitar pagar a los acreedores casi £3m",
@@ -175,7 +595,7 @@
     {
       "id": "186d959cbacf980c",
       "medio_titular": "Meduza — English",
-      "titular": "La explosión del coche en Kiev mata a cuatro militares ucranianos, incluyendo a un general. Entre los muertos estaba el general Serhiy Sirchenko. Rusia abrió un caso criminal contra él en 2022 sobre el presunto bombardeo de infraestructura civil en las repúbli",
+      "titular": "La explosión del coche en Kiev mata a cuatro militares ucranianos, incluyendo a un general. Entre los muertos estaba el general Serhiy Sirchenko. Rusia abrió una causa penal contra él en 2022 sobre el presunto bombardeo de infraestructura civil en el Done autoproclamado",
       "titular_original": "Car explosion in Kyiv kills four Ukrainian servicemen, including a general. Among those killed was General Serhiy Sirchenko. Russia opened a criminal case against him back in 2022 over the alleged shelling of civilian infrastructure in the self-proclaimed Done",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-11T17:07:49+00:00",
@@ -1008,8 +1428,8 @@
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
-        "Juicios",
-        "Terrorismo y extremismo"
+        "Terrorismo y extremismo",
+        "Juicios"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
