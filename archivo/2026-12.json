@@ -1,7 +1,1156 @@
 {
   "mes": "2026-12",
-  "total": 535,
+  "total": 584,
   "noticias": [
+    {
+      "id": "8a56fe975efaaaa9",
+      "medio_titular": "Infobae — RSS",
+      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy martes de 15 diciembre: EEUU otorga otros 60 días a “El Viceroy” para negociar acuerdo de culpabilidad",
+      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy martes de 15 diciembre: EEUU otorga otros 60 días a “El Viceroy” para negociar acuerdo de culpabilidad",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T02:51:32+00:00",
+      "actualizado": "2026-12-16T02:51:32+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/15/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-martes-de-15-diciembre",
+          "fecha": "2026-12-16T02:51:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8b82f351ea9bb9f2",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Takaichi pide ayuda a Trump para liberar al periodista japonés detenido en Rusia",
+      "titular_original": "Takaichi pide ayuda a Trump para liberar al periodista japonés detenido en Rusia",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T02:46:29+00:00",
+      "actualizado": "2026-12-16T02:46:29+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/16/takaichi-pide-ayuda-a-trump-para-liberar-al-periodista-japones-detenido-en-rusia",
+          "fecha": "2026-12-16T02:46:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3c490b50d515f07d",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Bernardo Arévalo justifica la ampliación del estado de sitio: “Los territorios de Guatemala no pertenecen a las estructuras criminales”",
+      "titular_original": "Bernardo Arévalo justifica la ampliación del estado de sitio: “Los territorios de Guatemala no pertenecen a las estructuras criminales”",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T02:04:04+00:00",
+      "actualizado": "2026-12-16T02:04:04+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/guatemala/2026/12/16/bernardo-arevalo-justifica-la-ampliacion-del-estado-de-sitio-los-territorios-de-guatemala-no-pertenecen-a-las-estructuras-criminales",
+          "fecha": "2026-12-16T02:04:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "937fed454a9c223e",
+      "medio_titular": "Infobae — RSS",
+      "titular": "En 2024 la Fiscalía de El Salvador no había vinculado a pandillas al 40 % de los detenidos",
+      "titular_original": "En 2024 la Fiscalía de El Salvador no había vinculado a pandillas al 40 % de los detenidos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T02:01:41+00:00",
+      "actualizado": "2026-12-16T02:01:41+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Juicios",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/16/en-2024-la-fiscalia-de-el-salvador-no-habia-vinculado-a-pandillas-al-40-de-los-detenidos",
+          "fecha": "2026-12-16T02:01:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "768cd2524f56f73e",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Takaichi afirmó que Trump prometió intervenir para lograr la liberación de un periodista japonés detenido en Rusia por espionaje",
+      "titular_original": "Takaichi afirmó que Trump prometió intervenir para lograr la liberación de un periodista japonés detenido en Rusia por espionaje",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T02:00:31+00:00",
+      "actualizado": "2026-12-16T02:00:31+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/mundo/2026/12/16/takaichi-afirmo-que-trump-prometio-intervenir-para-lograr-la-liberacion-de-un-periodista-japones-detenido-en-rusia-por-espionaje",
+          "fecha": "2026-12-16T02:00:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e3fa4b36294d7d77",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Bono FEN: cuidado con los enlaces falsos para consultar con DNI, así puedes evitar estafas",
+      "titular_original": "Bono FEN: cuidado con los enlaces falsos para consultar con DNI, así puedes evitar estafas",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T01:40:42+00:00",
+      "actualizado": "2026-12-16T01:40:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/peru/2026/12/16/bono-fen-cuidado-con-los-enlaces-falsos-para-consultar-con-dni-asi-puedes-evitar-estafas",
+          "fecha": "2026-12-16T01:40:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e457737b82c03df2",
+      "medio_titular": "Meduza — English",
+      "titular": "Ucrania ordena una evacuación obligatoria de Komyshuvakha, una ciudad en la región de Zaporizhzhia donde un ataque aéreo ruso mató a más de 70 personas en noviembre",
+      "titular_original": "Ukraine orders a mandatory evacuation of Komyshuvakha, a town in the Zaporizhzhia region where a Russian airstrike killed more than 70 people in November",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-15T23:07:36+00:00",
+      "actualizado": "2026-12-15T23:07:36+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/news/2026/12/16/ukraine-orders-a-mandatory-evacuation-of-komyshuvakha-a-town-in-the-zaporizhzhia-region-where-a-russian-airstrike-killed-more-than-70-people-in-november",
+          "fecha": "2026-12-15T23:07:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9290d3cb6f1e4a95",
+      "medio_titular": "The Guardian — World",
+      "titular": "Los fiscales de Minnesota acusan al agente federal con asesinato de Alex Pretti",
+      "titular_original": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-15T22:18:24+00:00",
+      "actualizado": "2026-12-15T22:18:24+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+          "fecha": "2026-12-15T22:18:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e60b2afc148d59dc",
+      "medio_titular": "20minutos",
+      "titular": "Redsys pide disculpas por el ciberataque que afectó a 500.000 tarjetas y dice que se pueden seguir usando",
+      "titular_original": "Redsys pide disculpas por el ciberataque que afectó a 500.000 tarjetas y dice que se pueden seguir usando",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T20:42:19+00:00",
+      "actualizado": "2026-12-15T20:42:19+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/redsys-pide-disculpas-por-ciberataque-que-afecto-500-000-tarjetas-asegura-que-se-pueden-seguir-utilizando-con-normalidad_7073977_0.html",
+          "fecha": "2026-12-15T20:42:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "04b0381a99870d90",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Delcy Rodríguez advierte a Feijóo en vísperas de un gran contrato con Repsol: \"No estoy para extorsiones. No pongan en riesgo las inversiones españolas\"",
+      "titular_original": "Delcy Rodríguez advierte a Feijóo en vísperas de un gran contrato con Repsol: \"No estoy para extorsiones. No pongan en riesgo las inversiones españolas\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T19:11:49+00:00",
+      "actualizado": "2026-12-15T19:11:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/15/6b218a70e85ececc2d8b458c.html",
+          "fecha": "2026-12-15T19:11:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6f747401da740438",
+      "medio_titular": "El Debate — Portada",
+      "titular": "La Guardia Civil investiga el posible secuestro de un hombre tras hallar bridas y lejía en su casa",
+      "titular_original": "La Guardia Civil investiga el posible secuestro de un hombre tras hallar bridas y lejía en su casa",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T18:45:21+00:00",
+      "actualizado": "2026-12-15T18:45:21+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/baleares/20261215/guardia-civil-investiga-posible-secuestro-hombre-casa-mallorca-hallar-bridas-lejia_492125.html",
+          "fecha": "2026-12-15T18:45:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a032a571753543d4",
+      "medio_titular": "El Debate — Portada",
+      "titular": "El hombre que quiso matar a un policía en Vigo había sido condenado a 14 años por tratar de asesinar a su exmujer",
+      "titular_original": "El hombre que quiso matar a un policía en Vigo había sido condenado a 14 años por tratar de asesinar a su exmujer",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T18:00:00+00:00",
+      "actualizado": "2026-12-15T18:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/galicia/20261215/hombre-quiso-matar-policia-vigo-habia-sido-condenado-14-anos-tratar-asesinar-exmujer_492090.html",
+          "fecha": "2026-12-15T18:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "00a6ac23cb8bf6dc",
+      "medio_titular": "BBC News — World",
+      "titular": "UN decrie las redadas de Haití que mataron a casi 300 personas",
+      "titular_original": "UN decries Haiti raids that killed nearly 300 people",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-15T17:32:27+00:00",
+      "actualizado": "2026-12-15T17:32:27+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-15T17:32:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c2f9d5b4b45ba495",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Los grandes bancos caen un 2,5 % en Bolsa tras el ciberataque que ha afectado a 500.000 tarjetas",
+      "titular_original": "Los grandes bancos caen un 2,5 % en Bolsa tras el ciberataque que ha afectado a 500.000 tarjetas",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T17:32:25+00:00",
+      "actualizado": "2026-12-15T17:32:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/economia/20261215/grandes-bancos-caen-25-bolsa-ciberataque-afectado-500000-tarjetas_492094.html",
+          "fecha": "2026-12-15T17:32:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b00ba112ee469bda",
+      "medio_titular": "20minutos",
+      "titular": "Buscan a Roberto, desaparecido en Lloret de Vistalegre desde el domingo",
+      "titular_original": "Buscan a Roberto, desaparecido en Lloret de Vistalegre desde el domingo",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T17:32:13+00:00",
+      "actualizado": "2026-12-15T17:32:13+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/baleares/buscan-roberto-desaparecido-lloret-vistalegre-desde-este-domingo_7073912_0.html",
+          "fecha": "2026-12-15T17:32:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ae67fda7fdddf224",
+      "medio_titular": "20minutos",
+      "titular": "El PP suspende de militancia al concejal detenido por su presunta relación con el narco Sito Miñanco",
+      "titular_original": "El PP suspende de militancia al concejal detenido por su presunta relación con el narco Sito Miñanco",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T17:20:28+00:00",
+      "actualizado": "2026-12-15T17:20:28+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/galicia/pp-suspende-militancia-concejal-detenido-por-su-presunta-relacion-con-narco-sito-minanco_7073905_0.html",
+          "fecha": "2026-12-15T17:20:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "efa611994a7065b7",
+      "medio_titular": "El Debate — Portada",
+      "titular": "El PP señala que respeta la acción de la Justicia tras la condena por Kitchen: «No somos el partido del lawfare»",
+      "titular_original": "El PP señala que respeta la acción de la Justicia tras la condena por Kitchen: «No somos el partido del lawfare»",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T17:12:14+00:00",
+      "actualizado": "2026-12-15T17:12:14+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/20261215/pp-senala-respeta-accion-justicia-condena-kitchen-no-somos-partido-lawfare_492059.html",
+          "fecha": "2026-12-15T17:12:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1c0393ccae576305",
+      "medio_titular": "The Guardian — UK",
+      "titular": "Muertes de madre y cuatro hijos en Manchester ataque arson probablemente prevenible, reglas del coroner",
+      "titular_original": "Deaths of mother and four children in Manchester arson attack probably preventable, coroner rules",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-15T17:01:52+00:00",
+      "actualizado": "2026-12-15T17:01:52+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/15/michelle-pearson-children-deaths-arson-manchester-probably-preventable-coroner",
+          "fecha": "2026-12-15T17:01:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "80f291de13c45a9c",
+      "medio_titular": "20minutos",
+      "titular": "Qué es Redsys, la plataforma afectada por un ciberataque en España que utilizas cada día para pagar",
+      "titular_original": "Qué es Redsys, la plataforma afectada por un ciberataque en España que utilizas cada día para pagar",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T15:04:30+00:00",
+      "actualizado": "2026-12-15T15:04:30+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/aplicaciones/que-es-redsys-para-que-sirve-como-protege-operaciones-espana_7073678_0.html",
+          "fecha": "2026-12-15T15:04:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d28057d65f20688a",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Resuelto el crimen del senegalés tiroteado en Marbella con dos detenidos en Dinamarca y Albania",
+      "titular_original": "Resuelto el crimen del senegalés tiroteado en Marbella con dos detenidos en Dinamarca y Albania",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T14:29:03+00:00",
+      "actualizado": "2026-12-15T14:29:03+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/andalucia/malaga/20261215/resuelto-crimen-senegales-tiroteado-marbella-dos-detenidos-dinamarca-albania_491977.html",
+          "fecha": "2026-12-15T14:29:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "23f70655970f70ec",
+      "medio_titular": "The Guardian — World",
+      "titular": "Casi 300 muertos en operaciones de seguridad contra pandillas haitianas en Carrefour",
+      "titular_original": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-15T13:59:12+00:00",
+      "actualizado": "2026-12-15T13:59:12+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+          "fecha": "2026-12-15T13:59:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cb38f23fdd405a99",
+      "medio_titular": "Meduza — English",
+      "titular": "La explosión de gas destruye parcialmente el edificio de apartamentos de cinco pisos en Rusia, matando a uno",
+      "titular_original": "Gas explosion partially destroys five-story apartment building in Russia, killing one",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-15T13:52:25+00:00",
+      "actualizado": "2026-12-15T13:52:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/news/2026/12/15/gas-explosion-partially-destroys-five-story-apartment-building-in-russia-killing-one",
+          "fecha": "2026-12-15T13:52:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1cc8433ff4d9cbe0",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "Corte Penal Internacional recibe el Premio Sakharov de la UE",
+      "titular_original": "International Criminal Court receives EU's Sakharov Prize",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-15T13:14:00+00:00",
+      "actualizado": "2026-12-15T13:14:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-12-15T13:14:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4bbdac9e405c6c56",
+      "medio_titular": "El Debate — Portada",
+      "titular": "El consejero de Agricultura pide «un control serio en fronteras» y parar la miel fraudulenta que condena a los apicultores españoles",
+      "titular_original": "El consejero de Agricultura pide «un control serio en fronteras» y parar la miel fraudulenta que condena a los apicultores españoles",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T13:09:56+00:00",
+      "actualizado": "2026-12-15T13:09:56+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/castilla-y-leon/20261215/consejero-agricultura-pide-control-serio-fronteras-parar-miel-fraudulenta-condena-apicultores-espanoles_491939.html",
+          "fecha": "2026-12-15T13:09:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4807d483736de501",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "La Fiscalía pide 56 años y medio de prisión y una multa de más de 15 millones para José Luis Moreno por delitos de estafa y falsedad documental",
+      "titular_original": "La Fiscalía pide 56 años y medio de prisión y una multa de más de 15 millones para José Luis Moreno por delitos de estafa y falsedad documental",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T12:52:34+00:00",
+      "actualizado": "2026-12-15T12:52:34+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/15/6b212ef7e4d4d8152b8b45ab.html",
+          "fecha": "2026-12-15T12:52:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "60c5985329492efc",
+      "medio_titular": "elDiario.es",
+      "titular": "Qué se sabe del ciberataque a Redsys: por qué no se comunicó antes, cómo saber si tu tarjeta está afectada y qué hacer",
+      "titular_original": "Qué se sabe del ciberataque a Redsys: por qué no se comunicó antes, cómo saber si tu tarjeta está afectada y qué hacer",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T12:46:45+00:00",
+      "actualizado": "2026-12-15T12:46:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/tecnologia/ciberataque-redsys-no-comunico-si-tarjeta-afectada_1_13737392.html",
+          "fecha": "2026-12-15T12:46:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "78aab3fefc5a6df9",
+      "medio_titular": "NPR — Noticias",
+      "titular": "G20 comienza con ausencias notables. Y, adolescente a ser acusado como adulto en Liang matando",
+      "titular_original": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-15T12:31:01+00:00",
+      "actualizado": "2026-12-15T12:31:01+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "NPR — Noticias",
+          "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+          "fecha": "2026-12-15T12:31:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "211b509c111b77d1",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Detenidos un concejal del PP de Ribeira y el hijo de Laureano Oubiña en la operación contra el narcotraficante Sito Miñanco",
+      "titular_original": "Detenidos un concejal del PP de Ribeira y el hijo de Laureano Oubiña en la operación contra el narcotraficante Sito Miñanco",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T11:57:39+00:00",
+      "actualizado": "2026-12-15T11:57:39+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Narcotráfico",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/galicia/2026/12/15/6b210018fdddff73658b4585.html",
+          "fecha": "2026-12-15T11:57:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "81c85b902dabf70f",
+      "medio_titular": "20minutos",
+      "titular": "La Fiscalía pide 56 años y medio de cárcel para José Luis Moreno por usar su fama para \"generar confianza\" en los bancos y defraudar",
+      "titular_original": "La Fiscalía pide 56 años y medio de cárcel para José Luis Moreno por usar su fama para \"generar confianza\" en los bancos y defraudar",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T11:40:20+00:00",
+      "actualizado": "2026-12-15T11:40:20+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/gente/fiscalia-pide-para-jose-luis-moreno-56-anos-medio-carcel-por-usar-su-fama-para-generar-confianza-bancos-defraudar_7073681_0.html",
+          "fecha": "2026-12-15T11:40:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fdd657138139181e",
+      "medio_titular": "20minutos",
+      "titular": "Otro ciberataque golpea al sistema de pagos y obliga a Indra a apagar su plataforma",
+      "titular_original": "Otro ciberataque golpea al sistema de pagos y obliga a Indra a apagar su plataforma",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T11:37:33+00:00",
+      "actualizado": "2026-12-15T11:37:33+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/ciberseguridad/otro-ciberataque-golpea-sistema-pagos-espanol-tras-redsys-obliga-indra-desconectar-plataforma_7073680_0.html",
+          "fecha": "2026-12-15T11:37:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "58bb3baa033824c4",
+      "medio_titular": "BBC News — World",
+      "titular": "La primera corte de Sudáfrica rechaza la ley de violación en sentencia histórica sobre consentimiento",
+      "titular_original": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-15T11:32:52+00:00",
+      "actualizado": "2026-12-15T11:32:52+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-15T11:32:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4c27ddc09e8fdc1a",
+      "medio_titular": "elDiario.es",
+      "titular": "Rueda elude las preguntas en el Parlamento sobre la detención por narcotráfico de un concejal del PP en Ribeira",
+      "titular_original": "Rueda elude las preguntas en el Parlamento sobre la detención por narcotráfico de un concejal del PP en Ribeira",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T11:26:08+00:00",
+      "actualizado": "2026-12-15T11:26:08+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/galicia/rueda-elude-preguntas-parlamento-detencion-narcotrafico-concejal-pp-ribeira_1_13737372.html",
+          "fecha": "2026-12-15T11:26:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6b275a15e7eddc37",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "El concejal del PSOE detenido por el 'Caso Forestalia' se niega a entregar su acta en el Ayuntamiento de Zaragoza y se quedará como edil no adscrito",
+      "titular_original": "El concejal del PSOE detenido por el 'Caso Forestalia' se niega a entregar su acta en el Ayuntamiento de Zaragoza y se quedará como edil no adscrito",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T11:13:59+00:00",
+      "actualizado": "2026-12-15T11:13:59+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/aragon/2026/12/15/6b21166ae9cf4ad0218b4583.html",
+          "fecha": "2026-12-15T11:13:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0915073092a2d841",
+      "medio_titular": "Forensic Focus",
+      "titular": "¿Es este video auténtico? Una aplicación práctica de las tecnologías forenses de vídeo",
+      "titular_original": "Is This Video Authentic? A Practical Application of Video Forensic Technologies",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-15T11:10:20+00:00",
+      "actualizado": "2026-12-15T11:10:20+00:00",
+      "categoria": "CRIME SCENE",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Criminalística"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Forensic Focus",
+          "url": "https://www.forensicfocus.com/articles/is-this-video-authentic-a-practical-application-of-video-forensic-technologies",
+          "fecha": "2026-12-15T11:10:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a511fcf4984a0ec8",
+      "medio_titular": "elDiario.es",
+      "titular": "Otro ciberataque obliga a Indra a desconectar su plataforma de pagos tras el caso Redsys",
+      "titular_original": "Otro ciberataque obliga a Indra a desconectar su plataforma de pagos tras el caso Redsys",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T11:08:09+00:00",
+      "actualizado": "2026-12-15T11:24:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/economia/20261215/ciberataque-indra-afecta-plataforma-pagos_491878.html",
+          "fecha": "2026-12-15T11:24:45+00:00"
+        },
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/tecnologia/ciberataque-obliga-indra-desconectar-plataforma-pagos-caso-redsys_1_13737226.html",
+          "fecha": "2026-12-15T11:08:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9f11d4b08e4bfbf1",
+      "medio_titular": "elDiario.es",
+      "titular": "El PP suspende de militancia y amenaza con la expulsión al concejal detenido en la misma operación que Sito Miñanco",
+      "titular_original": "El PP suspende de militancia y amenaza con la expulsión al concejal detenido en la misma operación que Sito Miñanco",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T11:03:54+00:00",
+      "actualizado": "2026-12-15T11:03:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/galicia/pp-suspende-militancia-amenaza-expulsion-concejal-detenido-operacion-sito-minanco_1_13737167.html",
+          "fecha": "2026-12-15T11:03:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "453e521b1e52beb2",
+      "medio_titular": "elDiario.es",
+      "titular": "El exalcalde de Fontanar inhabilitado por malversación es ahora archivero en otro pueblo: “Tiene derecho a la reinserción”",
+      "titular_original": "El exalcalde de Fontanar inhabilitado por malversación es ahora archivero en otro pueblo: “Tiene derecho a la reinserción”",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T11:02:59+00:00",
+      "actualizado": "2026-12-15T11:02:59+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/castilla-la-mancha/provincias/guadalajara/exalcalde-fontanar-inhabilitado-malversacion-ahora-archivero-pueblo-derecho-reinsercion_1_13737186.html",
+          "fecha": "2026-12-15T11:02:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6c8edb31daa7b19f",
+      "medio_titular": "El Debate — Portada",
+      "titular": "El PP suspende de militancia al concejal detenido en una operación contra el narcotráfico y será cesado de sus cargos",
+      "titular_original": "El PP suspende de militancia al concejal detenido en una operación contra el narcotráfico y será cesado de sus cargos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T11:00:46+00:00",
+      "actualizado": "2026-12-15T11:00:46+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Narcotráfico",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/galicia/20261215/pp-suspende-militancia-concejal-detenido-operacion-contra-narcotrafico-sera-cesado-cargos_491865.html",
+          "fecha": "2026-12-15T11:00:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f954fb2cd2b874d2",
+      "medio_titular": "20minutos",
+      "titular": "Los niños con cáncer siguen siendo 'huérfanos terapéuticos' ante los ensayos: \"Curamos a 84 de cada 100 niños, pero no son suficientes\"",
+      "titular_original": "Los niños con cáncer siguen siendo 'huérfanos terapéuticos' ante los ensayos: \"Curamos a 84 de cada 100 niños, pero no son suficientes\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T10:49:54+00:00",
+      "actualizado": "2026-12-15T10:49:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/salud/ninos-cancer-huerfanos-terapeuticos-ensayos-clinicos_7073628_0.html",
+          "fecha": "2026-12-15T10:49:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "433747ad62bcaa07",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Qué hacer si me he visto afectado por el ciberataque masivo a tarjetas de crédito",
+      "titular_original": "Qué hacer si me he visto afectado por el ciberataque masivo a tarjetas de crédito",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T10:26:29+00:00",
+      "actualizado": "2026-12-15T10:26:29+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/economia/20261215/hacer-me-he-visto-afectado-ciberataque-masivo-tarjetas-credito_491769.html",
+          "fecha": "2026-12-15T10:26:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8deec501e1ec56c8",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "El PP destituye al concejal de Ribeira detenido en una operación contra Sito Miñanco",
+      "titular_original": "El PP destituye al concejal de Ribeira detenido en una operación contra Sito Miñanco",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T10:06:12+00:00",
+      "actualizado": "2026-12-15T17:05:59+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/detenido-concejal-del-pp-ribeira-marco-operacion-que-cayo-sito-minanco-21403414",
+          "fecha": "2026-12-15T10:06:12+00:00"
+        },
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/politica/2026-12-15/pp-expulsa-concejal-ribeira-detenido-operacion-sito-minanco",
+          "fecha": "2026-12-15T17:05:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2c61786d0769630b",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Detienen a un hombre por la muerte del joven Álvaro Pérez, encontrado en enero en una finca de Ciudad Rodrigo (Salamanca)",
+      "titular_original": "Detienen a un hombre por la muerte del joven Álvaro Pérez, encontrado en enero en una finca de Ciudad Rodrigo (Salamanca)",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T09:24:16+00:00",
+      "actualizado": "2026-12-15T09:24:16+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/15/6b210677e9cf4a1a7a8b4586.html",
+          "fecha": "2026-12-15T09:24:16+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a275051bc7b3d3fc",
+      "medio_titular": "elDiario.es",
+      "titular": "Detenido un concejal del PP en Ribeira (A Coruña) dentro de la operación en la que cayó Sito Miñanco",
+      "titular_original": "Detenido un concejal del PP en Ribeira (A Coruña) dentro de la operación en la que cayó Sito Miñanco",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T08:35:49+00:00",
+      "actualizado": "2026-12-15T08:35:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/galicia/detenido-concejal-pp-ribeira-coruna-operacion-cayo-sito-minanco_1_13736662.html",
+          "fecha": "2026-12-15T08:35:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "906eb1c3081a1154",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "El PSOE de Ábalos y Cerdán mantuvo un fondo de 1,5 millones para hacer frente a los «ciberataques»",
+      "titular_original": "El PSOE de Ábalos y Cerdán mantuvo un fondo de 1,5 millones para hacer frente a los «ciberataques»",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T04:47:43+00:00",
+      "actualizado": "2026-12-15T04:47:43+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/psoe-abalos-cerdan-mantuvo-fondo-15-millones-hacer-frente-ciberataques-21395503",
+          "fecha": "2026-12-15T04:47:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9dba22b5393f7f07",
+      "medio_titular": "20minutos",
+      "titular": "Netflix confirma la fecha de estreno de 'En el círculo del asesino', la nueva miniserie que cuenta con Belén Rueda",
+      "titular_original": "Netflix confirma la fecha de estreno de 'En el círculo del asesino', la nueva miniserie que cuenta con Belén Rueda",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T04:00:00+00:00",
+      "actualizado": "2026-12-15T04:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cinemania/series/confirmado-netflix-fecha-estreno-circulo-asesino-miniserie-hechos-reales-belen-rueda_7071898_0.html",
+          "fecha": "2026-12-15T04:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8c127172ddea4f88",
+      "medio_titular": "20minutos",
+      "titular": "Guía para proteger a tus mayores de posibles fraudes",
+      "titular_original": "Guía para proteger a tus mayores de posibles fraudes",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T04:00:00+00:00",
+      "actualizado": "2026-12-15T04:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/bc/guia-para-proteger-tus-mayores-posibles-fraudes_7069609_5.html",
+          "fecha": "2026-12-15T04:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "63bf16634118523e",
+      "medio_titular": "20minutos",
+      "titular": "Atrapados en la presunta estafa de las autocaravanas Osito: \"Pagamos 85.000 euros y no podemos usarla\"",
+      "titular_original": "Atrapados en la presunta estafa de las autocaravanas Osito: \"Pagamos 85.000 euros y no podemos usarla\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T04:00:00+00:00",
+      "actualizado": "2026-12-15T04:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/nacional/las-familias-atrapadas-presunta-estafa-las-autocaravanas-osito-hemos-pagado-85-000-euros-no-podemos-ni-utilizarla_7071979_0.html",
+          "fecha": "2026-12-15T04:00:00+00:00"
+        }
+      ]
+    },
     {
       "id": "747410de0ebcdd21",
       "medio_titular": "Infobae — RSS",
@@ -76,6 +1225,30 @@
       ]
     },
     {
+      "id": "ab2726f4533d7b24",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Valentina, la concejala del PP que sufre «acoso» por denunciar la corrupción de un alcalde socialista",
+      "titular_original": "Valentina, la concejala del PP que sufre «acoso» por denunciar la corrupción de un alcalde socialista",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T03:30:00+00:00",
+      "actualizado": "2026-12-15T03:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/andalucia/20261215/valentina-concejala-pp-sufre-acoso-denunciar-corrupcion-alcalde-socialista_491586.html",
+          "fecha": "2026-12-15T03:30:00+00:00"
+        }
+      ]
+    },
+    {
       "id": "6e0b03a8471c9d63",
       "medio_titular": "El Debate — Portada",
       "titular": "Los dos cargos del PSOE detenidos por Forestalia controlaban la concesión de permisos energéticos y ambientales",
@@ -144,6 +1317,30 @@
           "medio": "Infobae — RSS",
           "url": "https://www.infobae.com/america/agencias/2026/12/15/argentina-extradita-a-peru-a-loco-joe-lider-de-la-banda-criminal-los-chimbotanos",
           "fecha": "2026-12-15T02:45:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "75f8913a7b0a92a6",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Bono llama «sicario» a Inda e incluye a OKDIARIO y otros medios críticos con el sanchismo en una «mafia» mediática",
+      "titular_original": "Bono llama «sicario» a Inda e incluye a OKDIARIO y otros medios críticos con el sanchismo en una «mafia» mediática",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T01:07:06+00:00",
+      "actualizado": "2026-12-15T01:07:06+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Crimen organizado"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/bono-llama-sicario-inda-acusa-okdiario-cobrar-no-si-millon-o-cuanto-del-fondo-publicidad-institucional-21401508",
+          "fecha": "2026-12-15T01:07:06+00:00"
         }
       ]
     },
@@ -552,8 +1749,8 @@
       "pais": null,
       "temas": [
         "Corrupción",
-        "Juicios",
-        "Investigación policial"
+        "Investigación policial",
+        "Juicios"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
