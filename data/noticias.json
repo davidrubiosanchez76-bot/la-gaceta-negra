@@ -1,7 +1,784 @@
 {
-  "actualizado": "2026-12-17T00:58:55+00:00",
-  "total": 729,
+  "actualizado": "2026-12-17T14:26:51+00:00",
+  "total": 760,
   "noticias": [
+    {
+      "id": "923d9444b46f4187",
+      "medio_titular": "The Guardian — World",
+      "titular": "Trump se duplica con su último minuto de veto de Epstein Bill mientras House avanza hacia la anulación del voto – vivo",
+      "titular_original": "Trump doubles down on his last-minute veto of Epstein bill as House moves toward override vote – live",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-17T14:20:00+00:00",
+      "actualizado": "2026-12-17T14:27:24+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+          "fecha": "2026-12-17T14:20:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f8653b1233ce5bb6",
+      "medio_titular": "The Guardian — World",
+      "titular": "House planea votar sobre la anulación del veto de Trump de Epstein Files Transparency Act",
+      "titular_original": "House plans to vote on overriding Trump veto of Epstein Files Transparency Act",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-17T14:15:41+00:00",
+      "actualizado": "2026-12-17T14:15:41+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills",
+          "fecha": "2026-12-17T14:15:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ea5beb8d21aae052",
+      "medio_titular": "BBC News — World",
+      "titular": "Congreso para votar sobre la eliminación de Trump después de vetar nuevo proyecto de ley de Epstein",
+      "titular_original": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-17T14:05:07+00:00",
+      "actualizado": "2026-12-17T14:05:07+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-17T14:05:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "90b93bc8208d60cc",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Salvaje crimen en San Martín: un entrenador de fútbol infantil fue asesinado a puñaladas frente a su hija",
+      "titular_original": "Salvaje crimen en San Martín: un entrenador de fútbol infantil fue asesinado a puñaladas frente a su hija",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T13:57:39+00:00",
+      "actualizado": "2026-12-17T13:57:39+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/17/salvaje-crimen-en-san-martin-un-entrenador-de-futbol-infantil-fue-asesinado-a-punaladas-frente-a-sus-hijos",
+          "fecha": "2026-12-17T13:57:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dd550e247c412420",
+      "medio_titular": "Forensic Focus",
+      "titular": "Análisis de vídeo forense: tus primeros pasos con Amped FIVE",
+      "titular_original": "Forensic Video Analysis: Your First Steps with Amped FIVE",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-17T13:54:54+00:00",
+      "actualizado": "2026-12-17T13:54:54+00:00",
+      "categoria": "CRIME SCENE",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Criminalística"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Forensic Focus",
+          "url": "https://www.forensicfocus.com/webinars/forensic-video-analysis-your-first-steps-with-amped-five",
+          "fecha": "2026-12-17T13:54:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "53558cbb2d67eab5",
+      "medio_titular": "The Guardian — UK",
+      "titular": "Conman que mató y desmembrado amigo encarcelado por al menos 35 años",
+      "titular_original": "Conman who killed and dismembered friend jailed for at least 35 years",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-17T13:50:35+00:00",
+      "actualizado": "2026-12-17T13:50:35+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/17/george-gordon-murder-sentence-delia-mcinerney-merseyside",
+          "fecha": "2026-12-17T13:50:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1fcfc4ce2e687b40",
+      "medio_titular": "El Debate — Portada",
+      "titular": "La jueza pone en libertad al concejal del PP detenido en una operación contra el narcotráfico",
+      "titular_original": "La jueza pone en libertad al concejal del PP detenido en una operación contra el narcotráfico",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T12:57:23+00:00",
+      "actualizado": "2026-12-17T12:57:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Narcotráfico",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/galicia/20261217/jueza-pone-libertad-concejal-pp-detenido-operacion-contra-narcotrafico_492837.html",
+          "fecha": "2026-12-17T12:57:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "40f133e72b5ac0b9",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "El Constitucional establece que no es obligatorio excluir la custodia compartida en los casos de violencia de género",
+      "titular_original": "El Constitucional establece que no es obligatorio excluir la custodia compartida en los casos de violencia de género",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T12:23:04+00:00",
+      "actualizado": "2026-12-17T12:23:04+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/17/6b23bfe7e85ece6c3d8b4592.html",
+          "fecha": "2026-12-17T12:23:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a926c472ddaae863",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "El TPI ordena el arresto de dos altos mandos militares de Venezuela por crímenes de lesa humanidad",
+      "titular_original": "El TPI ordena el arresto de dos altos mandos militares de Venezuela por crímenes de lesa humanidad",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T12:14:40+00:00",
+      "actualizado": "2026-12-17T14:03:11+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-tpi-ordena-arresto-dos-altos-mandos-militares-venezuela-crimenes-lesa-humanidad-20261217131440.html",
+          "fecha": "2026-12-17T12:14:40+00:00"
+        },
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/17/cpi-exige-el-arresto-de-dos-mandos-militares-por-crimenes-de-lesa-humanidad-en-venezuela",
+          "fecha": "2026-12-17T14:03:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "21a111c253d05945",
+      "medio_titular": "elDiario.es",
+      "titular": "La Corte Penal Internacional pide detener a dos mandos militares de Venezuela por crímenes de lesa humanidad",
+      "titular_original": "La Corte Penal Internacional pide detener a dos mandos militares de Venezuela por crímenes de lesa humanidad",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T11:51:49+00:00",
+      "actualizado": "2026-12-17T11:51:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/internacional/corte-penal-internacional-pide-detener-mandos-militares-venezuela-crimenes-lesa-humanidad_1_13743522.html",
+          "fecha": "2026-12-17T11:51:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "82b42aacee00825d",
+      "medio_titular": "20minutos",
+      "titular": "Silver, el niño que murió de una forma \"inexplicable\", desapareció justo el día en el que se casaban sus padres",
+      "titular_original": "Silver, el niño que murió de una forma \"inexplicable\", desapareció justo el día en el que se casaban sus padres",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T11:51:44+00:00",
+      "actualizado": "2026-12-17T11:51:44+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/silver-pequeno-cinco-ano-hallado-sin-vida-forma-inexplicable-desaparecio-murio-dia-boda-sus-padres_7074755_0.html",
+          "fecha": "2026-12-17T11:51:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9efbbc7092f04061",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "El Constitucional abre la puerta a la custodia compartida en casos de violencia de género si prevalece el interés del menor",
+      "titular_original": "El Constitucional abre la puerta a la custodia compartida en casos de violencia de género si prevalece el interés del menor",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T11:45:28+00:00",
+      "actualizado": "2026-12-17T11:45:28+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/constitucional-abre-puerta-custodia-compartida-casos-violencia-genero-si-prevalece-interes-del-menor-21420391",
+          "fecha": "2026-12-17T11:45:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d816ede89f272538",
+      "medio_titular": "Europa Press — España",
+      "titular": "Dirigentes de Vox cierran filas con Buxadé y arremeten contra la UDEF por la investigación por presunto fraude",
+      "titular_original": "Dirigentes de Vox cierran filas con Buxadé y arremeten contra la UDEF por la investigación por presunto fraude",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T11:31:20+00:00",
+      "actualizado": "2026-12-17T11:31:20+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — España",
+          "url": "https://www.europapress.es/nacional/noticia-dirigentes-vox-cierran-filas-buxade-arremeten-contra-udef-investigacion-presunto-fraude-20261217123120.html",
+          "fecha": "2026-12-17T11:31:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "df2b9980394a122b",
+      "medio_titular": "El Debate — Portada",
+      "titular": "El TC rechaza retirar automáticamente la custodia compartida ante indicios de violencia de género",
+      "titular_original": "El TC rechaza retirar automáticamente la custodia compartida ante indicios de violencia de género",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T11:23:21+00:00",
+      "actualizado": "2026-12-17T11:23:21+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/sociedad/20261217/tc-rechaza-retirar-automaticamente-custodia-compartida-ante-indicios-violencia-genero_492763.html",
+          "fecha": "2026-12-17T11:23:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a9b15d22e4e44d70",
+      "medio_titular": "The Guardian — World",
+      "titular": "Fiscales de la UE allanan el cuartel general del partido Vox de extrema derecha en medio de investigación de fraude",
+      "titular_original": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-17T11:23:09+00:00",
+      "actualizado": "2026-12-17T11:23:09+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Estafas y fraudes",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid",
+          "fecha": "2026-12-17T11:23:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10fc540d1fdca52e",
+      "medio_titular": "El Debate — Portada",
+      "titular": "El vídeo de Elma Saiz que desmonta en un minuto años de hipocresía del PSOE con la corrupción",
+      "titular_original": "El vídeo de Elma Saiz que desmonta en un minuto años de hipocresía del PSOE con la corrupción",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T11:20:57+00:00",
+      "actualizado": "2026-12-17T11:20:57+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/20261217/video-elma-saiz-desmonta-minuto-anos-hipocresia-psoe-corrupcion_492586.html",
+          "fecha": "2026-12-17T11:20:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "43cbea0f3973a6e7",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "La Udef entra en la sede de Vox en busca de documentación y correos por el supuesto fraude de Buxadé con fondos de la UE que investiga la Fiscalía Europea",
+      "titular_original": "La Udef entra en la sede de Vox en busca de documentación y correos por el supuesto fraude de Buxadé con fondos de la UE que investiga la Fiscalía Europea",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T11:19:52+00:00",
+      "actualizado": "2026-12-17T11:19:52+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Juicios",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html",
+          "fecha": "2026-12-17T11:19:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "166773cc4730a07a",
+      "medio_titular": "BBC News — World",
+      "titular": "¿Qué hay en el nuevo proyecto de ley de Epstein y por qué Trump intenta bloquearlo?",
+      "titular_original": "What's in the new Epstein bill and why is Trump trying to block it?",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-17T10:59:20+00:00",
+      "actualizado": "2026-12-17T10:59:20+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-17T10:59:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5af90661fd4a2859",
+      "medio_titular": "20minutos",
+      "titular": "Buscan a Gabriel, un español de 16 años desaparecido desde el domingo en Bélgica",
+      "titular_original": "Buscan a Gabriel, un español de 16 años desaparecido desde el domingo en Bélgica",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T10:35:38+00:00",
+      "actualizado": "2026-12-17T10:35:38+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/policia-belga-busca-gabriel-moreno-un-espanol-16-anos-desaparecido-desde-pasado-domingo-bruselas_7074646_0.html",
+          "fecha": "2026-12-17T10:35:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b94a6b13e8ee6b51",
+      "medio_titular": "20minutos",
+      "titular": "Una incidencia detiene el AVE a la altura de Adamuz durante 18 minutos el día de la reapertura de la línea entre Madrid y Andalucía",
+      "titular_original": "Una incidencia detiene el AVE a la altura de Adamuz durante 18 minutos el día de la reapertura de la línea entre Madrid y Andalucía",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T10:08:54+00:00",
+      "actualizado": "2026-12-17T10:08:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/nacional/un-primer-tren-madrid-sevilla-detenido-18-minutos-adamuz-dia-reapertura-alta-velocidad-tras-accidente-urda_7074659_0.html",
+          "fecha": "2026-12-17T10:08:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ca648e4ad347d2a7",
+      "medio_titular": "Europa Press — España",
+      "titular": "Frente Amplio, tras ir la Fiscalía Europea a la sede de Vox: El Gobierno nacerá \"hasta las rodillas de corrupción\"",
+      "titular_original": "Frente Amplio, tras ir la Fiscalía Europea a la sede de Vox: El Gobierno nacerá \"hasta las rodillas de corrupción\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T10:02:47+00:00",
+      "actualizado": "2026-12-17T10:02:47+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Corrupción",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — España",
+          "url": "https://www.europapress.es/nacional/noticia-frente-amplio-vincula-vox-corrupcion-exige-rinda-cuentas-acudir-fiscalia-europea-sede-20261217110247.html",
+          "fecha": "2026-12-17T10:02:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8129cb9f8cfd2d54",
+      "medio_titular": "elDiario.es",
+      "titular": "Las excavaciones en el lugar donde comenzó la Segunda Guerra Mundial sacan a la luz restos humanos que todavía están sin identificar",
+      "titular_original": "Las excavaciones en el lugar donde comenzó la Segunda Guerra Mundial sacan a la luz restos humanos que todavía están sin identificar",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T10:00:48+00:00",
+      "actualizado": "2026-12-17T10:00:48+00:00",
+      "categoria": "CRIME SCENE",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Criminalística"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/spin/excavaciones-lugar-comenzo-segunda-guerra-mundial-sacan-luz-restos-humanos-todavia-identificar-pm_1_13730699.html",
+          "fecha": "2026-12-17T10:00:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ec3f2c87147521a2",
+      "medio_titular": "The Moscow Times — English",
+      "titular": "Blogger Pro-War bajo arresto domiciliario en caso de fraude",
+      "titular_original": "Pro-War Blogger Under House Arrest in Fraud Case",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-17T09:42:03+00:00",
+      "actualizado": "2026-12-17T09:42:03+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Moscow Times — English",
+          "url": "https://www.themoscowtimes.com/2026/12/17/pro-war-blogger-under-house-arrest-in-fraud-case-a812548",
+          "fecha": "2026-12-17T09:42:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "aab249fd56c61209",
+      "medio_titular": "The Guardian — Caso Epstein",
+      "titular": "La declaración de Donald Trump sobre el veto de los archivos de Epstein se lee en el Congreso - video",
+      "titular_original": "Donald Trump's statement on veto of Epstein files bill is read in Congress - video",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-17T09:40:12+00:00",
+      "actualizado": "2026-12-17T09:40:12+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — Caso Epstein",
+          "url": "https://www.theguardian.com/us-news/video/2026/dec/17/donald-trumps-statement-on-veto-of-epstein-files-bill-is-read-in-congress-video",
+          "fecha": "2026-12-17T09:40:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "59506dfe8e1c28ad",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Tres detenidos por el asalto a una vivienda en Utrera (Sevilla): dispararon a una víctima y robaron 18.000 €",
+      "titular_original": "Tres detenidos por el asalto a una vivienda en Utrera (Sevilla): dispararon a una víctima y robaron 18.000 €",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T09:36:42+00:00",
+      "actualizado": "2026-12-17T09:36:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/andalucia/tres-detenidos-asalto-vivienda-utrera-sevilla-dispararon-victima-robaron-18-000-21419341",
+          "fecha": "2026-12-17T09:36:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "12351c8de06b364c",
+      "medio_titular": "elDiario.es",
+      "titular": "El exciclista Óscar Freire, detenido de nuevo por una presunta agresión a su exmujer y a otra persona",
+      "titular_original": "El exciclista Óscar Freire, detenido de nuevo por una presunta agresión a su exmujer y a otra persona",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T09:14:30+00:00",
+      "actualizado": "2026-12-17T09:14:30+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/deportes/20261217/exciclista-oscar-freire-detenido-agredir-exmujer-otra-persona_492649.html",
+          "fecha": "2026-12-17T08:59:31+00:00"
+        },
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/cantabria/exciclista-oscar-freire-detenido-nuevo-presunta-agresion-exmujer-persona_1_13742803.html",
+          "fecha": "2026-12-17T09:14:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "847586380912b8ef",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Una avería detiene al AVE en Adamuz 20 minutos en el primer viaje tras la reapertura de la línea Madrid-Sevilla",
+      "titular_original": "Una avería detiene al AVE en Adamuz 20 minutos en el primer viaje tras la reapertura de la línea Madrid-Sevilla",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T09:04:01+00:00",
+      "actualizado": "2026-12-17T09:04:01+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/primer-ave-apertura-linea-madrid-sevilla-sufre-parada-20-minutos-averia-2-kilometros-adamuz-21419053",
+          "fecha": "2026-12-17T09:04:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4f95c51291e64faa",
+      "medio_titular": "Europa Press — España",
+      "titular": "La Policía acude a la sede de Vox a por correos tras pedir la Fiscalía Europea investigar a Buxadé por presunto fraude",
+      "titular_original": "La Policía acude a la sede de Vox a por correos tras pedir la Fiscalía Europea investigar a Buxadé por presunto fraude",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T08:20:23+00:00",
+      "actualizado": "2026-12-17T08:20:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Juicios",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — España",
+          "url": "https://www.europapress.es/nacional/noticia-fiscalia-europea-acude-sede-vox-pedir-investigar-buxade-20261217092023.html",
+          "fecha": "2026-12-17T08:20:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b9ee7a2270d2e285",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "El presidente de EE.UU. Donald Trump veta Epstein",
+      "titular_original": "US President Donald Trump vetoes Epstein files bill",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-17T07:06:00+00:00",
+      "actualizado": "2026-12-17T07:06:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/us-president-donald-trump-vetoes-epstein-files-bill/a-80246739?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-12-17T07:06:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "679d461107e42644",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "Trump veta la nueva ley para desclasificar más archivos de Epstein a falta de minutos para que entre en vigor",
+      "titular_original": "Trump veta la nueva ley para desclasificar más archivos de Epstein a falta de minutos para que entre en vigor",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T05:24:06+00:00",
+      "actualizado": "2026-12-17T05:24:06+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-trump-veta-nueva-ley-desclasificar-mas-archivos-epstein-falta-minutos-vigor-20261217062406.html",
+          "fecha": "2026-12-17T05:24:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b07829100426696e",
+      "medio_titular": "BBC News — World",
+      "titular": "Ex estrella de Bachelor Australia se declara culpable de estrangular a la esposa",
+      "titular_original": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-17T02:00:49+00:00",
+      "actualizado": "2026-12-17T02:00:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-17T02:00:49+00:00"
+        }
+      ]
+    },
     {
       "id": "d6e7628b85abb6c4",
       "medio_titular": "Infobae — RSS",
@@ -52,30 +829,6 @@
       ]
     },
     {
-      "id": "629fa6d07c711384",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Capturan a “El Oso Negro” junto con otros dos líderes de La Nueva Empresa, buscados por extorsión en Morelos",
-      "titular_original": "Capturan a “El Oso Negro” junto con otros dos líderes de La Nueva Empresa, buscados por extorsión en Morelos",
-      "metodo_titular": "original",
-      "fecha": "2026-12-17T00:33:09+00:00",
-      "actualizado": "2026-12-17T00:33:09+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/17/capturan-a-el-oso-negro-junto-con-otros-dos-lideres-de-la-nueva-empresa-buscados-por-extorsion-en-morelos",
-          "fecha": "2026-12-17T00:33:09+00:00"
-        }
-      ]
-    },
-    {
       "id": "474430c754c500a3",
       "medio_titular": "The Guardian — UK",
       "titular": "Bajar el bar para la indemnización de los condenados injustamente, dice la Comisión Jurídica",
@@ -100,6 +853,79 @@
       ]
     },
     {
+      "id": "5ad86b02a42421ba",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Honduras: asesinan a joven comerciante dos días después del homicidio de su expareja",
+      "titular_original": "Honduras: asesinan a joven comerciante dos días después del homicidio de su expareja",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T23:55:23+00:00",
+      "actualizado": "2026-12-16T23:55:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/honduras/2026/12/16/honduras-asesinan-a-joven-comerciante-dos-dias-despues-del-homicidio-de-su-expareja",
+          "fecha": "2026-12-16T23:55:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "48e5fbb27308a80d",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Ordenan arresto domiciliario en Ecuador para padre de criminal Fito por caso de blanqueo",
+      "titular_original": "Ordenan arresto domiciliario en Ecuador para padre de criminal Fito por caso de blanqueo",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T23:46:49+00:00",
+      "actualizado": "2026-12-16T23:46:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/16/ordenan-arresto-domiciliario-en-ecuador-para-padre-de-criminal-fito-por-caso-de-blanqueo",
+          "fecha": "2026-12-16T23:46:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8b680bb27770bd13",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Carney alerta de que los ciberataques se han multiplicado por diez en pocos meses",
+      "titular_original": "Carney alerta de que los ciberataques se han multiplicado por diez en pocos meses",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T23:45:18+00:00",
+      "actualizado": "2026-12-16T23:45:18+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/16/carney-alerta-de-que-los-ciberataques-se-han-multiplicado-por-diez-en-pocos-meses",
+          "fecha": "2026-12-16T23:45:18+00:00"
+        }
+      ]
+    },
+    {
       "id": "fe86dfd6703299ed",
       "medio_titular": "The Guardian — World",
       "titular": "Familia de Olivia Kim Quinn dice que tenía problemas ‘psicológicos’ y el agente que la mató debería haber ‘descalado’",
@@ -120,6 +946,30 @@
           "medio": "The Guardian — World",
           "url": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
           "fecha": "2026-12-16T23:44:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "414d4e82d27ee614",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Estafan dos millones a los bancos presentando documentos con nombres de empleados muertos",
+      "titular_original": "Estafan dos millones a los bancos presentando documentos con nombres de empleados muertos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T23:05:22+00:00",
+      "actualizado": "2026-12-16T23:05:22+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/madrid/2026/12/17/6b22dde8e4d4d8aa4b8b4599.html",
+          "fecha": "2026-12-16T23:05:22+00:00"
         }
       ]
     },
@@ -251,7 +1101,7 @@
       "titular_original": "Epstein Files Transparency Act II to become law at midnight unless Trump vetoes it",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-16T19:23:47+00:00",
-      "actualizado": "2026-12-16T19:23:47+00:00",
+      "actualizado": "2026-12-17T04:53:54+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
@@ -267,6 +1117,30 @@
           "medio": "The Guardian — Caso Epstein",
           "url": "https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto",
           "fecha": "2026-12-16T19:23:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a0068e8143a3727a",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "El Gobierno reabre el AVE a Sevilla pese a incumplir las órdenes europeas de proteger sus equipos ante ciberataques",
+      "titular_original": "El Gobierno reabre el AVE a Sevilla pese a incumplir las órdenes europeas de proteger sus equipos ante ciberataques",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T19:20:58+00:00",
+      "actualizado": "2026-12-16T19:20:58+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/gobierno-reabre-ave-sevilla-pese-incumplir-ordenes-europeas-proteger-sus-equipos-ciberataques-21417473",
+          "fecha": "2026-12-16T19:20:58+00:00"
         }
       ]
     },
@@ -486,79 +1360,6 @@
           "medio": "BBC News — World",
           "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
           "fecha": "2026-12-16T16:46:13+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5ad86b02a42421ba",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Honduras: asesinan a joven comerciante dos días después del homicidio de su expareja",
-      "titular_original": "Honduras: asesinan a joven comerciante dos días después del homicidio de su expareja",
-      "metodo_titular": "original",
-      "fecha": "2026-12-16T23:55:23+00:00",
-      "actualizado": "2026-12-16T23:55:23+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Violencia en la pareja",
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/honduras/2026/12/16/honduras-asesinan-a-joven-comerciante-dos-dias-despues-del-homicidio-de-su-expareja",
-          "fecha": "2026-12-16T23:55:23+00:00"
-        }
-      ]
-    },
-    {
-      "id": "48e5fbb27308a80d",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Ordenan arresto domiciliario en Ecuador para padre de criminal Fito por caso de blanqueo",
-      "titular_original": "Ordenan arresto domiciliario en Ecuador para padre de criminal Fito por caso de blanqueo",
-      "metodo_titular": "original",
-      "fecha": "2026-12-16T23:46:49+00:00",
-      "actualizado": "2026-12-16T23:46:49+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/agencias/2026/12/16/ordenan-arresto-domiciliario-en-ecuador-para-padre-de-criminal-fito-por-caso-de-blanqueo",
-          "fecha": "2026-12-16T23:46:49+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8b680bb27770bd13",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Carney alerta de que los ciberataques se han multiplicado por diez en pocos meses",
-      "titular_original": "Carney alerta de que los ciberataques se han multiplicado por diez en pocos meses",
-      "metodo_titular": "original",
-      "fecha": "2026-12-16T23:45:18+00:00",
-      "actualizado": "2026-12-16T23:45:18+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/agencias/2026/12/16/carney-alerta-de-que-los-ciberataques-se-han-multiplicado-por-diez-en-pocos-meses",
-          "fecha": "2026-12-16T23:45:18+00:00"
         }
       ]
     },
@@ -966,31 +1767,6 @@
       ]
     },
     {
-      "id": "2fa76e5a753421d7",
-      "medio_titular": "OKDIARIO — España",
-      "titular": "Un juez abre una investigación contra Tezanos por prevaricación, falsedad y malversación en el CIS",
-      "titular_original": "Un juez abre una investigación contra Tezanos por prevaricación, falsedad y malversación en el CIS",
-      "metodo_titular": "original",
-      "fecha": "2026-12-16T04:48:42+00:00",
-      "actualizado": "2026-12-16T04:48:42+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Corrupción",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "OKDIARIO — España",
-          "url": "https://okdiario.com/espana/juez-abre-investigacion-contra-tezanos-prevaricacion-falsedad-malversacion-cis-21410441",
-          "fecha": "2026-12-16T04:48:42+00:00"
-        }
-      ]
-    },
-    {
       "id": "428cb546ac5b4a90",
       "medio_titular": "BBC News — World",
       "titular": "Agente de inmigración de EE.UU. acusado de asesinato por Alex Pretti disparo",
@@ -1077,8 +1853,8 @@
       "pais": null,
       "temas": [
         "Corrupción",
-        "Investigación policial",
-        "Juicios"
+        "Juicios",
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -9296,8 +10072,8 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Criminalística",
-        "Informática forense"
+        "Informática forense",
+        "Criminalística"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
