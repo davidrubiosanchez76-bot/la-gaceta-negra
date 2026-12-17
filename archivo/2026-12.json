@@ -1,7 +1,493 @@
 {
   "mes": "2026-12",
-  "total": 629,
+  "total": 655,
   "noticias": [
+    {
+      "id": "d6e7628b85abb6c4",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Asesinato de líder indígena provocó confinamiento de una comunidad en El Carmen de Atrato: exigen protección por temor a nuevos ataques",
+      "titular_original": "Asesinato de líder indígena provocó confinamiento de una comunidad en El Carmen de Atrato: exigen protección por temor a nuevos ataques",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T00:49:32+00:00",
+      "actualizado": "2026-12-17T00:49:32+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/colombia/2026/12/17/asesinato-de-lider-indigena-provoco-confinamiento-de-una-comunidad-en-el-carmen-de-atrato-exigen-proteccion-por-temor-a-nuevos-ataques",
+          "fecha": "2026-12-17T00:49:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "328b83c33f40991f",
+      "medio_titular": "Infobae — RSS",
+      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 16 de diciembre: FBI incluye a “El Tarjetas” del CJNG en su lista de los diez más buscados",
+      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 16 de diciembre: FBI incluye a “El Tarjetas” del CJNG en su lista de los diez más buscados",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T00:34:08+00:00",
+      "actualizado": "2026-12-17T00:34:08+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Narcotráfico",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/16/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-16-de-diciembre-capturan-al-guacho-coordinador-operativo-de-los-rojos-del-cartel-del-golfo",
+          "fecha": "2026-12-17T00:34:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "629fa6d07c711384",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Capturan a “El Oso Negro” junto con otros dos líderes de La Nueva Empresa, buscados por extorsión en Morelos",
+      "titular_original": "Capturan a “El Oso Negro” junto con otros dos líderes de La Nueva Empresa, buscados por extorsión en Morelos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T00:33:09+00:00",
+      "actualizado": "2026-12-17T00:33:09+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/17/capturan-a-el-oso-negro-junto-con-otros-dos-lideres-de-la-nueva-empresa-buscados-por-extorsion-en-morelos",
+          "fecha": "2026-12-17T00:33:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0c708c96ebcc494c",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Condenan a 11 años de prisión a Gabriel Eduardo, señalado por el feminicidio de María de Jesús Jaimes Zamudio",
+      "titular_original": "Condenan a 11 años de prisión a Gabriel Eduardo, señalado por el feminicidio de María de Jesús Jaimes Zamudio",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T00:28:04+00:00",
+      "actualizado": "2026-12-17T00:28:04+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/11/25/condenan-a-11-anos-de-prision-a-jorge-eduardo-senalado-por-el-feminicidio-de-maria-de-jesus-jaimes-zamudio",
+          "fecha": "2026-12-17T00:28:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "474430c754c500a3",
+      "medio_titular": "The Guardian — UK",
+      "titular": "Bajar el bar para la indemnización de los condenados injustamente, dice la Comisión Jurídica",
+      "titular_original": "Lower the bar for compensation for those wrongfully convicted, says Law Commission",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-17T00:01:58+00:00",
+      "actualizado": "2026-12-17T00:01:58+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/law/2026/dec/17/compensation-wrongfully-convicted-law-commission",
+          "fecha": "2026-12-17T00:01:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5ad86b02a42421ba",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Honduras: asesinan a joven comerciante dos días después del homicidio de su expareja",
+      "titular_original": "Honduras: asesinan a joven comerciante dos días después del homicidio de su expareja",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T23:55:23+00:00",
+      "actualizado": "2026-12-16T23:55:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/honduras/2026/12/16/honduras-asesinan-a-joven-comerciante-dos-dias-despues-del-homicidio-de-su-expareja",
+          "fecha": "2026-12-16T23:55:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "48e5fbb27308a80d",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Ordenan arresto domiciliario en Ecuador para padre de criminal Fito por caso de blanqueo",
+      "titular_original": "Ordenan arresto domiciliario en Ecuador para padre de criminal Fito por caso de blanqueo",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T23:46:49+00:00",
+      "actualizado": "2026-12-16T23:46:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/16/ordenan-arresto-domiciliario-en-ecuador-para-padre-de-criminal-fito-por-caso-de-blanqueo",
+          "fecha": "2026-12-16T23:46:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8b680bb27770bd13",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Carney alerta de que los ciberataques se han multiplicado por diez en pocos meses",
+      "titular_original": "Carney alerta de que los ciberataques se han multiplicado por diez en pocos meses",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T23:45:18+00:00",
+      "actualizado": "2026-12-16T23:45:18+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/16/carney-alerta-de-que-los-ciberataques-se-han-multiplicado-por-diez-en-pocos-meses",
+          "fecha": "2026-12-16T23:45:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fe86dfd6703299ed",
+      "medio_titular": "The Guardian — World",
+      "titular": "Familia de Olivia Kim Quinn dice que tenía problemas ‘psicológicos’ y el agente que la mató debería haber ‘descalado’",
+      "titular_original": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-16T23:44:59+00:00",
+      "actualizado": "2026-12-16T23:44:59+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
+          "fecha": "2026-12-16T23:44:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "57801d5918e2ca67",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "Al menos diez detenidos por disturbios y agresiones a ciudadanos árabes en el norte de Israel",
+      "titular_original": "Al menos diez detenidos por disturbios y agresiones a ciudadanos árabes en el norte de Israel",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T22:33:09+00:00",
+      "actualizado": "2026-12-16T22:33:09+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-menos-diez-detenidos-disturbios-agresiones-ciudadanos-arabes-norte-israel-20261216233309.html",
+          "fecha": "2026-12-16T22:33:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a872fca24abaa465",
+      "medio_titular": "The Guardian — World",
+      "titular": "Conductor de reparto venezolano disparado por el oficial de ICE en Texas se declara culpable de asalto",
+      "titular_original": "Venezuelan delivery driver shot by ICE officer in Texas pleads guilty to assault",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-16T21:33:08+00:00",
+      "actualizado": "2026-12-16T21:33:08+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/venezuelan-driver-ice-officer-assault-texas",
+          "fecha": "2026-12-16T21:33:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e7bf93eb2291e1ad",
+      "medio_titular": "elDiario.es",
+      "titular": "Le Pen conocerá la sentencia definitiva en su juicio por malversación antes de las elecciones en Francia",
+      "titular_original": "Le Pen conocerá la sentencia definitiva en su juicio por malversación antes de las elecciones en Francia",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T21:13:14+00:00",
+      "actualizado": "2026-12-16T21:13:14+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "FRANCIA",
+      "temas": [
+        "Corrupción",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/internacional/le-pen-conocera-sentencia-definitiva-juicio-malversacion-primera-vuelta-elecciones-francia_1_13742448.html",
+          "fecha": "2026-12-16T21:13:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c09ffe4da8f68e84",
+      "medio_titular": "El Debate — Portada",
+      "titular": "El Supremo francés rechaza los recursos de Le Pen contra su condena por desvío de fondos",
+      "titular_original": "El Supremo francés rechaza los recursos de Le Pen contra su condena por desvío de fondos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T20:53:53+00:00",
+      "actualizado": "2026-12-16T20:53:53+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/internacional/20261216/supremo-frances-rechaza-recursos-le-pen-contra-condena-desvio-fondos_492601.html",
+          "fecha": "2026-12-16T20:53:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4ee4a15adaa707c8",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "Gamarra descarta que Feijóo indulte a Fernández Díaz tras su condena por ‘Kitchen’",
+      "titular_original": "Gamarra descarta que Feijóo indulte a Fernández Díaz tras su condena por ‘Kitchen’",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T20:31:58+00:00",
+      "actualizado": "2026-12-16T20:31:58+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/politica/2026-12-16/gamarra-descarta-feijoo-indulte-fernandez-diaz-kitchen",
+          "fecha": "2026-12-16T20:31:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e5a3621234a1969c",
+      "medio_titular": "The Guardian — Caso Epstein",
+      "titular": "Epstein Files Transparencia Ley II para convertirse en ley a medianoche a menos que Trump lo veta",
+      "titular_original": "Epstein Files Transparency Act II to become law at midnight unless Trump vetoes it",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-16T19:23:47+00:00",
+      "actualizado": "2026-12-16T19:23:47+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — Caso Epstein",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto",
+          "fecha": "2026-12-16T19:23:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "308be7d7865c9f1f",
+      "medio_titular": "20minutos",
+      "titular": "El Banco de España reclama a las entidades que informen y protejan a los clientes afectados por el ciberataque a Redsys",
+      "titular_original": "El Banco de España reclama a las entidades que informen y protejan a los clientes afectados por el ciberataque a Redsys",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T19:18:10+00:00",
+      "actualizado": "2026-12-16T19:18:10+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-reclama-las-entidades-que-informen-protejan-los-clientes-afectados-por-ciberataque-redsys_7074500_0.html",
+          "fecha": "2026-12-16T19:18:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d8b80d844ed00ba3",
+      "medio_titular": "Meduza — English",
+      "titular": "Ivan Utenkov, un blogger pro-guerra que dirige una cadena de la florería de Moscú y una caridad para las tropas rusas, está detenido bajo sospecha de fraude a gran escala",
+      "titular_original": "Ivan Utenkov, a pro-war blogger who runs a Moscow flower-shop chain and a charity for Russian troops, is detained on suspicion of large-scale fraud",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-16T19:12:26+00:00",
+      "actualizado": "2026-12-16T19:12:26+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/news/2026/12/16/ivan-utenkov-a-pro-war-blogger-who-runs-a-moscow-flower-shop-chain-and-a-charity-for-russian-troops-is-detained-on-suspicion-of-large-scale-fraud",
+          "fecha": "2026-12-16T19:12:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "13682fb3f380c492",
+      "medio_titular": "20minutos",
+      "titular": "Asesinan al 'influencer' mexicano Carlos Aguilar León durante un directo",
+      "titular_original": "Asesinan al 'influencer' mexicano Carlos Aguilar León durante un directo",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T19:07:55+00:00",
+      "actualizado": "2026-12-16T19:07:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/gente/asesinan-influencer-mexicano-carlos-aguilar-leon-mientras-hacia-una-retransmision-directo-sus-redes_7074472_0.html",
+          "fecha": "2026-12-16T19:07:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9d55930e1e0eba91",
+      "medio_titular": "20minutos",
+      "titular": "Aena sufre un ciberataque y la filtración de datos",
+      "titular_original": "Aena sufre un ciberataque y la filtración de datos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T19:07:22+00:00",
+      "actualizado": "2026-12-16T19:07:22+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/aena-sufre-un-ciberataque-filtracion-datos-diferentes-repositorios_7074499_0.html",
+          "fecha": "2026-12-16T19:07:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c34181c3507d9868",
+      "medio_titular": "El Debate — Portada",
+      "titular": "'Operación Churruca': más de 62 años de cárcel y multas millonarias para una banda de narcotraficantes de Valladolid",
+      "titular_original": "'Operación Churruca': más de 62 años de cárcel y multas millonarias para una banda de narcotraficantes de Valladolid",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T18:04:25+00:00",
+      "actualizado": "2026-12-16T18:04:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/castilla-y-leon/20261216/operacion-churruca-62-anos-carcel-multas-millonarias-banda-narcotraficantes-valladolid_492501.html",
+          "fecha": "2026-12-16T18:04:25+00:00"
+        }
+      ]
+    },
     {
       "id": "b59cc90281b50665",
       "medio_titular": "Infobae — RSS",
@@ -23,6 +509,56 @@
           "medio": "Infobae — RSS",
           "url": "https://www.infobae.com/peru/2026/12/16/miss-peru-la-libertad-suspende-su-final-regional-por-amenazas-de-extorsion-contra-el-local-del-evento",
           "fecha": "2026-12-16T17:58:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bdff57d9c4d61863",
+      "medio_titular": "The Guardian — UK",
+      "titular": "Evri se enfrenta a la investigación de fraude por presuntos impagos de conductores",
+      "titular_original": "Evri faces fraud investigation over alleged underpayment of drivers",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-16T17:57:08+00:00",
+      "actualizado": "2026-12-16T17:57:08+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/business/2026/dec/16/two-arrests-leeds-serious-fraud-office-investigates-courier-firm-evri",
+          "fecha": "2026-12-16T17:57:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d6f3a4da6ee2af1c",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Detenidos un marroquí y dos españoles por una oleada de robos en comercios de Calvià y Andratx",
+      "titular_original": "Detenidos un marroquí y dos españoles por una oleada de robos en comercios de Calvià y Andratx",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T17:54:29+00:00",
+      "actualizado": "2026-12-16T17:54:29+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Robos y atracos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/baleares/20261216/detenidos-marroqui-dos-espanoles-oleada-robos-comercios-calvia-andratx_492569.html",
+          "fecha": "2026-12-16T17:54:29+00:00"
         }
       ]
     },
@@ -131,7 +667,7 @@
       "titular_original": "Panamá detiene a cuatro personas por traficar aletas de tiburón hacia Hong Kong",
       "metodo_titular": "original",
       "fecha": "2026-12-16T17:32:08+00:00",
-      "actualizado": "2026-12-16T17:32:08+00:00",
+      "actualizado": "2026-12-17T00:30:16+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
@@ -145,6 +681,11 @@
           "medio": "Infobae — RSS",
           "url": "https://www.infobae.com/america/agencias/2026/12/16/panama-detiene-a-cuatro-personas-por-traficar-aletas-de-tiburon-hacia-hong-kong",
           "fecha": "2026-12-16T17:32:08+00:00"
+        },
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/17/panama-detiene-a-cuatro-personas-por-traficar-aletas-de-tiburon-hacia-el-mercado-asiatico",
+          "fecha": "2026-12-17T00:30:16+00:00"
         }
       ]
     },
@@ -199,6 +740,55 @@
       ]
     },
     {
+      "id": "f076e0372550fda9",
+      "medio_titular": "20minutos",
+      "titular": "Acaba sin éxito la búsqueda de Alejandro, desaparecido desde hace un mes entre Campos y Llucmajor",
+      "titular_original": "Acaba sin éxito la búsqueda de Alejandro, desaparecido desde hace un mes entre Campos y Llucmajor",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T17:18:01+00:00",
+      "actualizado": "2026-12-16T17:18:01+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/baleares/finaliza-sin-exito-busqueda-hombre-desaparecido-desde-hace-un-mes-entre-campos-llucmajor_7074453_0.html",
+          "fecha": "2026-12-16T17:18:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e24059a30730f608",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Un juzgado abre diligencias contra Tezanos y cita a Manos Limpias para que aporte pruebas en su denuncia por prevaricación, falsedad y malversación",
+      "titular_original": "Un juzgado abre diligencias contra Tezanos y cita a Manos Limpias para que aporte pruebas en su denuncia por prevaricación, falsedad y malversación",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T17:17:11+00:00",
+      "actualizado": "2026-12-16T17:17:11+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Corrupción",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/16/6b22c74fe85eced0258b45ae.html",
+          "fecha": "2026-12-16T17:17:11+00:00"
+        }
+      ]
+    },
+    {
       "id": "3a0e1b1b413e269c",
       "medio_titular": "El Debate — Portada",
       "titular": "Detenido de nuevo el 'Rambo gallego' por una oleada de robos nocturnos en viviendas de Lugo",
@@ -230,7 +820,7 @@
       "titular_original": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-16T16:46:13+00:00",
-      "actualizado": "2026-12-16T16:46:13+00:00",
+      "actualizado": "2026-12-16T20:46:34+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
@@ -244,6 +834,31 @@
           "medio": "BBC News — World",
           "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
           "fecha": "2026-12-16T16:46:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "992a58521861db52",
+      "medio_titular": "20minutos",
+      "titular": "Detenido el 'Rambo gallego' por ocho robos con fuerza en la comarca lucense de Sarria",
+      "titular_original": "Detenido el 'Rambo gallego' por ocho robos con fuerza en la comarca lucense de Sarria",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T16:45:18+00:00",
+      "actualizado": "2026-12-16T16:45:18+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Robos y atracos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/galicia/detenido-rambo-gallego-por-ocho-robos-con-fuerza-comarca-lucense-sarria_7074409_0.html",
+          "fecha": "2026-12-16T16:45:18+00:00"
         }
       ]
     },
@@ -268,6 +883,36 @@
           "medio": "Deutsche Welle — English",
           "url": "https://www.dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf",
           "fecha": "2026-12-16T16:30:00+00:00"
+        },
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-12-16T16:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0ff83a61d313952f",
+      "medio_titular": "20minutos",
+      "titular": "La Policía Nacional advierte a las empresas sobre la llamada 'estafa del CEO'",
+      "titular_original": "La Policía Nacional advierte a las empresas sobre la llamada 'estafa del CEO'",
+      "metodo_titular": "original",
+      "fecha": "2026-12-16T15:47:39+00:00",
+      "actualizado": "2026-12-16T15:47:39+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/nacional/policia-nacional-advierte-las-empresas-sobre-llamada-estafa-ceo_7074366_0.html",
+          "fecha": "2026-12-16T15:47:39+00:00"
         }
       ]
     },
@@ -329,7 +974,7 @@
     {
       "id": "0c5d20830e5b2034",
       "medio_titular": "Forensic Focus",
-      "titular": "Forenses del vehículo: Cómo un IMEI del coche, Bluetooth y datos del GPS resuelven los crímenes",
+      "titular": "Forenses del vehículo: Cómo el IMEI de un coche, Bluetooth y datos del GPS resuelven los crímenes",
       "titular_original": "Vehicle Forensics: How a Car’s IMEI, Bluetooth and GPS Data Solve Crimes",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-16T14:35:27+00:00",
@@ -510,8 +1155,8 @@
       "pais": null,
       "temas": [
         "Corrupción",
-        "Juicios",
-        "Investigación policial"
+        "Investigación policial",
+        "Juicios"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -999,8 +1644,8 @@
       "region": "ESPAÑA",
       "pais": "ESPAÑA",
       "temas": [
-        "Narcotráfico",
-        "Corrupción"
+        "Corrupción",
+        "Narcotráfico"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -1244,8 +1889,8 @@
       "pais": null,
       "temas": [
         "Corrupción",
-        "Juicios",
-        "Investigación policial"
+        "Investigación policial",
+        "Juicios"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -2678,7 +3323,7 @@
     {
       "id": "bba8d64158889f2e",
       "medio_titular": "Meduza — English",
-      "titular": "Escritos dedicados a soldados asesinados en Ucrania, museos de “operación militar especial” y cursos de entrenamiento militar. Estas fotos muestran cómo la guerra está apretando su control en las aulas rusas",
+      "titular": "Escritos dedicados a soldados asesinados en Ucrania, museos de “operación militar especial”, y cursos de entrenamiento militar. Estas fotos muestran cómo la guerra está apretando su control en las aulas rusas",
       "titular_original": "Desks dedicated to soldiers killed in Ukraine, ‘special military operation’ museums, and military training courses. These photos show how the war is tightening its grip on Russian classrooms.",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-14T18:54:08+00:00",
@@ -3178,7 +3823,7 @@
     {
       "id": "628648eba7335cf6",
       "medio_titular": "NPR — Noticias",
-      "titular": "Padre recuerda a su hijo muerto en Milwaukee tiroteo en mezquita",
+      "titular": "Padre recuerda a hijo asesinado en Milwaukee tiroteo en mezquita",
       "titular_original": "Father remembers son killed in Milwaukee mosque shooting",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-14T09:16:45+00:00",
@@ -4475,7 +5120,7 @@
     {
       "id": "325cfa1ba8ac7006",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "India, Canadá busca reconstruir vínculos después de 2023 muertes, escupido diplomático",
+      "titular": "India, Canadá busca reconstruir lazos después de 2023 muertes, escupida diplomática",
       "titular_original": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-12T14:06:00+00:00",
@@ -4523,7 +5168,7 @@
     {
       "id": "55dc461aaf3ed971",
       "medio_titular": "BBC News — World",
-      "titular": "Los médicos de Gaza salvan al bebé de la madre muerta en la huelga aérea israelí",
+      "titular": "Médicos de Gaza salvan al bebé de la madre muerta en el ataque aéreo israelí",
       "titular_original": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-12T12:44:39+00:00",
@@ -4646,7 +5291,7 @@
     {
       "id": "1b038341100b1134",
       "medio_titular": "The Guardian — UK",
-      "titular": "El uso de pesticidas que matan a la abeja en el Reino Unido siendo aprobado ‘en secreto’, dicen los activistas",
+      "titular": "El uso de pesticidas que matan a las abejas en el Reino Unido siendo aprobado ‘en secreto’, dicen los activistas",
       "titular_original": "Use of bee-killing pesticides in UK being approved ‘in secret’, campaigners say",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-12T07:00:30+00:00",
@@ -4793,7 +5438,7 @@
     {
       "id": "ab2469dd446ae4bd",
       "medio_titular": "The Guardian — World",
-      "titular": "Milwaukee Centro islámico tiroteo: una persona muerta y tirador también muerto después de “ataque contra la comunidad musulmana” – como sucedió",
+      "titular": "Milwaukee Centro islámico tiroteo: una persona muerta y tirador también muerto después de “ataque a la comunidad musulmana” – como sucedió",
       "titular_original": "Milwaukee Islamic center shooting: one person killed and shooter also dead after ‘targeted attack on the Muslim community’ – as it happened",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-11T23:12:29+00:00",
@@ -4937,7 +5582,7 @@
     {
       "id": "dedfe259c2bf6b9f",
       "medio_titular": "Meduza — English",
-      "titular": "“Oímos tres explosiones: la sirena se apagaba más tarde”: Los residentes del Taganrog ruso describen la huelga ucraniana que mató a 16 personas e hirió a más de 100",
+      "titular": "“Escuchamos tres explosiones: la sirena sólo se fue después”: Los residentes del Taganrog ruso describen la huelga ucraniana que mató a 16 personas y lesionó a más de 100",
       "titular_original": "‘We heard three explosions — the siren only went off later’: Residents of Russia’s Taganrog describe the Ukrainian strike that killed 16 people and injured more than 100",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-11T16:47:38+00:00",
@@ -5347,7 +5992,7 @@
     {
       "id": "39ba01477d2b5c97",
       "medio_titular": "The Guardian — World",
-      "titular": "Presidente colombiano dice que 20 disidentes Farc asesinados en ataque aéreo en el campamento",
+      "titular": "Presidente colombiano dice que 20 disidentes Farc asesinados en ataque aéreo en el campo",
       "titular_original": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-11T06:23:16+00:00",
@@ -5661,7 +6306,7 @@
     {
       "id": "f73d66bc00a052a6",
       "medio_titular": "ANSA — English",
-      "titular": "Se confirmó la vida del ex comandante de policía en asesinato policial",
+      "titular": "Se confirmó la vida del ex comandante de policía en el asesinato policial",
       "titular_original": "Life term upheld for former police commander in cop murder",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-10T18:40:33+00:00",
@@ -7155,7 +7800,7 @@
     {
       "id": "4cf9301115d6fe59",
       "medio_titular": "BBC News — World",
-      "titular": "Houthi proyectoile golpea a Riyadh rascacielos lesionando al menos 13 funcionarios saudíes dicen",
+      "titular": "Houthi proyectoile golpes Riyadh rascacielos lesionando al menos 13, funcionarios saudíes dicen",
       "titular_original": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-09T10:33:42+00:00",
@@ -7953,7 +8598,7 @@
     {
       "id": "5732cc34997df7ff",
       "medio_titular": "The Guardian — World",
-      "titular": "Vietnam presenta planes para una torre Trump de 86 plantas en Hanoi, lo que lo convierte en el rascacielos más alto de la ciudad",
+      "titular": "Vietnam presenta planes para una torre Trump de 86 pisos en Hanoi, lo que lo convierte en el rascacielos más alto de la ciudad",
       "titular_original": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-08T01:19:54+00:00",
@@ -8463,7 +9108,7 @@
     {
       "id": "01c6ff9303f19bf4",
       "medio_titular": "NPR — Noticias",
-      "titular": "Juicio de pena de muerte para pistolero en el supermercado de Buffalo",
+      "titular": "Juicio de pena de muerte para hombre armado en el supermercado Buffalo",
       "titular_original": "Death penalty trial for gunman in Buffalo supermarket mass shooting begins",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-07T09:44:28+00:00",
@@ -8782,7 +9427,7 @@
     {
       "id": "d64e9417dc3f13ab",
       "medio_titular": "BBC News — World",
-      "titular": "Docenas asesinadas en ataques en la meseta nigeriana, dice el grupo local",
+      "titular": "Docenas muertas en ataques en la meseta nigeriana, dice el grupo local",
       "titular_original": "Dozens killed in attacks in Nigerian plateau, local group says",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-06T17:18:08+00:00",
@@ -8953,7 +9598,7 @@
     {
       "id": "ef98b1f79e19b27e",
       "medio_titular": "BBC News — World",
-      "titular": "Los neoyorquinos marchan para honrar al chef inmigrante asesinado en el ataque al metro",
+      "titular": "Los neoyorquinos marchan para honrar al chef inmigrante asesinado en el ataque del metro",
       "titular_original": "New Yorkers march to honour immigrant chef killed in subway attack",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-06T16:45:33+00:00",
@@ -9177,7 +9822,7 @@
     {
       "id": "6047983576a56999",
       "medio_titular": "BBC News — World",
-      "titular": "Jefe militar de Hamás asesinado en la huelga de Gaza",
+      "titular": "El jefe militar de Hamás murió durante la noche en Gaza",
       "titular_original": "Hamas military chief killed in overnight Gaza strike",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-06T12:17:02+00:00",
@@ -10136,7 +10781,7 @@
     {
       "id": "de7ab3b7216dd56f",
       "medio_titular": "The Guardian — World",
-      "titular": "Veintiséis muertos en China después de que el camión atrape fuego en túnel de autopistas",
+      "titular": "Veintiséis muertos en China después de que el camión atrape fuego en el túnel de autopistas",
       "titular_original": "Twenty-six killed in China after truck catches fire in expressway tunnel",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-05T13:01:34+00:00",
@@ -10239,7 +10884,7 @@
     {
       "id": "76322eadd1922e65",
       "medio_titular": "NPR — Noticias",
-      "titular": "Funcionario paquistaní dice que 5 muertos en el ataque de campo de minas Balochistan y muchos secuestrados",
+      "titular": "Funcionario paquistaní dice que 5 muertos en el ataque de campo de minas Balochistan y muchos retenidos como rehenes",
       "titular_original": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-05T10:43:08+00:00",
@@ -11257,7 +11902,7 @@
     {
       "id": "3bdc656ca200fca2",
       "medio_titular": "ANSA — English",
-      "titular": "El coronel Carabinieri se desplomó sobre el manejo del asesinato de Garlasco por la unidad RIS",
+      "titular": "El coronel Carabinieri se apoderó del asesinato de Garlasco",
       "titular_original": "Carabinieri colonel probed over RIS unit's handling of Garlasco murder",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-04T13:14:03+00:00",
@@ -12385,7 +13030,7 @@
     {
       "id": "2ac12b1ad8c84154",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Jimmy Kimmel en nuevos archivos de Epstein actúan: \"El DoJ trata estos como tarjetas de Navidad de un compañero de trabajo\"",
+      "titular": "Jimmy Kimmel en los nuevos archivos de Epstein actúan: ‘El DoJ trata estos como tarjetas de Navidad de un compañero de trabajo’",
       "titular_original": "Jimmy Kimmel on new Epstein files act: ‘The DoJ treats these like Christmas cards from a co-worker’",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-03T15:45:21+00:00",
@@ -12411,7 +13056,7 @@
     {
       "id": "335f2317a218858e",
       "medio_titular": "The Guardian — UK",
-      "titular": "Crecimiento rápido en las casas infantiles en Inglaterra atraen a ‘mundo sombrío’ de bandas criminales",
+      "titular": "Crecimiento rápido en las casas infantiles en Inglaterra atraen ‘mundo sombrío’ de bandas criminales",
       "titular_original": "Rapid growth in children’s homes in England attracting ‘shady world’ of criminal gangs",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-03T14:39:38+00:00",
@@ -12972,7 +13617,7 @@
     {
       "id": "869fdffac7796cbf",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "Congreso de EE.UU. busca más liberación de archivos Epstein",
+      "titular": "Congreso de EE.UU. busca más liberación de archivos de Epstein",
       "titular_original": "US Congress seeks further 'Epstein files' release",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-02T19:43:00+00:00",
@@ -13267,7 +13912,7 @@
     {
       "id": "54c1c6931eb1038d",
       "medio_titular": "BBC News — World",
-      "titular": "La policía de Sudáfrica investiga el fraude del salón fúnebre después de 122 cadáveres encontrados en Ciudad del Cabo",
+      "titular": "La policía de Sudáfrica investiga el fraude del salón de funerales después de 122 cadáveres encontrados en Ciudad del Cabo",
       "titular_original": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-02T14:53:53+00:00",
