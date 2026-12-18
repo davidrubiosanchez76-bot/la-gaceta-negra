@@ -1,7 +1,611 @@
 {
   "mes": "2026-12",
-  "total": 720,
+  "total": 745,
   "noticias": [
+    {
+      "id": "6bde79bb236d77d8",
+      "medio_titular": "Infobae — RSS",
+      "titular": "GPT-6.3 Astra reconstruyó documentos triturados del caso Epstein y ahora pone en jaque un método de privacidad centenario",
+      "titular_original": "GPT-6.3 Astra reconstruyó documentos triturados del caso Epstein y ahora pone en jaque un método de privacidad centenario",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T13:52:38+00:00",
+      "actualizado": "2026-12-18T13:52:38+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/18/gpt-63-astra-reconstruyo-documentos-triturados-del-caso-epstein-y-ahora-pone-en-jaque-un-metodo-de-privacidad-centenario",
+          "fecha": "2026-12-18T13:52:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2b07913ab23fc7f7",
+      "medio_titular": "Infobae — RSS",
+      "titular": "La Fiscalía pide prisión preventiva para Nacho Vidal tras ser detenido por agresión sexual",
+      "titular_original": "La Fiscalía pide prisión preventiva para Nacho Vidal tras ser detenido por agresión sexual",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T13:51:39+00:00",
+      "actualizado": "2026-12-18T13:51:39+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales",
+        "Juicios",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/18/la-fiscalia-pide-prision-preventiva-para-nacho-vidal-tras-ser-detenido-por-agresion-sexual",
+          "fecha": "2026-12-18T13:51:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1d303e9b235d62f6",
+      "medio_titular": "Infobae — RSS",
+      "titular": "La ley Epstein abre un pulso judicial entre Trump y el Congreso por la transparencia",
+      "titular_original": "La ley Epstein abre un pulso judicial entre Trump y el Congreso por la transparencia",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T13:45:17+00:00",
+      "actualizado": "2026-12-18T13:45:17+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/18/la-ley-epstein-abre-un-pulso-judicial-entre-trump-y-el-congreso-por-la-transparencia",
+          "fecha": "2026-12-18T13:45:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3001820dec83cdb4",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Tres ejecuciones en un día generan preocupación por la violencia criminal que no da tregua en Bolivia",
+      "titular_original": "Tres ejecuciones en un día generan preocupación por la violencia criminal que no da tregua en Bolivia",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T13:42:11+00:00",
+      "actualizado": "2026-12-18T13:42:11+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/america-latina/2026/12/18/tres-ejecuciones-en-un-dia-generan-preocupacion-por-la-violencia-criminal-que-no-da-tregua-en-bolivia",
+          "fecha": "2026-12-18T13:42:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b285007b25b851f7",
+      "medio_titular": "elDiario.es",
+      "titular": "Prisión sin fianza para el exciclista Óscar Freire acusado de delitos de violencia de género",
+      "titular_original": "Prisión sin fianza para el exciclista Óscar Freire acusado de delitos de violencia de género",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T13:06:21+00:00",
+      "actualizado": "2026-12-18T13:06:21+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/cantabria/prision-provisional-exciclista-oscar-freire-presuntos-delitos-violencia-genero_1_13746715.html",
+          "fecha": "2026-12-18T13:06:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "badb94db019cea93",
+      "medio_titular": "20minutos",
+      "titular": "Detenido tras rociar con aguafuerte a su expareja e intentar agredir con un cuchillo a peatones en Jaén",
+      "titular_original": "Detenido tras rociar con aguafuerte a su expareja e intentar agredir con un cuchillo a peatones en Jaén",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T12:56:51+00:00",
+      "actualizado": "2026-12-18T12:56:51+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/jaen/detenido-tras-rociar-con-aguafuerte-su-expareja-intentar-agredir-con-un-cuchillo-varios-peatones-jaen_7075345_0.html",
+          "fecha": "2026-12-18T12:56:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9f4b291bb8956f0a",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "El Consell echa del consejo del puerto de Valencia Gustavo Ferrer, detenido en la ‘Operación Spider’",
+      "titular_original": "El Consell echa del consejo del puerto de Valencia Gustavo Ferrer, detenido en la ‘Operación Spider’",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T12:53:01+00:00",
+      "actualizado": "2026-12-18T12:53:01+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/comunidad-valenciana/consell-echa-del-consejo-del-puerto-valencia-gustavo-ferrer-detenido-operacion-spider-21428041",
+          "fecha": "2026-12-18T12:53:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7ca083bb39851b7a",
+      "medio_titular": "20minutos",
+      "titular": "Prisión para Óscar Freire tras ser detenido por agredir a su mujer y a otro hombre",
+      "titular_original": "Prisión para Óscar Freire tras ser detenido por agredir a su mujer y a otro hombre",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T12:43:26+00:00",
+      "actualizado": "2026-12-18T12:43:26+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/deportes/prision-para-oscar-freire-tras-ser-detenido-por-agredir-su-mujer-otro-hombre_7075348_0.html",
+          "fecha": "2026-12-18T12:43:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "295d1a9542d7ac6a",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Detenido por rociar con aguafuerte a su expareja e intentar acuchillar a unos viandantes en Jaén",
+      "titular_original": "Detenido por rociar con aguafuerte a su expareja e intentar acuchillar a unos viandantes en Jaén",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T12:17:57+00:00",
+      "actualizado": "2026-12-18T12:17:57+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/andalucia/20261218/detenido-rociar-aguafuerte-expareja-e-intentar-acuchillar-viandantes-jaen_493242.html",
+          "fecha": "2026-12-18T12:17:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d2bc296bddb7f5ae",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "La Policía detiene a tres empresarios vinculados a una presunta financiación irregular del partido de Alvise Pérez",
+      "titular_original": "La Policía detiene a tres empresarios vinculados a una presunta financiación irregular del partido de Alvise Pérez",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T11:55:38+00:00",
+      "actualizado": "2026-12-18T11:55:38+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/18/6b251cc8fdddff94658b457b.html",
+          "fecha": "2026-12-18T11:55:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "78f09ce9e353620e",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Detenido por rociar gasolina a una mujer en una pensión de Gran Canaria y amenazar con prenderle fuego",
+      "titular_original": "Detenido por rociar gasolina a una mujer en una pensión de Gran Canaria y amenazar con prenderle fuego",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T11:51:54+00:00",
+      "actualizado": "2026-12-18T11:51:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/18/6b251df8e9cf4a833e8b45b3.html",
+          "fecha": "2026-12-18T11:51:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "621ffef1be931ceb",
+      "medio_titular": "Europa Press — España",
+      "titular": "La Policía detiene a tres personas en una operación sobre presunta financiación ilegal de 'Alvise'",
+      "titular_original": "La Policía detiene a tres personas en una operación sobre presunta financiación ilegal de 'Alvise'",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T11:45:15+00:00",
+      "actualizado": "2026-12-18T11:52:51+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — España",
+          "url": "https://www.europapress.es/nacional/noticia-policia-detiene-tres-personas-operacion-presunta-financiacion-ilegal-alvise-20261218124515.html",
+          "fecha": "2026-12-18T11:45:15+00:00"
+        },
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/nacional/policia-detiene-tres-personas-una-operacion-sobre-presunta-financiacion-ilegal-alvise-perez_7075307_0.html",
+          "fecha": "2026-12-18T11:52:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5a7c4f960c5113fc",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "La Policía detiene a tres empresarios que dieron dinero para la campaña de Alvise en 2024",
+      "titular_original": "La Policía detiene a tres empresarios que dieron dinero para la campaña de Alvise en 2024",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T11:44:04+00:00",
+      "actualizado": "2026-12-18T11:44:04+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/tribunales/2026-12-18/policia-empresarios-alvise",
+          "fecha": "2026-12-18T11:44:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ce56aa47c5dd8afc",
+      "medio_titular": "elDiario.es",
+      "titular": "La Policía lanza una operación contra el partido de Alvise Pérez por financiación ilegal con tres detenidos",
+      "titular_original": "La Policía lanza una operación contra el partido de Alvise Pérez por financiación ilegal con tres detenidos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T11:07:39+00:00",
+      "actualizado": "2026-12-18T11:48:11+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/20261218/policia-detiene-tres-personas-operacion-contra-partido-alvise-perez-financiacion-ilegal_493204.html",
+          "fecha": "2026-12-18T11:48:11+00:00"
+        },
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/policia-lanza-operacion-partido-alvise-financiacion-ilegal-tres-detenidos_1_13746154.html",
+          "fecha": "2026-12-18T11:07:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "eca790b577c596ff",
+      "medio_titular": "elDiario.es",
+      "titular": "La Fundación Jiménez Díaz pide a sus pacientes cambiar contraseñas tras el ciberataque con IA a Quirónsalud",
+      "titular_original": "La Fundación Jiménez Díaz pide a sus pacientes cambiar contraseñas tras el ciberataque con IA a Quirónsalud",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T11:04:18+00:00",
+      "actualizado": "2026-12-18T11:04:18+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/tecnologia/fundacion-jimenez-diaz-pide-pacientes-cambiar-contrasena-ciberataque-ia-quironsalud_1_13746004.html",
+          "fecha": "2026-12-18T11:04:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1978c7ae68b5cd2f",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Detienen a tres tironeros argelinos indocumentados en Alicante y uno se hace pasar por otra persona",
+      "titular_original": "Detienen a tres tironeros argelinos indocumentados en Alicante y uno se hace pasar por otra persona",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T10:57:18+00:00",
+      "actualizado": "2026-12-18T10:57:18+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/comunidad-valenciana/detienen-tres-tironeros-argelinos-indocumentados-alicante-uno-hace-pasar-otra-persona-21427451",
+          "fecha": "2026-12-18T10:57:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2550b72725bdd4bc",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Violento atraco en una joyería de Valladolid con dos detenidos tras golpear y maniatar a la dueña",
+      "titular_original": "Violento atraco en una joyería de Valladolid con dos detenidos tras golpear y maniatar a la dueña",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T10:10:32+00:00",
+      "actualizado": "2026-12-18T10:10:32+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial",
+        "Robos y atracos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/castilla-y-leon/20261218/violento-atraco-joyeria-valladolid-dos-detenidos-golpear-maniatar-duena_493126.html",
+          "fecha": "2026-12-18T10:10:32+00:00"
+        },
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/18/6b25046de4d4d80a0c8b457e.html",
+          "fecha": "2026-12-18T10:02:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "96e743e5f1926ce3",
+      "medio_titular": "elDiario.es",
+      "titular": "La estafadora de los test de sangre Elizabeth Holmes busca anular su condena por fraude",
+      "titular_original": "La estafadora de los test de sangre Elizabeth Holmes busca anular su condena por fraude",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T10:03:15+00:00",
+      "actualizado": "2026-12-18T10:03:15+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/internacional/theguardian/estafadora-test-sangre-elizabeth-holmes-busca-anular-condena-fraude_1_13745855.html",
+          "fecha": "2026-12-18T10:03:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "063ad813f6db04c3",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "La Policía detiene en Málaga a un fugitivo pakistaní condenado a 23 años por 12 agresiones sexuales a una menor",
+      "titular_original": "La Policía detiene en Málaga a un fugitivo pakistaní condenado a 23 años por 12 agresiones sexuales a una menor",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T09:22:10+00:00",
+      "actualizado": "2026-12-18T09:22:10+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Juicios",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/andalucia/policia-detiene-malaga-fugitivo-pakistani-condenado-23-anos-12-agresiones-sexuales-menor-21427315",
+          "fecha": "2026-12-18T09:22:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f4ac1494c75662b4",
+      "medio_titular": "20minutos",
+      "titular": "El precedente de Le Pen, el rol de los asesores y un posible fraude con fondos de la UE: las claves del caso que salpica a Vox en Bruselas",
+      "titular_original": "El precedente de Le Pen, el rol de los asesores y un posible fraude con fondos de la UE: las claves del caso que salpica a Vox en Bruselas",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T04:00:00+00:00",
+      "actualizado": "2026-12-18T04:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/precedente-le-pen-rol-los-asesores-un-posible-fraude-con-fondos-ue-las-claves-caso-que-salpica-vox-bruselas_7074618_0.html",
+          "fecha": "2026-12-18T04:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c22d6823b3e81e59",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Detienen al coche fantástico, un BMW que cambiaba de matrícula en marcha para que no le multara la Guardia Civil",
+      "titular_original": "Detienen al coche fantástico, un BMW que cambiaba de matrícula en marcha para que no le multara la Guardia Civil",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T03:30:00+00:00",
+      "actualizado": "2026-12-18T03:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/motor/20261218/detienen-coche-fantastico-bmw-cambiaba-matricula-marcha-no-le-multara-guardia-civil_492984.html",
+          "fecha": "2026-12-18T03:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2a395d5db52428d9",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Desenterrar cadáveres, repartir hielo o afilar cuchillos, los oficios que han desaparecido con el tiempo",
+      "titular_original": "Desenterrar cadáveres, repartir hielo o afilar cuchillos, los oficios que han desaparecido con el tiempo",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T03:15:00+00:00",
+      "actualizado": "2026-12-18T03:15:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/sociedad/20261218/desenterrar-cadaveres-repartir-hielo-afilar-cuchillos-oficios-han-desaparecido-tiempo_491203.html",
+          "fecha": "2026-12-18T03:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7c2bd6f18c1b1b03",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "Ascienden a 19 los muertos y 15 los desaparecidos tras un deslizamiento de tierra en Huancavelica, Perú",
+      "titular_original": "Ascienden a 19 los muertos y 15 los desaparecidos tras un deslizamiento de tierra en Huancavelica, Perú",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T03:11:58+00:00",
+      "actualizado": "2026-12-18T03:11:58+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "PERÚ",
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-ascienden-19-muertos-15-desaparecidos-deslizamiento-tierra-huancavelica-peru-20261218041158.html",
+          "fecha": "2026-12-18T03:11:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8d491fe7c8a2807b",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Vuelco en el caso Álvaro por el testimonio de un testigo que habló con el detenido: \"Estuve con él esa noche y tuvimos problemas\"",
+      "titular_original": "Vuelco en el caso Álvaro por el testimonio de un testigo que habló con el detenido: \"Estuve con él esa noche y tuvimos problemas\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T23:03:53+00:00",
+      "actualizado": "2026-12-17T23:03:53+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/18/6b244217e9cf4a92788b4598.html",
+          "fecha": "2026-12-17T23:03:53+00:00"
+        }
+      ]
+    },
     {
       "id": "971d6478cddb8041",
       "medio_titular": "Infobae — RSS",
@@ -71,6 +675,30 @@
           "medio": "Infobae — RSS",
           "url": "https://www.infobae.com/america/agencias/2026/12/17/el-banco-de-la-nacion-de-peru-suspende-su-plataforma-digital-de-pagos-por-un-ciberataque",
           "fecha": "2026-12-17T22:02:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "770fab8af71a587d",
+      "medio_titular": "elDiario.es",
+      "titular": "Anticorrupción ordena auditar los contratos de mascarillas del Gobierno de Ayuso en busca de irregularidades",
+      "titular_original": "Anticorrupción ordena auditar los contratos de mascarillas del Gobierno de Ayuso en busca de irregularidades",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T21:11:55+00:00",
+      "actualizado": "2026-12-17T21:11:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/anticorrupcion-ordena-auditar-contratos-mascarillas-gobierno-ayuso-busca-irregularidades_1_13741455.html",
+          "fecha": "2026-12-17T21:11:55+00:00"
         }
       ]
     },
@@ -1499,7 +2127,7 @@
       "fecha": "2026-12-17T05:44:20+00:00",
       "actualizado": "2026-12-17T05:44:20+00:00",
       "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
+      "region": "MUNDO",
       "pais": null,
       "temas": [
         "Actualidad criminal"
