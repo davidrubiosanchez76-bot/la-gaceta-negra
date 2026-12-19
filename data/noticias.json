@@ -1,63 +1,39 @@
 {
-  "actualizado": "2026-12-19T13:19:32+00:00",
-  "total": 797,
+  "actualizado": "2026-12-19T22:15:00+00:00",
+  "total": 802,
   "noticias": [
     {
-      "id": "670d7fb9d774030f",
-      "medio_titular": "20minutos",
-      "titular": "Renfe advierte a sus clientes de los riesgos tras el reciente ciberataque e indica qué pasos seguir para protegerse",
-      "titular_original": "Renfe advierte a sus clientes de los riesgos tras el reciente ciberataque e indica qué pasos seguir para protegerse",
-      "metodo_titular": "original",
-      "fecha": "2026-12-19T13:09:33+00:00",
-      "actualizado": "2026-12-19T13:09:33+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/nacional/renfe-advierte-sus-clientes-los-riesgos-tras-reciente-ciberataque-indica-que-pasos-seguir-para-protegerse_7075639_0.html",
-          "fecha": "2026-12-19T13:09:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5af1bbe5c45cc42a",
+      "id": "7488de88978edede",
       "medio_titular": "Infobae — RSS",
-      "titular": "Capturaron en Islas Vírgenes a K-Drian, el cantante urbano más buscado de Puerto Rico y condenado a 118 años por un doble crimen",
-      "titular_original": "Capturaron en Islas Vírgenes a K-Drian, el cantante urbano más buscado de Puerto Rico y condenado a 118 años por un doble crimen",
+      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy sábado 19 de diciembre: dictan prisión preventiva a alcaldesa de Donato Guerra, Edomex, por peculado",
+      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy sábado 19 de diciembre: dictan prisión preventiva a alcaldesa de Donato Guerra, Edomex, por peculado",
       "metodo_titular": "original",
-      "fecha": "2026-12-19T13:09:33+00:00",
-      "actualizado": "2026-12-19T13:09:33+00:00",
+      "fecha": "2026-12-19T22:09:07+00:00",
+      "actualizado": "2026-12-19T22:09:07+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
-      "pais": null,
+      "pais": "MÉXICO",
       "temas": [
-        "Juicios"
+        "Narcotráfico"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/estados-unidos/2026/12/19/capturaron-en-islas-virgenes-a-k-drian-el-cantante-urbano-mas-buscado-de-puerto-rico-y-condenado-a-118-anos-por-un-doble-crimen",
-          "fecha": "2026-12-19T13:09:33+00:00"
+          "url": "https://www.infobae.com/mexico/2026/12/19/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-sabado-19-de-diciembre",
+          "fecha": "2026-12-19T22:09:07+00:00"
         }
       ]
     },
     {
-      "id": "a8d8afb05eec9114",
+      "id": "43e64fde1548cf30",
       "medio_titular": "Infobae — RSS",
-      "titular": "Un jurado declaró culpable a una mujer de 74 años de estafar USD 15 millones, incluido un teleférico de Colorado",
-      "titular_original": "Un jurado declaró culpable a una mujer de 74 años de estafar USD 15 millones, incluido un teleférico de Colorado",
+      "titular": "‘Pedro El Escamoso’ prepara su regreso a la televisión colombiana en 2027: esto le espera a uno de sus personajes más queridos",
+      "titular_original": "‘Pedro El Escamoso’ prepara su regreso a la televisión colombiana en 2027: esto le espera a uno de sus personajes más queridos",
       "metodo_titular": "original",
-      "fecha": "2026-12-19T13:08:19+00:00",
-      "actualizado": "2026-12-19T13:08:19+00:00",
+      "fecha": "2026-12-19T21:46:06+00:00",
+      "actualizado": "2026-12-19T21:46:06+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
@@ -69,23 +45,51 @@
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/estados-unidos/2026/12/19/un-jurado-declaro-culpable-a-una-mujer-de-74-anos-de-estafar-usd-15-millones-incluido-un-teleferico-de-colorado",
-          "fecha": "2026-12-19T13:08:19+00:00"
+          "url": "https://www.infobae.com/colombia/2026/12/19/pedro-el-escamoso-prepara-su-regreso-a-la-television-colombiana-en-2027-esto-le-espera-a-uno-de-sus-personajes-mas-queridos",
+          "fecha": "2026-12-19T21:46:06+00:00"
         }
       ]
     },
     {
-      "id": "3b84e32e46b3fb3a",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Detenidos 6 integrantes de una red que distribuía carne en mal estado en España y Portugal",
-      "titular_original": "Detenidos 6 integrantes de una red que distribuía carne en mal estado en España y Portugal",
+      "id": "76037eb41f3f104b",
+      "medio_titular": "20minutos",
+      "titular": "Melania Trump niega que los archivos de Epstein tengan información \"vergonzosa\" sobre ella",
+      "titular_original": "Melania Trump niega que los archivos de Epstein tengan información \"vergonzosa\" sobre ella",
       "metodo_titular": "original",
-      "fecha": "2026-12-19T12:48:12+00:00",
-      "actualizado": "2026-12-19T12:48:12+00:00",
+      "fecha": "2026-12-19T21:16:15+00:00",
+      "actualizado": "2026-12-19T21:16:15+00:00",
       "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
+      "region": "MUNDO",
+      "pais": null,
       "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/melania-trump-niega-archivos-epstein-tengan-informacion-vergonzosa-sobre-ella_7075772_0.html",
+          "fecha": "2026-12-19T21:16:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e1d4759874ac4c6e",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Van a juicio a los dos detenidos por el intento de robo a Horacio Rosatti frente al Palacio de Tribunales: el video del hecho",
+      "titular_original": "Van a juicio a los dos detenidos por el intento de robo a Horacio Rosatti frente al Palacio de Tribunales: el video del hecho",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T20:45:50+00:00",
+      "actualizado": "2026-12-19T20:45:50+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Robos y atracos",
+        "Juicios",
         "Investigación policial"
       ],
       "expedientes": [],
@@ -93,19 +97,120 @@
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/19/detenidos-6-integrantes-de-una-red-que-distribuia-carne-en-mal-estado-en-espana-y-portugal",
-          "fecha": "2026-12-19T12:48:12+00:00"
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/19/van-juicio-a-los-dos-detenidos-por-el-intento-de-robo-a-rosatti-frente-al-palacio-de-tribunales-el-video-del-hecho",
+          "fecha": "2026-12-19T20:45:50+00:00"
         }
       ]
     },
     {
-      "id": "6ff67d0c79800119",
+      "id": "9f111f0855a52c03",
       "medio_titular": "20minutos",
-      "titular": "Tres detenidos e inmovilizados 300 jamones y 189 paletas en Córdoba por falta de trazabilidad",
-      "titular_original": "Tres detenidos e inmovilizados 300 jamones y 189 paletas en Córdoba por falta de trazabilidad",
+      "titular": "Los bancos de Estados Unidos activan su alerta 'DEFCON 1' ante la ola de ciberataques: \"Está en riesgo nuestra estabilidad\"",
+      "titular_original": "Los bancos de Estados Unidos activan su alerta 'DEFCON 1' ante la ola de ciberataques: \"Está en riesgo nuestra estabilidad\"",
       "metodo_titular": "original",
-      "fecha": "2026-12-19T12:43:09+00:00",
-      "actualizado": "2026-12-19T12:43:09+00:00",
+      "fecha": "2026-12-19T18:55:09+00:00",
+      "actualizado": "2026-12-19T18:55:09+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/bancos-estados-unidos-activan-alerta-defcon-ante-ola-ciberataques-esta-riesgo-nuestra-estabilidad_7075744_0.html",
+          "fecha": "2026-12-19T18:55:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d6457579a6641324",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "Red.es sufre un ciberataque pero afirma que no se ha detectado filtración de datos personales",
+      "titular_original": "Red.es sufre un ciberataque pero afirma que no se ha detectado filtración de datos personales",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T18:47:59+00:00",
+      "actualizado": "2026-12-19T18:47:59+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/tecnologia/2026-12-19/red-es-sufre-ciberataque-no-detectado-filtracion-datos-personales",
+          "fecha": "2026-12-19T18:47:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1c5044e67bb996a4",
+      "medio_titular": "elDiario.es",
+      "titular": "Red.es sufre un ciberataque, aunque asegura que no se ha detectado filtración de datos personales",
+      "titular_original": "Red.es sufre un ciberataque, aunque asegura que no se ha detectado filtración de datos personales",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T18:16:51+00:00",
+      "actualizado": "2026-12-19T18:39:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/economia/20261219/red-sufre-ciberataque-aunque-asegura-no-detectado-filtracion-datos-personales_493639.html",
+          "fecha": "2026-12-19T18:39:49+00:00"
+        },
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/tecnologia/red-sufre-ciberataque-asegura-no-detectado-filtracion-datos-personales_1_13748805.html",
+          "fecha": "2026-12-19T18:16:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "46f122b88bee6434",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Detienen a un islamista de origen sirio en Berlín ante el riesgo que atentara contra un mercadillo navideño",
+      "titular_original": "Detienen a un islamista de origen sirio en Berlín ante el riesgo que atentara contra un mercadillo navideño",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T18:10:14+00:00",
+      "actualizado": "2026-12-19T18:10:14+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "ALEMANIA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/internacional/20261219/detienen-islamista-origen-sirio-berlin-ante-riesgo-atentara-contra-mercadillo-navideno_493634.html",
+          "fecha": "2026-12-19T18:10:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6f2d3b3faee715b2",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "Detenidas otras tres personas en relación con la explosión en una mina en el noreste de India",
+      "titular_original": "Detenidas otras tres personas en relación con la explosión en una mina en el noreste de India",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T17:58:49+00:00",
+      "actualizado": "2026-12-19T17:58:49+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
@@ -116,14 +221,129 @@
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/andalucia/cordoba/tres-detenidos-inmovilizados-300-jamones-189-paletas-cordoba-por-falta-trazabilidad_7075679_0.html",
-          "fecha": "2026-12-19T12:43:09+00:00"
-        },
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-detenidas-otras-tres-personas-relacion-explosion-mina-noreste-india-20261219185849.html",
+          "fecha": "2026-12-19T17:58:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "efa36ba958898a74",
+      "medio_titular": "elDiario.es",
+      "titular": "Opacidad y eufemismos para maquillar la ola de ciberataques: \"La IA está exponiendo las vergüenzas de todos\"",
+      "titular_original": "Opacidad y eufemismos para maquillar la ola de ciberataques: \"La IA está exponiendo las vergüenzas de todos\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T17:15:40+00:00",
+      "actualizado": "2026-12-19T17:15:40+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
         {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/19/tres-detenidos-e-inmovilizados-300-jamones-y-189-paletas-por-falta-de-trazabilidad",
-          "fecha": "2026-12-19T12:17:18+00:00"
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/tecnologia/opacidad-eufemismos-maquillar-ola-ciberataques-ia-exponiendo-verguenzas_1_13743828.html",
+          "fecha": "2026-12-19T17:15:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7da9141c5c95179d",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "Detenido en Alemania sospechoso islamista cuando el país conmemora 10 años del atentando al mercado de Berlín",
+      "titular_original": "Detenido en Alemania sospechoso islamista cuando el país conmemora 10 años del atentando al mercado de Berlín",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T16:31:56+00:00",
+      "actualizado": "2026-12-19T16:31:56+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "ALEMANIA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-detenido-alemania-sospechoso-islamista-cuando-pais-conmemora-10-anos-atentando-mercado-berlin-20261219173156.html",
+          "fecha": "2026-12-19T16:31:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c8fa890f856ceac5",
+      "medio_titular": "20minutos",
+      "titular": "Ciberataque a GLS: estos son los datos de los clientes que han resultado afectados",
+      "titular_original": "Ciberataque a GLS: estos son los datos de los clientes que han resultado afectados",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T14:36:14+00:00",
+      "actualizado": "2026-12-19T14:36:14+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/actualidad/ciberataque-gls-estos-son-los-datos-los-clientes-que-han-resultado-afectados_7075694_0.html",
+          "fecha": "2026-12-19T14:36:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "93fd4b0781dcd313",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Colectivos proetarras llaman a manifestarse en favor de los presos y contra el Gobierno PP-Vox: «No daremos un paso atrás»",
+      "titular_original": "Colectivos proetarras llaman a manifestarse en favor de los presos y contra el Gobierno PP-Vox: «No daremos un paso atrás»",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T13:26:41+00:00",
+      "actualizado": "2026-12-19T13:26:41+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/colectivos-proetarras-llaman-manifestarse-favor-presos-contra-gobierno-pp-vox-no-daremos-paso-atras-21435059",
+          "fecha": "2026-12-19T13:26:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9de8cd5f302c09a7",
+      "medio_titular": "El Debate — Portada",
+      "titular": "300 jamones y 189 paletas inmovilizados en Córdoba con tres detenidos por un delito contra la salud pública",
+      "titular_original": "300 jamones y 189 paletas inmovilizados en Córdoba con tres detenidos por un delito contra la salud pública",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T12:58:22+00:00",
+      "actualizado": "2026-12-19T12:58:22+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/provincia/20261219/300-jamones-189-paletas-inmovilizados-cordoba-tres-detenidos-delito-contra-salud-publica_493571.html",
+          "fecha": "2026-12-19T12:58:22+00:00"
         }
       ]
     },
@@ -200,61 +420,13 @@
       ]
     },
     {
-      "id": "50f69c8ba2d90b90",
-      "medio_titular": "20minutos",
-      "titular": "Detenido en Almería un fugitivo buscado por Rumanía que usaba un pasaporte de otra persona",
-      "titular_original": "Detenido en Almería un fugitivo buscado por Rumanía que usaba un pasaporte de otra persona",
-      "metodo_titular": "original",
-      "fecha": "2026-12-19T11:05:53+00:00",
-      "actualizado": "2026-12-19T11:05:53+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/andalucia/almeria/detenido-almeria-un-fugitivo-buscado-por-rumania-que-usaba-un-pasaporte-otra-persona_7075648_0.html",
-          "fecha": "2026-12-19T11:05:53+00:00"
-        }
-      ]
-    },
-    {
-      "id": "42b31b6e9165f8f9",
-      "medio_titular": "elDiario.es",
-      "titular": "La jueza eleva de 6.000 a 80.000 euros la fianza del cirujano procesado por violar a una paciente sedada en Murcia",
-      "titular_original": "La jueza eleva de 6.000 a 80.000 euros la fianza del cirujano procesado por violar a una paciente sedada en Murcia",
-      "metodo_titular": "original",
-      "fecha": "2026-12-19T08:06:50+00:00",
-      "actualizado": "2026-12-19T08:06:50+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/murcia/sociedad/jueza-eleva-6-000-80-000-euros-fianza-cirujano-procesado-violar-paciente-sedada-murcia_1_13748073.html",
-          "fecha": "2026-12-19T08:06:50+00:00"
-        }
-      ]
-    },
-    {
       "id": "9bf133c54ab33c41",
       "medio_titular": "Europa Press — Internacional",
       "titular": "Al menos doce muertos y 14 desaparecidos por las intensas lluvias en el centro de la costa de Ecuador",
       "titular_original": "Al menos doce muertos y 14 desaparecidos por las intensas lluvias en el centro de la costa de Ecuador",
       "metodo_titular": "original",
       "fecha": "2026-12-19T04:42:37+00:00",
-      "actualizado": "2026-12-19T04:42:37+00:00",
+      "actualizado": "2026-12-19T17:48:42+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
@@ -268,106 +440,11 @@
           "medio": "Europa Press — Internacional",
           "url": "https://www.europapress.es/internacional/noticia-menos-doce-muertos-14-desaparecidos-intensas-lluvias-centro-costa-ecuador-20261219054237.html",
           "fecha": "2026-12-19T04:42:37+00:00"
-        }
-      ]
-    },
-    {
-      "id": "73e22a3f7ecf3690",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Bieito Rubido y Ana Martín retratan al PSOE: «No han pedido explicaciones a Sánchez por la corrupción»",
-      "titular_original": "Bieito Rubido y Ana Martín retratan al PSOE: «No han pedido explicaciones a Sánchez por la corrupción»",
-      "metodo_titular": "original",
-      "fecha": "2026-12-19T03:30:00+00:00",
-      "actualizado": "2026-12-19T03:30:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Corrupción"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/20261219/bieito-rubido-ana-martin-retratan-psoe-no-han-pedido-explicaciones-sanchez-corrupcion_492885.html",
-          "fecha": "2026-12-19T03:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a22537ad98f48626",
-      "medio_titular": "El Debate — Portada",
-      "titular": "¿Un milagro en la Premier League? «Recé por primera vez. Al día siguiente, la lesión había desaparecido»",
-      "titular_original": "¿Un milagro en la Premier League? «Recé por primera vez. Al día siguiente, la lesión había desaparecido»",
-      "metodo_titular": "original",
-      "fecha": "2026-12-19T03:15:00+00:00",
-      "actualizado": "2026-12-19T03:15:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Desapariciones"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/religion/20261219/milagro-premier-league-rece-primera-vez-dia-siguiente-lesion-habia-desaparecido_493138.html",
-          "fecha": "2026-12-19T03:15:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "fdd927bc68d47116",
-      "medio_titular": "elDiario.es",
-      "titular": "Luigi Mangione, condenado a 35 años de cárcel en el caso federal por el asesinato del CEO de UnitedHealthCare, Brian Thompson",
-      "titular_original": "Luigi Mangione, condenado a 35 años de cárcel en el caso federal por el asesinato del CEO de UnitedHealthCare, Brian Thompson",
-      "metodo_titular": "original",
-      "fecha": "2026-12-18T21:27:15+00:00",
-      "actualizado": "2026-12-19T03:55:28+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos",
-        "Juicios"
-      ],
-      "expedientes": [
-        "luigi-mangione"
-      ],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Europa Press — Internacional",
-          "url": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html",
-          "fecha": "2026-12-18T21:29:13+00:00"
         },
         {
           "medio": "20minutos",
-          "url": "https://www.20minutos.es/internacional/luigi-mangione-condenado-anos-prision-matar-ejecutivo-unitedhealthcare_7075587_0.html",
-          "fecha": "2026-12-18T21:37:18+00:00"
-        },
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/agencias/2026/12/18/luigi-mangione-condenado-a-35-anos-y-cuatro-meses-de-carcel-por-el-asesinato-del-ceo-de-unitedhealthcare",
-          "fecha": "2026-12-18T22:30:37+00:00"
-        },
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/agencias/2026/12/18/luigi-mangione-condenado-a-35-anos-de-carcel-por-el-asesinato-del-ceo-de-unitedhealthcare",
-          "fecha": "2026-12-18T21:45:39+00:00"
-        },
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/internacional/20261219/luigi-mangione-condenado-35-anos-prision-asesinato-ceo-unitedhealthcare_493467.html",
-          "fecha": "2026-12-19T03:55:28+00:00"
-        },
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html",
-          "fecha": "2026-12-18T21:27:15+00:00"
+          "url": "https://www.20minutos.es/internacional/menos-12-muertos-14-desaparecidos-por-las-fuertes-lluvias-costa-ecuador_7075732_0.html",
+          "fecha": "2026-12-19T17:48:42+00:00"
         }
       ]
     },
@@ -416,102 +493,6 @@
           "medio": "THE OBJECTIVE — España",
           "url": "https://theobjective.com/espana/tribunales/2026-12-18/anticorrupcion-pide-43-anos-cunado-de-rita-barbera",
           "fecha": "2026-12-18T15:49:19+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a763b5a99876704f",
-      "medio_titular": "THE OBJECTIVE — España",
-      "titular": "Juzgan a 11 jóvenes en Francia por un asesinato por racismo «contra la raza blanca»",
-      "titular_original": "Juzgan a 11 jóvenes en Francia por un asesinato por racismo «contra la raza blanca»",
-      "metodo_titular": "original",
-      "fecha": "2026-12-18T15:15:53+00:00",
-      "actualizado": "2026-12-18T15:15:53+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "FRANCIA",
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "THE OBJECTIVE — España",
-          "url": "https://theobjective.com/internacional/2026-12-18/juicio-francia-asesinato-racismo-raza-blanca",
-          "fecha": "2026-12-18T15:15:53+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9f4b291bb8956f0a",
-      "medio_titular": "OKDIARIO — España",
-      "titular": "El Consell echa del consejo del puerto de Valencia Gustavo Ferrer, detenido en la ‘Operación Spider’",
-      "titular_original": "El Consell echa del consejo del puerto de Valencia Gustavo Ferrer, detenido en la ‘Operación Spider’",
-      "metodo_titular": "original",
-      "fecha": "2026-12-18T12:53:01+00:00",
-      "actualizado": "2026-12-18T12:53:01+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "OKDIARIO — España",
-          "url": "https://okdiario.com/comunidad-valenciana/consell-echa-del-consejo-del-puerto-valencia-gustavo-ferrer-detenido-operacion-spider-21428041",
-          "fecha": "2026-12-18T12:53:01+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d2bc296bddb7f5ae",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "La Policía detiene a tres empresarios vinculados a una presunta financiación irregular del partido de Alvise Pérez",
-      "titular_original": "La Policía detiene a tres empresarios vinculados a una presunta financiación irregular del partido de Alvise Pérez",
-      "metodo_titular": "original",
-      "fecha": "2026-12-18T11:55:38+00:00",
-      "actualizado": "2026-12-18T16:44:49+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/espana/2026/12/18/6b251cc8fdddff94658b457b.html",
-          "fecha": "2026-12-18T11:55:38+00:00"
-        }
-      ]
-    },
-    {
-      "id": "78f09ce9e353620e",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "Detenido por rociar gasolina a una mujer en una pensión de Gran Canaria y amenazar con prenderle fuego",
-      "titular_original": "Detenido por rociar gasolina a una mujer en una pensión de Gran Canaria y amenazar con prenderle fuego",
-      "metodo_titular": "original",
-      "fecha": "2026-12-18T11:51:54+00:00",
-      "actualizado": "2026-12-18T11:51:54+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/espana/2026/12/18/6b251df8e9cf4a833e8b45b3.html",
-          "fecha": "2026-12-18T11:51:54+00:00"
         }
       ]
     },
@@ -584,6 +565,58 @@
           "medio": "Infobae — RSS",
           "url": "https://www.infobae.com/estados-unidos/2026/12/18/cinco-acusados-de-asesinar-a-un-joven-de-23-anos-en-florida-mientras-intentaba-escapar-del-bar-por-una-puerta-trasera-cerrada",
           "fecha": "2026-12-18T22:30:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fdd927bc68d47116",
+      "medio_titular": "elDiario.es",
+      "titular": "Luigi Mangione, condenado a 35 años de cárcel en el caso federal por el asesinato del CEO de UnitedHealthCare, Brian Thompson",
+      "titular_original": "Luigi Mangione, condenado a 35 años de cárcel en el caso federal por el asesinato del CEO de UnitedHealthCare, Brian Thompson",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T21:27:15+00:00",
+      "actualizado": "2026-12-19T03:55:28+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [
+        "luigi-mangione"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html",
+          "fecha": "2026-12-18T21:29:13+00:00"
+        },
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/luigi-mangione-condenado-anos-prision-matar-ejecutivo-unitedhealthcare_7075587_0.html",
+          "fecha": "2026-12-18T21:37:18+00:00"
+        },
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/18/luigi-mangione-condenado-a-35-anos-y-cuatro-meses-de-carcel-por-el-asesinato-del-ceo-de-unitedhealthcare",
+          "fecha": "2026-12-18T22:30:37+00:00"
+        },
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/18/luigi-mangione-condenado-a-35-anos-de-carcel-por-el-asesinato-del-ceo-de-unitedhealthcare",
+          "fecha": "2026-12-18T21:45:39+00:00"
+        },
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/internacional/20261219/luigi-mangione-condenado-35-anos-prision-asesinato-ceo-unitedhealthcare_493467.html",
+          "fecha": "2026-12-19T03:55:28+00:00"
+        },
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html",
+          "fecha": "2026-12-18T21:27:15+00:00"
         }
       ]
     },
@@ -770,6 +803,30 @@
       ]
     },
     {
+      "id": "a763b5a99876704f",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "Juzgan a 11 jóvenes en Francia por un asesinato por racismo «contra la raza blanca»",
+      "titular_original": "Juzgan a 11 jóvenes en Francia por un asesinato por racismo «contra la raza blanca»",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T15:15:53+00:00",
+      "actualizado": "2026-12-18T15:15:53+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "FRANCIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/internacional/2026-12-18/juicio-francia-asesinato-racismo-raza-blanca",
+          "fecha": "2026-12-18T15:15:53+00:00"
+        }
+      ]
+    },
+    {
       "id": "d39a66b89064ea67",
       "medio_titular": "El Debate — Portada",
       "titular": "Prisión provisional sin fianza para Nacho Vidal tras ser detenido por agresión sexual",
@@ -791,6 +848,78 @@
           "medio": "El Debate — Portada",
           "url": "https://www.eldebate.com/espana/cataluna/20261218/prision-provisional-fianza-nacho-vidal-detenido-agresion-sexual_493293.html",
           "fecha": "2026-12-18T14:06:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9f4b291bb8956f0a",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "El Consell echa del consejo del puerto de Valencia Gustavo Ferrer, detenido en la ‘Operación Spider’",
+      "titular_original": "El Consell echa del consejo del puerto de Valencia Gustavo Ferrer, detenido en la ‘Operación Spider’",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T12:53:01+00:00",
+      "actualizado": "2026-12-18T12:53:01+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/comunidad-valenciana/consell-echa-del-consejo-del-puerto-valencia-gustavo-ferrer-detenido-operacion-spider-21428041",
+          "fecha": "2026-12-18T12:53:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d2bc296bddb7f5ae",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "La Policía detiene a tres empresarios vinculados a una presunta financiación irregular del partido de Alvise Pérez",
+      "titular_original": "La Policía detiene a tres empresarios vinculados a una presunta financiación irregular del partido de Alvise Pérez",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T11:55:38+00:00",
+      "actualizado": "2026-12-18T16:44:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/18/6b251cc8fdddff94658b457b.html",
+          "fecha": "2026-12-18T11:55:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "78f09ce9e353620e",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Detenido por rociar gasolina a una mujer en una pensión de Gran Canaria y amenazar con prenderle fuego",
+      "titular_original": "Detenido por rociar gasolina a una mujer en una pensión de Gran Canaria y amenazar con prenderle fuego",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T11:51:54+00:00",
+      "actualizado": "2026-12-18T11:51:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/18/6b251df8e9cf4a833e8b45b3.html",
+          "fecha": "2026-12-18T11:51:54+00:00"
         }
       ]
     },
@@ -3871,8 +4000,7 @@
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
-        "Corrupción",
-        "Juicios"
+        "Corrupción"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],

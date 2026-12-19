@@ -1,7 +1,328 @@
 {
   "mes": "2026-12",
-  "total": 793,
+  "total": 807,
   "noticias": [
+    {
+      "id": "7488de88978edede",
+      "medio_titular": "Infobae — RSS",
+      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy sábado 19 de diciembre: dictan prisión preventiva a alcaldesa de Donato Guerra, Edomex, por peculado",
+      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy sábado 19 de diciembre: dictan prisión preventiva a alcaldesa de Donato Guerra, Edomex, por peculado",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T22:09:07+00:00",
+      "actualizado": "2026-12-19T22:09:07+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/19/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-sabado-19-de-diciembre",
+          "fecha": "2026-12-19T22:09:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "43e64fde1548cf30",
+      "medio_titular": "Infobae — RSS",
+      "titular": "‘Pedro El Escamoso’ prepara su regreso a la televisión colombiana en 2027: esto le espera a uno de sus personajes más queridos",
+      "titular_original": "‘Pedro El Escamoso’ prepara su regreso a la televisión colombiana en 2027: esto le espera a uno de sus personajes más queridos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T21:46:06+00:00",
+      "actualizado": "2026-12-19T21:46:06+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/colombia/2026/12/19/pedro-el-escamoso-prepara-su-regreso-a-la-television-colombiana-en-2027-esto-le-espera-a-uno-de-sus-personajes-mas-queridos",
+          "fecha": "2026-12-19T21:46:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "76037eb41f3f104b",
+      "medio_titular": "20minutos",
+      "titular": "Melania Trump niega que los archivos de Epstein tengan información \"vergonzosa\" sobre ella",
+      "titular_original": "Melania Trump niega que los archivos de Epstein tengan información \"vergonzosa\" sobre ella",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T21:16:15+00:00",
+      "actualizado": "2026-12-19T21:16:15+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/melania-trump-niega-archivos-epstein-tengan-informacion-vergonzosa-sobre-ella_7075772_0.html",
+          "fecha": "2026-12-19T21:16:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e1d4759874ac4c6e",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Van a juicio a los dos detenidos por el intento de robo a Horacio Rosatti frente al Palacio de Tribunales: el video del hecho",
+      "titular_original": "Van a juicio a los dos detenidos por el intento de robo a Horacio Rosatti frente al Palacio de Tribunales: el video del hecho",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T20:45:50+00:00",
+      "actualizado": "2026-12-19T20:45:50+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Robos y atracos",
+        "Juicios",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/19/van-juicio-a-los-dos-detenidos-por-el-intento-de-robo-a-rosatti-frente-al-palacio-de-tribunales-el-video-del-hecho",
+          "fecha": "2026-12-19T20:45:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9f111f0855a52c03",
+      "medio_titular": "20minutos",
+      "titular": "Los bancos de Estados Unidos activan su alerta 'DEFCON 1' ante la ola de ciberataques: \"Está en riesgo nuestra estabilidad\"",
+      "titular_original": "Los bancos de Estados Unidos activan su alerta 'DEFCON 1' ante la ola de ciberataques: \"Está en riesgo nuestra estabilidad\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T18:55:09+00:00",
+      "actualizado": "2026-12-19T18:55:09+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/bancos-estados-unidos-activan-alerta-defcon-ante-ola-ciberataques-esta-riesgo-nuestra-estabilidad_7075744_0.html",
+          "fecha": "2026-12-19T18:55:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d6457579a6641324",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "Red.es sufre un ciberataque pero afirma que no se ha detectado filtración de datos personales",
+      "titular_original": "Red.es sufre un ciberataque pero afirma que no se ha detectado filtración de datos personales",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T18:47:59+00:00",
+      "actualizado": "2026-12-19T18:47:59+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/tecnologia/2026-12-19/red-es-sufre-ciberataque-no-detectado-filtracion-datos-personales",
+          "fecha": "2026-12-19T18:47:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1c5044e67bb996a4",
+      "medio_titular": "elDiario.es",
+      "titular": "Red.es sufre un ciberataque, aunque asegura que no se ha detectado filtración de datos personales",
+      "titular_original": "Red.es sufre un ciberataque, aunque asegura que no se ha detectado filtración de datos personales",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T18:16:51+00:00",
+      "actualizado": "2026-12-19T18:39:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/economia/20261219/red-sufre-ciberataque-aunque-asegura-no-detectado-filtracion-datos-personales_493639.html",
+          "fecha": "2026-12-19T18:39:49+00:00"
+        },
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/tecnologia/red-sufre-ciberataque-asegura-no-detectado-filtracion-datos-personales_1_13748805.html",
+          "fecha": "2026-12-19T18:16:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "46f122b88bee6434",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Detienen a un islamista de origen sirio en Berlín ante el riesgo que atentara contra un mercadillo navideño",
+      "titular_original": "Detienen a un islamista de origen sirio en Berlín ante el riesgo que atentara contra un mercadillo navideño",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T18:10:14+00:00",
+      "actualizado": "2026-12-19T18:10:14+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "ALEMANIA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/internacional/20261219/detienen-islamista-origen-sirio-berlin-ante-riesgo-atentara-contra-mercadillo-navideno_493634.html",
+          "fecha": "2026-12-19T18:10:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6f2d3b3faee715b2",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "Detenidas otras tres personas en relación con la explosión en una mina en el noreste de India",
+      "titular_original": "Detenidas otras tres personas en relación con la explosión en una mina en el noreste de India",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T17:58:49+00:00",
+      "actualizado": "2026-12-19T17:58:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-detenidas-otras-tres-personas-relacion-explosion-mina-noreste-india-20261219185849.html",
+          "fecha": "2026-12-19T17:58:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "efa36ba958898a74",
+      "medio_titular": "elDiario.es",
+      "titular": "Opacidad y eufemismos para maquillar la ola de ciberataques: \"La IA está exponiendo las vergüenzas de todos\"",
+      "titular_original": "Opacidad y eufemismos para maquillar la ola de ciberataques: \"La IA está exponiendo las vergüenzas de todos\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T17:15:40+00:00",
+      "actualizado": "2026-12-19T17:15:40+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/tecnologia/opacidad-eufemismos-maquillar-ola-ciberataques-ia-exponiendo-verguenzas_1_13743828.html",
+          "fecha": "2026-12-19T17:15:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7da9141c5c95179d",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "Detenido en Alemania sospechoso islamista cuando el país conmemora 10 años del atentando al mercado de Berlín",
+      "titular_original": "Detenido en Alemania sospechoso islamista cuando el país conmemora 10 años del atentando al mercado de Berlín",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T16:31:56+00:00",
+      "actualizado": "2026-12-19T16:31:56+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "ALEMANIA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-detenido-alemania-sospechoso-islamista-cuando-pais-conmemora-10-anos-atentando-mercado-berlin-20261219173156.html",
+          "fecha": "2026-12-19T16:31:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c8fa890f856ceac5",
+      "medio_titular": "20minutos",
+      "titular": "Ciberataque a GLS: estos son los datos de los clientes que han resultado afectados",
+      "titular_original": "Ciberataque a GLS: estos son los datos de los clientes que han resultado afectados",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T14:36:14+00:00",
+      "actualizado": "2026-12-19T14:36:14+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/actualidad/ciberataque-gls-estos-son-los-datos-los-clientes-que-han-resultado-afectados_7075694_0.html",
+          "fecha": "2026-12-19T14:36:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "93fd4b0781dcd313",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Colectivos proetarras llaman a manifestarse en favor de los presos y contra el Gobierno PP-Vox: «No daremos un paso atrás»",
+      "titular_original": "Colectivos proetarras llaman a manifestarse en favor de los presos y contra el Gobierno PP-Vox: «No daremos un paso atrás»",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T13:26:41+00:00",
+      "actualizado": "2026-12-19T13:26:41+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/colectivos-proetarras-llaman-manifestarse-favor-presos-contra-gobierno-pp-vox-no-daremos-paso-atras-21435059",
+          "fecha": "2026-12-19T13:26:41+00:00"
+        }
+      ]
+    },
     {
       "id": "670d7fb9d774030f",
       "medio_titular": "20minutos",
@@ -71,6 +392,30 @@
           "medio": "Infobae — RSS",
           "url": "https://www.infobae.com/estados-unidos/2026/12/19/un-jurado-declaro-culpable-a-una-mujer-de-74-anos-de-estafar-usd-15-millones-incluido-un-teleferico-de-colorado",
           "fecha": "2026-12-19T13:08:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9de8cd5f302c09a7",
+      "medio_titular": "El Debate — Portada",
+      "titular": "300 jamones y 189 paletas inmovilizados en Córdoba con tres detenidos por un delito contra la salud pública",
+      "titular_original": "300 jamones y 189 paletas inmovilizados en Córdoba con tres detenidos por un delito contra la salud pública",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T12:58:22+00:00",
+      "actualizado": "2026-12-19T12:58:22+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/la-voz-de-cordoba/provincia/20261219/300-jamones-189-paletas-inmovilizados-cordoba-tres-detenidos-delito-contra-salud-publica_493571.html",
+          "fecha": "2026-12-19T12:58:22+00:00"
         }
       ]
     },
@@ -473,7 +818,7 @@
       "titular_original": "Al menos doce muertos y 14 desaparecidos por las intensas lluvias en el centro de la costa de Ecuador",
       "metodo_titular": "original",
       "fecha": "2026-12-19T04:42:37+00:00",
-      "actualizado": "2026-12-19T04:42:37+00:00",
+      "actualizado": "2026-12-19T17:48:42+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
@@ -487,6 +832,11 @@
           "medio": "Europa Press — Internacional",
           "url": "https://www.europapress.es/internacional/noticia-menos-doce-muertos-14-desaparecidos-intensas-lluvias-centro-costa-ecuador-20261219054237.html",
           "fecha": "2026-12-19T04:42:37+00:00"
+        },
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/menos-12-muertos-14-desaparecidos-por-las-fuertes-lluvias-costa-ecuador_7075732_0.html",
+          "fecha": "2026-12-19T17:48:42+00:00"
         }
       ]
     },
@@ -7006,8 +7356,7 @@
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
-        "Corrupción",
-        "Juicios"
+        "Corrupción"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
