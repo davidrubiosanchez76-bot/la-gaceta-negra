@@ -1,7 +1,404 @@
 {
   "mes": "2026-12",
-  "total": 833,
+  "total": 849,
   "noticias": [
+    {
+      "id": "89b5423e0758530a",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Condenan a 44 años de prisión al abusador serial de cinco menores en Quindío: uno fue asesinado",
+      "titular_original": "Condenan a 44 años de prisión al abusador serial de cinco menores en Quindío: uno fue asesinado",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T22:19:45+00:00",
+      "actualizado": "2026-12-20T22:19:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/colombia/2026/12/20/condenan-a-44-anos-de-prision-al-abusador-serial-de-cinco-menores-en-quindio-uno-fue-asesinado",
+          "fecha": "2026-12-20T22:19:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0cf71f3db1db4de4",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Padre fue testigo del asesinato a quemarropa de su hijo de 19 años en Costa Rica",
+      "titular_original": "Padre fue testigo del asesinato a quemarropa de su hijo de 19 años en Costa Rica",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T22:00:25+00:00",
+      "actualizado": "2026-12-20T22:00:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/costa-rica/2026/12/20/padre-fue-testigo-del-asesinato-a-quemarropa-de-su-hijo-de-19-anos-en-costa-rica",
+          "fecha": "2026-12-20T22:00:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9772b40a8651e36f",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Ofensiva contra el narcotráfico: Ejército afectó tres laboratorios de coca en Guaviare y Putumayo",
+      "titular_original": "Ofensiva contra el narcotráfico: Ejército afectó tres laboratorios de coca en Guaviare y Putumayo",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T21:44:48+00:00",
+      "actualizado": "2026-12-20T21:44:48+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/colombia/2026/12/20/ofensiva-contra-el-narcotrafico-ejercito-afecto-tres-laboratorios-de-coca-en-guaviare-y-putumayo",
+          "fecha": "2026-12-20T21:44:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c1fab2dfff76ff1e",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Llevan a juicio a Marlen Nieto, alcaldesa con licencia de Malinalco, por el secuestro de un comerciante",
+      "titular_original": "Llevan a juicio a Marlen Nieto, alcaldesa con licencia de Malinalco, por el secuestro de un comerciante",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T21:08:09+00:00",
+      "actualizado": "2026-12-20T21:08:09+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/20/llevan-a-juicio-a-marlen-nieto-alcaldesa-con-licencia-de-malinalco-por-el-secuestro-de-un-comerciante",
+          "fecha": "2026-12-20T21:08:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "af18c7f4ee4aa863",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "El hallazgo de un varón desnudo y herido de bala en los bajos de un bloque de Benidorm se salda con 2 detenidos",
+      "titular_original": "El hallazgo de un varón desnudo y herido de bala en los bajos de un bloque de Benidorm se salda con 2 detenidos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T18:33:36+00:00",
+      "actualizado": "2026-12-20T18:33:36+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/comunidad-valenciana/hallazgo-varon-desnudo-herido-bala-bajos-bloque-benidorm-salda-2-detenidos-21438300",
+          "fecha": "2026-12-20T18:33:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bef4e98cd5ae4133",
+      "medio_titular": "20minutos",
+      "titular": "Rolex revela un ciberataque que ha obtenido direcciones de clientes, preocupados: \"Ahora saben dónde vivo\"",
+      "titular_original": "Rolex revela un ciberataque que ha obtenido direcciones de clientes, preocupados: \"Ahora saben dónde vivo\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T18:08:11+00:00",
+      "actualizado": "2026-12-20T18:08:11+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/actualidad/rolex-revela-ciberataque-obtenido-direcciones-clientes-reaccionan-preocupados-ahora-saben-donde-vivo_7075909_0.html",
+          "fecha": "2026-12-20T18:08:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "65ce0b7e4485f0e9",
+      "medio_titular": "20minutos",
+      "titular": "Por qué se acumulan los ciberataques a grandes empresas en España: \"Los agentes de IA no se toman vacaciones\"",
+      "titular_original": "Por qué se acumulan los ciberataques a grandes empresas en España: \"Los agentes de IA no se toman vacaciones\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T17:00:00+00:00",
+      "actualizado": "2026-12-20T17:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/ciberseguridad/por-que-tantos-ciberataques-espana-grandes-empresas-riesgo-datos_7075640_0.html",
+          "fecha": "2026-12-20T17:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cac34577555f6ca0",
+      "medio_titular": "20minutos",
+      "titular": "Síndrome del corazón festivo: cuando un atracón de alcohol en Navidad altera el ritmo del corazón",
+      "titular_original": "Síndrome del corazón festivo: cuando un atracón de alcohol en Navidad altera el ritmo del corazón",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T16:28:12+00:00",
+      "actualizado": "2026-12-20T16:28:12+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Robos y atracos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/salud/sindrome-corazon-festivo-cuando-un-atracon-alcohol-navidad-altera-ritmo-corazon_7075888_0.html",
+          "fecha": "2026-12-20T16:28:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a6f61b01037d87fb",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Un apuñalamiento en un restaurante de Vigo acaba con un trabajador detenido y otro herido",
+      "titular_original": "Un apuñalamiento en un restaurante de Vigo acaba con un trabajador detenido y otro herido",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T16:18:44+00:00",
+      "actualizado": "2026-12-20T16:18:44+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/galicia/20261220/apunalamiento-restaurante-vigo-acaba-trabajador-detenido-otro-herido_493774.html",
+          "fecha": "2026-12-20T16:18:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8bbe99f344a51709",
+      "medio_titular": "20minutos",
+      "titular": "Un ciberataque al banco francés Crédit Mutuel Arkéa provoca pérdidas de 220 millones de euros",
+      "titular_original": "Un ciberataque al banco francés Crédit Mutuel Arkéa provoca pérdidas de 220 millones de euros",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T15:36:19+00:00",
+      "actualizado": "2026-12-20T15:36:19+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/ciberataque-banco-frances-credit-mutuel-arkea-provoca-perdidas-millones-euros_7075871_0.html",
+          "fecha": "2026-12-20T15:36:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "77219738975e64ce",
+      "medio_titular": "20minutos",
+      "titular": "Expertos aventuran un 2027 al límite por el volumen de ciberataques potenciados por IA: \"Va a ser un año muy duro\"",
+      "titular_original": "Expertos aventuran un 2027 al límite por el volumen de ciberataques potenciados por IA: \"Va a ser un año muy duro\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T15:10:51+00:00",
+      "actualizado": "2026-12-20T15:10:51+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/actualidad/expertos-aventuran-un-2027-limite-por-volumen-ciberataques-potenciados-por-ia-va-ser-un-ano-muy-duro_7075862_0.html",
+          "fecha": "2026-12-20T15:10:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1eb443022300fcdf",
+      "medio_titular": "20minutos",
+      "titular": "Detenido un conductor que ha disparado contra agentes de la Guardia Urbana que intentaban detenerlo",
+      "titular_original": "Detenido un conductor que ha disparado contra agentes de la Guardia Urbana que intentaban detenerlo",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T14:59:37+00:00",
+      "actualizado": "2026-12-20T14:59:37+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cataluna/barcelona/detenido-un-conductor-que-ha-disparado-contra-agentes-guardia-urbana-barcelona-que-intentaban-detenerlo_7075867_0.html",
+          "fecha": "2026-12-20T14:59:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1254ba222e62f4a9",
+      "medio_titular": "20minutos",
+      "titular": "Avalancha de ciberataques a las puertas de la Navidad donde todos son objetivo: de Redsys y la Agencia Tributaria a Renfe y GLS",
+      "titular_original": "Avalancha de ciberataques a las puertas de la Navidad donde todos son objetivo: de Redsys y la Agencia Tributaria a Renfe y GLS",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T14:11:57+00:00",
+      "actualizado": "2026-12-20T14:11:57+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/actualidad/avalancha-ciberataques-puertas-navidad-donde-todos-son-objetivos-redsys-agencia-tributaria-renfe-gls_7075845_0.html",
+          "fecha": "2026-12-20T14:11:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d9418050d7f8ce84",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Alerta roja en varias comunidades por la borrasca Diane: un desaparecido en San Sebastián y vientos de hasta 156 km/h",
+      "titular_original": "Alerta roja en varias comunidades por la borrasca Diane: un desaparecido en San Sebastián y vientos de hasta 156 km/h",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T14:01:08+00:00",
+      "actualizado": "2026-12-20T14:01:08+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/alerta-roja-varias-comunidades-borrasca-diane-vientos-huracanados-desaparecido-pais-vasco-21438344",
+          "fecha": "2026-12-20T14:01:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6c7965dacd44599b",
+      "medio_titular": "elDiario.es",
+      "titular": "Un muerto y un desaparecido tras volcar una planeadora en la costa de Lugo cuando huía de la Guardia Civil",
+      "titular_original": "Un muerto y un desaparecido tras volcar una planeadora en la costa de Lugo cuando huía de la Guardia Civil",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T13:35:43+00:00",
+      "actualizado": "2026-12-20T15:21:20+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Desapariciones",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/galicia/lugo/un-muerto-un-desaparecido-tras-volcar-un-planeadora-que-huia-guardia-civil-lugo_7075872_0.html",
+          "fecha": "2026-12-20T15:21:20+00:00"
+        },
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/galicia/muerto-desaparecido-volcar-planeadora-cuando-huia-guardia-civil-lugo-21438434",
+          "fecha": "2026-12-20T14:15:26+00:00"
+        },
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/galicia/muerto-volcar-costa-lugo-planeadora-huia-guardia-civil_1_13749587.html",
+          "fecha": "2026-12-20T13:35:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "164595bcc54d39e6",
+      "medio_titular": "20minutos",
+      "titular": "Rosalía Machín, responsable de la Guardia Civil en ciberseguridad: \"Un 31% de los ciberataques son a administraciones públicas\"",
+      "titular_original": "Rosalía Machín, responsable de la Guardia Civil en ciberseguridad: \"Un 31% de los ciberataques son a administraciones públicas\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T13:34:55+00:00",
+      "actualizado": "2026-12-20T13:34:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Ciberdelincuencia",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/actualidad/rosalia-machin-responsable-guardia-civil-ciberseguridad-un-31-los-ciberataques-son-administraciones-publicas_7075842_0.html",
+          "fecha": "2026-12-20T13:34:55+00:00"
+        }
+      ]
+    },
     {
       "id": "850036df6a03b57f",
       "medio_titular": "Infobae — RSS",
