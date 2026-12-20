@@ -1,7 +1,508 @@
 {
-  "actualizado": "2026-12-19T22:15:00+00:00",
-  "total": 802,
+  "actualizado": "2026-12-20T13:28:27+00:00",
+  "total": 816,
   "noticias": [
+    {
+      "id": "850036df6a03b57f",
+      "medio_titular": "Infobae — RSS",
+      "titular": "El EZLN se suma a la reivindicación por las personas desaparecidas en México",
+      "titular_original": "El EZLN se suma a la reivindicación por las personas desaparecidas en México",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T12:45:36+00:00",
+      "actualizado": "2026-12-20T12:45:36+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/20/el-ezln-se-suma-a-la-reivindicacion-por-las-personas-desaparecidas-en-mexico",
+          "fecha": "2026-12-20T12:45:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cb54d58701d51ae7",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "Cuatro detenidos por el secuestro y asesinato de un niño de siete años por un ritual de magia negra en India",
+      "titular_original": "Cuatro detenidos por el secuestro y asesinato de un niño de siete años por un ritual de magia negra en India",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T12:45:08+00:00",
+      "actualizado": "2026-12-20T13:01:13+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-cuatro-detenidos-secuestro-asesinato-nino-siete-anos-ritual-magia-negra-india-20261220134508.html",
+          "fecha": "2026-12-20T12:45:08+00:00"
+        },
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/20/cuatro-detenidos-por-el-secuestro-y-asesinato-de-un-nino-de-siete-anos-por-un-ritual-de-magia-negra-en-india",
+          "fecha": "2026-12-20T13:01:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "42cf55bbf0af6afd",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Estados Unidos designa al \"Maniac Murder Cult\" como organización terrorista tras vincularlo a un tiroteo escolar y un complot con caramelos envenenados",
+      "titular_original": "Estados Unidos designa al \"Maniac Murder Cult\" como organización terrorista tras vincularlo a un tiroteo escolar y un complot con caramelos envenenados",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T12:39:57+00:00",
+      "actualizado": "2026-12-20T12:39:57+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Terrorismo y extremismo",
+        "Homicidios y asesinatos",
+        "Extremismo nihilista violento"
+      ],
+      "expedientes": [
+        "extremismo-nihilista-violento"
+      ],
+      "etiquetas_de_deteccion": [
+        "nve"
+      ],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/20/estados-unidos-designa-al-maniac-murder-cult-como-organizacion-terrorista-tras-vincularlo-a-un-tiroteo-escolar-y-un-complot-con-caramelos-envenenados",
+          "fecha": "2026-12-20T12:39:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "034c6b6586758056",
+      "medio_titular": "Infobae — RSS",
+      "titular": "A prisión dos detenidos por asesinato tras presuntamente quemar la chabola de un hombre en Eivissa",
+      "titular_original": "A prisión dos detenidos por asesinato tras presuntamente quemar la chabola de un hombre en Eivissa",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T12:31:10+00:00",
+      "actualizado": "2026-12-20T12:31:10+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/20/a-prision-dos-detenidos-por-asesinato-tras-presuntamente-quemar-la-chabola-de-un-hombre-en-eivissa",
+          "fecha": "2026-12-20T12:31:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "db4ea941fa3b91a7",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Detenidos en Valladolid dos hombres buscados por la muerte de otro en un incendio en Ibiza",
+      "titular_original": "Detenidos en Valladolid dos hombres buscados por la muerte de otro en un incendio en Ibiza",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T11:49:43+00:00",
+      "actualizado": "2026-12-20T12:16:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/20/dos-detenidos-en-valladolid-e-ibiza-por-la-muerte-de-otro-en-un-incendio-en-la-isla",
+          "fecha": "2026-12-20T12:16:45+00:00"
+        },
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/20/6b27c067fdddffb5208b456e.html",
+          "fecha": "2026-12-20T11:49:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d6084902fbed1dfc",
+      "medio_titular": "20minutos",
+      "titular": "Detenido en Benidorm por disparar en una pierna a un hombre y herirlo de gravedad",
+      "titular_original": "Detenido en Benidorm por disparar en una pierna a un hombre y herirlo de gravedad",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T11:18:37+00:00",
+      "actualizado": "2026-12-20T11:18:37+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/comunidad-valenciana/alicante/detenido-benidorm-por-disparar-una-pierna-un-hombre-herirlo-gravedad_7075825_0.html",
+          "fecha": "2026-12-20T11:18:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5bbe3b8ba1251213",
+      "medio_titular": "20minutos",
+      "titular": "Los archivos de Epstein podrían contener un vídeo sexual explícito del príncipe Andrés, según el 'Daily Mail'",
+      "titular_original": "Los archivos de Epstein podrían contener un vídeo sexual explícito del príncipe Andrés, según el 'Daily Mail'",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T11:02:00+00:00",
+      "actualizado": "2026-12-20T11:02:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/archivos-epstein-podrian-contener-video-sexual-explicito-principe-andres-segun-daily-mail_7075816_0.html",
+          "fecha": "2026-12-20T11:02:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "24675add310d04c7",
+      "medio_titular": "20minutos",
+      "titular": "Una pelea multitudinaria en el metro de Barcelona deja un herido y siete detenidos, seis de ellos menores",
+      "titular_original": "Una pelea multitudinaria en el metro de Barcelona deja un herido y siete detenidos, seis de ellos menores",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T10:12:58+00:00",
+      "actualizado": "2026-12-20T10:12:58+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cataluna/barcelona/una-pelea-multitudinaria-metro-barcelona-deja-un-herido-siete-detenidos-seis-ellos-menores_7075806_0.html",
+          "fecha": "2026-12-20T10:12:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a1cd306582ed0250",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Dos detenidos en Benidorm tras disparar a un hombre y obligarlo a desnudarse",
+      "titular_original": "Dos detenidos en Benidorm tras disparar a un hombre y obligarlo a desnudarse",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T09:49:33+00:00",
+      "actualizado": "2026-12-20T09:49:33+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261220/dos-detenidos-benidorm-disparar-hombre-obligarlo-desnudarse_493682.html",
+          "fecha": "2026-12-20T09:49:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1111c74e302c9ec5",
+      "medio_titular": "elDiario.es",
+      "titular": "Más de 45 detenidos en las protestas contra el nuevo Gobierno de Eisenkot azuzadas por Netanyahu",
+      "titular_original": "Más de 45 detenidos en las protestas contra el nuevo Gobierno de Eisenkot azuzadas por Netanyahu",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T09:13:50+00:00",
+      "actualizado": "2026-12-20T09:13:50+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/internacional/45-detenidos-protestas-nuevo-gobierno-eisenkot-azuzadas-netanyahu_1_13749141.html",
+          "fecha": "2026-12-20T09:13:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1704fb7a32cc6573",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "Detenidos en Crimea dos hombres acusados de traficar con explosivos para el Servicio de Seguridad de Ucrania",
+      "titular_original": "Detenidos en Crimea dos hombres acusados de traficar con explosivos para el Servicio de Seguridad de Ucrania",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T09:08:24+00:00",
+      "actualizado": "2026-12-20T09:08:24+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-detenidos-crimea-dos-hombres-acusados-traficar-explosivos-servicio-seguridad-ucrania-20261220100824.html",
+          "fecha": "2026-12-20T09:08:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "19c4b86b47cf7bca",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "La Guardia Civil desmantela una trama que estafaba a personas musulmanas con falsas peregrinaciones a La Meca",
+      "titular_original": "La Guardia Civil desmantela una trama que estafaba a personas musulmanas con falsas peregrinaciones a La Meca",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T09:03:45+00:00",
+      "actualizado": "2026-12-20T09:03:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Estafas y fraudes",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/20/6b2799b2e9cf4ad16a8b457d.html",
+          "fecha": "2026-12-20T09:03:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8a2961cade8be316",
+      "medio_titular": "elDiario.es",
+      "titular": "Un despliegue policial masivo en Francia deja más de 600 detenidos durante unas protestas con menor movilización",
+      "titular_original": "Un despliegue policial masivo en Francia deja más de 600 detenidos durante unas protestas con menor movilización",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T08:56:35+00:00",
+      "actualizado": "2026-12-20T08:56:35+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "FRANCIA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/internacional/francia-frena-nuevo-sabado-negro-600-detenidos-menor-movilizacion-calles_1_13749142.html",
+          "fecha": "2026-12-20T08:56:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8ff4be7de3ad277d",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "El Gobierno australiano vuelve a sufrir una serie de ciberataques y se eleva a \"grave\" la alerta por amenaza cibernética",
+      "titular_original": "El Gobierno australiano vuelve a sufrir una serie de ciberataques y se eleva a \"grave\" la alerta por amenaza cibernética",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T05:35:03+00:00",
+      "actualizado": "2026-12-20T05:35:03+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-gobierno-australiano-vuelve-sufrir-serie-ciberataques-eleva-grave-alerta-amenaza-cibernetica-20261220063503.html",
+          "fecha": "2026-12-20T05:35:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "aabf84c250e646d8",
+      "medio_titular": "El Debate — Portada",
+      "titular": "El trapero que desafió al Ayuntamiento y levantó una ciudad vertical para los obreros de Barcelona",
+      "titular_original": "El trapero que desafió al Ayuntamiento y levantó una ciudad vertical para los obreros de Barcelona",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T03:30:00+00:00",
+      "actualizado": "2026-12-20T03:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Agresiones sexuales"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/cataluna/barcelona/20261220/trapero-desafio-ayuntamiento-levanto-ciudad-vertical-obreros-barcelona_493151.html",
+          "fecha": "2026-12-20T03:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6d351716e2132a0b",
+      "medio_titular": "elDiario.es",
+      "titular": "Ander Izagirre, autor de 'La mochila', sobre el terrorismo: “Hay que trabajar la memoria ahora que está viva”",
+      "titular_original": "Ander Izagirre, autor de 'La mochila', sobre el terrorismo: “Hay que trabajar la memoria ahora que está viva”",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T20:41:44+00:00",
+      "actualizado": "2026-12-19T20:41:44+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Terrorismo y extremismo"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/cultura/ander-izagirre-autor-mochila-terrorismo-hay-trabajar-memoria-ahora-viva_128_13746350.html",
+          "fecha": "2026-12-19T20:41:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d6457579a6641324",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "Red.es sufre un ciberataque pero afirma que no se ha detectado filtración de datos personales",
+      "titular_original": "Red.es sufre un ciberataque pero afirma que no se ha detectado filtración de datos personales",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T18:47:59+00:00",
+      "actualizado": "2026-12-19T18:47:59+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/tecnologia/2026-12-19/red-es-sufre-ciberataque-no-detectado-filtracion-datos-personales",
+          "fecha": "2026-12-19T18:47:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "46f122b88bee6434",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Detienen a un islamista de origen sirio en Berlín ante el riesgo que atentara contra un mercadillo navideño",
+      "titular_original": "Detienen a un islamista de origen sirio en Berlín ante el riesgo que atentara contra un mercadillo navideño",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T18:10:14+00:00",
+      "actualizado": "2026-12-19T18:10:14+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "ALEMANIA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/internacional/20261219/detienen-islamista-origen-sirio-berlin-ante-riesgo-atentara-contra-mercadillo-navideno_493634.html",
+          "fecha": "2026-12-19T18:10:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "93fd4b0781dcd313",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Colectivos proetarras llaman a manifestarse en favor de los presos y contra el Gobierno PP-Vox: «No daremos un paso atrás»",
+      "titular_original": "Colectivos proetarras llaman a manifestarse en favor de los presos y contra el Gobierno PP-Vox: «No daremos un paso atrás»",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T13:26:41+00:00",
+      "actualizado": "2026-12-19T13:26:41+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/colectivos-proetarras-llaman-manifestarse-favor-presos-contra-gobierno-pp-vox-no-daremos-paso-atras-21435059",
+          "fecha": "2026-12-19T13:26:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a5dd8f0fdd114cba",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "El PP de Galicia presenta su tradicional vídeo de Navidad: Rueda, Feijóo y Rajoy en busca del botafumeiro desaparecido",
+      "titular_original": "El PP de Galicia presenta su tradicional vídeo de Navidad: Rueda, Feijóo y Rajoy en busca del botafumeiro desaparecido",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T11:08:10+00:00",
+      "actualizado": "2026-12-19T11:08:10+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/pp-galicia-presenta-tradicional-video-navidad-rueda-feijoo-rajoy-busca-del-botafumeiro-desaparecido-21434461",
+          "fecha": "2026-12-19T11:08:10+00:00"
+        }
+      ]
+    },
     {
       "id": "7488de88978edede",
       "medio_titular": "Infobae — RSS",
@@ -103,6 +604,31 @@
       ]
     },
     {
+      "id": "e4ffa4b7840f5a17",
+      "medio_titular": "elDiario.es",
+      "titular": "La Policía lo mató de una paliza y nadie hizo justicia: el asesinato del antifascista Ángel Almazán Luna, 50 años después",
+      "titular_original": "La Policía lo mató de una paliza y nadie hizo justicia: el asesinato del antifascista Ángel Almazán Luna, 50 años después",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T20:41:43+00:00",
+      "actualizado": "2026-12-19T20:41:43+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/sociedad/policia-mato-paliza-nadie-hizo-justicia-asesinato-antifascista-angel-almazan-luna-50-anos-despues_1_13745859.html",
+          "fecha": "2026-12-19T20:41:43+00:00"
+        }
+      ]
+    },
+    {
       "id": "9f111f0855a52c03",
       "medio_titular": "20minutos",
       "titular": "Los bancos de Estados Unidos activan su alerta 'DEFCON 1' ante la ola de ciberataques: \"Está en riesgo nuestra estabilidad\"",
@@ -123,30 +649,6 @@
           "medio": "20minutos",
           "url": "https://www.20minutos.es/internacional/bancos-estados-unidos-activan-alerta-defcon-ante-ola-ciberataques-esta-riesgo-nuestra-estabilidad_7075744_0.html",
           "fecha": "2026-12-19T18:55:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d6457579a6641324",
-      "medio_titular": "THE OBJECTIVE — España",
-      "titular": "Red.es sufre un ciberataque pero afirma que no se ha detectado filtración de datos personales",
-      "titular_original": "Red.es sufre un ciberataque pero afirma que no se ha detectado filtración de datos personales",
-      "metodo_titular": "original",
-      "fecha": "2026-12-19T18:47:59+00:00",
-      "actualizado": "2026-12-19T18:47:59+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "THE OBJECTIVE — España",
-          "url": "https://theobjective.com/tecnologia/2026-12-19/red-es-sufre-ciberataque-no-detectado-filtracion-datos-personales",
-          "fecha": "2026-12-19T18:47:59+00:00"
         }
       ]
     },
@@ -180,30 +682,6 @@
       ]
     },
     {
-      "id": "46f122b88bee6434",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Detienen a un islamista de origen sirio en Berlín ante el riesgo que atentara contra un mercadillo navideño",
-      "titular_original": "Detienen a un islamista de origen sirio en Berlín ante el riesgo que atentara contra un mercadillo navideño",
-      "metodo_titular": "original",
-      "fecha": "2026-12-19T18:10:14+00:00",
-      "actualizado": "2026-12-19T18:10:14+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "ALEMANIA",
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/internacional/20261219/detienen-islamista-origen-sirio-berlin-ante-riesgo-atentara-contra-mercadillo-navideno_493634.html",
-          "fecha": "2026-12-19T18:10:14+00:00"
-        }
-      ]
-    },
-    {
       "id": "6f2d3b3faee715b2",
       "medio_titular": "Europa Press — Internacional",
       "titular": "Detenidas otras tres personas en relación con la explosión en una mina en el noreste de India",
@@ -224,30 +702,6 @@
           "medio": "Europa Press — Internacional",
           "url": "https://www.europapress.es/internacional/noticia-detenidas-otras-tres-personas-relacion-explosion-mina-noreste-india-20261219185849.html",
           "fecha": "2026-12-19T17:58:49+00:00"
-        }
-      ]
-    },
-    {
-      "id": "efa36ba958898a74",
-      "medio_titular": "elDiario.es",
-      "titular": "Opacidad y eufemismos para maquillar la ola de ciberataques: \"La IA está exponiendo las vergüenzas de todos\"",
-      "titular_original": "Opacidad y eufemismos para maquillar la ola de ciberataques: \"La IA está exponiendo las vergüenzas de todos\"",
-      "metodo_titular": "original",
-      "fecha": "2026-12-19T17:15:40+00:00",
-      "actualizado": "2026-12-19T17:15:40+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/tecnologia/opacidad-eufemismos-maquillar-ola-ciberataques-ia-exponiendo-verguenzas_1_13743828.html",
-          "fecha": "2026-12-19T17:15:40+00:00"
         }
       ]
     },
@@ -276,50 +730,26 @@
       ]
     },
     {
-      "id": "c8fa890f856ceac5",
+      "id": "e86f80d9837b76d4",
       "medio_titular": "20minutos",
-      "titular": "Ciberataque a GLS: estos son los datos de los clientes que han resultado afectados",
-      "titular_original": "Ciberataque a GLS: estos son los datos de los clientes que han resultado afectados",
+      "titular": "El temporal golpea España con vientos, lluvia y nieve: hay un desaparecido, cuatro heridos y varias comunidades en aviso rojo",
+      "titular_original": "El temporal golpea España con vientos, lluvia y nieve: hay un desaparecido, cuatro heridos y varias comunidades en aviso rojo",
       "metodo_titular": "original",
-      "fecha": "2026-12-19T14:36:14+00:00",
-      "actualizado": "2026-12-19T14:36:14+00:00",
+      "fecha": "2026-12-19T15:30:49+00:00",
+      "actualizado": "2026-12-19T15:30:49+00:00",
       "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
       "temas": [
-        "Ciberdelincuencia"
+        "Desapariciones"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
           "medio": "20minutos",
-          "url": "https://www.20minutos.es/tecnologia/actualidad/ciberataque-gls-estos-son-los-datos-los-clientes-que-han-resultado-afectados_7075694_0.html",
-          "fecha": "2026-12-19T14:36:14+00:00"
-        }
-      ]
-    },
-    {
-      "id": "93fd4b0781dcd313",
-      "medio_titular": "OKDIARIO — España",
-      "titular": "Colectivos proetarras llaman a manifestarse en favor de los presos y contra el Gobierno PP-Vox: «No daremos un paso atrás»",
-      "titular_original": "Colectivos proetarras llaman a manifestarse en favor de los presos y contra el Gobierno PP-Vox: «No daremos un paso atrás»",
-      "metodo_titular": "original",
-      "fecha": "2026-12-19T13:26:41+00:00",
-      "actualizado": "2026-12-19T13:26:41+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "OKDIARIO — España",
-          "url": "https://okdiario.com/espana/colectivos-proetarras-llaman-manifestarse-favor-presos-contra-gobierno-pp-vox-no-daremos-paso-atras-21435059",
-          "fecha": "2026-12-19T13:26:41+00:00"
+          "url": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html",
+          "fecha": "2026-12-19T15:30:49+00:00"
         }
       ]
     },
@@ -372,54 +802,6 @@
       ]
     },
     {
-      "id": "185490aab73320c9",
-      "medio_titular": "elDiario.es",
-      "titular": "GLS denuncia un ciberataque que ha extraído direcciones, números de teléfono y nombres de destinatarios de envíos",
-      "titular_original": "GLS denuncia un ciberataque que ha extraído direcciones, números de teléfono y nombres de destinatarios de envíos",
-      "metodo_titular": "original",
-      "fecha": "2026-12-19T12:03:53+00:00",
-      "actualizado": "2026-12-19T12:03:53+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/economia/gls-denuncia-ciberataque-extraido-direcciones-numeros-telefono-nombres-destinatarios-envios_1_13748384.html",
-          "fecha": "2026-12-19T12:03:53+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a5dd8f0fdd114cba",
-      "medio_titular": "OKDIARIO — España",
-      "titular": "El PP de Galicia presenta su tradicional vídeo de Navidad: Rueda, Feijóo y Rajoy en busca del botafumeiro desaparecido",
-      "titular_original": "El PP de Galicia presenta su tradicional vídeo de Navidad: Rueda, Feijóo y Rajoy en busca del botafumeiro desaparecido",
-      "metodo_titular": "original",
-      "fecha": "2026-12-19T11:08:10+00:00",
-      "actualizado": "2026-12-19T11:08:10+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Desapariciones"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "OKDIARIO — España",
-          "url": "https://okdiario.com/espana/pp-galicia-presenta-tradicional-video-navidad-rueda-feijoo-rajoy-busca-del-botafumeiro-desaparecido-21434461",
-          "fecha": "2026-12-19T11:08:10+00:00"
-        }
-      ]
-    },
-    {
       "id": "9bf133c54ab33c41",
       "medio_titular": "Europa Press — Internacional",
       "titular": "Al menos doce muertos y 14 desaparecidos por las intensas lluvias en el centro de la costa de Ecuador",
@@ -445,54 +827,6 @@
           "medio": "20minutos",
           "url": "https://www.20minutos.es/internacional/menos-12-muertos-14-desaparecidos-por-las-fuertes-lluvias-costa-ecuador_7075732_0.html",
           "fecha": "2026-12-19T17:48:42+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9a577b0bfb7df506",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "Detenidas cuatro personas en la A-2 cuando transportaban en su coche casi una tonelada de cable de cobre",
-      "titular_original": "Detenidas cuatro personas en la A-2 cuando transportaban en su coche casi una tonelada de cable de cobre",
-      "metodo_titular": "original",
-      "fecha": "2026-12-18T16:10:04+00:00",
-      "actualizado": "2026-12-18T16:10:04+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/espana/2026/12/18/6b2558d4fdddff74558b4598.html",
-          "fecha": "2026-12-18T16:10:04+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4047170190e1e4f6",
-      "medio_titular": "THE OBJECTIVE — España",
-      "titular": "Anticorrupción pide 43 años de cárcel para el cuñado de Rita Barberá en el ‘caso Azud’",
-      "titular_original": "Anticorrupción pide 43 años de cárcel para el cuñado de Rita Barberá en el ‘caso Azud’",
-      "metodo_titular": "original",
-      "fecha": "2026-12-18T15:49:19+00:00",
-      "actualizado": "2026-12-18T15:49:19+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Corrupción"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "THE OBJECTIVE — España",
-          "url": "https://theobjective.com/espana/tribunales/2026-12-18/anticorrupcion-pide-43-anos-cunado-de-rita-barbera",
-          "fecha": "2026-12-18T15:49:19+00:00"
         }
       ]
     },
@@ -803,6 +1137,54 @@
       ]
     },
     {
+      "id": "9a577b0bfb7df506",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Detenidas cuatro personas en la A-2 cuando transportaban en su coche casi una tonelada de cable de cobre",
+      "titular_original": "Detenidas cuatro personas en la A-2 cuando transportaban en su coche casi una tonelada de cable de cobre",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T16:10:04+00:00",
+      "actualizado": "2026-12-18T16:10:04+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/18/6b2558d4fdddff74558b4598.html",
+          "fecha": "2026-12-18T16:10:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4047170190e1e4f6",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "Anticorrupción pide 43 años de cárcel para el cuñado de Rita Barberá en el ‘caso Azud’",
+      "titular_original": "Anticorrupción pide 43 años de cárcel para el cuñado de Rita Barberá en el ‘caso Azud’",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T15:49:19+00:00",
+      "actualizado": "2026-12-18T15:49:19+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/tribunales/2026-12-18/anticorrupcion-pide-43-anos-cunado-de-rita-barbera",
+          "fecha": "2026-12-18T15:49:19+00:00"
+        }
+      ]
+    },
+    {
       "id": "a763b5a99876704f",
       "medio_titular": "THE OBJECTIVE — España",
       "titular": "Juzgan a 11 jóvenes en Francia por un asesinato por racismo «contra la raza blanca»",
@@ -1012,8 +1394,8 @@
       "region": "ESPAÑA",
       "pais": "ESPAÑA",
       "temas": [
-        "Investigación policial",
-        "Juicios"
+        "Juicios",
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -19751,30 +20133,6 @@
           "medio": "Revista Calibre .38",
           "url": "https://revistacalibre38.com/2026/10/26/descarga-gratis-el-relato-ganador-y-los-finalistas-de-bruma-negra-2026-castellano",
           "fecha": "2026-10-26T07:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "gaceta-20261021-cs-05",
-      "titular": "Un estudio explora el ADN humano capturado del aire como posible prueba en robos domiciliarios",
-      "titular_original": "Un estudio explora el ADN humano capturado del aire como posible prueba en robos domiciliarios",
-      "metodo_titular": "editorial",
-      "origen": "hemeroteca_manual",
-      "fecha": "2026-10-21T12:00:00+00:00",
-      "actualizado": "2026-10-21T12:00:00+00:00",
-      "categoria": "CRIME SCENE",
-      "region": "MUNDO",
-      "pais": "AUSTRALIA",
-      "temas": [
-        "ADN y genética forense",
-        "Criminalística"
-      ],
-      "expedientes": [],
-      "fuentes": [
-        {
-          "medio": "Flinders University",
-          "url": "https://news.flinders.edu.au/blog/2026/10/21/new-ways-to-catch-a-thief/",
-          "fecha": "2026-10-21T12:00:00+00:00"
         }
       ]
     }
