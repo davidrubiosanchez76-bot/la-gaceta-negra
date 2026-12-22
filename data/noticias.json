@@ -1,89 +1,87 @@
 {
-  "actualizado": "2026-12-22T15:04:24+00:00",
+  "actualizado": "2026-12-22T23:53:44+00:00",
   "total": 853,
   "noticias": [
     {
-      "id": "d1ac8353f1354fbc",
+      "id": "d77132a3add087b7",
       "medio_titular": "Infobae — RSS",
-      "titular": "“Para la izquierda y sus amigos”: le pidieron el DNI en una estación de subte y terminó detenido por violación",
-      "titular_original": "“Para la izquierda y sus amigos”: le pidieron el DNI en una estación de subte y terminó detenido por violación",
+      "titular": "Un ciberataque expuso datos de quienes pidieron desempleo en Kansas: qué deben hacer los afectados",
+      "titular_original": "Un ciberataque expuso datos de quienes pidieron desempleo en Kansas: qué deben hacer los afectados",
       "metodo_titular": "original",
-      "fecha": "2026-12-22T15:01:42+00:00",
-      "actualizado": "2026-12-22T15:01:42+00:00",
+      "fecha": "2026-12-22T23:37:52+00:00",
+      "actualizado": "2026-12-22T23:37:52+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Agresiones sexuales",
-        "Investigación policial"
+        "Ciberdelincuencia"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/sociedad/policiales/2026/12/22/para-la-izquierda-y-sus-amigos-le-pidieron-el-dni-en-una-estacion-de-subte-y-termino-detenido-por-violacion",
-          "fecha": "2026-12-22T15:01:42+00:00"
+          "url": "https://www.infobae.com/estados-unidos/2026/12/22/un-ciberataque-expuso-datos-de-quienes-pidieron-desempleo-en-kansas-que-deben-hacer-los-afectados",
+          "fecha": "2026-12-22T23:37:52+00:00"
         }
       ]
     },
     {
-      "id": "f281acfa6f226ca5",
+      "id": "178b9ffbdc07bd49",
       "medio_titular": "Infobae — RSS",
-      "titular": "La reducen de 20 a 2 años la condena por el atropello mortal a su pareja en Jaén en 2021",
-      "titular_original": "La reducen de 20 a 2 años la condena por el atropello mortal a su pareja en Jaén en 2021",
+      "titular": "El alcalde de Sincelejo, Yahir Acuña, no aceptó cargos por presuntos actos de corrupción: “Plena y absoluta inocencia”",
+      "titular_original": "El alcalde de Sincelejo, Yahir Acuña, no aceptó cargos por presuntos actos de corrupción: “Plena y absoluta inocencia”",
       "metodo_titular": "original",
-      "fecha": "2026-12-22T14:50:53+00:00",
-      "actualizado": "2026-12-22T14:50:53+00:00",
+      "fecha": "2026-12-22T23:29:18+00:00",
+      "actualizado": "2026-12-22T23:29:18+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Violencia en la pareja",
-        "Juicios"
+        "Corrupción"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/22/la-reducen-de-20-a-2-anos-la-condena-por-el-atropello-mortal-a-su-pareja-en-jaen-en-2021",
-          "fecha": "2026-12-22T14:50:53+00:00"
+          "url": "https://www.infobae.com/colombia/2026/12/22/el-alcalde-de-sincelejo-yahir-acuna-no-acepto-cargos-por-presuntos-actos-de-corrupcion-plena-y-absoluta-inocencia",
+          "fecha": "2026-12-22T23:29:18+00:00"
         }
       ]
     },
     {
-      "id": "df919c915151a555",
+      "id": "235d16be408d4f08",
       "medio_titular": "Infobae — RSS",
-      "titular": "Lemus pide informes sobre escritor detenido en Jalisco y Máynez ve “absurdo” el caso: “No se puede perseguir a nadie por una novela”",
-      "titular_original": "Lemus pide informes sobre escritor detenido en Jalisco y Máynez ve “absurdo” el caso: “No se puede perseguir a nadie por una novela”",
+      "titular": "‘The Murder of JonBenét Ramsey’ se convirtió en la serie más vista de Netflix en el mundo",
+      "titular_original": "‘The Murder of JonBenét Ramsey’ se convirtió en la serie más vista de Netflix en el mundo",
       "metodo_titular": "original",
-      "fecha": "2026-12-22T14:39:05+00:00",
-      "actualizado": "2026-12-22T14:39:05+00:00",
+      "fecha": "2026-12-22T23:27:33+00:00",
+      "actualizado": "2026-12-22T23:27:33+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Investigación policial"
+        "Homicidios y asesinatos"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/22/lemus-pide-informes-sobre-escritor-detenido-en-jalisco-y-maynez-ve-absurdo-el-caso-no-se-puede-perseguir-a-nadie-por-una-novela",
-          "fecha": "2026-12-22T14:39:05+00:00"
+          "url": "https://www.infobae.com/mexico/2026/12/22/the-murder-of-jonbenet-ramsey-se-convirtio-en-la-serie-mas-vista-de-netflix-en-el-mundo",
+          "fecha": "2026-12-22T23:27:33+00:00"
         }
       ]
     },
     {
-      "id": "e270c7d3c84ccc11",
+      "id": "78fbf8d6d4e1c5a3",
       "medio_titular": "20minutos",
-      "titular": "Apple lanza una actualización para corregir un fallo de seguridad en plena ola de ciberataques",
-      "titular_original": "Apple lanza una actualización para corregir un fallo de seguridad en plena ola de ciberataques",
+      "titular": "Cajamar sufre un ciberataque que afecta a los datos personales de sus clientes",
+      "titular_original": "Cajamar sufre un ciberataque que afecta a los datos personales de sus clientes",
       "metodo_titular": "original",
-      "fecha": "2026-12-22T13:29:29+00:00",
-      "actualizado": "2026-12-22T13:29:29+00:00",
+      "fecha": "2026-12-22T20:22:36+00:00",
+      "actualizado": "2026-12-22T20:22:36+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
@@ -95,72 +93,100 @@
       "fuentes": [
         {
           "medio": "20minutos",
-          "url": "https://www.20minutos.es/tecnologia/ciberseguridad/apple-corrige-fallo-revelar-tu-ip-ola-ciberataques_7076720_0.html",
-          "fecha": "2026-12-22T13:29:29+00:00"
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cajamar-sufre-un-ciberataque-que-afecta-los-datos-personales-sus-clientes_7076915_0.html",
+          "fecha": "2026-12-22T20:22:36+00:00"
         }
       ]
     },
     {
-      "id": "ca272a97b6ed7915",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Detienen en León a cinco miembros de «grupos juveniles violentos», el eufemismo del Gobierno para ocultar la delincuencia importada",
-      "titular_original": "Detienen en León a cinco miembros de «grupos juveniles violentos», el eufemismo del Gobierno para ocultar la delincuencia importada",
+      "id": "b7c3c863b33ea4bf",
+      "medio_titular": "20minutos",
+      "titular": "Decretan prisión sin fianza para las dos hermanas detenidas por la muerte de un ganadero en Ribadesella",
+      "titular_original": "Decretan prisión sin fianza para las dos hermanas detenidas por la muerte de un ganadero en Ribadesella",
       "metodo_titular": "original",
-      "fecha": "2026-12-22T13:29:00+00:00",
-      "actualizado": "2026-12-22T13:29:00+00:00",
+      "fecha": "2026-12-22T20:08:05+00:00",
+      "actualizado": "2026-12-22T20:08:05+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
       "temas": [
         "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/castilla-y-leon/20261222/detienen-leon-cinco-miembros-grupos-juveniles-violentos-eufemismo-gobierno-ocultar-delincuencia-importada_494479.html",
-          "fecha": "2026-12-22T13:29:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5387dad459f2e362",
-      "medio_titular": "20minutos",
-      "titular": "El actor de 'Harry Potter' que anticipó su destino hace 20 años: \"Como Hagrid si fuera narcotraficante\"",
-      "titular_original": "El actor de 'Harry Potter' que anticipó su destino hace 20 años: \"Como Hagrid si fuera narcotraficante\"",
-      "metodo_titular": "original",
-      "fecha": "2026-12-22T12:57:09+00:00",
-      "actualizado": "2026-12-22T12:57:09+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Narcotráfico"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
           "medio": "20minutos",
-          "url": "https://www.20minutos.es/cinemania/series/harry-potter-hagrid-nick-frost-narcotraficante-serie_6954476_0.html",
-          "fecha": "2026-12-22T12:57:09+00:00"
+          "url": "https://www.20minutos.es/asturias/decretan-prision-sin-fianza-para-las-dos-hermanas-detenidas-por-muerte-un-ganadero-ribadesella_7076819_0.html",
+          "fecha": "2026-12-22T20:08:05+00:00"
+        },
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/20261222/jueza-decreta-prision-fianza-dos-hermanas-detenidas-muerte-ganadero-ribadesella_494558.html",
+          "fecha": "2026-12-22T15:44:09+00:00"
         }
       ]
     },
     {
-      "id": "f4e83d5962f02b0b",
-      "medio_titular": "El Debate — Portada",
-      "titular": "La Policía de Brasil registra las oficinas de Flávio Bolsonaro y su abogado por una trama de blanqueo de dinero",
-      "titular_original": "La Policía de Brasil registra las oficinas de Flávio Bolsonaro y su abogado por una trama de blanqueo de dinero",
+      "id": "66066d903e3e2215",
+      "medio_titular": "20minutos",
+      "titular": "Cómo saber si un SMS es una estafa aunque parezca que te lo envía tu banco, Correos o incluso tu hijo",
+      "titular_original": "Cómo saber si un SMS es una estafa aunque parezca que te lo envía tu banco, Correos o incluso tu hijo",
       "metodo_titular": "original",
-      "fecha": "2026-12-22T12:46:22+00:00",
-      "actualizado": "2026-12-22T12:46:22+00:00",
+      "fecha": "2026-12-22T18:51:19+00:00",
+      "actualizado": "2026-12-22T18:51:19+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Estafas y fraudes",
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/ciberseguridad/como-saber-si-sms-es-estafa-detectar-mensajes-falsos_5140696_0.html",
+          "fecha": "2026-12-22T18:51:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c6fb7d1a3b8dacff",
+      "medio_titular": "El Debate — Portada",
+      "titular": "El valor terapéutico de la capilla Beata María Ana en la Fundación Hospitalarias de Madrid, con el doctor Chivato",
+      "titular_original": "El valor terapéutico de la capilla Beata María Ana en la Fundación Hospitalarias de Madrid, con el doctor Chivato",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T16:33:10+00:00",
+      "actualizado": "2026-12-22T16:33:10+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Agresiones sexuales"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/salud-y-bienestar/expertos/20261222/valor-terapeutico-capilla-beata-maria-ana-fundacion-hospitalarias-madrid-doctor-chivato_494567.html",
+          "fecha": "2026-12-22T16:33:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1edae117592c2eef",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Detenido un joven magrebí tras agarrar del cuello a una mujer y agredir a dos guardias civiles en Ibiza",
+      "titular_original": "Detenido un joven magrebí tras agarrar del cuello a una mujer y agredir a dos guardias civiles en Ibiza",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T16:19:00+00:00",
+      "actualizado": "2026-12-22T16:19:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
         "Investigación policial"
       ],
       "expedientes": [],
@@ -168,8 +194,32 @@
       "fuentes": [
         {
           "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/internacional/20261222/policia-brasil-registra-oficinas-flavio-bolsonaro-abogado-trama-blanqueo-dinero_494453.html",
-          "fecha": "2026-12-22T12:46:22+00:00"
+          "url": "https://www.eldebate.com/espana/baleares/20261222/detenido-joven-magrebi-agarrar-cuello-mujer-agredir-dos-guardias-civiles-ibiza_494572.html",
+          "fecha": "2026-12-22T16:19:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "36b06cf6f53198a6",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Este es el dinero efectivo que el BCE recomienda guardar ante el aumento de los ciberataques",
+      "titular_original": "Este es el dinero efectivo que el BCE recomienda guardar ante el aumento de los ciberataques",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T15:37:48+00:00",
+      "actualizado": "2026-12-22T15:37:48+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/economia/20261222/este-dinero-efectivo-bce-recomienda-guardar-ante-aumento-ciberataques_494523.html",
+          "fecha": "2026-12-22T15:37:48+00:00"
         }
       ]
     },
@@ -198,31 +248,6 @@
       ]
     },
     {
-      "id": "22f651e2ed271150",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Condenan a 24 años de cárcel al novio de Dana por asesinarla, desmembrar su cadáver y esparcir los restos",
-      "titular_original": "Condenan a 24 años de cárcel al novio de Dana por asesinarla, desmembrar su cadáver y esparcir los restos",
-      "metodo_titular": "original",
-      "fecha": "2026-12-22T11:03:45+00:00",
-      "actualizado": "2026-12-22T11:03:45+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/andalucia/malaga/20261222/condenan-24-anos-carcel-novio-dana-asesinarla-desmembrar-cadaver-esparcir-restos_494356.html",
-          "fecha": "2026-12-22T11:03:45+00:00"
-        }
-      ]
-    },
-    {
       "id": "eb61012c0c9564aa",
       "medio_titular": "elDiario.es",
       "titular": "La Fiscalía mexicana detiene al escritor de una novela de vampiros por apología del feminicidio",
@@ -234,8 +259,8 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Violencia en la pareja",
-        "Juicios"
+        "Juicios",
+        "Violencia en la pareja"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -244,30 +269,6 @@
           "medio": "elDiario.es",
           "url": "https://www.eldiario.es/cultura/fiscalia-mexicana-detiene-escritor-novela-vampiros-apologia-feminicidio_1_13752619.html",
           "fecha": "2026-12-22T09:40:24+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3ddd0e0ad2518a91",
-      "medio_titular": "20minutos",
-      "titular": "Detenida una pareja en Puertollano que tenía retenida y encadenada a otra por una deuda y la forzaba a relaciones sexuales",
-      "titular_original": "Detenida una pareja en Puertollano que tenía retenida y encadenada a otra por una deuda y la forzaba a relaciones sexuales",
-      "metodo_titular": "original",
-      "fecha": "2026-12-22T09:15:19+00:00",
-      "actualizado": "2026-12-22T09:15:19+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/castilla-la-mancha/ciudadreal/detenidos-un-hombre-una-mujer-por-retener-agredir-sexualmente-una-pareja-puertollano_7076548_0.html",
-          "fecha": "2026-12-22T09:15:19+00:00"
         }
       ]
     },
@@ -622,8 +623,8 @@
       "region": "ESPAÑA",
       "pais": "ESPAÑA",
       "temas": [
-        "Investigación policial",
-        "Violencia en la pareja"
+        "Violencia en la pareja",
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
