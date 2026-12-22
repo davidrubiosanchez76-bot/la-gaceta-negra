@@ -1,7 +1,470 @@
 {
   "mes": "2026-12",
-  "total": 889,
+  "total": 910,
   "noticias": [
+    {
+      "id": "d1ac8353f1354fbc",
+      "medio_titular": "Infobae — RSS",
+      "titular": "“Para la izquierda y sus amigos”: le pidieron el DNI en una estación de subte y terminó detenido por violación",
+      "titular_original": "“Para la izquierda y sus amigos”: le pidieron el DNI en una estación de subte y terminó detenido por violación",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T15:01:42+00:00",
+      "actualizado": "2026-12-22T15:01:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/22/para-la-izquierda-y-sus-amigos-le-pidieron-el-dni-en-una-estacion-de-subte-y-termino-detenido-por-violacion",
+          "fecha": "2026-12-22T15:01:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f281acfa6f226ca5",
+      "medio_titular": "Infobae — RSS",
+      "titular": "La reducen de 20 a 2 años la condena por el atropello mortal a su pareja en Jaén en 2021",
+      "titular_original": "La reducen de 20 a 2 años la condena por el atropello mortal a su pareja en Jaén en 2021",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T14:50:53+00:00",
+      "actualizado": "2026-12-22T14:50:53+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/22/la-reducen-de-20-a-2-anos-la-condena-por-el-atropello-mortal-a-su-pareja-en-jaen-en-2021",
+          "fecha": "2026-12-22T14:50:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "df919c915151a555",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Lemus pide informes sobre escritor detenido en Jalisco y Máynez ve “absurdo” el caso: “No se puede perseguir a nadie por una novela”",
+      "titular_original": "Lemus pide informes sobre escritor detenido en Jalisco y Máynez ve “absurdo” el caso: “No se puede perseguir a nadie por una novela”",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T14:39:05+00:00",
+      "actualizado": "2026-12-22T14:39:05+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/22/lemus-pide-informes-sobre-escritor-detenido-en-jalisco-y-maynez-ve-absurdo-el-caso-no-se-puede-perseguir-a-nadie-por-una-novela",
+          "fecha": "2026-12-22T14:39:05+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e353ee929bc8fb99",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Capturan a seis sospechosos por el asesinato de dos estadounidenses en una finca en Panamá",
+      "titular_original": "Capturan a seis sospechosos por el asesinato de dos estadounidenses en una finca en Panamá",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T14:36:30+00:00",
+      "actualizado": "2026-12-22T14:36:30+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/panama/2026/12/22/capturan-a-seis-sospechosos-por-el-asesinato-de-dos-estadounidenses-en-una-finca-en-panama",
+          "fecha": "2026-12-22T14:36:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "63a3cace26767015",
+      "medio_titular": "Infobae — RSS",
+      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy lunes 22 de diciembre: Ejército inhabilita 15 áreas de precursores de Los Mayos en Sinaloa",
+      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy lunes 22 de diciembre: Ejército inhabilita 15 áreas de precursores de Los Mayos en Sinaloa",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T14:36:23+00:00",
+      "actualizado": "2026-12-22T14:36:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/22/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-lunes-22-de-diciembre",
+          "fecha": "2026-12-22T14:36:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e270c7d3c84ccc11",
+      "medio_titular": "20minutos",
+      "titular": "Apple lanza una actualización para corregir un fallo de seguridad en plena ola de ciberataques",
+      "titular_original": "Apple lanza una actualización para corregir un fallo de seguridad en plena ola de ciberataques",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T13:29:29+00:00",
+      "actualizado": "2026-12-22T13:29:29+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/ciberseguridad/apple-corrige-fallo-revelar-tu-ip-ola-ciberataques_7076720_0.html",
+          "fecha": "2026-12-22T13:29:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ca272a97b6ed7915",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Detienen en León a cinco miembros de «grupos juveniles violentos», el eufemismo del Gobierno para ocultar la delincuencia importada",
+      "titular_original": "Detienen en León a cinco miembros de «grupos juveniles violentos», el eufemismo del Gobierno para ocultar la delincuencia importada",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T13:29:00+00:00",
+      "actualizado": "2026-12-22T13:29:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/castilla-y-leon/20261222/detienen-leon-cinco-miembros-grupos-juveniles-violentos-eufemismo-gobierno-ocultar-delincuencia-importada_494479.html",
+          "fecha": "2026-12-22T13:29:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5387dad459f2e362",
+      "medio_titular": "20minutos",
+      "titular": "El actor de 'Harry Potter' que anticipó su destino hace 20 años: \"Como Hagrid si fuera narcotraficante\"",
+      "titular_original": "El actor de 'Harry Potter' que anticipó su destino hace 20 años: \"Como Hagrid si fuera narcotraficante\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T12:57:09+00:00",
+      "actualizado": "2026-12-22T12:57:09+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cinemania/series/harry-potter-hagrid-nick-frost-narcotraficante-serie_6954476_0.html",
+          "fecha": "2026-12-22T12:57:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f4e83d5962f02b0b",
+      "medio_titular": "El Debate — Portada",
+      "titular": "La Policía de Brasil registra las oficinas de Flávio Bolsonaro y su abogado por una trama de blanqueo de dinero",
+      "titular_original": "La Policía de Brasil registra las oficinas de Flávio Bolsonaro y su abogado por una trama de blanqueo de dinero",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T12:46:22+00:00",
+      "actualizado": "2026-12-22T12:46:22+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/internacional/20261222/policia-brasil-registra-oficinas-flavio-bolsonaro-abogado-trama-blanqueo-dinero_494453.html",
+          "fecha": "2026-12-22T12:46:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "90b0464073252b8c",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Expulsados 364 inmigrantes multirreincidentes con 3.200 detenciones, 7 de ellos por terrorismo yihadista",
+      "titular_original": "Expulsados 364 inmigrantes multirreincidentes con 3.200 detenciones, 7 de ellos por terrorismo yihadista",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T11:52:30+00:00",
+      "actualizado": "2026-12-22T11:52:30+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Terrorismo y extremismo"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/expulsados-364-inmigrantes-multirreincidentes-3-200-detenciones-7-ellos-terrorismo-yihadista-21451985",
+          "fecha": "2026-12-22T11:52:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "22f651e2ed271150",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Condenan a 24 años de cárcel al novio de Dana por asesinarla, desmembrar su cadáver y esparcir los restos",
+      "titular_original": "Condenan a 24 años de cárcel al novio de Dana por asesinarla, desmembrar su cadáver y esparcir los restos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T11:03:45+00:00",
+      "actualizado": "2026-12-22T11:03:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/andalucia/malaga/20261222/condenan-24-anos-carcel-novio-dana-asesinarla-desmembrar-cadaver-esparcir-restos_494356.html",
+          "fecha": "2026-12-22T11:03:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "eb61012c0c9564aa",
+      "medio_titular": "elDiario.es",
+      "titular": "La Fiscalía mexicana detiene al escritor de una novela de vampiros por apología del feminicidio",
+      "titular_original": "La Fiscalía mexicana detiene al escritor de una novela de vampiros por apología del feminicidio",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T09:40:24+00:00",
+      "actualizado": "2026-12-22T09:40:24+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/cultura/fiscalia-mexicana-detiene-escritor-novela-vampiros-apologia-feminicidio_1_13752619.html",
+          "fecha": "2026-12-22T09:40:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3ddd0e0ad2518a91",
+      "medio_titular": "20minutos",
+      "titular": "Detenida una pareja en Puertollano que tenía retenida y encadenada a otra por una deuda y la forzaba a relaciones sexuales",
+      "titular_original": "Detenida una pareja en Puertollano que tenía retenida y encadenada a otra por una deuda y la forzaba a relaciones sexuales",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T09:15:19+00:00",
+      "actualizado": "2026-12-22T09:15:19+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/castilla-la-mancha/ciudadreal/detenidos-un-hombre-una-mujer-por-retener-agredir-sexualmente-una-pareja-puertollano_7076548_0.html",
+          "fecha": "2026-12-22T09:15:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "71c1f9cec1d0796f",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Detenidos un hombre y una mujer por retener dos meses y agredir sexualmente a una pareja en Puertollano (Ciudad Real)",
+      "titular_original": "Detenidos un hombre y una mujer por retener dos meses y agredir sexualmente a una pareja en Puertollano (Ciudad Real)",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T08:37:05+00:00",
+      "actualizado": "2026-12-22T08:37:05+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/22/6b2a340fe4d4d85d3b8b457a.html",
+          "fecha": "2026-12-22T08:37:05+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3070147abc826dc1",
+      "medio_titular": "El Debate — Portada",
+      "titular": "La Policía detiene a una joven en Palencia por la muerte de un hombre al que golpeó en una fiesta",
+      "titular_original": "La Policía detiene a una joven en Palencia por la muerte de un hombre al que golpeó en una fiesta",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T08:35:32+00:00",
+      "actualizado": "2026-12-22T08:35:32+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/castilla-y-leon/20261222/policia-detiene-joven-palencia-muerte-hombre-golpearlo-fiesta_494241.html",
+          "fecha": "2026-12-22T08:35:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5950f4bd874d4103",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "Irán promete \"una dolorosa venganza\" por los \"precipitados asesinatos\" en Irak",
+      "titular_original": "Irán promete \"una dolorosa venganza\" por los \"precipitados asesinatos\" en Irak",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T08:12:28+00:00",
+      "actualizado": "2026-12-22T08:12:28+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-iran-promete-dolorosa-venganza-precipitados-asesinatos-irak-20261222091228.html",
+          "fecha": "2026-12-22T08:12:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "83ab6b5bf2011b1b",
+      "medio_titular": "20minutos",
+      "titular": "El ciberataque a la DGT podría haber comprometido datos que permiten localizar vehículos en sitios concretos",
+      "titular_original": "El ciberataque a la DGT podría haber comprometido datos que permiten localizar vehículos en sitios concretos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T06:40:22+00:00",
+      "actualizado": "2026-12-22T06:40:22+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataque-dgt-datos-denuncias-multas-trafico_7076478_0.html",
+          "fecha": "2026-12-22T06:40:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6a40023713e65aed",
+      "medio_titular": "20minutos",
+      "titular": "Suárez, presidente de los ingenieros informáticos, sobre los ciberataques: \"Hemos digitalizado sin bases sólidas\"",
+      "titular_original": "Suárez, presidente de los ingenieros informáticos, sobre los ciberataques: \"Hemos digitalizado sin bases sólidas\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T04:00:00+00:00",
+      "actualizado": "2026-12-22T04:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/ciberseguridad/entrevista-fernando-suarez-inteligencia-artificial-oleada-ciberataques-espana_7076340_0.html",
+          "fecha": "2026-12-22T04:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9f102a18da52f655",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Las violaciones crecen un 40% en Baleares y los asesinatos se triplican",
+      "titular_original": "Las violaciones crecen un 40% en Baleares y los asesinatos se triplican",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T03:30:00+00:00",
+      "actualizado": "2026-12-22T03:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales",
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/baleares/20261222/violaciones-crecen-40-baleares-asesinatos-triplican_490335.html",
+          "fecha": "2026-12-22T03:30:00+00:00"
+        }
+      ]
+    },
     {
       "id": "e8bbdf18453c9246",
       "medio_titular": "Infobae — RSS",
@@ -290,6 +753,54 @@
           "medio": "EL MUNDO — España",
           "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/21/6b298466fdddff1e188b45be.html",
           "fecha": "2026-12-21T21:13:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8734f3706e2b098d",
+      "medio_titular": "elDiario.es",
+      "titular": "Antifraude denuncia ante el Consell de Transparencia la opacidad de Pérez Llorca con la caja fija, sus viajes y su patrimonio",
+      "titular_original": "Antifraude denuncia ante el Consell de Transparencia la opacidad de Pérez Llorca con la caja fija, sus viajes y su patrimonio",
+      "metodo_titular": "original",
+      "fecha": "2026-12-21T21:01:59+00:00",
+      "actualizado": "2026-12-21T21:01:59+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/comunitat-valenciana/antifraude-denuncia-consell-transparencia-opacidad-perez-llorca-caja-fija-viajes-patrimonio_1_13751063.html",
+          "fecha": "2026-12-21T21:01:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ad121b2b04678483",
+      "medio_titular": "elDiario.es",
+      "titular": "Así funciona Artex, el 'general' de la IA detrás del caos mundial de ciberataques",
+      "titular_original": "Así funciona Artex, el 'general' de la IA detrás del caos mundial de ciberataques",
+      "metodo_titular": "original",
+      "fecha": "2026-12-21T21:01:54+00:00",
+      "actualizado": "2026-12-21T21:01:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/tecnologia/funciona-artex-general-ia-detras-caos-mundial-ciberataques_1_13751566.html",
+          "fecha": "2026-12-21T21:01:54+00:00"
         }
       ]
     },
@@ -609,7 +1120,7 @@
       "fecha": "2026-12-21T16:10:39+00:00",
       "actualizado": "2026-12-21T16:10:39+00:00",
       "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
+      "region": "MUNDO",
       "pais": null,
       "temas": [
         "Ciberdelincuencia"
@@ -744,8 +1255,8 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Ciberdelincuencia",
-        "Estafas y fraudes"
+        "Estafas y fraudes",
+        "Ciberdelincuencia"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -932,7 +1443,7 @@
       "titular_original": "Cartagena Negra y Grupo Quiero Ese Libro convocan el IV Premio de Novela Philip Marlowe",
       "metodo_titular": "original",
       "fecha": "2026-12-21T05:42:00+00:00",
-      "actualizado": "2026-12-21T05:42:00+00:00",
+      "actualizado": "2026-12-22T07:30:00+00:00",
       "categoria": "FICCIÓN NEGROCRIMINAL",
       "region": "MUNDO",
       "pais": null,
@@ -947,6 +1458,11 @@
           "medio": "Solo Novela Negra",
           "url": "https://www.solonovelanegra.es/cartagena-negra-y-grupo-quiero-ese-libro-convocan-el-iv-premio-de-novela-philip-marlowe",
           "fecha": "2026-12-21T05:42:00+00:00"
+        },
+        {
+          "medio": "Revista Calibre .38",
+          "url": "https://revistacalibre38.com/2026/12/22/cartagena-negra-iv-premio-de-novela-philip-marlowe",
+          "fecha": "2026-12-22T07:30:00+00:00"
         }
       ]
     },
