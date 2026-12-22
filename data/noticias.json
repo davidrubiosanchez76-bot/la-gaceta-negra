@@ -1,7 +1,252 @@
 {
-  "actualizado": "2026-12-21T16:57:08+00:00",
-  "total": 835,
+  "actualizado": "2026-12-22T01:31:38+00:00",
+  "total": 843,
   "noticias": [
+    {
+      "id": "e8bbdf18453c9246",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Asesinan a una joven panameña de 23 años en Costa Rica y detienen a una adolescente de 16 como sospechosa",
+      "titular_original": "Asesinan a una joven panameña de 23 años en Costa Rica y detienen a una adolescente de 16 como sospechosa",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T01:29:31+00:00",
+      "actualizado": "2026-12-22T01:29:31+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/costa-rica/2026/12/22/asesinan-a-una-joven-panamena-de-23-anos-en-costa-rica-y-detienen-a-una-adolescente-de-16-como-sospechosa",
+          "fecha": "2026-12-22T01:29:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c5aab97724aa1951",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Sisma en el Partido Verde de San Luis Potosí: detienen a exalcalde Manuel Rivera Fernández en Tamazunchale",
+      "titular_original": "Sisma en el Partido Verde de San Luis Potosí: detienen a exalcalde Manuel Rivera Fernández en Tamazunchale",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T01:07:01+00:00",
+      "actualizado": "2026-12-22T01:07:01+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/22/sisma-en-el-partido-verde-de-san-luis-potosi-detienen-a-exalcalde-manuel-rivera-fernandez-en-tamazunchale",
+          "fecha": "2026-12-22T01:07:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9b87bbba8a222744",
+      "medio_titular": "Infobae — RSS",
+      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy lunes 21 de diciembre: detienen en Oaxaca a “El Charly”, presunto operador del CJNG vinculado con cobro de piso y desaparición de un síndico",
+      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy lunes 21 de diciembre: detienen en Oaxaca a “El Charly”, presunto operador del CJNG vinculado con cobro de piso y desaparición de un síndico",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T00:18:51+00:00",
+      "actualizado": "2026-12-22T00:18:51+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Narcotráfico",
+        "Desapariciones",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/21/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-lunes-21-de-diciembre-cae-rodolfito-operador-financiero-y-hombre-de-confianza-de-los-hermanos-arzate-garcia-en-mazatlan",
+          "fecha": "2026-12-22T00:18:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "049257fe808f0a99",
+      "medio_titular": "20minutos",
+      "titular": "Detenido un hombre en Ceuta por hacinar a 24 inmigrantes en un piso y cobrarles hasta diez euros al día por dormir en el suelo",
+      "titular_original": "Detenido un hombre en Ceuta por hacinar a 24 inmigrantes en un piso y cobrarles hasta diez euros al día por dormir en el suelo",
+      "metodo_titular": "original",
+      "fecha": "2026-12-21T21:40:18+00:00",
+      "actualizado": "2026-12-21T21:40:18+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/ceuta/detenido-un-hombre-ceuta-por-hacinar-24-inmigrantes-un-piso-cobrarles-hasta-diez-euros-dia-por-dormir-suelo_7076323_0.html",
+          "fecha": "2026-12-21T21:40:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d0a18e863cccaeef",
+      "medio_titular": "20minutos",
+      "titular": "El Banco Central Europeo recomienda guardar en casa dinero en efectivo ante el riesgo de sufrir ciberataques",
+      "titular_original": "El Banco Central Europeo recomienda guardar en casa dinero en efectivo ante el riesgo de sufrir ciberataques",
+      "metodo_titular": "original",
+      "fecha": "2026-12-21T21:15:23+00:00",
+      "actualizado": "2026-12-21T21:15:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-recomienda-guardar-casa-dinero-efectivo-ante-riesgo-ciberataques_7076440_0.html",
+          "fecha": "2026-12-21T21:15:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "13ec72cd85348dcf",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Polémica por los arcos detectores de metales para evitar el fraude en los exámenes de la Universidad Politécnica: \"Protegemos el valor de los títulos\"",
+      "titular_original": "Polémica por los arcos detectores de metales para evitar el fraude en los exámenes de la Universidad Politécnica: \"Protegemos el valor de los títulos\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-21T21:13:13+00:00",
+      "actualizado": "2026-12-21T21:13:13+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/21/6b298466fdddff1e188b45be.html",
+          "fecha": "2026-12-21T21:13:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cded110be9f5fe35",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Una noche de sexo en Palma acaba en un chantaje con imágenes íntimas y una estafa de 700 euros",
+      "titular_original": "Una noche de sexo en Palma acaba en un chantaje con imágenes íntimas y una estafa de 700 euros",
+      "metodo_titular": "original",
+      "fecha": "2026-12-21T18:41:27+00:00",
+      "actualizado": "2026-12-21T18:41:27+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/baleares/20261221/noche-sexo-palma-acaba-chantaje-imagenes-intimas-estafa-700-euros_494199.html",
+          "fecha": "2026-12-21T18:41:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2fda01f1b9a10054",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "El edil del PP detenido en la operación contra Sito Miñanco renuncia a su acta en La Coruña",
+      "titular_original": "El edil del PP detenido en la operación contra Sito Miñanco renuncia a su acta en La Coruña",
+      "metodo_titular": "original",
+      "fecha": "2026-12-21T18:16:38+00:00",
+      "actualizado": "2026-12-21T18:16:38+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/politica/2026-12-21/edil-sito-minanco-renuncia-acta",
+          "fecha": "2026-12-21T18:16:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fc176b0482c629c6",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Detenida una mujer por el atropello mortal de su novio en Vélez-Málaga",
+      "titular_original": "Detenida una mujer por el atropello mortal de su novio en Vélez-Málaga",
+      "metodo_titular": "original",
+      "fecha": "2026-12-21T17:48:54+00:00",
+      "actualizado": "2026-12-21T17:48:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Violencia en la pareja",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/andalucia/2026/12/21/6b2959cfe9cf4a65578b458e.html",
+          "fecha": "2026-12-21T17:48:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c0c73e6fb0adbba1",
+      "medio_titular": "El Debate — Portada",
+      "titular": "La Guardia Civil detiene a la viuda y a la cuñada del ganadero asesinado a golpes en Asturias en 2025",
+      "titular_original": "La Guardia Civil detiene a la viuda y a la cuñada del ganadero asesinado a golpes en Asturias en 2025",
+      "metodo_titular": "original",
+      "fecha": "2026-12-21T16:55:26+00:00",
+      "actualizado": "2026-12-21T16:55:26+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/20261221/guardia-civil-detiene-viuda-cunada-ganadero-asesinado-golpes-asturias-2025_494163.html",
+          "fecha": "2026-12-21T16:55:26+00:00"
+        }
+      ]
+    },
     {
       "id": "e7196c6bc4888aef",
       "medio_titular": "EL MUNDO — España",
@@ -23,89 +268,6 @@
           "medio": "EL MUNDO — España",
           "url": "https://www.elmundo.es/espana/2026/12/21/6b2957f1e85ece73158b458d.html",
           "fecha": "2026-12-21T16:47:23+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0839a10115cd2a28",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Detenida una mujer tras atropellar mortalmente a su novio en Vélez-Málaga (Málaga)",
-      "titular_original": "Detenida una mujer tras atropellar mortalmente a su novio en Vélez-Málaga (Málaga)",
-      "metodo_titular": "original",
-      "fecha": "2026-12-21T16:47:05+00:00",
-      "actualizado": "2026-12-21T16:47:05+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Investigación policial",
-        "Violencia en la pareja"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/21/detenida-una-mujer-tras-atropellar-mortalmente-a-su-novio-en-velez-malaga-malaga",
-          "fecha": "2026-12-21T16:47:05+00:00"
-        },
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/agencias/2026/12/21/detenida-por-atropellar-mortalmente-a-su-pareja-en-velez-malaga",
-          "fecha": "2026-12-21T16:45:56+00:00"
-        },
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/21/detenida-una-mujer-en-velez-malaga-tras-atropellar-mortalmente-a-su-novio",
-          "fecha": "2026-12-21T16:32:21+00:00"
-        }
-      ]
-    },
-    {
-      "id": "be96e8bbb4ca8296",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Nayarit presume caída histórica en homicidios y récord en inversión turística pese a presencia del CJNG",
-      "titular_original": "Nayarit presume caída histórica en homicidios y récord en inversión turística pese a presencia del CJNG",
-      "metodo_titular": "original",
-      "fecha": "2026-12-21T16:46:35+00:00",
-      "actualizado": "2026-12-21T16:46:35+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/21/nayarit-presume-caida-historica-en-homicidios-y-record-en-inversion-turistica-pese-a-presencia-del-cjng",
-          "fecha": "2026-12-21T16:46:35+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4f41933252c3883a",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Argelia desmantela una red de narcotráfico y se incauta de más de 112 kilos de cocaína",
-      "titular_original": "Argelia desmantela una red de narcotráfico y se incauta de más de 112 kilos de cocaína",
-      "metodo_titular": "original",
-      "fecha": "2026-12-21T16:31:47+00:00",
-      "actualizado": "2026-12-21T16:31:47+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Narcotráfico"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/agencias/2026/12/21/argelia-desmantela-una-red-de-narcotrafico-y-se-incauta-de-mas-de-112-kilos-de-cocaina",
-          "fecha": "2026-12-21T16:31:47+00:00"
         }
       ]
     },
@@ -192,31 +354,6 @@
       ]
     },
     {
-      "id": "1edae74b9380cd69",
-      "medio_titular": "El Debate — Portada",
-      "titular": "La Justicia imputa al Barcelona, a Bartomeu y al hermano de Messi por fraude fiscal",
-      "titular_original": "La Justicia imputa al Barcelona, a Bartomeu y al hermano de Messi por fraude fiscal",
-      "metodo_titular": "original",
-      "fecha": "2026-12-21T16:00:52+00:00",
-      "actualizado": "2026-12-21T16:00:52+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Estafas y fraudes",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/deportes/futbol/20261221/justicia-imputa-barcelona-bartomeu-hermano-messi-fraude-fiscal_494130.html",
-          "fecha": "2026-12-21T16:00:52+00:00"
-        }
-      ]
-    },
-    {
       "id": "109e0803f13c8239",
       "medio_titular": "THE OBJECTIVE — España",
       "titular": "Un juez imputa al Barça, a Bartomeu y a un hermano de Messi por presunto fraude fiscal",
@@ -253,8 +390,8 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Estafas y fraudes",
-        "Ciberdelincuencia"
+        "Ciberdelincuencia",
+        "Estafas y fraudes"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -263,30 +400,6 @@
           "medio": "elDiario.es",
           "url": "https://www.eldiario.es/consumoclaro/peligro-sufrir-estafas-ciberataques-redsys-detectarlas_1_13746257.html",
           "fecha": "2026-12-21T15:43:37+00:00"
-        }
-      ]
-    },
-    {
-      "id": "efe01c1562c72dde",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Detenidos un sudanés y tres españoles en Ibiza por robar jamones ibéricos y carne de wagyu",
-      "titular_original": "Detenidos un sudanés y tres españoles en Ibiza por robar jamones ibéricos y carne de wagyu",
-      "metodo_titular": "original",
-      "fecha": "2026-12-21T15:15:55+00:00",
-      "actualizado": "2026-12-21T15:15:55+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/baleares/20261221/detenidos-sudanes-tres-espanoles-ibiza-robar-jamones-ibericos-carne-wagyu_494081.html",
-          "fecha": "2026-12-21T15:15:55+00:00"
         }
       ]
     },
@@ -315,39 +428,15 @@
       ]
     },
     {
-      "id": "82f9a047fae2cc71",
-      "medio_titular": "20minutos",
-      "titular": "Ana Botín compra 200.000 acciones del Santander tras la caída en Bolsa por el ciberataque a Redsys",
-      "titular_original": "Ana Botín compra 200.000 acciones del Santander tras la caída en Bolsa por el ciberataque a Redsys",
+      "id": "6f60f21e3419227b",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Dos detenidos en Alicante por sustraer de un almacén ropa falsificada que había sido intervenida por la Policía",
+      "titular_original": "Dos detenidos en Alicante por sustraer de un almacén ropa falsificada que había sido intervenida por la Policía",
       "metodo_titular": "original",
-      "fecha": "2026-12-21T12:54:12+00:00",
-      "actualizado": "2026-12-21T12:54:12+00:00",
+      "fecha": "2026-12-21T13:30:13+00:00",
+      "actualizado": "2026-12-21T13:30:13+00:00",
       "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/lainformacion/empresas/ana-botin-acciones-banco-santander-ataque-redsys_7076208_0.html",
-          "fecha": "2026-12-21T12:54:12+00:00"
-        }
-      ]
-    },
-    {
-      "id": "508465c1dbcac8e2",
-      "medio_titular": "20minutos",
-      "titular": "Dos detenidos por la muerte de un trabajador tras caer de un tejado en el polígono valenciano de Silla",
-      "titular_original": "Dos detenidos por la muerte de un trabajador tras caer de un tejado en el polígono valenciano de Silla",
-      "metodo_titular": "original",
-      "fecha": "2026-12-21T12:09:26+00:00",
-      "actualizado": "2026-12-21T12:09:26+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
+      "region": "ESPAÑA",
       "pais": null,
       "temas": [
         "Investigación policial"
@@ -356,9 +445,33 @@
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/comunidad-valenciana/valencia/dos-detenidos-por-muerte-un-trabajador-tras-caer-un-tejado-que-no-era-firme-poligono-valenciano-silla_7076189_0.html",
-          "fecha": "2026-12-21T12:09:26+00:00"
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/comunidad-valenciana/dos-detenidos-alicante-sustraer-almacen-ropa-falsificada-que-habia-sido-intervenida-policia-21443783",
+          "fecha": "2026-12-21T13:30:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1818ddc1b496ef48",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Finaliza el rodaje de ‘BLANCO’, la película sobre las 48h del secuestro y asesinato de Miguel Ángel Blanco por ETA",
+      "titular_original": "Finaliza el rodaje de ‘BLANCO’, la película sobre las 48h del secuestro y asesinato de Miguel Ángel Blanco por ETA",
+      "metodo_titular": "original",
+      "fecha": "2026-12-21T12:43:06+00:00",
+      "actualizado": "2026-12-21T12:43:06+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/finaliza-rodaje-blanco-pelicula-sobre-48h-del-secuestro-asesinato-miguel-angel-blanco-eta-21443823",
+          "fecha": "2026-12-21T12:43:06+00:00"
         }
       ]
     },
@@ -374,8 +487,8 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Premios y concursos",
-        "Ficción negrocriminal"
+        "Ficción negrocriminal",
+        "Premios y concursos"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -388,133 +501,90 @@
       ]
     },
     {
-      "id": "af18c7f4ee4aa863",
-      "medio_titular": "OKDIARIO — España",
-      "titular": "El hallazgo de un varón desnudo y herido de bala en los bajos de un bloque de Benidorm se salda con 2 detenidos",
-      "titular_original": "El hallazgo de un varón desnudo y herido de bala en los bajos de un bloque de Benidorm se salda con 2 detenidos",
+      "id": "0839a10115cd2a28",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Detenida una mujer tras atropellar mortalmente a su novio en Vélez-Málaga (Málaga)",
+      "titular_original": "Detenida una mujer tras atropellar mortalmente a su novio en Vélez-Málaga (Málaga)",
       "metodo_titular": "original",
-      "fecha": "2026-12-20T18:33:36+00:00",
-      "actualizado": "2026-12-20T18:33:36+00:00",
+      "fecha": "2026-12-21T16:47:05+00:00",
+      "actualizado": "2026-12-21T17:24:13+00:00",
       "categoria": "TRUE CRIME",
       "region": "ESPAÑA",
-      "pais": null,
+      "pais": "ESPAÑA",
       "temas": [
-        "Investigación policial"
+        "Investigación policial",
+        "Violencia en la pareja"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "OKDIARIO — España",
-          "url": "https://okdiario.com/comunidad-valenciana/hallazgo-varon-desnudo-herido-bala-bajos-bloque-benidorm-salda-2-detenidos-21438300",
-          "fecha": "2026-12-20T18:33:36+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d9418050d7f8ce84",
-      "medio_titular": "OKDIARIO — España",
-      "titular": "Alerta roja en varias comunidades por la borrasca Diane: un desaparecido en San Sebastián y vientos de hasta 156 km/h",
-      "titular_original": "Alerta roja en varias comunidades por la borrasca Diane: un desaparecido en San Sebastián y vientos de hasta 156 km/h",
-      "metodo_titular": "original",
-      "fecha": "2026-12-20T14:01:08+00:00",
-      "actualizado": "2026-12-20T14:01:08+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Desapariciones"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/21/detenida-una-mujer-tras-atropellar-mortalmente-a-su-novio-en-velez-malaga-malaga",
+          "fecha": "2026-12-21T16:47:05+00:00"
+        },
         {
-          "medio": "OKDIARIO — España",
-          "url": "https://okdiario.com/espana/alerta-roja-varias-comunidades-borrasca-diane-vientos-huracanados-desaparecido-pais-vasco-21438344",
-          "fecha": "2026-12-20T14:01:08+00:00"
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/21/detenida-por-atropellar-mortalmente-a-su-pareja-en-velez-malaga",
+          "fecha": "2026-12-21T16:45:56+00:00"
+        },
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/21/detenida-una-mujer-en-velez-malaga-tras-atropellar-mortalmente-a-su-novio",
+          "fecha": "2026-12-21T16:32:21+00:00"
+        },
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/malaga/detienen-una-mujer-36-anos-por-atropellar-mortalmente-su-pareja-velez-malaga_7076365_0.html",
+          "fecha": "2026-12-21T17:24:13+00:00"
         }
       ]
     },
     {
-      "id": "cb54d58701d51ae7",
-      "medio_titular": "Europa Press — Internacional",
-      "titular": "Cuatro detenidos por el secuestro y asesinato de un niño de siete años por un ritual de magia negra en India",
-      "titular_original": "Cuatro detenidos por el secuestro y asesinato de un niño de siete años por un ritual de magia negra en India",
+      "id": "be96e8bbb4ca8296",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Nayarit presume caída histórica en homicidios y récord en inversión turística pese a presencia del CJNG",
+      "titular_original": "Nayarit presume caída histórica en homicidios y récord en inversión turística pese a presencia del CJNG",
       "metodo_titular": "original",
-      "fecha": "2026-12-20T12:45:08+00:00",
-      "actualizado": "2026-12-20T13:01:13+00:00",
+      "fecha": "2026-12-21T16:46:35+00:00",
+      "actualizado": "2026-12-21T16:46:35+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Homicidios y asesinatos",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Europa Press — Internacional",
-          "url": "https://www.europapress.es/internacional/noticia-cuatro-detenidos-secuestro-asesinato-nino-siete-anos-ritual-magia-negra-india-20261220134508.html",
-          "fecha": "2026-12-20T12:45:08+00:00"
-        },
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/agencias/2026/12/20/cuatro-detenidos-por-el-secuestro-y-asesinato-de-un-nino-de-siete-anos-por-un-ritual-de-magia-negra-en-india",
-          "fecha": "2026-12-20T13:01:13+00:00"
-        }
-      ]
-    },
-    {
-      "id": "db4ea941fa3b91a7",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "Detenidos en Valladolid dos hombres buscados por la muerte de otro en un incendio en Ibiza",
-      "titular_original": "Detenidos en Valladolid dos hombres buscados por la muerte de otro en un incendio en Ibiza",
-      "metodo_titular": "original",
-      "fecha": "2026-12-20T11:49:43+00:00",
-      "actualizado": "2026-12-20T12:16:45+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
+        "Homicidios y asesinatos"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/20/dos-detenidos-en-valladolid-e-ibiza-por-la-muerte-de-otro-en-un-incendio-en-la-isla",
-          "fecha": "2026-12-20T12:16:45+00:00"
-        },
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/espana/2026/12/20/6b27c067fdddffb5208b456e.html",
-          "fecha": "2026-12-20T11:49:43+00:00"
+          "url": "https://www.infobae.com/mexico/2026/12/21/nayarit-presume-caida-historica-en-homicidios-y-record-en-inversion-turistica-pese-a-presencia-del-cjng",
+          "fecha": "2026-12-21T16:46:35+00:00"
         }
       ]
     },
     {
-      "id": "1704fb7a32cc6573",
-      "medio_titular": "Europa Press — Internacional",
-      "titular": "Detenidos en Crimea dos hombres acusados de traficar con explosivos para el Servicio de Seguridad de Ucrania",
-      "titular_original": "Detenidos en Crimea dos hombres acusados de traficar con explosivos para el Servicio de Seguridad de Ucrania",
+      "id": "4f41933252c3883a",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Argelia desmantela una red de narcotráfico y se incauta de más de 112 kilos de cocaína",
+      "titular_original": "Argelia desmantela una red de narcotráfico y se incauta de más de 112 kilos de cocaína",
       "metodo_titular": "original",
-      "fecha": "2026-12-20T09:08:24+00:00",
-      "actualizado": "2026-12-20T09:08:24+00:00",
+      "fecha": "2026-12-21T16:31:47+00:00",
+      "actualizado": "2026-12-21T16:31:47+00:00",
       "categoria": "TRUE CRIME",
-      "region": "EUROPA",
+      "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Investigación policial"
+        "Narcotráfico"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "Europa Press — Internacional",
-          "url": "https://www.europapress.es/internacional/noticia-detenidos-crimea-dos-hombres-acusados-traficar-explosivos-servicio-seguridad-ucrania-20261220100824.html",
-          "fecha": "2026-12-20T09:08:24+00:00"
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/21/argelia-desmantela-una-red-de-narcotrafico-y-se-incauta-de-mas-de-112-kilos-de-cocaina",
+          "fecha": "2026-12-21T16:31:47+00:00"
         }
       ]
     },
@@ -616,6 +686,30 @@
       ]
     },
     {
+      "id": "af18c7f4ee4aa863",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "El hallazgo de un varón desnudo y herido de bala en los bajos de un bloque de Benidorm se salda con 2 detenidos",
+      "titular_original": "El hallazgo de un varón desnudo y herido de bala en los bajos de un bloque de Benidorm se salda con 2 detenidos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T18:33:36+00:00",
+      "actualizado": "2026-12-20T18:33:36+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/comunidad-valenciana/hallazgo-varon-desnudo-herido-bala-bajos-bloque-benidorm-salda-2-detenidos-21438300",
+          "fecha": "2026-12-20T18:33:36+00:00"
+        }
+      ]
+    },
+    {
       "id": "bef4e98cd5ae4133",
       "medio_titular": "20minutos",
       "titular": "Rolex revela un ciberataque que ha obtenido direcciones de clientes, preocupados: \"Ahora saben dónde vivo\"",
@@ -712,6 +806,30 @@
       ]
     },
     {
+      "id": "d9418050d7f8ce84",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Alerta roja en varias comunidades por la borrasca Diane: un desaparecido en San Sebastián y vientos de hasta 156 km/h",
+      "titular_original": "Alerta roja en varias comunidades por la borrasca Diane: un desaparecido en San Sebastián y vientos de hasta 156 km/h",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T14:01:08+00:00",
+      "actualizado": "2026-12-20T14:01:08+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/alerta-roja-varias-comunidades-borrasca-diane-vientos-huracanados-desaparecido-pais-vasco-21438344",
+          "fecha": "2026-12-20T14:01:08+00:00"
+        }
+      ]
+    },
+    {
       "id": "6c7965dacd44599b",
       "medio_titular": "elDiario.es",
       "titular": "Un muerto y un desaparecido tras volcar una planeadora en la costa de Lugo cuando huía de la Guardia Civil",
@@ -748,6 +866,65 @@
           "medio": "EL MUNDO — España",
           "url": "https://www.elmundo.es/galicia/2026/12/20/6b27df33e4d4d813368b458b.html",
           "fecha": "2026-12-20T14:09:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cb54d58701d51ae7",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "Cuatro detenidos por el secuestro y asesinato de un niño de siete años por un ritual de magia negra en India",
+      "titular_original": "Cuatro detenidos por el secuestro y asesinato de un niño de siete años por un ritual de magia negra en India",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T12:45:08+00:00",
+      "actualizado": "2026-12-20T13:01:13+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-cuatro-detenidos-secuestro-asesinato-nino-siete-anos-ritual-magia-negra-india-20261220134508.html",
+          "fecha": "2026-12-20T12:45:08+00:00"
+        },
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/20/cuatro-detenidos-por-el-secuestro-y-asesinato-de-un-nino-de-siete-anos-por-un-ritual-de-magia-negra-en-india",
+          "fecha": "2026-12-20T13:01:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "db4ea941fa3b91a7",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Detenidos en Valladolid dos hombres buscados por la muerte de otro en un incendio en Ibiza",
+      "titular_original": "Detenidos en Valladolid dos hombres buscados por la muerte de otro en un incendio en Ibiza",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T11:49:43+00:00",
+      "actualizado": "2026-12-20T12:16:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/20/dos-detenidos-en-valladolid-e-ibiza-por-la-muerte-de-otro-en-un-incendio-en-la-isla",
+          "fecha": "2026-12-20T12:16:45+00:00"
+        },
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/20/6b27c067fdddffb5208b456e.html",
+          "fecha": "2026-12-20T11:49:43+00:00"
         }
       ]
     },
@@ -796,6 +973,30 @@
           "medio": "elDiario.es",
           "url": "https://www.eldiario.es/internacional/45-detenidos-protestas-nuevo-gobierno-eisenkot-azuzadas-netanyahu_1_13749141.html",
           "fecha": "2026-12-20T09:13:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1704fb7a32cc6573",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "Detenidos en Crimea dos hombres acusados de traficar con explosivos para el Servicio de Seguridad de Ucrania",
+      "titular_original": "Detenidos en Crimea dos hombres acusados de traficar con explosivos para el Servicio de Seguridad de Ucrania",
+      "metodo_titular": "original",
+      "fecha": "2026-12-20T09:08:24+00:00",
+      "actualizado": "2026-12-20T09:08:24+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-detenidos-crimea-dos-hombres-acusados-traficar-explosivos-servicio-seguridad-ucrania-20261220100824.html",
+          "fecha": "2026-12-20T09:08:24+00:00"
         }
       ]
     },
