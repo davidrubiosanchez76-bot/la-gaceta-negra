@@ -1,7 +1,477 @@
 {
   "mes": "2026-12",
-  "total": 958,
+  "total": 978,
   "noticias": [
+    {
+      "id": "5dfaf0c13effd1e3",
+      "medio_titular": "Infobae — RSS",
+      "titular": "‘Expediente Is 34:14’, la novela de Sergio Jesús Rodríguez Méndez, es una crítica a la corrupción en Jalisco",
+      "titular_original": "‘Expediente Is 34:14’, la novela de Sergio Jesús Rodríguez Méndez, es una crítica a la corrupción en Jalisco",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T23:40:00+00:00",
+      "actualizado": "2026-12-23T23:40:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/23/expediente-is-3414-la-novela-de-sergio-jesus-rodriguez-mendez-es-una-critica-a-la-corrupcion-en-jalisco",
+          "fecha": "2026-12-23T23:40:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "83dad259bb9ae8db",
+      "medio_titular": "Infobae — RSS",
+      "titular": "¿Jugar GTA fomenta conductas criminales? Esto encontró un estudio",
+      "titular_original": "¿Jugar GTA fomenta conductas criminales? Esto encontró un estudio",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T23:36:51+00:00",
+      "actualizado": "2026-12-23T23:36:51+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/tecno/2026/12/23/jugar-gta-fomenta-conductas-criminales-esto-encontro-un-estudio",
+          "fecha": "2026-12-23T23:36:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9d4274968d20bd5e",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Una patente robada activó una persecución que terminó con dos detenidos armados y con chalecos policiales en Ituzaingó",
+      "titular_original": "Una patente robada activó una persecución que terminó con dos detenidos armados y con chalecos policiales en Ituzaingó",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T23:33:17+00:00",
+      "actualizado": "2026-12-23T23:33:17+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/23/una-patente-robada-activo-una-persecucion-que-termino-con-dos-detenidos-armados-y-con-chalecos-policiales-en-ituzaingo",
+          "fecha": "2026-12-23T23:33:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5d6e2b0cfdf22967",
+      "medio_titular": "Infobae — RSS",
+      "titular": "\"El Chimuelo\" habría asesinado a tiros a un hombre en la colonia Ajusco, Coyoacán: ya fue vinculado a proceso",
+      "titular_original": "\"El Chimuelo\" habría asesinado a tiros a un hombre en la colonia Ajusco, Coyoacán: ya fue vinculado a proceso",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T23:30:00+00:00",
+      "actualizado": "2026-12-23T23:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/23/el-chimuelo-habria-asesinado-a-tiros-a-un-hombre-en-la-colonia-ajusco-coyoacan-ya-fue-vinculado-a-proceso",
+          "fecha": "2026-12-23T23:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3f636bb3b1a99b9d",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Ejército mexicano rescata a persona estadounidense secuestrada y detiene a dos criminales",
+      "titular_original": "Ejército mexicano rescata a persona estadounidense secuestrada y detiene a dos criminales",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T23:01:15+00:00",
+      "actualizado": "2026-12-23T23:01:15+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/23/ejercito-mexicano-rescata-a-persona-estadounidense-secuestrada-y-detiene-a-dos-criminales",
+          "fecha": "2026-12-23T23:01:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2ab2335d6e9c16e6",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Argentinos reclutados para la guerra entre Rusia y Ucrania: “arrepentidos de TikTok”, desaparecidos y nuevas víctimas",
+      "titular_original": "Argentinos reclutados para la guerra entre Rusia y Ucrania: “arrepentidos de TikTok”, desaparecidos y nuevas víctimas",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T23:00:50+00:00",
+      "actualizado": "2026-12-23T23:00:50+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/judiciales/2026/12/23/argentinos-reclutados-para-la-guerra-entre-rusia-y-ucrania-arrepentidos-de-tiktok-desaparecidos-y-nuevas-victimas",
+          "fecha": "2026-12-23T23:00:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f0d3c9f648aec989",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Huaico en Puno: 115 rescatistas buscan a 60 desaparecidos entre el lodo y los vehículos sepultados en San Gabán",
+      "titular_original": "Huaico en Puno: 115 rescatistas buscan a 60 desaparecidos entre el lodo y los vehículos sepultados en San Gabán",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T22:40:59+00:00",
+      "actualizado": "2026-12-23T22:40:59+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/peru/2026/12/23/huaico-en-puno-115-rescatistas-buscan-a-60-desaparecidos-entre-el-lodo-y-los-vehiculos-sepultados-en-san-gaban",
+          "fecha": "2026-12-23T22:40:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e93fb9f5e7e230e4",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Un juez de Florida mantuvo la fecha del nuevo juicio contra el rapero YNW Melly y rechazó dejarlo en libertad",
+      "titular_original": "Un juez de Florida mantuvo la fecha del nuevo juicio contra el rapero YNW Melly y rechazó dejarlo en libertad",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T22:39:19+00:00",
+      "actualizado": "2026-12-23T22:39:19+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Agresiones sexuales",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/23/un-juez-de-florida-mantuvo-la-fecha-del-nuevo-juicio-contra-el-rapero-ynw-melly-y-rechazo-dejarlo-en-libertad",
+          "fecha": "2026-12-23T22:39:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5cd58ec89afcf83c",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Anticorrupción estalla contra el juez Calama tras deshacerse de dos piezas secretas de Plus Ultra: \"Ya no es competente para investigar a Zapatero\"",
+      "titular_original": "Anticorrupción estalla contra el juez Calama tras deshacerse de dos piezas secretas de Plus Ultra: \"Ya no es competente para investigar a Zapatero\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T21:34:42+00:00",
+      "actualizado": "2026-12-23T21:34:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Corrupción",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0df2fc6c830b6e8b45d7.html",
+          "fecha": "2026-12-23T21:34:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1371c3e6e84d72b7",
+      "medio_titular": "20minutos",
+      "titular": "Detenido un vecino de Gijón por maltrato animal tras fallecer cuatro de los seis caballos a su cargo",
+      "titular_original": "Detenido un vecino de Gijón por maltrato animal tras fallecer cuatro de los seis caballos a su cargo",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T21:05:21+00:00",
+      "actualizado": "2026-12-23T21:05:21+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/asturias/detenido-un-vecino-gijon-por-maltrato-animal-tras-fallecer-cuatro-los-seis-caballos-su-cargo_7077408_0.html",
+          "fecha": "2026-12-23T21:05:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8e497d8899205987",
+      "medio_titular": "20minutos",
+      "titular": "Condenado a dos años de cárcel por participar en el intento de atraco al juez decano de Ourense",
+      "titular_original": "Condenado a dos años de cárcel por participar en el intento de atraco al juez decano de Ourense",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T20:51:03+00:00",
+      "actualizado": "2026-12-23T20:51:03+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Robos y atracos",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/galicia/ourense/condenan-dos-anos-carcel-un-hombre-por-participar-intento-atraco-juez-decano-ourense_7077402_0.html",
+          "fecha": "2026-12-23T20:51:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1ed305107bf3e8dc",
+      "medio_titular": "20minutos",
+      "titular": "Detenidas dos mujeres en Huesca por utilizar a sus hijos menores para vender droga, entre ellos a un bebé",
+      "titular_original": "Detenidas dos mujeres en Huesca por utilizar a sus hijos menores para vender droga, entre ellos a un bebé",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T20:50:00+00:00",
+      "actualizado": "2026-12-23T20:50:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/aragon/huesca/detenidas-dos-mujeres-huesca-por-utilizar-sus-hijos-menores-para-vender-droga-entre-ellos-un-bebe_7077401_0.html",
+          "fecha": "2026-12-23T20:50:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9afcf80628a36bcf",
+      "medio_titular": "20minutos",
+      "titular": "La Policía brasileña denuncia a un exministro de Bolsonaro por una presunta estafa con criptoactivos",
+      "titular_original": "La Policía brasileña denuncia a un exministro de Bolsonaro por una presunta estafa con criptoactivos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T18:20:51+00:00",
+      "actualizado": "2026-12-23T18:20:51+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/policia-brasilena-denuncia-un-exministro-bolsonaro-por-una-presunta-estafa-con-criptoactivos_7077365_0.html",
+          "fecha": "2026-12-23T18:20:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "66f4b8495b41537a",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Un policía local de Coria (Cáceres), detenido por su presunta implicación en un caso de pornografía infantil",
+      "titular_original": "Un policía local de Coria (Cáceres), detenido por su presunta implicación en un caso de pornografía infantil",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T17:51:06+00:00",
+      "actualizado": "2026-12-23T17:51:06+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/extremadura/2026/12/23/6b2c09efe9cf4a9d528b45bb.html",
+          "fecha": "2026-12-23T17:51:06+00:00"
+        },
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/extremadura/2026/12/23/6b2bfd11fdddfff7298b45a7.html",
+          "fecha": "2026-12-23T16:58:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "766973b60f2e1aae",
+      "medio_titular": "20minutos",
+      "titular": "Ingresa en prisión la mujer que fue detenida en Veléz-Málaga por el atropello mortal de su pareja",
+      "titular_original": "Ingresa en prisión la mujer que fue detenida en Veléz-Málaga por el atropello mortal de su pareja",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T17:45:57+00:00",
+      "actualizado": "2026-12-23T17:45:57+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Violencia en la pareja",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/malaga/ingresa-prision-mujer-detenida-velez-malaga-por-atropello-mortal-su-pareja_7077273_0.html",
+          "fecha": "2026-12-23T17:45:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f09273f6210a1cfe",
+      "medio_titular": "20minutos",
+      "titular": "Detenidas cuatro personas en Sevilla por estafar 24.000 euros mediante 'vishing' a víctimas de todo el país",
+      "titular_original": "Detenidas cuatro personas en Sevilla por estafar 24.000 euros mediante 'vishing' a víctimas de todo el país",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T17:43:57+00:00",
+      "actualizado": "2026-12-23T17:43:57+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Estafas y fraudes",
+        "Timos y suplantaciones",
+        "Ciberdelincuencia",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/sevilla/detenidas-cuatro-personas-sevilla-por-estafar-24-000-euros-mediante-vishing-victimas-todo-pais_7077271_0.html",
+          "fecha": "2026-12-23T17:43:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "91414402de1e8832",
+      "medio_titular": "20minutos",
+      "titular": "Internamiento cerrado para el menor de 15 años detenido por el apuñalamiento mortal en Bolbaite",
+      "titular_original": "Internamiento cerrado para el menor de 15 años detenido por el apuñalamiento mortal en Bolbaite",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T16:00:27+00:00",
+      "actualizado": "2026-12-23T16:00:27+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/comunidad-valenciana/valencia/internamiento-cerrado-para-menor-15-anos-detenido-por-apunalamiento-mortal-localidad-valenciana-bolbaite_7077281_0.html",
+          "fecha": "2026-12-23T16:00:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6aa936b43a45a566",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Una web fraudulenta manipula imágenes del obispo de Orihuela-Alicante para pedir falsos donativos",
+      "titular_original": "Una web fraudulenta manipula imágenes del obispo de Orihuela-Alicante para pedir falsos donativos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T15:16:25+00:00",
+      "actualizado": "2026-12-23T15:16:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/comunidad-valenciana/web-fraudulenta-manipula-imagenes-del-obispo-orihuela-alicante-pedir-falsos-donativos-21461301",
+          "fecha": "2026-12-23T15:16:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "03a2b96b2c87d82e",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "¿Ciberataques? Las viejas estafas siguen vigentes: una mujer mayor entrega 2.500 euros a sus timadores con el método de la estampita en Estepona (Málaga)",
+      "titular_original": "¿Ciberataques? Las viejas estafas siguen vigentes: una mujer mayor entrega 2.500 euros a sus timadores con el método de la estampita en Estepona (Málaga)",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T15:04:08+00:00",
+      "actualizado": "2026-12-23T15:04:08+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Estafas y fraudes",
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/andalucia/2026/12/23/6b2bc519e9cf4a4a038b45ca.html",
+          "fecha": "2026-12-23T15:04:08+00:00"
+        }
+      ]
+    },
     {
       "id": "11aad5fc7423e1f3",
       "medio_titular": "Infobae — RSS",
@@ -184,8 +654,8 @@
       "region": "ESPAÑA",
       "pais": "ESPAÑA",
       "temas": [
-        "Robos y atracos",
-        "Investigación policial"
+        "Investigación policial",
+        "Robos y atracos"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -194,6 +664,30 @@
           "medio": "OKDIARIO — España",
           "url": "https://okdiario.com/comunidad-valenciana/detenidos-hombre-mujer-robos-20-comercios-solo-29-dias-sagunto-valencia-21460950",
           "fecha": "2026-12-23T14:10:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ec551f45c6023351",
+      "medio_titular": "20minutos",
+      "titular": "Bam Margera, de 'Jackass', es detenido tras ser encontrado inconsciente dentro de su Hummer en una gasolinera",
+      "titular_original": "Bam Margera, de 'Jackass', es detenido tras ser encontrado inconsciente dentro de su Hummer en una gasolinera",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T13:47:43+00:00",
+      "actualizado": "2026-12-23T13:47:43+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/gente/bam-margera-jackass-es-detenido-tras-ser-encontrado-inconsciente-dentro-su-hummer-una-gasolinera_7077246_0.html",
+          "fecha": "2026-12-23T13:47:43+00:00"
         }
       ]
     },
@@ -524,8 +1018,8 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Terrorismo y extremismo",
-        "Homicidios y asesinatos"
+        "Homicidios y asesinatos",
+        "Terrorismo y extremismo"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -586,8 +1080,8 @@
       "pais": null,
       "temas": [
         "Estafas y fraudes",
-        "Juicios",
-        "Investigación policial"
+        "Investigación policial",
+        "Juicios"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
