@@ -1,7 +1,225 @@
 {
-  "actualizado": "2026-12-24T23:31:56+00:00",
-  "total": 887,
+  "actualizado": "2026-12-25T14:51:22+00:00",
+  "total": 894,
   "noticias": [
+    {
+      "id": "443868fd0654892f",
+      "medio_titular": "Infobae — RSS",
+      "titular": "¡Se salvó la Navidad! El Grinch es detenido en Yucatán: así lo persiguieron en una plaza comercial de Mérida",
+      "titular_original": "¡Se salvó la Navidad! El Grinch es detenido en Yucatán: así lo persiguieron en una plaza comercial de Mérida",
+      "metodo_titular": "original",
+      "fecha": "2026-12-25T14:21:06+00:00",
+      "actualizado": "2026-12-25T14:21:06+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/25/se-salvo-la-navidad-el-grinch-es-detenido-en-yucatan-asi-lo-persiguieron-en-una-plaza-comercial-de-merida",
+          "fecha": "2026-12-25T14:21:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ef17c30676535c19",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Un funcionario de Nueva York advirtió que \"lo peor está por venir\" tras ciberataques con IA a hospitales y jubilados",
+      "titular_original": "Un funcionario de Nueva York advirtió que \"lo peor está por venir\" tras ciberataques con IA a hospitales y jubilados",
+      "metodo_titular": "original",
+      "fecha": "2026-12-25T13:43:28+00:00",
+      "actualizado": "2026-12-25T13:43:28+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/tecno/2026/12/25/un-funcionario-de-nueva-york-advirtio-que-lo-peor-esta-por-venir-tras-ciberataques-con-ia-a-hospitales-y-jubilados",
+          "fecha": "2026-12-25T13:43:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "30ebac4a984522d3",
+      "medio_titular": "20minutos",
+      "titular": "Detenido por agredir a un hombre con un vaso de cristal en un local de Palma",
+      "titular_original": "Detenido por agredir a un hombre con un vaso de cristal en un local de Palma",
+      "metodo_titular": "original",
+      "fecha": "2026-12-25T12:57:36+00:00",
+      "actualizado": "2026-12-25T12:57:36+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/baleares/detenido-por-agredir-otro-hombre-con-un-vaso-cristal-un-local-ocio-nocturno-palma_7077724_0.html",
+          "fecha": "2026-12-25T12:57:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3da9da0ae3bd99ee",
+      "medio_titular": "20minutos",
+      "titular": "La criminalidad se dispara en Madrid por Nochebuena: las agresiones se triplicaron",
+      "titular_original": "La criminalidad se dispara en Madrid por Nochebuena: las agresiones se triplicaron",
+      "metodo_titular": "original",
+      "fecha": "2026-12-25T12:39:08+00:00",
+      "actualizado": "2026-12-25T12:39:08+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/madrid/las-agresiones-madrid-se-triplicaron-nochebuena-aumentaron-un-57-los-accidentes-trafico_7077721_0.html",
+          "fecha": "2026-12-25T12:39:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "512614db9314bf52",
+      "medio_titular": "20minutos",
+      "titular": "No autorices ninguna transferencia si recibes esta llamada: los estafadores se hacen pasar por Openbank",
+      "titular_original": "No autorices ninguna transferencia si recibes esta llamada: los estafadores se hacen pasar por Openbank",
+      "metodo_titular": "original",
+      "fecha": "2026-12-25T12:32:00+00:00",
+      "actualizado": "2026-12-25T12:32:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/ciberseguridad/no-autorices-ninguna-transferencia-si-recibes-esta-llamada-estafadores-se-hacen-pasar-openbank_7077291_0.html",
+          "fecha": "2026-12-25T12:32:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "773c5d1a19cd5a75",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Seis detenidos por violencia y otros tres arrestados por un robo durante la Nochebuena en Valencia",
+      "titular_original": "Seis detenidos por violencia y otros tres arrestados por un robo durante la Nochebuena en Valencia",
+      "metodo_titular": "original",
+      "fecha": "2026-12-25T12:28:35+00:00",
+      "actualizado": "2026-12-25T12:28:35+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Robos y atracos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261225/seis-detenidos-violencia-otros-tres-arrestados-robo-durante-nochebuena-valencia_495283.html",
+          "fecha": "2026-12-25T12:28:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "00b50b20951b0939",
+      "medio_titular": "elDiario.es",
+      "titular": "Ikea informa de un ciberataque que expone nombres y correos electrónicos de sus clientes",
+      "titular_original": "Ikea informa de un ciberataque que expone nombres y correos electrónicos de sus clientes",
+      "metodo_titular": "original",
+      "fecha": "2026-12-25T11:51:37+00:00",
+      "actualizado": "2026-12-25T11:51:37+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/tecnologia/ikea-sufre-ciberataque-expone-nombres-correos-electronicos-clientes_1_13759101.html",
+          "fecha": "2026-12-25T11:51:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6ad3524c69770d5e",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Qué derechos tienes frente al banco si eres víctima de un fraude tras un ciberataque",
+      "titular_original": "Qué derechos tienes frente al banco si eres víctima de un fraude tras un ciberataque",
+      "metodo_titular": "original",
+      "fecha": "2026-12-25T03:30:00+00:00",
+      "actualizado": "2026-12-25T03:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/sociedad/20261225/derechos-tienes-frente-banco-eres-victima-fraude-ciberataque_494772.html",
+          "fecha": "2026-12-25T03:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b0730accafb52a47",
+      "medio_titular": "El Debate — Portada",
+      "titular": "La regulación desacelera el mercado y fomenta el fraude en el mercado inmobiliario catalán",
+      "titular_original": "La regulación desacelera el mercado y fomenta el fraude en el mercado inmobiliario catalán",
+      "metodo_titular": "original",
+      "fecha": "2026-12-25T03:25:00+00:00",
+      "actualizado": "2026-12-25T03:25:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/cataluna/20261225/regulacion-desacelera-mercado-fomenta-fraude-mercado-inmobiliario-catalan_494916.html",
+          "fecha": "2026-12-25T03:25:00+00:00"
+        }
+      ]
+    },
     {
       "id": "2292ab3d9559421a",
       "medio_titular": "Infobae — RSS",
@@ -27,54 +245,6 @@
       ]
     },
     {
-      "id": "6ef4eb8b4e3e5a0c",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Crimen del empresario y piloto de carreras en Misiones: rechazaron la prisión domiciliaria de su exsuegro, el principal sospechoso",
-      "titular_original": "Crimen del empresario y piloto de carreras en Misiones: rechazaron la prisión domiciliaria de su exsuegro, el principal sospechoso",
-      "metodo_titular": "original",
-      "fecha": "2026-12-24T22:42:32+00:00",
-      "actualizado": "2026-12-24T22:42:32+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/sociedad/policiales/2026/12/24/crimen-del-empresario-y-piloto-en-misiones-rechazaron-la-prision-domiciliaria-de-su-exsuegro-el-principal-sospechoso",
-          "fecha": "2026-12-24T22:42:32+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d8c5ecac615f52b3",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Jorge Romero reprocha a Morena inseguridad y desaparecidos en su mensaje navideño",
-      "titular_original": "Jorge Romero reprocha a Morena inseguridad y desaparecidos en su mensaje navideño",
-      "metodo_titular": "original",
-      "fecha": "2026-12-24T22:18:00+00:00",
-      "actualizado": "2026-12-24T22:18:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Desapariciones"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/24/jorge-romero-reprocha-a-morena-inseguridad-y-desaparecidos-en-su-mensaje-navideno",
-          "fecha": "2026-12-24T22:18:00+00:00"
-        }
-      ]
-    },
-    {
       "id": "bfb71b8ab8cc1d61",
       "medio_titular": "EL MUNDO — España",
       "titular": "La Guardia Civil detiene a dos personas e investiga a un tercero por el robo de catalizadores en cuatro provincias",
@@ -96,56 +266,6 @@
           "medio": "EL MUNDO — España",
           "url": "https://www.elmundo.es/espana/2026/12/24/6b2d1e46e4d4d80f348b45ae.html",
           "fecha": "2026-12-24T13:30:38+00:00"
-        }
-      ]
-    },
-    {
-      "id": "fbae0bc503ce2c94",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Cinco navajazos por cinco euros en Ibiza: detenido un magrebí por intento de homicidio",
-      "titular_original": "Cinco navajazos por cinco euros en Ibiza: detenido un magrebí por intento de homicidio",
-      "metodo_titular": "original",
-      "fecha": "2026-12-24T13:28:35+00:00",
-      "actualizado": "2026-12-24T13:28:35+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/baleares/20261224/chaqueton-frena-cinco-navajazos-cinco-euros-ibiza-detenido-magrebi-tentativa-homicidio_495187.html",
-          "fecha": "2026-12-24T13:28:35+00:00"
-        }
-      ]
-    },
-    {
-      "id": "368501b5fa63bb3c",
-      "medio_titular": "20minutos",
-      "titular": "Cómo murió Maradona: esta es la responsabilidad de los condenados por homicidio",
-      "titular_original": "Cómo murió Maradona: esta es la responsabilidad de los condenados por homicidio",
-      "metodo_titular": "original",
-      "fecha": "2026-12-24T13:11:00+00:00",
-      "actualizado": "2026-12-24T13:11:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/deportes/futbol/como-murio-diego-maradona-esta-es-responsabilidad-todos-los-sanitarios-condenados-por-homicidio_7077593_0.html",
-          "fecha": "2026-12-24T13:11:00+00:00"
         }
       ]
     },
@@ -223,54 +343,6 @@
       ]
     },
     {
-      "id": "dad7bbd06fa84123",
-      "medio_titular": "20minutos",
-      "titular": "Detenidos cuatro directivos de una fundación en Valencia por financiar a Hamás con fondos de ayuda humanitaria",
-      "titular_original": "Detenidos cuatro directivos de una fundación en Valencia por financiar a Hamás con fondos de ayuda humanitaria",
-      "metodo_titular": "original",
-      "fecha": "2026-12-24T10:34:33+00:00",
-      "actualizado": "2026-12-24T10:34:33+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/comunidad-valenciana/valencia/detenidos-cuatro-directivos-una-fundacion-valencia-por-financiar-hamas-con-fondos-ayuda-humanitaria_7077509_0.html",
-          "fecha": "2026-12-24T10:34:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5ddf77bb666aebcb",
-      "medio_titular": "20minutos",
-      "titular": "La DGT amplía el plazo para pagar las multas y realizar otros trámites tras el ciberataque del lunes",
-      "titular_original": "La DGT amplía el plazo para pagar las multas y realizar otros trámites tras el ciberataque del lunes",
-      "metodo_titular": "original",
-      "fecha": "2026-12-24T09:55:45+00:00",
-      "actualizado": "2026-12-24T09:55:45+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
-          "fecha": "2026-12-24T09:55:45+00:00"
-        }
-      ]
-    },
-    {
       "id": "72c142cf09565b22",
       "medio_titular": "elDiario.es",
       "titular": "Endesa denuncia el ciberataque a uno de sus proveedores y el robo de datos y números de teléfono de sus clientes",
@@ -296,30 +368,6 @@
       ]
     },
     {
-      "id": "8d530ebf913d26c0",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Un científico encuentra gracias a YouTube una especie desaparecida durante más de 100 años",
-      "titular_original": "Un científico encuentra gracias a YouTube una especie desaparecida durante más de 100 años",
-      "metodo_titular": "original",
-      "fecha": "2026-12-24T08:22:46+00:00",
-      "actualizado": "2026-12-24T08:22:46+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Desapariciones"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/ciencia/20261224/cientifico-encuentra-gracias-youtube-especie-desaparecida-durante-100-anos_495038.html",
-          "fecha": "2026-12-24T08:22:46+00:00"
-        }
-      ]
-    },
-    {
       "id": "3ca136fdd50e4f9a",
       "medio_titular": "THE OBJECTIVE — España",
       "titular": "El Gobierno desoyó las alertas del Centro Criptológico para evitar la ola de ciberataques",
@@ -340,31 +388,6 @@
           "medio": "THE OBJECTIVE — España",
           "url": "https://theobjective.com/espana/2026-12-24/administracion-combate-ciberataques-prevision",
           "fecha": "2026-12-24T04:25:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d6474a249b993bea",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Los Berenguer: un general procesado por Annual, otro implicado en el golpe de Primo de Rivera y dos asesinados",
-      "titular_original": "Los Berenguer: un general procesado por Annual, otro implicado en el golpe de Primo de Rivera y dos asesinados",
-      "metodo_titular": "original",
-      "fecha": "2026-12-24T03:30:00+00:00",
-      "actualizado": "2026-12-24T03:30:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/historia/20261224/berenguer-general-procesado-annual-otro-implicado-golpe-primo-rivera-dos-asesinados_494036.html",
-          "fecha": "2026-12-24T03:30:00+00:00"
         }
       ]
     },
@@ -467,26 +490,197 @@
       ]
     },
     {
-      "id": "cad51a76c49e5bde",
-      "medio_titular": "elDiario.es",
-      "titular": "Dos procesados por presuntas agresiones sexuales a menores de tres a seis años en la escuela Waldorf Munay de Zaragoza",
-      "titular_original": "Dos procesados por presuntas agresiones sexuales a menores de tres a seis años en la escuela Waldorf Munay de Zaragoza",
+      "id": "6ef4eb8b4e3e5a0c",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Crimen del empresario y piloto de carreras en Misiones: rechazaron la prisión domiciliaria de su exsuegro, el principal sospechoso",
+      "titular_original": "Crimen del empresario y piloto de carreras en Misiones: rechazaron la prisión domiciliaria de su exsuegro, el principal sospechoso",
       "metodo_titular": "original",
-      "fecha": "2026-12-23T12:02:55+00:00",
-      "actualizado": "2026-12-23T12:02:55+00:00",
+      "fecha": "2026-12-24T22:42:32+00:00",
+      "actualizado": "2026-12-24T22:42:32+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/24/crimen-del-empresario-y-piloto-en-misiones-rechazaron-la-prision-domiciliaria-de-su-exsuegro-el-principal-sospechoso",
+          "fecha": "2026-12-24T22:42:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d8c5ecac615f52b3",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Jorge Romero reprocha a Morena inseguridad y desaparecidos en su mensaje navideño",
+      "titular_original": "Jorge Romero reprocha a Morena inseguridad y desaparecidos en su mensaje navideño",
+      "metodo_titular": "original",
+      "fecha": "2026-12-24T22:18:00+00:00",
+      "actualizado": "2026-12-24T22:18:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/24/jorge-romero-reprocha-a-morena-inseguridad-y-desaparecidos-en-su-mensaje-navideno",
+          "fecha": "2026-12-24T22:18:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fbae0bc503ce2c94",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Cinco navajazos por cinco euros en Ibiza: detenido un magrebí por intento de homicidio",
+      "titular_original": "Cinco navajazos por cinco euros en Ibiza: detenido un magrebí por intento de homicidio",
+      "metodo_titular": "original",
+      "fecha": "2026-12-24T13:28:35+00:00",
+      "actualizado": "2026-12-24T13:28:35+00:00",
       "categoria": "TRUE CRIME",
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/baleares/20261224/chaqueton-frena-cinco-navajazos-cinco-euros-ibiza-detenido-magrebi-tentativa-homicidio_495187.html",
+          "fecha": "2026-12-24T13:28:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "368501b5fa63bb3c",
+      "medio_titular": "20minutos",
+      "titular": "Cómo murió Maradona: esta es la responsabilidad de los condenados por homicidio",
+      "titular_original": "Cómo murió Maradona: esta es la responsabilidad de los condenados por homicidio",
+      "metodo_titular": "original",
+      "fecha": "2026-12-24T13:11:00+00:00",
+      "actualizado": "2026-12-24T13:11:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
         "Juicios"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/aragon/sociedad/procesados-presuntas-agresiones-sexuales-menores-tres-seis-anos-escuela-infantil-zaragoza_1_13755126.html",
-          "fecha": "2026-12-23T12:02:55+00:00"
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/deportes/futbol/como-murio-diego-maradona-esta-es-responsabilidad-todos-los-sanitarios-condenados-por-homicidio_7077593_0.html",
+          "fecha": "2026-12-24T13:11:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dad7bbd06fa84123",
+      "medio_titular": "20minutos",
+      "titular": "Detenidos cuatro directivos de una fundación en Valencia por financiar a Hamás con fondos de ayuda humanitaria",
+      "titular_original": "Detenidos cuatro directivos de una fundación en Valencia por financiar a Hamás con fondos de ayuda humanitaria",
+      "metodo_titular": "original",
+      "fecha": "2026-12-24T10:34:33+00:00",
+      "actualizado": "2026-12-24T10:34:33+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/comunidad-valenciana/valencia/detenidos-cuatro-directivos-una-fundacion-valencia-por-financiar-hamas-con-fondos-ayuda-humanitaria_7077509_0.html",
+          "fecha": "2026-12-24T10:34:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5ddf77bb666aebcb",
+      "medio_titular": "20minutos",
+      "titular": "La DGT amplía el plazo para pagar las multas y realizar otros trámites tras el ciberataque del lunes",
+      "titular_original": "La DGT amplía el plazo para pagar las multas y realizar otros trámites tras el ciberataque del lunes",
+      "metodo_titular": "original",
+      "fecha": "2026-12-24T09:55:45+00:00",
+      "actualizado": "2026-12-24T09:55:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
+          "fecha": "2026-12-24T09:55:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8d530ebf913d26c0",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Un científico encuentra gracias a YouTube una especie desaparecida durante más de 100 años",
+      "titular_original": "Un científico encuentra gracias a YouTube una especie desaparecida durante más de 100 años",
+      "metodo_titular": "original",
+      "fecha": "2026-12-24T08:22:46+00:00",
+      "actualizado": "2026-12-24T08:22:46+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/ciencia/20261224/cientifico-encuentra-gracias-youtube-especie-desaparecida-durante-100-anos_495038.html",
+          "fecha": "2026-12-24T08:22:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d6474a249b993bea",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Los Berenguer: un general procesado por Annual, otro implicado en el golpe de Primo de Rivera y dos asesinados",
+      "titular_original": "Los Berenguer: un general procesado por Annual, otro implicado en el golpe de Primo de Rivera y dos asesinados",
+      "metodo_titular": "original",
+      "fecha": "2026-12-24T03:30:00+00:00",
+      "actualizado": "2026-12-24T03:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/historia/20261224/berenguer-general-procesado-annual-otro-implicado-golpe-primo-rivera-dos-asesinados_494036.html",
+          "fecha": "2026-12-24T03:30:00+00:00"
         }
       ]
     },
@@ -735,6 +929,30 @@
           "medio": "El Debate — Portada",
           "url": "https://www.eldebate.com/sociedad/20261223/servicio-postal-belga-reconoce-robo-datos-2920000-personas-nuevo-ciberataque_494891.html",
           "fecha": "2026-12-23T12:57:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cad51a76c49e5bde",
+      "medio_titular": "elDiario.es",
+      "titular": "Dos procesados por presuntas agresiones sexuales a menores de tres a seis años en la escuela Waldorf Munay de Zaragoza",
+      "titular_original": "Dos procesados por presuntas agresiones sexuales a menores de tres a seis años en la escuela Waldorf Munay de Zaragoza",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T12:02:55+00:00",
+      "actualizado": "2026-12-23T12:02:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/aragon/sociedad/procesados-presuntas-agresiones-sexuales-menores-tres-seis-anos-escuela-infantil-zaragoza_1_13755126.html",
+          "fecha": "2026-12-23T12:02:55+00:00"
         }
       ]
     },
@@ -21862,60 +22080,6 @@
         }
       ],
       "nota_fecha": "La noticia original se publicó el 29 de septiembre y anunció el estreno para el 30 de octubre; la fecha de esta ficha corresponde al estreno, no a la nota de prensa."
-    },
-    {
-      "id": "epstein-20261026-supl",
-      "titular": "El grupo demócrata del Comité Judicial pide una investigación independiente tras publicar un informe de alegaciones sobre el caso Epstein",
-      "titular_original": "El grupo demócrata del Comité Judicial pide una investigación independiente tras publicar un informe de alegaciones sobre el caso Epstein",
-      "metodo_titular": "editorial",
-      "origen": "hemeroteca_manual",
-      "fecha": "2026-10-26T12:00:00+00:00",
-      "actualizado": "2026-10-26T12:00:00+00:00",
-      "precision_fecha": "día",
-      "fecha_publicacion_fuente": "2026-10-26",
-      "nota_fecha": "Es un informe elaborado por personal demócrata, no una imputación judicial ni una condena; las alegaciones descritas deben atribuirse a sus autores.",
-      "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
-      "pais": "ESTADOS UNIDOS",
-      "temas": [
-        "Investigación policial",
-        "Justicia"
-      ],
-      "expedientes": [
-        "caso-epstein"
-      ],
-      "fuentes": [
-        {
-          "medio": "Comité Judicial de la Cámara — Grupo demócrata",
-          "url": "https://democrats-judiciary.house.gov/media-center/press-releases/judiciary-democrats-report-details-mounting-evidence-linking-trump-to-epstein-s-criminal-activities-and-doj-s-cover-up-specific-accounts-involving-11-women-provide-more-evidence-of-potential-sex-crimes",
-          "fecha": "2026-10-26T12:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e2058ac42c3ad5ac",
-      "medio_titular": "Revista Calibre .38",
-      "titular": "Descarga gratis el relato ganador y los finalistas de Bruma Negra 2026 (castellano)",
-      "titular_original": "Descarga gratis el relato ganador y los finalistas de Bruma Negra 2026 (castellano)",
-      "metodo_titular": "original",
-      "fecha": "2026-10-26T07:30:00+00:00",
-      "actualizado": "2026-10-26T07:30:00+00:00",
-      "categoria": "FICCIÓN NEGROCRIMINAL",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Premios y concursos",
-        "Ficción negrocriminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Revista Calibre .38",
-          "url": "https://revistacalibre38.com/2026/10/26/descarga-gratis-el-relato-ganador-y-los-finalistas-de-bruma-negra-2026-castellano",
-          "fecha": "2026-10-26T07:30:00+00:00"
-        }
-      ]
     }
   ]
 }
