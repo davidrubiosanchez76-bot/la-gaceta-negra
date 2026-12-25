@@ -1,7 +1,152 @@
 {
-  "actualizado": "2026-12-25T14:51:22+00:00",
-  "total": 894,
+  "actualizado": "2026-12-25T23:28:54+00:00",
+  "total": 895,
   "noticias": [
+    {
+      "id": "ceeee020d2a7140e",
+      "medio_titular": "Infobae — RSS",
+      "titular": "De Marichuy en el IPN a Yeritza Bautista: así operó en 2026 la reclasificación judicial de feminicidios que redujo penas en México",
+      "titular_original": "De Marichuy en el IPN a Yeritza Bautista: así operó en 2026 la reclasificación judicial de feminicidios que redujo penas en México",
+      "metodo_titular": "original",
+      "fecha": "2026-12-25T22:30:00+00:00",
+      "actualizado": "2026-12-25T22:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Violencia en la pareja"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/25/de-marichuy-en-el-ipn-a-yeritza-bautista-asi-opero-en-2026-la-reclasificacion-judicial-de-feminicidios-que-redujo-penas-en-mexico",
+          "fecha": "2026-12-25T22:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "25f8299bed9dea3e",
+      "medio_titular": "20minutos",
+      "titular": "El mayor atraco realizado en Cataluña: los Mossos detienen a dos personas y recuperan 600.000 euros",
+      "titular_original": "El mayor atraco realizado en Cataluña: los Mossos detienen a dos personas y recuperan 600.000 euros",
+      "metodo_titular": "original",
+      "fecha": "2026-12-25T20:14:04+00:00",
+      "actualizado": "2026-12-25T20:14:04+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Robos y atracos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/nacional/los-mossos-detienen-dos-personas-recuperan-600-000-euros-robados-atraco-un-banco-barcelona_7077791_0.html",
+          "fecha": "2026-12-25T20:14:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "51aebb63c6878b59",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Tiroteo de Navidad: una discusión por ruido de petardos acaba con un herido de bala y un detenido en Sevilla",
+      "titular_original": "Tiroteo de Navidad: una discusión por ruido de petardos acaba con un herido de bala y un detenido en Sevilla",
+      "metodo_titular": "original",
+      "fecha": "2026-12-25T16:06:40+00:00",
+      "actualizado": "2026-12-25T16:06:40+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/andalucia/sevilla/20261225/tiroteo-navidad-trifulca-ruido-petardos-acaba-herido-bala-detenido-sevilla_495322.html",
+          "fecha": "2026-12-25T16:06:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7cac1a3cf916ccd2",
+      "medio_titular": "20minutos",
+      "titular": "Arrestada una mujer por estafar más de 2.000 euros a una vecina en Valencia",
+      "titular_original": "Arrestada una mujer por estafar más de 2.000 euros a una vecina en Valencia",
+      "metodo_titular": "original",
+      "fecha": "2026-12-25T15:44:31+00:00",
+      "actualizado": "2026-12-25T15:44:31+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/comunidad-valenciana/valencia/detenida-por-estafar-mas-2-000-euros-una-vecina-valencia_7077753_0.html",
+          "fecha": "2026-12-25T15:44:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9363d1024bee99fd",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Iberia comunica un ciberataque a su sistema de equipajes perdidos",
+      "titular_original": "Iberia comunica un ciberataque a su sistema de equipajes perdidos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-25T15:38:17+00:00",
+      "actualizado": "2026-12-25T15:38:17+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/economia/20261225/iberia-comunica-ciberataque-sistema-equipajes-perdidos_495315.html",
+          "fecha": "2026-12-25T15:38:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b55866b9e166478d",
+      "medio_titular": "20minutos",
+      "titular": "Detenido por herir de bala a un joven en una disputa por el ruido de unos petardos",
+      "titular_original": "Detenido por herir de bala a un joven en una disputa por el ruido de unos petardos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-25T15:32:44+00:00",
+      "actualizado": "2026-12-25T15:32:44+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/sevilla/detenido-un-hombre-por-herir-bala-un-joven-18-anos-durante-una-disputa-por-ruido-unos-petardos_7077756_0.html",
+          "fecha": "2026-12-25T15:32:44+00:00"
+        }
+      ]
+    },
     {
       "id": "443868fd0654892f",
       "medio_titular": "Infobae — RSS",
@@ -51,78 +196,6 @@
       ]
     },
     {
-      "id": "30ebac4a984522d3",
-      "medio_titular": "20minutos",
-      "titular": "Detenido por agredir a un hombre con un vaso de cristal en un local de Palma",
-      "titular_original": "Detenido por agredir a un hombre con un vaso de cristal en un local de Palma",
-      "metodo_titular": "original",
-      "fecha": "2026-12-25T12:57:36+00:00",
-      "actualizado": "2026-12-25T12:57:36+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/baleares/detenido-por-agredir-otro-hombre-con-un-vaso-cristal-un-local-ocio-nocturno-palma_7077724_0.html",
-          "fecha": "2026-12-25T12:57:36+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3da9da0ae3bd99ee",
-      "medio_titular": "20minutos",
-      "titular": "La criminalidad se dispara en Madrid por Nochebuena: las agresiones se triplicaron",
-      "titular_original": "La criminalidad se dispara en Madrid por Nochebuena: las agresiones se triplicaron",
-      "metodo_titular": "original",
-      "fecha": "2026-12-25T12:39:08+00:00",
-      "actualizado": "2026-12-25T12:39:08+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/madrid/las-agresiones-madrid-se-triplicaron-nochebuena-aumentaron-un-57-los-accidentes-trafico_7077721_0.html",
-          "fecha": "2026-12-25T12:39:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "512614db9314bf52",
-      "medio_titular": "20minutos",
-      "titular": "No autorices ninguna transferencia si recibes esta llamada: los estafadores se hacen pasar por Openbank",
-      "titular_original": "No autorices ninguna transferencia si recibes esta llamada: los estafadores se hacen pasar por Openbank",
-      "metodo_titular": "original",
-      "fecha": "2026-12-25T12:32:00+00:00",
-      "actualizado": "2026-12-25T12:32:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/tecnologia/ciberseguridad/no-autorices-ninguna-transferencia-si-recibes-esta-llamada-estafadores-se-hacen-pasar-openbank_7077291_0.html",
-          "fecha": "2026-12-25T12:32:00+00:00"
-        }
-      ]
-    },
-    {
       "id": "773c5d1a19cd5a75",
       "medio_titular": "El Debate — Portada",
       "titular": "Seis detenidos por violencia y otros tres arrestados por un robo durante la Nochebuena en Valencia",
@@ -168,79 +241,6 @@
           "medio": "elDiario.es",
           "url": "https://www.eldiario.es/tecnologia/ikea-sufre-ciberataque-expone-nombres-correos-electronicos-clientes_1_13759101.html",
           "fecha": "2026-12-25T11:51:37+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6ad3524c69770d5e",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Qué derechos tienes frente al banco si eres víctima de un fraude tras un ciberataque",
-      "titular_original": "Qué derechos tienes frente al banco si eres víctima de un fraude tras un ciberataque",
-      "metodo_titular": "original",
-      "fecha": "2026-12-25T03:30:00+00:00",
-      "actualizado": "2026-12-25T03:30:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes",
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/sociedad/20261225/derechos-tienes-frente-banco-eres-victima-fraude-ciberataque_494772.html",
-          "fecha": "2026-12-25T03:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b0730accafb52a47",
-      "medio_titular": "El Debate — Portada",
-      "titular": "La regulación desacelera el mercado y fomenta el fraude en el mercado inmobiliario catalán",
-      "titular_original": "La regulación desacelera el mercado y fomenta el fraude en el mercado inmobiliario catalán",
-      "metodo_titular": "original",
-      "fecha": "2026-12-25T03:25:00+00:00",
-      "actualizado": "2026-12-25T03:25:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/cataluna/20261225/regulacion-desacelera-mercado-fomenta-fraude-mercado-inmobiliario-catalan_494916.html",
-          "fecha": "2026-12-25T03:25:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2292ab3d9559421a",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Violencia contra las mujeres suma 1,826 víctimas mortales en 2026: Sinaloa concentra más feminicidios en medio de pugna narco",
-      "titular_original": "Violencia contra las mujeres suma 1,826 víctimas mortales en 2026: Sinaloa concentra más feminicidios en medio de pugna narco",
-      "metodo_titular": "original",
-      "fecha": "2026-12-24T23:24:00+00:00",
-      "actualizado": "2026-12-24T23:24:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Violencia en la pareja"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/24/violencia-contra-las-mujeres-suma-1826-victimas-mortales-en-2026-sinaloa-concentra-mas-feminicidios-en-medio-de-pugna-narco",
-          "fecha": "2026-12-24T23:24:00+00:00"
         }
       ]
     },
@@ -452,8 +452,8 @@
       "region": "ESPAÑA",
       "pais": "ESPAÑA",
       "temas": [
-        "Investigación policial",
-        "Robos y atracos"
+        "Robos y atracos",
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -486,6 +486,30 @@
           "medio": "elDiario.es",
           "url": "https://www.eldiario.es/politica/anticorrupcion-pide-calama-deje-caso-zapatero-devuelva-ismael-moreno-cuestion-competencia_1_13754707.html",
           "fecha": "2026-12-23T12:10:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2292ab3d9559421a",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Violencia contra las mujeres suma 1,826 víctimas mortales en 2026: Sinaloa concentra más feminicidios en medio de pugna narco",
+      "titular_original": "Violencia contra las mujeres suma 1,826 víctimas mortales en 2026: Sinaloa concentra más feminicidios en medio de pugna narco",
+      "metodo_titular": "original",
+      "fecha": "2026-12-24T23:24:00+00:00",
+      "actualizado": "2026-12-24T23:24:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/24/violencia-contra-las-mujeres-suma-1826-victimas-mortales-en-2026-sinaloa-concentra-mas-feminicidios-en-medio-de-pugna-narco",
+          "fecha": "2026-12-24T23:24:00+00:00"
         }
       ]
     },
@@ -1017,8 +1041,8 @@
       "pais": null,
       "temas": [
         "Estafas y fraudes",
-        "Investigación policial",
-        "Juicios"
+        "Juicios",
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
