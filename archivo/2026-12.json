@@ -1,7 +1,202 @@
 {
   "mes": "2026-12",
-  "total": 1044,
+  "total": 1052,
   "noticias": [
+    {
+      "id": "eecb2cf50aea20ba",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Femicidio en Entre Ríos: asesinaron a puñaladas a una mujer de 34 años y detuvieron a su ex pareja",
+      "titular_original": "Femicidio en Entre Ríos: asesinaron a puñaladas a una mujer de 34 años y detuvieron a su ex pareja",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T22:37:00+00:00",
+      "actualizado": "2026-12-26T22:37:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/26/femicidio-en-entre-rios-asesinaron-a-punaladas-a-una-mujer-de-34-anos-y-detuvieron-a-su-ex-pareja",
+          "fecha": "2026-12-26T22:37:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3adb2ca72b6089cd",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Honduras registra segunda masacre este sábado: asesinan a tres integrantes de una familia en el departamento de Yoro",
+      "titular_original": "Honduras registra segunda masacre este sábado: asesinan a tres integrantes de una familia en el departamento de Yoro",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T22:34:42+00:00",
+      "actualizado": "2026-12-26T22:34:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/honduras/2026/12/26/honduras-registra-segunda-masacre-este-sabado-asesinan-a-tres-integrantes-de-una-familia-en-el-departamento-de-yoro",
+          "fecha": "2026-12-26T22:34:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3797f7078bab11cf",
+      "medio_titular": "Infobae — RSS",
+      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 26 diciembre: vinculan a proceso a El Preciso, presunto líder de la Anti Unión Tepito",
+      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 26 diciembre: vinculan a proceso a El Preciso, presunto líder de la Anti Unión Tepito",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T22:09:51+00:00",
+      "actualizado": "2026-12-26T22:09:51+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/26/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-26-diciembre-marina-asegura-12-toneladas-de-cocaina-en-chiapas-en-plena-navidad",
+          "fecha": "2026-12-26T22:09:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e045b11106aa09bc",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Trece policías heridos y varios detenidos en las protestas pro-Netanyahu en Tel Aviv",
+      "titular_original": "Trece policías heridos y varios detenidos en las protestas pro-Netanyahu en Tel Aviv",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T21:46:00+00:00",
+      "actualizado": "2026-12-26T21:46:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/26/trece-policias-heridos-y-varios-detenidos-en-las-protestas-pro-netanyahu-en-tel-aviv",
+          "fecha": "2026-12-26T21:46:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "02cf4f8ba4de8d54",
+      "medio_titular": "20minutos",
+      "titular": "Recuperan casi 140.000 euros de una estafa a una empresa de Granada con 10 implicados",
+      "titular_original": "Recuperan casi 140.000 euros de una estafa a una empresa de Granada con 10 implicados",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T19:39:55+00:00",
+      "actualizado": "2026-12-26T19:39:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/granada/recuperan-casi-140-000-euros-una-estafa-una-empresa-granada-con-10-implicados_7077964_0.html",
+          "fecha": "2026-12-26T19:39:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6d70df3c25c7264d",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Imputado por asesinato y tentativa de asesinato un sospechoso de lanzar al vacío a 2 bebés",
+      "titular_original": "Imputado por asesinato y tentativa de asesinato un sospechoso de lanzar al vacío a 2 bebés",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T18:27:17+00:00",
+      "actualizado": "2026-12-26T18:27:17+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/internacional/20261226/imputado-asesinato-tentativa-asesinato-sospechoso-lanzar-vacio-2-bebes_495553.html",
+          "fecha": "2026-12-26T18:27:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4f19761d1331672d",
+      "medio_titular": "20minutos",
+      "titular": "Detenida una mujer en Pamplona tras herir con un arma blanca a su pareja",
+      "titular_original": "Detenida una mujer en Pamplona tras herir con un arma blanca a su pareja",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T17:36:21+00:00",
+      "actualizado": "2026-12-26T17:36:21+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/navarra/detenida-una-mujer-pamplona-tras-herir-con-un-arma-blanca-su-pareja_7077949_0.html",
+          "fecha": "2026-12-26T17:36:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bed53f4d1a3b4ebf",
+      "medio_titular": "20minutos",
+      "titular": "La compañía de pagos Nexi confirma un ciberataque que afecta a 42.000 transacciones con tarjeta",
+      "titular_original": "La compañía de pagos Nexi confirma un ciberataque que afecta a 42.000 transacciones con tarjeta",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T14:54:24+00:00",
+      "actualizado": "2026-12-26T14:54:24+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/actualidad/compania-italiana-pagos-digitales-nexi-confirma-un-ciberataque-que-afecta-42-000-transacciones-con-tarjeta_7077914_0.html",
+          "fecha": "2026-12-26T14:54:24+00:00"
+        }
+      ]
+    },
     {
       "id": "dd22ec647c544386",
       "medio_titular": "Infobae — RSS",
@@ -279,8 +474,8 @@
       "region": "ESPAÑA",
       "pais": "ESPAÑA",
       "temas": [
-        "Robos y atracos",
-        "Investigación policial"
+        "Investigación policial",
+        "Robos y atracos"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -552,8 +747,8 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Estafas y fraudes",
         "Corrupción",
+        "Estafas y fraudes",
         "Juicios"
       ],
       "expedientes": [],

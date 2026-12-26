@@ -1,18 +1,18 @@
 {
-  "actualizado": "2026-12-26T14:15:40+00:00",
+  "actualizado": "2026-12-26T22:51:14+00:00",
   "total": 909,
   "noticias": [
     {
-      "id": "dd22ec647c544386",
+      "id": "eecb2cf50aea20ba",
       "medio_titular": "Infobae — RSS",
-      "titular": "El costo humano del oro en Nicaragua: 12 indígenas asesinados y el 25% de sus tierras concesionadas a China",
-      "titular_original": "El costo humano del oro en Nicaragua: 12 indígenas asesinados y el 25% de sus tierras concesionadas a China",
+      "titular": "Femicidio en Entre Ríos: asesinaron a puñaladas a una mujer de 34 años y detuvieron a su ex pareja",
+      "titular_original": "Femicidio en Entre Ríos: asesinaron a puñaladas a una mujer de 34 años y detuvieron a su ex pareja",
       "metodo_titular": "original",
-      "fecha": "2026-12-26T14:00:40+00:00",
-      "actualizado": "2026-12-26T14:00:40+00:00",
+      "fecha": "2026-12-26T22:37:00+00:00",
+      "actualizado": "2026-12-26T22:37:00+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
-      "pais": "CHINA",
+      "pais": null,
       "temas": [
         "Homicidios y asesinatos"
       ],
@@ -21,56 +21,155 @@
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/nicaragua/2026/12/26/el-costo-humano-del-oro-en-nicaragua-12-indigenas-asesinados-y-el-25-de-sus-tierras-concesionadas-a-china",
-          "fecha": "2026-12-26T14:00:40+00:00"
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/26/femicidio-en-entre-rios-asesinaron-a-punaladas-a-una-mujer-de-34-anos-y-detuvieron-a-su-ex-pareja",
+          "fecha": "2026-12-26T22:37:00+00:00"
         }
       ]
     },
     {
-      "id": "da406f87d2bf5b86",
+      "id": "3adb2ca72b6089cd",
       "medio_titular": "Infobae — RSS",
-      "titular": "Tiros, persecución y cinco detenidos en medio de los festejos de Navidad en Punta Lara",
-      "titular_original": "Tiros, persecución y cinco detenidos en medio de los festejos de Navidad en Punta Lara",
+      "titular": "Honduras registra segunda masacre este sábado: asesinan a tres integrantes de una familia en el departamento de Yoro",
+      "titular_original": "Honduras registra segunda masacre este sábado: asesinan a tres integrantes de una familia en el departamento de Yoro",
       "metodo_titular": "original",
-      "fecha": "2026-12-26T13:55:58+00:00",
-      "actualizado": "2026-12-26T13:55:58+00:00",
+      "fecha": "2026-12-26T22:34:42+00:00",
+      "actualizado": "2026-12-26T22:34:42+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Investigación policial"
+        "Homicidios y asesinatos"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/sociedad/policiales/2026/12/26/tiros-persecucion-y-cinco-detenidos-en-medio-de-los-festejos-de-navidad-en-punta-lara",
-          "fecha": "2026-12-26T13:55:58+00:00"
+          "url": "https://www.infobae.com/honduras/2026/12/26/honduras-registra-segunda-masacre-este-sabado-asesinan-a-tres-integrantes-de-una-familia-en-el-departamento-de-yoro",
+          "fecha": "2026-12-26T22:34:42+00:00"
         }
       ]
     },
     {
-      "id": "58533fa5be275744",
+      "id": "3797f7078bab11cf",
       "medio_titular": "Infobae — RSS",
-      "titular": "Atropellaron y mataron a una joven en Pilar, escaparon y volcaron en Panamericana: hay un detenido",
-      "titular_original": "Atropellaron y mataron a una joven en Pilar, escaparon y volcaron en Panamericana: hay un detenido",
+      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 26 diciembre: vinculan a proceso a El Preciso, presunto líder de la Anti Unión Tepito",
+      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 26 diciembre: vinculan a proceso a El Preciso, presunto líder de la Anti Unión Tepito",
       "metodo_titular": "original",
-      "fecha": "2026-12-26T13:52:32+00:00",
-      "actualizado": "2026-12-26T13:52:32+00:00",
+      "fecha": "2026-12-26T22:09:51+00:00",
+      "actualizado": "2026-12-26T22:09:51+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
-      "pais": null,
+      "pais": "MÉXICO",
       "temas": [
-        "Investigación policial"
+        "Narcotráfico"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/sociedad/policiales/2026/12/26/atropellaron-y-mataron-a-una-joven-en-pilar-escaparon-y-volcaron-en-panamericana-hay-un-detenido",
-          "fecha": "2026-12-26T13:52:32+00:00"
+          "url": "https://www.infobae.com/mexico/2026/12/26/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-26-diciembre-marina-asegura-12-toneladas-de-cocaina-en-chiapas-en-plena-navidad",
+          "fecha": "2026-12-26T22:09:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "02cf4f8ba4de8d54",
+      "medio_titular": "20minutos",
+      "titular": "Recuperan casi 140.000 euros de una estafa a una empresa de Granada con 10 implicados",
+      "titular_original": "Recuperan casi 140.000 euros de una estafa a una empresa de Granada con 10 implicados",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T19:39:55+00:00",
+      "actualizado": "2026-12-26T19:39:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/granada/recuperan-casi-140-000-euros-una-estafa-una-empresa-granada-con-10-implicados_7077964_0.html",
+          "fecha": "2026-12-26T19:39:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6d70df3c25c7264d",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Imputado por asesinato y tentativa de asesinato un sospechoso de lanzar al vacío a 2 bebés",
+      "titular_original": "Imputado por asesinato y tentativa de asesinato un sospechoso de lanzar al vacío a 2 bebés",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T18:27:17+00:00",
+      "actualizado": "2026-12-26T18:27:17+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/internacional/20261226/imputado-asesinato-tentativa-asesinato-sospechoso-lanzar-vacio-2-bebes_495553.html",
+          "fecha": "2026-12-26T18:27:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4f19761d1331672d",
+      "medio_titular": "20minutos",
+      "titular": "Detenida una mujer en Pamplona tras herir con un arma blanca a su pareja",
+      "titular_original": "Detenida una mujer en Pamplona tras herir con un arma blanca a su pareja",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T17:36:21+00:00",
+      "actualizado": "2026-12-26T17:36:21+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/navarra/detenida-una-mujer-pamplona-tras-herir-con-un-arma-blanca-su-pareja_7077949_0.html",
+          "fecha": "2026-12-26T17:36:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bed53f4d1a3b4ebf",
+      "medio_titular": "20minutos",
+      "titular": "La compañía de pagos Nexi confirma un ciberataque que afecta a 42.000 transacciones con tarjeta",
+      "titular_original": "La compañía de pagos Nexi confirma un ciberataque que afecta a 42.000 transacciones con tarjeta",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T14:54:24+00:00",
+      "actualizado": "2026-12-26T14:54:24+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/actualidad/compania-italiana-pagos-digitales-nexi-confirma-un-ciberataque-que-afecta-42-000-transacciones-con-tarjeta_7077914_0.html",
+          "fecha": "2026-12-26T14:54:24+00:00"
         }
       ]
     },
@@ -99,54 +198,6 @@
       ]
     },
     {
-      "id": "b7cbe183c60c774a",
-      "medio_titular": "20minutos",
-      "titular": "Detenido un hombre por apuñalar a tres ancianos, uno de ellos en estado grave, en un parque de Bilbao",
-      "titular_original": "Detenido un hombre por apuñalar a tres ancianos, uno de ellos en estado grave, en un parque de Bilbao",
-      "metodo_titular": "original",
-      "fecha": "2026-12-26T12:50:29+00:00",
-      "actualizado": "2026-12-26T12:50:29+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/pais-vasco/detenido-un-hombre-por-apunalar-tres-personas-una-ellas-estado-grave-un-parque-bilbao_7077891_0.html",
-          "fecha": "2026-12-26T12:50:29+00:00"
-        }
-      ]
-    },
-    {
-      "id": "acd5af739e1652bf",
-      "medio_titular": "20minutos",
-      "titular": "Detenido un hombre en Sevilla casi dos meses después de apuñalar a otro en el corazón",
-      "titular_original": "Detenido un hombre en Sevilla casi dos meses después de apuñalar a otro en el corazón",
-      "metodo_titular": "original",
-      "fecha": "2026-12-26T12:04:41+00:00",
-      "actualizado": "2026-12-26T12:04:41+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/andalucia/sevilla/detenido-un-hombre-sevilla-casi-dos-meses-despues-apunalar-otro-corazon_7077877_0.html",
-          "fecha": "2026-12-26T12:04:41+00:00"
-        }
-      ]
-    },
-    {
       "id": "24becd5727049d0f",
       "medio_titular": "Europa Press — España",
       "titular": "La Guardia Civil detiene a dos personas por su presunta implicación en 16 robos y hurtos en cinco provincias",
@@ -158,8 +209,8 @@
       "region": "ESPAÑA",
       "pais": "ESPAÑA",
       "temas": [
-        "Robos y atracos",
-        "Investigación policial"
+        "Investigación policial",
+        "Robos y atracos"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -220,36 +271,6 @@
       ]
     },
     {
-      "id": "9a2e8394ac6fc09a",
-      "medio_titular": "20minutos",
-      "titular": "Detenidas 19 personas por pertenecer a una organización criminal dedicada al cultivo y tráfico de marihuana en Toledo",
-      "titular_original": "Detenidas 19 personas por pertenecer a una organización criminal dedicada al cultivo y tráfico de marihuana en Toledo",
-      "metodo_titular": "original",
-      "fecha": "2026-12-26T10:28:20+00:00",
-      "actualizado": "2026-12-26T10:28:20+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Crimen organizado",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/castilla-la-mancha/toledo/detenidas-19-personas-por-pertenecer-una-organizacion-criminal-dedicada-cultivo-trafico-marihuana-toledo_7077850_0.html",
-          "fecha": "2026-12-26T10:28:20+00:00"
-        },
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/espana/2026/12/26/6b2f8d2ae85ece102a8b4597.html",
-          "fecha": "2026-12-26T09:47:23+00:00"
-        }
-      ]
-    },
-    {
       "id": "2c7b9b6571ab676b",
       "medio_titular": "THE OBJECTIVE — España",
       "titular": "Caos en la DGT tras un ciberataque: retrasos en los trámites y dudas con los radares",
@@ -270,30 +291,6 @@
           "medio": "THE OBJECTIVE — España",
           "url": "https://theobjective.com/espana/2026-12-26/caos-dgt-ciberataque-tramites-oficinas-paradas-radares",
           "fecha": "2026-12-26T04:25:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "87b5154c9dacc9e9",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Homenaje a los 75 asesinados del Atlante: el fin de la memoria selectiva",
-      "titular_original": "Homenaje a los 75 asesinados del Atlante: el fin de la memoria selectiva",
-      "metodo_titular": "original",
-      "fecha": "2026-12-26T03:30:00+00:00",
-      "actualizado": "2026-12-26T03:30:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/baleares/20261226/homenaje-76-asesinados-atlante-fin-memoria-selectiva_495285.html",
-          "fecha": "2026-12-26T03:30:00+00:00"
         }
       ]
     },
@@ -334,8 +331,8 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Estafas y fraudes",
         "Corrupción",
+        "Estafas y fraudes",
         "Juicios"
       ],
       "expedientes": [],
