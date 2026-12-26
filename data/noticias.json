@@ -1,7 +1,500 @@
 {
-  "actualizado": "2026-12-25T23:28:54+00:00",
-  "total": 895,
+  "actualizado": "2026-12-26T14:15:40+00:00",
+  "total": 909,
   "noticias": [
+    {
+      "id": "dd22ec647c544386",
+      "medio_titular": "Infobae — RSS",
+      "titular": "El costo humano del oro en Nicaragua: 12 indígenas asesinados y el 25% de sus tierras concesionadas a China",
+      "titular_original": "El costo humano del oro en Nicaragua: 12 indígenas asesinados y el 25% de sus tierras concesionadas a China",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T14:00:40+00:00",
+      "actualizado": "2026-12-26T14:00:40+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "CHINA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/nicaragua/2026/12/26/el-costo-humano-del-oro-en-nicaragua-12-indigenas-asesinados-y-el-25-de-sus-tierras-concesionadas-a-china",
+          "fecha": "2026-12-26T14:00:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "da406f87d2bf5b86",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Tiros, persecución y cinco detenidos en medio de los festejos de Navidad en Punta Lara",
+      "titular_original": "Tiros, persecución y cinco detenidos en medio de los festejos de Navidad en Punta Lara",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T13:55:58+00:00",
+      "actualizado": "2026-12-26T13:55:58+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/26/tiros-persecucion-y-cinco-detenidos-en-medio-de-los-festejos-de-navidad-en-punta-lara",
+          "fecha": "2026-12-26T13:55:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "58533fa5be275744",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Atropellaron y mataron a una joven en Pilar, escaparon y volcaron en Panamericana: hay un detenido",
+      "titular_original": "Atropellaron y mataron a una joven en Pilar, escaparon y volcaron en Panamericana: hay un detenido",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T13:52:32+00:00",
+      "actualizado": "2026-12-26T13:52:32+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/26/atropellaron-y-mataron-a-una-joven-en-pilar-escaparon-y-volcaron-en-panamericana-hay-un-detenido",
+          "fecha": "2026-12-26T13:52:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2ffaa69aa7974955",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Tres 'payasos' detenidos por intentar boicotear la presencia de los militares en Expojove",
+      "titular_original": "Tres 'payasos' detenidos por intentar boicotear la presencia de los militares en Expojove",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T13:00:42+00:00",
+      "actualizado": "2026-12-26T13:00:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261226/tres-payasos-detenidos-intentar-boicotear-presencia-militares-expojove_495470.html",
+          "fecha": "2026-12-26T13:00:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b7cbe183c60c774a",
+      "medio_titular": "20minutos",
+      "titular": "Detenido un hombre por apuñalar a tres ancianos, uno de ellos en estado grave, en un parque de Bilbao",
+      "titular_original": "Detenido un hombre por apuñalar a tres ancianos, uno de ellos en estado grave, en un parque de Bilbao",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T12:50:29+00:00",
+      "actualizado": "2026-12-26T12:50:29+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/pais-vasco/detenido-un-hombre-por-apunalar-tres-personas-una-ellas-estado-grave-un-parque-bilbao_7077891_0.html",
+          "fecha": "2026-12-26T12:50:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "acd5af739e1652bf",
+      "medio_titular": "20minutos",
+      "titular": "Detenido un hombre en Sevilla casi dos meses después de apuñalar a otro en el corazón",
+      "titular_original": "Detenido un hombre en Sevilla casi dos meses después de apuñalar a otro en el corazón",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T12:04:41+00:00",
+      "actualizado": "2026-12-26T12:04:41+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/sevilla/detenido-un-hombre-sevilla-casi-dos-meses-despues-apunalar-otro-corazon_7077877_0.html",
+          "fecha": "2026-12-26T12:04:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "24becd5727049d0f",
+      "medio_titular": "Europa Press — España",
+      "titular": "La Guardia Civil detiene a dos personas por su presunta implicación en 16 robos y hurtos en cinco provincias",
+      "titular_original": "La Guardia Civil detiene a dos personas por su presunta implicación en 16 robos y hurtos en cinco provincias",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T11:47:56+00:00",
+      "actualizado": "2026-12-26T11:47:56+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Robos y atracos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — España",
+          "url": "https://www.europapress.es/nacional/noticia-guardia-civil-detiene-dos-personas-presunta-implicacion-16-robos-hurtos-cinco-provincias-20261226124756.html",
+          "fecha": "2026-12-26T11:47:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "35b4683cd8c679f9",
+      "medio_titular": "El Debate — Portada",
+      "titular": "La Justicia avala las cartas de perdón de los etarras que las víctimas denuncian como una vía para salir de prisión",
+      "titular_original": "La Justicia avala las cartas de perdón de los etarras que las víctimas denuncian como una vía para salir de prisión",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T11:28:51+00:00",
+      "actualizado": "2026-12-26T11:28:51+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/pais-vasco/20261226/justicia-avala-cartas-perdon-etarras-victimas-denuncian-como-via-salir-prision_495427.html",
+          "fecha": "2026-12-26T11:28:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c11a08e14cab962b",
+      "medio_titular": "elDiario.es",
+      "titular": "Cómo reforzar la seguridad frente a los ciberataques",
+      "titular_original": "Cómo reforzar la seguridad frente a los ciberataques",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T11:00:23+00:00",
+      "actualizado": "2026-12-26T11:00:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/consumoclaro/reforzar-seguridad-frente-ciberataques_1_13755560.html",
+          "fecha": "2026-12-26T11:00:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9a2e8394ac6fc09a",
+      "medio_titular": "20minutos",
+      "titular": "Detenidas 19 personas por pertenecer a una organización criminal dedicada al cultivo y tráfico de marihuana en Toledo",
+      "titular_original": "Detenidas 19 personas por pertenecer a una organización criminal dedicada al cultivo y tráfico de marihuana en Toledo",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T10:28:20+00:00",
+      "actualizado": "2026-12-26T10:28:20+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Crimen organizado",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/castilla-la-mancha/toledo/detenidas-19-personas-por-pertenecer-una-organizacion-criminal-dedicada-cultivo-trafico-marihuana-toledo_7077850_0.html",
+          "fecha": "2026-12-26T10:28:20+00:00"
+        },
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/26/6b2f8d2ae85ece102a8b4597.html",
+          "fecha": "2026-12-26T09:47:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2c7b9b6571ab676b",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "Caos en la DGT tras un ciberataque: retrasos en los trámites y dudas con los radares",
+      "titular_original": "Caos en la DGT tras un ciberataque: retrasos en los trámites y dudas con los radares",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T04:25:00+00:00",
+      "actualizado": "2026-12-26T04:25:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/2026-12-26/caos-dgt-ciberataque-tramites-oficinas-paradas-radares",
+          "fecha": "2026-12-26T04:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "87b5154c9dacc9e9",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Homenaje a los 75 asesinados del Atlante: el fin de la memoria selectiva",
+      "titular_original": "Homenaje a los 75 asesinados del Atlante: el fin de la memoria selectiva",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T03:30:00+00:00",
+      "actualizado": "2026-12-26T03:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/baleares/20261226/homenaje-76-asesinados-atlante-fin-memoria-selectiva_495285.html",
+          "fecha": "2026-12-26T03:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e3969925331cf844",
+      "medio_titular": "elDiario.es",
+      "titular": "La feria de Navidad y un sistema de contratación irregular: la investigación por corrupción que sacude al PP y a CC en Lanzarote",
+      "titular_original": "La feria de Navidad y un sistema de contratación irregular: la investigación por corrupción que sacude al PP y a CC en Lanzarote",
+      "metodo_titular": "original",
+      "fecha": "2026-12-25T20:55:19+00:00",
+      "actualizado": "2026-12-25T20:55:19+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/canariasahora/tribunales/feria-navidad-sistema-contratacion-irregular-investigacion-corrupcion-sacude-pp-cc-lanzarote_1_13754374.html",
+          "fecha": "2026-12-25T20:55:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "49647c45dbdd4694",
+      "medio_titular": "elDiario.es",
+      "titular": "Estafa cripto y supuestos sobornos: los escándalos que rodean a Milei y su hermana se atascan en los juzgados",
+      "titular_original": "Estafa cripto y supuestos sobornos: los escándalos que rodean a Milei y su hermana se atascan en los juzgados",
+      "metodo_titular": "original",
+      "fecha": "2026-12-25T20:55:17+00:00",
+      "actualizado": "2026-12-25T20:55:17+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Corrupción",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/internacional/corrupcion-argentina-javier-milei_1_13757541.html",
+          "fecha": "2026-12-25T20:55:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bfb71b8ab8cc1d61",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "La Guardia Civil detiene a dos personas e investiga a un tercero por el robo de catalizadores en cuatro provincias",
+      "titular_original": "La Guardia Civil detiene a dos personas e investiga a un tercero por el robo de catalizadores en cuatro provincias",
+      "metodo_titular": "original",
+      "fecha": "2026-12-24T13:30:38+00:00",
+      "actualizado": "2026-12-24T13:30:38+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial",
+        "Robos y atracos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/24/6b2d1e46e4d4d80f348b45ae.html",
+          "fecha": "2026-12-24T13:30:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "741ecee39dd1a17b",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Tres detenidos y un investigado por expolios en el patrimonio cutural en Cáceres",
+      "titular_original": "Tres detenidos y un investigado por expolios en el patrimonio cutural en Cáceres",
+      "metodo_titular": "original",
+      "fecha": "2026-12-24T12:59:22+00:00",
+      "actualizado": "2026-12-24T12:59:22+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/extremadura/2026/12/24/6b2d166de85ece833e8b4573.html",
+          "fecha": "2026-12-24T12:59:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f22022058a696030",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "La CIDH alerta de la ola de violencia en Colombia: 142 líderes asesinados, 114 masacres y más de 300 ataques",
+      "titular_original": "La CIDH alerta de la ola de violencia en Colombia: 142 líderes asesinados, 114 masacres y más de 300 ataques",
+      "metodo_titular": "original",
+      "fecha": "2026-12-24T12:00:18+00:00",
+      "actualizado": "2026-12-24T12:00:18+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "COLOMBIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-cidh-alerta-ola-violencia-colombia-142-lideres-asesinados-114-masacres-mas-300-ataques-20261224130018.html",
+          "fecha": "2026-12-24T12:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "318a771563289601",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Cuatro detenidos en Valencia por financiar a los terroristas de Hamás usando una ONG de apoyo a Palestina",
+      "titular_original": "Cuatro detenidos en Valencia por financiar a los terroristas de Hamás usando una ONG de apoyo a Palestina",
+      "metodo_titular": "original",
+      "fecha": "2026-12-24T10:38:49+00:00",
+      "actualizado": "2026-12-24T10:38:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial",
+        "Terrorismo y extremismo"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/cuatro-detenidos-valencia-financiar-terroristas-hamas-usando-ong-apoyo-palestina-21465554",
+          "fecha": "2026-12-24T10:38:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3ca136fdd50e4f9a",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "El Gobierno desoyó las alertas del Centro Criptológico para evitar la ola de ciberataques",
+      "titular_original": "El Gobierno desoyó las alertas del Centro Criptológico para evitar la ola de ciberataques",
+      "metodo_titular": "original",
+      "fecha": "2026-12-24T04:25:00+00:00",
+      "actualizado": "2026-12-24T04:25:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/2026-12-24/administracion-combate-ciberataques-prevision",
+          "fecha": "2026-12-24T04:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5cd58ec89afcf83c",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Anticorrupción estalla contra el juez Calama tras deshacerse de dos piezas secretas de Plus Ultra: \"Ya no es competente para investigar a Zapatero\"",
+      "titular_original": "Anticorrupción estalla contra el juez Calama tras deshacerse de dos piezas secretas de Plus Ultra: \"Ya no es competente para investigar a Zapatero\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T21:34:42+00:00",
+      "actualizado": "2026-12-23T21:34:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Corrupción",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0df2fc6c830b6e8b45d7.html",
+          "fecha": "2026-12-23T21:34:42+00:00"
+        }
+      ]
+    },
     {
       "id": "ceeee020d2a7140e",
       "medio_titular": "Infobae — RSS",
@@ -245,251 +738,6 @@
       ]
     },
     {
-      "id": "bfb71b8ab8cc1d61",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "La Guardia Civil detiene a dos personas e investiga a un tercero por el robo de catalizadores en cuatro provincias",
-      "titular_original": "La Guardia Civil detiene a dos personas e investiga a un tercero por el robo de catalizadores en cuatro provincias",
-      "metodo_titular": "original",
-      "fecha": "2026-12-24T13:30:38+00:00",
-      "actualizado": "2026-12-24T13:30:38+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Investigación policial",
-        "Robos y atracos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/espana/2026/12/24/6b2d1e46e4d4d80f348b45ae.html",
-          "fecha": "2026-12-24T13:30:38+00:00"
-        }
-      ]
-    },
-    {
-      "id": "741ecee39dd1a17b",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "Tres detenidos y un investigado por expolios en el patrimonio cutural en Cáceres",
-      "titular_original": "Tres detenidos y un investigado por expolios en el patrimonio cutural en Cáceres",
-      "metodo_titular": "original",
-      "fecha": "2026-12-24T12:59:22+00:00",
-      "actualizado": "2026-12-24T12:59:22+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/espana/extremadura/2026/12/24/6b2d166de85ece833e8b4573.html",
-          "fecha": "2026-12-24T12:59:22+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f22022058a696030",
-      "medio_titular": "Europa Press — Internacional",
-      "titular": "La CIDH alerta de la ola de violencia en Colombia: 142 líderes asesinados, 114 masacres y más de 300 ataques",
-      "titular_original": "La CIDH alerta de la ola de violencia en Colombia: 142 líderes asesinados, 114 masacres y más de 300 ataques",
-      "metodo_titular": "original",
-      "fecha": "2026-12-24T12:00:18+00:00",
-      "actualizado": "2026-12-24T12:00:18+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "COLOMBIA",
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Europa Press — Internacional",
-          "url": "https://www.europapress.es/internacional/noticia-cidh-alerta-ola-violencia-colombia-142-lideres-asesinados-114-masacres-mas-300-ataques-20261224130018.html",
-          "fecha": "2026-12-24T12:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "id": "318a771563289601",
-      "medio_titular": "OKDIARIO — España",
-      "titular": "Cuatro detenidos en Valencia por financiar a los terroristas de Hamás usando una ONG de apoyo a Palestina",
-      "titular_original": "Cuatro detenidos en Valencia por financiar a los terroristas de Hamás usando una ONG de apoyo a Palestina",
-      "metodo_titular": "original",
-      "fecha": "2026-12-24T10:38:49+00:00",
-      "actualizado": "2026-12-24T10:38:49+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Investigación policial",
-        "Terrorismo y extremismo"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "OKDIARIO — España",
-          "url": "https://okdiario.com/espana/cuatro-detenidos-valencia-financiar-terroristas-hamas-usando-ong-apoyo-palestina-21465554",
-          "fecha": "2026-12-24T10:38:49+00:00"
-        }
-      ]
-    },
-    {
-      "id": "72c142cf09565b22",
-      "medio_titular": "elDiario.es",
-      "titular": "Endesa denuncia el ciberataque a uno de sus proveedores y el robo de datos y números de teléfono de sus clientes",
-      "titular_original": "Endesa denuncia el ciberataque a uno de sus proveedores y el robo de datos y números de teléfono de sus clientes",
-      "metodo_titular": "original",
-      "fecha": "2026-12-24T09:12:54+00:00",
-      "actualizado": "2026-12-24T09:12:54+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia",
-        "Robos y atracos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/tecnologia/endesa-denuncia-ciberataque-proveedores-robo-datos-numeros-telefono-clientes_1_13757707.html",
-          "fecha": "2026-12-24T09:12:54+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3ca136fdd50e4f9a",
-      "medio_titular": "THE OBJECTIVE — España",
-      "titular": "El Gobierno desoyó las alertas del Centro Criptológico para evitar la ola de ciberataques",
-      "titular_original": "El Gobierno desoyó las alertas del Centro Criptológico para evitar la ola de ciberataques",
-      "metodo_titular": "original",
-      "fecha": "2026-12-24T04:25:00+00:00",
-      "actualizado": "2026-12-24T04:25:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "THE OBJECTIVE — España",
-          "url": "https://theobjective.com/espana/2026-12-24/administracion-combate-ciberataques-prevision",
-          "fecha": "2026-12-24T04:25:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5cd58ec89afcf83c",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "Anticorrupción estalla contra el juez Calama tras deshacerse de dos piezas secretas de Plus Ultra: \"Ya no es competente para investigar a Zapatero\"",
-      "titular_original": "Anticorrupción estalla contra el juez Calama tras deshacerse de dos piezas secretas de Plus Ultra: \"Ya no es competente para investigar a Zapatero\"",
-      "metodo_titular": "original",
-      "fecha": "2026-12-23T21:34:42+00:00",
-      "actualizado": "2026-12-23T21:34:42+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Corrupción",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0df2fc6c830b6e8b45d7.html",
-          "fecha": "2026-12-23T21:34:42+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6aa936b43a45a566",
-      "medio_titular": "OKDIARIO — España",
-      "titular": "Una web fraudulenta manipula imágenes del obispo de Orihuela-Alicante para pedir falsos donativos",
-      "titular_original": "Una web fraudulenta manipula imágenes del obispo de Orihuela-Alicante para pedir falsos donativos",
-      "metodo_titular": "original",
-      "fecha": "2026-12-23T15:16:25+00:00",
-      "actualizado": "2026-12-23T15:16:25+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "OKDIARIO — España",
-          "url": "https://okdiario.com/comunidad-valenciana/web-fraudulenta-manipula-imagenes-del-obispo-orihuela-alicante-pedir-falsos-donativos-21461301",
-          "fecha": "2026-12-23T15:16:25+00:00"
-        }
-      ]
-    },
-    {
-      "id": "da4025830dd4a0bf",
-      "medio_titular": "OKDIARIO — España",
-      "titular": "Detenidos un hombre y una mujer por los robos en 20 comercios en solo 29 días en Sagunto (Valencia)",
-      "titular_original": "Detenidos un hombre y una mujer por los robos en 20 comercios en solo 29 días en Sagunto (Valencia)",
-      "metodo_titular": "original",
-      "fecha": "2026-12-23T14:10:31+00:00",
-      "actualizado": "2026-12-23T14:10:31+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Robos y atracos",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "OKDIARIO — España",
-          "url": "https://okdiario.com/comunidad-valenciana/detenidos-hombre-mujer-robos-20-comercios-solo-29-dias-sagunto-valencia-21460950",
-          "fecha": "2026-12-23T14:10:31+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4ec82ba1fb83177e",
-      "medio_titular": "elDiario.es",
-      "titular": "Anticorrupción pide al juez Calama que deje el caso Zapatero y se lo devuelva a Ismael Moreno por una cuestión de competencia",
-      "titular_original": "Anticorrupción pide al juez Calama que deje el caso Zapatero y se lo devuelva a Ismael Moreno por una cuestión de competencia",
-      "metodo_titular": "original",
-      "fecha": "2026-12-23T12:10:25+00:00",
-      "actualizado": "2026-12-23T12:10:25+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Corrupción"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/politica/anticorrupcion-pide-calama-deje-caso-zapatero-devuelva-ismael-moreno-cuestion-competencia_1_13754707.html",
-          "fecha": "2026-12-23T12:10:25+00:00"
-        }
-      ]
-    },
-    {
       "id": "2292ab3d9559421a",
       "medio_titular": "Infobae — RSS",
       "titular": "Violencia contra las mujeres suma 1,826 víctimas mortales en 2026: Sinaloa concentra más feminicidios en medio de pugna narco",
@@ -656,6 +904,31 @@
           "medio": "20minutos",
           "url": "https://www.20minutos.es/nacional/dgt-amplia-plazo-para-pagar-las-multas-realizar-otros-tramites-tras-sufrir-un-ciberataque_7077488_0.html",
           "fecha": "2026-12-24T09:55:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "72c142cf09565b22",
+      "medio_titular": "elDiario.es",
+      "titular": "Endesa denuncia el ciberataque a uno de sus proveedores y el robo de datos y números de teléfono de sus clientes",
+      "titular_original": "Endesa denuncia el ciberataque a uno de sus proveedores y el robo de datos y números de teléfono de sus clientes",
+      "metodo_titular": "original",
+      "fecha": "2026-12-24T09:12:54+00:00",
+      "actualizado": "2026-12-24T09:12:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Robos y atracos",
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/tecnologia/endesa-denuncia-ciberataque-proveedores-robo-datos-numeros-telefono-clientes_1_13757707.html",
+          "fecha": "2026-12-24T09:12:54+00:00"
         }
       ]
     },
@@ -883,6 +1156,30 @@
       ]
     },
     {
+      "id": "6aa936b43a45a566",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Una web fraudulenta manipula imágenes del obispo de Orihuela-Alicante para pedir falsos donativos",
+      "titular_original": "Una web fraudulenta manipula imágenes del obispo de Orihuela-Alicante para pedir falsos donativos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T15:16:25+00:00",
+      "actualizado": "2026-12-23T15:16:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/comunidad-valenciana/web-fraudulenta-manipula-imagenes-del-obispo-orihuela-alicante-pedir-falsos-donativos-21461301",
+          "fecha": "2026-12-23T15:16:25+00:00"
+        }
+      ]
+    },
+    {
       "id": "03a2b96b2c87d82e",
       "medio_titular": "EL MUNDO — España",
       "titular": "¿Ciberataques? Las viejas estafas siguen vigentes: una mujer mayor entrega 2.500 euros a sus timadores con el método de la estampita en Estepona (Málaga)",
@@ -904,6 +1201,31 @@
           "medio": "EL MUNDO — España",
           "url": "https://www.elmundo.es/andalucia/2026/12/23/6b2bc519e9cf4a4a038b45ca.html",
           "fecha": "2026-12-23T15:04:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "da4025830dd4a0bf",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Detenidos un hombre y una mujer por los robos en 20 comercios en solo 29 días en Sagunto (Valencia)",
+      "titular_original": "Detenidos un hombre y una mujer por los robos en 20 comercios en solo 29 días en Sagunto (Valencia)",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T14:10:31+00:00",
+      "actualizado": "2026-12-23T14:10:31+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Robos y atracos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/comunidad-valenciana/detenidos-hombre-mujer-robos-20-comercios-solo-29-dias-sagunto-valencia-21460950",
+          "fecha": "2026-12-23T14:10:31+00:00"
         }
       ]
     },
@@ -953,6 +1275,30 @@
           "medio": "El Debate — Portada",
           "url": "https://www.eldebate.com/sociedad/20261223/servicio-postal-belga-reconoce-robo-datos-2920000-personas-nuevo-ciberataque_494891.html",
           "fecha": "2026-12-23T12:57:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4ec82ba1fb83177e",
+      "medio_titular": "elDiario.es",
+      "titular": "Anticorrupción pide al juez Calama que deje el caso Zapatero y se lo devuelva a Ismael Moreno por una cuestión de competencia",
+      "titular_original": "Anticorrupción pide al juez Calama que deje el caso Zapatero y se lo devuelva a Ismael Moreno por una cuestión de competencia",
+      "metodo_titular": "original",
+      "fecha": "2026-12-23T12:10:25+00:00",
+      "actualizado": "2026-12-23T12:10:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/anticorrupcion-pide-calama-deje-caso-zapatero-devuelva-ismael-moreno-cuestion-competencia_1_13754707.html",
+          "fecha": "2026-12-23T12:10:25+00:00"
         }
       ]
     },

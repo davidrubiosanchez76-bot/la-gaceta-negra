@@ -1,7 +1,496 @@
 {
   "mes": "2026-12",
-  "total": 1022,
+  "total": 1044,
   "noticias": [
+    {
+      "id": "dd22ec647c544386",
+      "medio_titular": "Infobae — RSS",
+      "titular": "El costo humano del oro en Nicaragua: 12 indígenas asesinados y el 25% de sus tierras concesionadas a China",
+      "titular_original": "El costo humano del oro en Nicaragua: 12 indígenas asesinados y el 25% de sus tierras concesionadas a China",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T14:00:40+00:00",
+      "actualizado": "2026-12-26T14:00:40+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "CHINA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/nicaragua/2026/12/26/el-costo-humano-del-oro-en-nicaragua-12-indigenas-asesinados-y-el-25-de-sus-tierras-concesionadas-a-china",
+          "fecha": "2026-12-26T14:00:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "da406f87d2bf5b86",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Tiros, persecución y cinco detenidos en medio de los festejos de Navidad en Punta Lara",
+      "titular_original": "Tiros, persecución y cinco detenidos en medio de los festejos de Navidad en Punta Lara",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T13:55:58+00:00",
+      "actualizado": "2026-12-26T13:55:58+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/26/tiros-persecucion-y-cinco-detenidos-en-medio-de-los-festejos-de-navidad-en-punta-lara",
+          "fecha": "2026-12-26T13:55:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "58533fa5be275744",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Atropellaron y mataron a una joven en Pilar, escaparon y volcaron en Panamericana: hay un detenido",
+      "titular_original": "Atropellaron y mataron a una joven en Pilar, escaparon y volcaron en Panamericana: hay un detenido",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T13:52:32+00:00",
+      "actualizado": "2026-12-26T13:52:32+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/26/atropellaron-y-mataron-a-una-joven-en-pilar-escaparon-y-volcaron-en-panamericana-hay-un-detenido",
+          "fecha": "2026-12-26T13:52:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ea3793f1e7705159",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Puno en emergencia por el huaico de San Gabán: 74 muertos, 57 heridos y decenas de desaparecidos tras el deslizamiento en Thiuni",
+      "titular_original": "Puno en emergencia por el huaico de San Gabán: 74 muertos, 57 heridos y decenas de desaparecidos tras el deslizamiento en Thiuni",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T13:47:51+00:00",
+      "actualizado": "2026-12-26T13:47:51+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/peru/2026/12/26/puno-en-emergencia-por-el-huaico-de-san-gaban-72-muertos-57-heridos-y-31-desaparecidos-tras-el-deslizamiento-en-thiuni",
+          "fecha": "2026-12-26T13:47:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6277ce4d4a379ffb",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Asesinan a ‘El Dramas’, hijo de fundador de La Unión Tepito, y su padre advierte venganza en CDMX",
+      "titular_original": "Asesinan a ‘El Dramas’, hijo de fundador de La Unión Tepito, y su padre advierte venganza en CDMX",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T13:38:32+00:00",
+      "actualizado": "2026-12-26T13:38:32+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/26/asesinan-a-el-dramas-hijo-de-fundador-de-la-union-tepito-y-su-padre-advierte-venganza-en-cdmx",
+          "fecha": "2026-12-26T13:38:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ef6cb2f502a43e03",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Corea del Sur investiga un ciberataque con inteligencia artificial contra su portal de aduanas",
+      "titular_original": "Corea del Sur investiga un ciberataque con inteligencia artificial contra su portal de aduanas",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T13:30:58+00:00",
+      "actualizado": "2026-12-26T13:30:58+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/mundo/2026/12/26/corea-del-sur-investiga-un-ciberataque-con-inteligencia-artificial-contra-su-portal-de-aduanas",
+          "fecha": "2026-12-26T13:30:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "53c33a02cdf29edf",
+      "medio_titular": "Infobae — RSS",
+      "titular": "La Policía investiga la muerte de un matrimonio de octogenarios hallado en el portal de un edificio de Salamanca",
+      "titular_original": "La Policía investiga la muerte de un matrimonio de octogenarios hallado en el portal de un edificio de Salamanca",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T13:15:24+00:00",
+      "actualizado": "2026-12-26T13:15:24+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/2026/12/26/la-policia-investiga-la-muerte-de-un-matrimonio-de-octogenarios-hallado-en-el-portal-de-un-edificio-de-salamanca",
+          "fecha": "2026-12-26T13:15:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f181f92a3f486f03",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Capturan en Texas a dos hombres buscados por el asesinato de un joven de 24 años en Florida",
+      "titular_original": "Capturan en Texas a dos hombres buscados por el asesinato de un joven de 24 años en Florida",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T13:12:10+00:00",
+      "actualizado": "2026-12-26T13:12:10+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/26/capturan-en-texas-a-dos-hombres-buscados-por-el-asesinato-de-un-joven-de-24-anos-en-florida",
+          "fecha": "2026-12-26T13:12:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2ffaa69aa7974955",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Tres 'payasos' detenidos por intentar boicotear la presencia de los militares en Expojove",
+      "titular_original": "Tres 'payasos' detenidos por intentar boicotear la presencia de los militares en Expojove",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T13:00:42+00:00",
+      "actualizado": "2026-12-26T13:00:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261226/tres-payasos-detenidos-intentar-boicotear-presencia-militares-expojove_495470.html",
+          "fecha": "2026-12-26T13:00:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b7cbe183c60c774a",
+      "medio_titular": "20minutos",
+      "titular": "Detenido un hombre por apuñalar a tres ancianos, uno de ellos en estado grave, en un parque de Bilbao",
+      "titular_original": "Detenido un hombre por apuñalar a tres ancianos, uno de ellos en estado grave, en un parque de Bilbao",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T12:50:29+00:00",
+      "actualizado": "2026-12-26T12:50:29+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/pais-vasco/detenido-un-hombre-por-apunalar-tres-personas-una-ellas-estado-grave-un-parque-bilbao_7077891_0.html",
+          "fecha": "2026-12-26T12:50:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "acd5af739e1652bf",
+      "medio_titular": "20minutos",
+      "titular": "Detenido un hombre en Sevilla casi dos meses después de apuñalar a otro en el corazón",
+      "titular_original": "Detenido un hombre en Sevilla casi dos meses después de apuñalar a otro en el corazón",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T12:04:41+00:00",
+      "actualizado": "2026-12-26T12:04:41+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/sevilla/detenido-un-hombre-sevilla-casi-dos-meses-despues-apunalar-otro-corazon_7077877_0.html",
+          "fecha": "2026-12-26T12:04:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "24becd5727049d0f",
+      "medio_titular": "Europa Press — España",
+      "titular": "La Guardia Civil detiene a dos personas por su presunta implicación en 16 robos y hurtos en cinco provincias",
+      "titular_original": "La Guardia Civil detiene a dos personas por su presunta implicación en 16 robos y hurtos en cinco provincias",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T11:47:56+00:00",
+      "actualizado": "2026-12-26T11:47:56+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Robos y atracos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — España",
+          "url": "https://www.europapress.es/nacional/noticia-guardia-civil-detiene-dos-personas-presunta-implicacion-16-robos-hurtos-cinco-provincias-20261226124756.html",
+          "fecha": "2026-12-26T11:47:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "35b4683cd8c679f9",
+      "medio_titular": "El Debate — Portada",
+      "titular": "La Justicia avala las cartas de perdón de los etarras que las víctimas denuncian como una vía para salir de prisión",
+      "titular_original": "La Justicia avala las cartas de perdón de los etarras que las víctimas denuncian como una vía para salir de prisión",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T11:28:51+00:00",
+      "actualizado": "2026-12-26T11:28:51+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/pais-vasco/20261226/justicia-avala-cartas-perdon-etarras-victimas-denuncian-como-via-salir-prision_495427.html",
+          "fecha": "2026-12-26T11:28:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c11a08e14cab962b",
+      "medio_titular": "elDiario.es",
+      "titular": "Cómo reforzar la seguridad frente a los ciberataques",
+      "titular_original": "Cómo reforzar la seguridad frente a los ciberataques",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T11:00:23+00:00",
+      "actualizado": "2026-12-26T11:00:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/consumoclaro/reforzar-seguridad-frente-ciberataques_1_13755560.html",
+          "fecha": "2026-12-26T11:00:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9a2e8394ac6fc09a",
+      "medio_titular": "20minutos",
+      "titular": "Detenidas 19 personas por pertenecer a una organización criminal dedicada al cultivo y tráfico de marihuana en Toledo",
+      "titular_original": "Detenidas 19 personas por pertenecer a una organización criminal dedicada al cultivo y tráfico de marihuana en Toledo",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T10:28:20+00:00",
+      "actualizado": "2026-12-26T10:28:20+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Crimen organizado",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/castilla-la-mancha/toledo/detenidas-19-personas-por-pertenecer-una-organizacion-criminal-dedicada-cultivo-trafico-marihuana-toledo_7077850_0.html",
+          "fecha": "2026-12-26T10:28:20+00:00"
+        },
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/26/6b2f8d2ae85ece102a8b4597.html",
+          "fecha": "2026-12-26T09:47:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "99bc260414d71c19",
+      "medio_titular": "20minutos",
+      "titular": "Detenido en Santa Pola un fugitivo reclamado por Rusia por delitos de estafa",
+      "titular_original": "Detenido en Santa Pola un fugitivo reclamado por Rusia por delitos de estafa",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T10:24:20+00:00",
+      "actualizado": "2026-12-26T10:24:20+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Estafas y fraudes",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/comunidad-valenciana/alicante/detenido-santa-pola-un-fugitivo-reclamado-por-rusia-por-presuntos-delitos-estafa_7077847_0.html",
+          "fecha": "2026-12-26T10:24:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "03857f6922978029",
+      "medio_titular": "20minutos",
+      "titular": "Detenido por hacerse pasar por policía en El Ejido y robar un móvil de alta gama a punta de cuchillo",
+      "titular_original": "Detenido por hacerse pasar por policía en El Ejido y robar un móvil de alta gama a punta de cuchillo",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T09:42:42+00:00",
+      "actualizado": "2026-12-26T09:42:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/almeria/detenido-por-hacerse-pasar-por-policia-ejido-robar-un-movil-alta-gama-punta-cuchillo_7077838_0.html",
+          "fecha": "2026-12-26T09:42:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fafb47e4b63c9338",
+      "medio_titular": "20minutos",
+      "titular": "La oleada de ciberataques no cesa en España: Iberia e Ikea, últimas víctimas en plena Navidad",
+      "titular_original": "La oleada de ciberataques no cesa en España: Iberia e Ikea, últimas víctimas en plena Navidad",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T07:59:26+00:00",
+      "actualizado": "2026-12-26T07:59:26+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/actualidad/oleada-ciberataques-no-cesa-espana-iberia-ikea-ultimas-victimas-plena-navidad_7077818_0.html",
+          "fecha": "2026-12-26T07:59:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2c7b9b6571ab676b",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "Caos en la DGT tras un ciberataque: retrasos en los trámites y dudas con los radares",
+      "titular_original": "Caos en la DGT tras un ciberataque: retrasos en los trámites y dudas con los radares",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T04:25:00+00:00",
+      "actualizado": "2026-12-26T04:25:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/2026-12-26/caos-dgt-ciberataque-tramites-oficinas-paradas-radares",
+          "fecha": "2026-12-26T04:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "87b5154c9dacc9e9",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Homenaje a los 75 asesinados del Atlante: el fin de la memoria selectiva",
+      "titular_original": "Homenaje a los 75 asesinados del Atlante: el fin de la memoria selectiva",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T03:30:00+00:00",
+      "actualizado": "2026-12-26T03:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/baleares/20261226/homenaje-76-asesinados-atlante-fin-memoria-selectiva_495285.html",
+          "fecha": "2026-12-26T03:30:00+00:00"
+        }
+      ]
+    },
     {
       "id": "ceeee020d2a7140e",
       "medio_titular": "Infobae — RSS",
@@ -23,6 +512,57 @@
           "medio": "Infobae — RSS",
           "url": "https://www.infobae.com/mexico/2026/12/25/de-marichuy-en-el-ipn-a-yeritza-bautista-asi-opero-en-2026-la-reclasificacion-judicial-de-feminicidios-que-redujo-penas-en-mexico",
           "fecha": "2026-12-25T22:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e3969925331cf844",
+      "medio_titular": "elDiario.es",
+      "titular": "La feria de Navidad y un sistema de contratación irregular: la investigación por corrupción que sacude al PP y a CC en Lanzarote",
+      "titular_original": "La feria de Navidad y un sistema de contratación irregular: la investigación por corrupción que sacude al PP y a CC en Lanzarote",
+      "metodo_titular": "original",
+      "fecha": "2026-12-25T20:55:19+00:00",
+      "actualizado": "2026-12-25T20:55:19+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/canariasahora/tribunales/feria-navidad-sistema-contratacion-irregular-investigacion-corrupcion-sacude-pp-cc-lanzarote_1_13754374.html",
+          "fecha": "2026-12-25T20:55:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "49647c45dbdd4694",
+      "medio_titular": "elDiario.es",
+      "titular": "Estafa cripto y supuestos sobornos: los escándalos que rodean a Milei y su hermana se atascan en los juzgados",
+      "titular_original": "Estafa cripto y supuestos sobornos: los escándalos que rodean a Milei y su hermana se atascan en los juzgados",
+      "metodo_titular": "original",
+      "fecha": "2026-12-25T20:55:17+00:00",
+      "actualizado": "2026-12-25T20:55:17+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Corrupción",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/internacional/corrupcion-argentina-javier-milei_1_13757541.html",
+          "fecha": "2026-12-25T20:55:17+00:00"
         }
       ]
     },
@@ -424,8 +964,8 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Ciberdelincuencia",
-        "Estafas y fraudes"
+        "Estafas y fraudes",
+        "Ciberdelincuencia"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -693,9 +1233,9 @@
       "region": "MUNDO",
       "pais": "MÉXICO",
       "temas": [
-        "Investigación policial",
+        "Narcotráfico",
         "Juicios",
-        "Narcotráfico"
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -945,8 +1485,8 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Ciberdelincuencia",
-        "Robos y atracos"
+        "Robos y atracos",
+        "Ciberdelincuencia"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
