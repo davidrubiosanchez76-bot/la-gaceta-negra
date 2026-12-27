@@ -2,7 +2,7 @@
   "meses": [
     {
       "mes": "2026-12",
-      "total": 802,
+      "total": 816,
       "expedientes": [
         "caso-epstein",
         "extremismo-nihilista-violento",
@@ -11,6 +11,7 @@
       "temas": [
         "ADN y genética forense",
         "Actualidad criminal",
+        "Adaptaciones y pantallas",
         "Agresiones sexuales",
         "Ciberdelincuencia",
         "Corrupción",
@@ -21,7 +22,6 @@
         "Extremismo nihilista violento",
         "Ficción negrocriminal",
         "Homicidios y asesinatos",
-        "Informática forense",
         "Investigación policial",
         "Juicios",
         "Narcotráfico",
@@ -42,21 +42,33 @@
       "paises": [
         "ALEMANIA",
         "ARGENTINA",
+        "AUSTRALIA",
+        "BOLIVIA",
+        "BRASIL",
+        "CANADÁ",
         "CHINA",
         "COLOMBIA",
+        "COSTA RICA",
+        "ECUADOR",
+        "EL SALVADOR",
         "ESPAÑA",
         "ESTADOS UNIDOS",
         "FRANCIA",
+        "GUATEMALA",
+        "HONDURAS",
+        "INDIA",
         "ITALIA",
         "MÉXICO",
+        "PANAMÁ",
         "PERÚ",
         "REINO UNIDO",
-        "RUSIA"
+        "RUSIA",
+        "VENEZUELA"
       ]
     },
     {
       "mes": "2026-11",
-      "total": 55,
+      "total": 53,
       "expedientes": [
         "caso-epstein",
         "extremismo-nihilista-violento",

@@ -1,6 +1,6 @@
 {
   "mes": "2026-11",
-  "total": 55,
+  "total": 53,
   "noticias": [
     {
       "id": "c8838ae2da0cc2a0",
@@ -351,7 +351,7 @@
     {
       "id": "8e9c790a528c5870",
       "medio_titular": "CrimeReads",
-      "titular": "La Marina de los Estados Unidos retira el pavo real, el tipo que Robert Redford usó en tres días del Cóndor",
+      "titular": "La Marina de los Estados Unidos retira el pavo real, el tipo que Robert Redford llevaba en tres días del Cóndor",
       "titular_original": "The U.S. Navy is retiring the peacoat—the kind that Robert Redford wore in Three Days of the Condor",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-24T22:50:48+00:00",
@@ -368,54 +368,6 @@
           "medio": "CrimeReads",
           "url": "https://crimereads.com/the-u-s-navy-is-retiring-the-peacoat-the-kind-that-robert-redford-wore-in-three-days-of-the-condor",
           "fecha": "2026-11-24T22:50:48+00:00"
-        }
-      ],
-      "pais": null
-    },
-    {
-      "id": "11edbed17d6e5cb5",
-      "medio_titular": "elDiario.es",
-      "titular": "El tesoro oculto bajo un polígono: una cueva con restos humanos y fósiles de especies extinguidas hace miles de años",
-      "titular_original": "El tesoro oculto bajo un polígono: una cueva con restos humanos y fósiles de especies extinguidas hace miles de años",
-      "metodo_titular": "original",
-      "fecha": "2026-11-24T16:49:14+00:00",
-      "actualizado": "2026-11-24T16:49:14+00:00",
-      "categoria": "CRIME SCENE",
-      "region": "MUNDO",
-      "temas": [
-        "Criminalística"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/illes-balears/sociedad/tesoro-oculto-poligono-cueva-restos-humanos-fosiles-especies-extinguidas-miles-anos_1_13689359.html",
-          "fecha": "2026-11-24T16:49:14+00:00"
-        }
-      ],
-      "pais": null
-    },
-    {
-      "id": "b744d951b90ddfbe",
-      "medio_titular": "elDiario.es",
-      "titular": "Un vaso de hace 2.000 años decorado con gladiadores escondía algo mucho menos apetitoso que vino: restos humanos",
-      "titular_original": "Un vaso de hace 2.000 años decorado con gladiadores escondía algo mucho menos apetitoso que vino: restos humanos",
-      "metodo_titular": "original",
-      "fecha": "2026-11-24T16:15:43+00:00",
-      "actualizado": "2026-11-24T16:15:43+00:00",
-      "categoria": "CRIME SCENE",
-      "region": "MUNDO",
-      "temas": [
-        "Criminalística"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/spin/vaso-2-000-anos-decorado-gladiadores-escondia-apetitoso-vino-restos-humanos-pm_1_13689353.html",
-          "fecha": "2026-11-24T16:15:43+00:00"
         }
       ],
       "pais": null
@@ -515,7 +467,7 @@
           "fecha": "2026-11-24T09:08:22+00:00"
         }
       ],
-      "pais": null
+      "pais": "ESTADOS UNIDOS"
     },
     {
       "id": "55e79a401bfd51d2",
@@ -592,7 +544,7 @@
     {
       "id": "6bca7cd3efc630a7",
       "medio_titular": "CrimeReads",
-      "titular": "Sara Paretsky en el invento de idiomas y el sentimiento de parentesco con personajes mayores",
+      "titular": "Sara Paretsky en idiomas inventando y sintiendo parentesco con personajes mayores",
       "titular_original": "Sara Paretsky on inventing languages and feeling kinship with older characters",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-23T09:09:20+00:00",
