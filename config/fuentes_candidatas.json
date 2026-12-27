@@ -100,6 +100,13 @@
       "medio": "Editoriales del género",
       "web": "https://balasyestrellas.blogspot.com/",
       "pendiente": "Consultar pluralmente el directorio, no importar RSS promocionales ni catálogos"
+    },
+    {
+      "zona": "ESTADOS UNIDOS",
+      "medio": "FTC — canal de comunicados de protección al consumidor",
+      "web": "https://www.ftc.gov/news-events/stay-connected/ftc-rss-feeds",
+      "rss_candidato": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+      "pendiente": "404 confirmado en GitHub Actions; se necesita RSS válido antes de reactivar."
     }
   ]
 }

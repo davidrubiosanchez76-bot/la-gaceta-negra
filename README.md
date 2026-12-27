@@ -143,3 +143,14 @@ El sembrado histórico y las nuevas reglas se reflejarán en Blogger tras la pr�
 La limpieza elimina también los archivos mensuales que hayan quedado vacíos. Antes de activar la norma se creó una rama de recuperación permanente: `respaldo-antes-tope-true-crime-2026-12-27`, basada en el commit `66af78210b68e2816a1cb8844c474235cd03bd5c`. Esta rama conserva todos los JSON originales, sin duplicar la información en `main`.
 
 **Seguridad:** si todos los RSS fallan, la ejecución no aplica la poda. Las exclusiones editoriales y las protecciones son independientes del límite; `conservar: true` también sirve para artículos únicos que todavía no formen parte de un expediente.
+
+## Saneamiento editorial y técnico — 27/12/2026
+
+- Traductor Argos inglés-español: `ARGOS_CHUNK_TYPE=NONE` impide cargar el modelo Stanza de segmentación que daba errores. Nueva caché y prueba real obligatoria antes de recopilar; si la traducción no funciona, el workflow falla sin alterar la hemeroteca. Referencia: documentación oficial de Argos Translate.
+- FTC: RSS oficial de protección del consumidor desactivado por error HTTP 404 repetido. Continúa en la lista de candidatas a reactivar; no se ha inventado una URL sustitutiva.
+- Crime Scene: ya no se acepta la mera expresión «restos humanos», se descartan accidentes evidentes, arqueología sin contexto criminal, formación comercial y anuncios de software. Las fichas manuales permanecen protegidas.
+- Ficción negrocriminal: detectar rodajes y estrenos de películas de crímenes, sin arrastrar noticias sobre famosos ajenos al género; las presentaciones rutinarias no son noticias.
+- Duplicación: consolida noticias automáticas muy parecidas dentro de 72 horas y conserva todos sus enlaces. Los documentos manuales y los expedientes no se fusionan por esta regla, por precaución editorial.
+- Geografía: amplía el reconocimiento de países de América Latina y de Canadá, Australia, India y Japón, prefiriendo un país explícito a una ciudad homónima. No atribuye el país del periódico al país del hecho salvo canales inequívocamente nacionales.
+- Se preserva en todo momento el tope de 750 True Crime ordinarias, junto con la protección de expedientes y la conservación de Crime Scene/Ficción.
+- Respaldo previo a la ejecución: `respaldo-antes-ajustes-calidad-2026-12-27`.

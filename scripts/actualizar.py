@@ -76,7 +76,7 @@ TOPICS = {
         "sospechos", "buscan al"),
 }
 
-CRIME_SCENE = ("criminologia", "investigacion criminologica", "estudio criminologico", "victimologia", "forensic research", "criminology research", "forensic toxicology", "trace evidence", "forensic anthropology", "forensic pathology", "ciencia forense", "forense", "tecnica forense", "medicina forense", "criminalistica", "antropologia forense", "balistica", "huellas dactilares", "genetica forense", "identificacion genetica", "restos humanos", "prueba pericial", "forensic", "dna evidence", "forensic dna", "forensic science", "fingerprint analysis", "forensic genealogy", "digital forensics", "crime scene analysis", "evidence testing", "forensic investigation", "forensic technology", "pericia forense", "pericial informatica")
+CRIME_SCENE = ("criminologia", "investigacion criminologica", "estudio criminologico", "victimologia", "forensic research", "criminology research", "forensic toxicology", "trace evidence", "forensic anthropology", "forensic pathology", "ciencia forense", "forense", "tecnica forense", "medicina forense", "criminalistica", "antropologia forense", "balistica", "huellas dactilares", "genetica forense", "identificacion genetica", "prueba pericial", "forensic", "dna evidence", "forensic dna", "forensic science", "fingerprint analysis", "forensic genealogy", "digital forensics", "crime scene analysis", "evidence testing", "forensic investigation", "forensic technology", "pericia forense", "pericial informatica")
 LITERARY = ("novela negra", "novela policiaca", "literatura criminal", "literatura negra", "ficcion criminal", "thriller policiac", "premio edgar", "premio hammett", "festival de novela negra", "novela de misterio", "novela policial", "cine negro", "ficcion noir", "crime fiction", "noir fiction", "mystery novel", "thriller novel", "detective novel", "crime novel", "mystery fiction", "novela negra", "novel·la negra", "novel·la policíaca")
 CRIME = ("estafa", "smishing", "phishing", "suplantacion bancaria", "ciberestafa", "fraude bancario", "extorsion", "scam", "romance scam", "asesinat", "asesino", "asesina", "homicid", "crimen", "criminal", "detenid", "detien", "blanqueo", "corrupcion", "malversacion", "cohecho", "etarra", "ciberataque", "secuestro", "narcotraf", "violencia machista", "violencia de genero", "feminicidio", "robo con violencia", "atraco", "sicario", "estafa millonaria", "policia investiga", "presunto asesino", "procesad", "condena por", "asesino en serie", "terrorismo", "trata de personas", "murder", "homicide", "killed", "killing", "slain", "stabbed", "stabbing", "arrested", "rape", "rapist", "sexual assault", "kidnapped", "kidnapping", "fraud", "shooting", "shot dead", "found dead", "missing girl", "missing woman", "missing person", "convicted", "sentenced to prison", "sentenced for", "pleads guilty", "pleaded guilty", "charged with murder", "criminal trial", "death penalty", "crime scene", "assassinat", "assassinat", "homicidi", "detingut", "detinguda", "detenen", "segrest", "narcotrafic", "violencia masclista", "feminicidi", "crim organitzat", "assassi", "robatori violent", "arson", "murdered", "throat slit")
 EXCLUDE = ("accidente de trafico", "colision entre", "incendio forestal", "terremoto", "atropello accidental", "fenomeno meteorologico", "gta vi", "video game", "glider crash", "crashes into", "road accident", "car crash", "plane crash", "helicopter crash", "helicopter accident", "forensic focus digest", "registration opens for", "virtual summit", "climate summit")
@@ -252,6 +252,40 @@ def titular_complejo_lawcrime(titulo):
                                  " then ", " who ", " while ", " allegedly ")))
 
 
+def es_publicidad_o_sucesos_ajenos(s):
+    """Descarta falsos positivos sin penalizar investigaciones delictivas reales."""
+    if re.search(r"\b(?:estampida|avalanchas? humanas|accidente de tiburon|atacado por un tiburon|"
+                 r"excavaciones arqueologicas|santuario de hace|monedas galas|"
+                 r"webinar|masterclass|upcoming webinar|registro para seminario|"
+                 r"evento patrocinado)\b", s):
+        return True
+    if re.search(r"\b(?:lanza|lanzamiento|launches|releases|announces)\b", s) and (
+            "software forense" in s or "forensic software" in s
+            or "dvr x" in s or "belkasoft" in s):
+        return True
+    if re.search(r"\b(?:actor|actriz|pelicula|serie)\b", s) and (
+            "como narcotraficante" in s or "si fuera narcotraficante" in s):
+        return True
+    return False
+
+
+def es_pieza_formativa_o_promocional(url, titulo):
+    path = (urllib.parse.urlsplit(url).path or "").lower()
+    s = normalize(titulo)
+    return (any(word in path for word in ("/webinars/", "/events/", "/eventos/",
+              "/training/", "/sponsored/", "/product-launch/"))
+            or bool(re.search(r"\b(?:upcoming webinar|webinar|inscripcion|inscripciones|"
+                              r"register now|masterclass|curso online)\b", s)))
+
+
+def es_noticia_ficcion_de_actualidad(titulo):
+    s = normalize(titulo)
+    if re.search(r"^presentacion\b|^rese[nn]a\b|^review\b", s):
+        return bool(re.search(r"\b(?:festival|premio|award|finalistas|ganadores|"
+                              r"adaptacion|estreno)\b", s))
+    return es_noticia_negrocriminal(titulo)
+
+
 def category(text, src):
     s = normalize(text)
     if veto_titular_machista(text):
@@ -266,8 +300,17 @@ def category(text, src):
                      "herida mortal", "crimen", "violencia intencional")
     if any(p in s for p in prehistoria) and not any(p in s for p in delito_antiguo):
         return None
+    # Los accidentes, la arqueología y la publicidad no son criminalística.
+    if es_publicidad_o_sucesos_ajenos(s):
+        return None
     if src == "FICCIÓN NEGROCRIMINAL":
         return src
+    # Un estreno o rodaje de ficción criminal no es una noticia del delito real.
+    if re.search(r"\b(?:pelicula|serie|ficcion|filme)\b", s) and (
+            re.search(r"\b(?:rodaje|estren[oa]|adaptaci[oó]n|tr[aá]iler|producci[oó]n)\b", s)
+            and any(k in s for k in ("asesinat", "secuestro", "crimen", "polici",
+                                     "thriller", "noir", "negra"))):
+        return "FICCIÓN NEGROCRIMINAL"
     if any(w in s for w in CRIME_SCENE) or adn_forense(s):
         return "CRIME SCENE"
     # Las fuentes especializadas tampoco eximen de demostrar un tema forense.
@@ -368,7 +411,9 @@ def same_event(a, b):
     jaccard = common / len(left | right)
     coverage = common / min(len(left), len(right))
     text_sim = SequenceMatcher(None, normalize(title_a), normalize(title_b)).ratio()
-    return common >= 4 and (jaccard >= .68 or (coverage >= .80 and text_sim >= .66))
+    # Mantener umbral exigente: dos notas de un mismo caso pueden ser hechos distintos.
+    return (common >= 4 and (jaccard >= .68 or (coverage >= .80 and text_sim >= .66))) or (
+        common >= 5 and jaccard >= .58 and coverage >= .72 and text_sim >= .46)
 
 
 
@@ -407,11 +452,48 @@ MARCADORES_PAIS = {
     "ITALIA": ("italia", "italy", "roma", "milan", "napoles", "napoli"),
     "ALEMANIA": ("alemania", "germany", "berlin", "hamburgo"),
     "REINO UNIDO": ("reino unido", "united kingdom", "britain", "londres", "london", "england", "scotland"),
+    "BRASIL": ("brasil", "brazil", "rio de janeiro", "sao paulo", "brasilia"),
+    "CHILE": ("chile", "santiago de chile", "valparaiso"),
+    "VENEZUELA": ("venezuela", "caracas", "maracaibo"),
+    "NICARAGUA": ("nicaragua", "managua"),
+    "CUBA": ("cuba", "la habana", "havana"),
+    "HONDURAS": ("honduras", "tegucigalpa", "san pedro sula"),
+    "GUATEMALA": ("guatemala",),
+    "EL SALVADOR": ("el salvador", "san salvador"),
+    "URUGUAY": ("uruguay", "montevideo"),
+    "ECUADOR": ("ecuador", "quito", "guayaquil"),
+    "PARAGUAY": ("paraguay", "asuncion"),
+    "BOLIVIA": ("bolivia", "la paz bolivia", "santa cruz bolivia"),
+    "COSTA RICA": ("costa rica", "san jose costa rica"),
+    "PANAMÁ": ("panama",),
+    "REPÚBLICA DOMINICANA": ("republica dominicana", "santo domingo"),
+    "CANADÁ": ("canada", "canadian", "toronto", "vancouver", "montreal"),
+    "AUSTRALIA": ("australia", "australian", "sydney", "melbourne", "canberra"),
+    "INDIA": ("india", "nueva delhi", "new delhi", "mumbai"),
+    "JAPÓN": ("japon", "japan", "tokio", "tokyo", "osaka"),
 }
 
 
 def pais_del_hecho(titulo, feed=None):
     s = " " + normalize(titulo) + " "
+    # Los nombres explícitos de países prevalecen sobre ciudades homónimas
+    # (Valencia, España / Valencia, Venezuela; Guadalajara, España/México).
+    prefijos = {
+        "ESPAÑA": ("espana", "spain"), "ESTADOS UNIDOS": ("estados unidos", "eeuu", "united states", "usa"),
+        "MÉXICO": ("mexico",), "ARGENTINA": ("argentina",), "COLOMBIA": ("colombia",),
+        "PERÚ": ("peru",), "RUSIA": ("rusia", "russia"), "CHINA": ("china",),
+        "FRANCIA": ("francia", "france"), "ITALIA": ("italia", "italy"),
+        "ALEMANIA": ("alemania", "germany"), "REINO UNIDO": ("reino unido", "united kingdom", "britain"),
+    }
+    for country in MARCADORES_PAIS:
+        prefijos.setdefault(country, (normalize(country),))
+    explicitos = [pais for pais, nombres in prefijos.items()
+                  if any(re.search(r"(?<![a-z])" + re.escape(normalize(nombre)) + r"(?![a-z])", s)
+                         for nombre in nombres)]
+    if len(explicitos) == 1:
+        return explicitos[0]
+    if len(explicitos) > 1:
+        return None
     posibles = [pais for pais, nombres in MARCADORES_PAIS.items()
                 if any(re.search(r"(?<![a-z])" + re.escape(normalize(nombre)) + r"(?![a-z])", s)
                        for nombre in nombres)]
@@ -423,6 +505,18 @@ def pais_del_hecho(titulo, feed=None):
         return feed["pais_fuente"]
     return None
 
+
+def region_del_hecho(titulo, feed=None):
+    pais = pais_del_hecho(titulo, feed)
+    if pais == "ESPAÑA":
+        return "ESPAÑA"
+    if pais == "ESTADOS UNIDOS":
+        return "ESTADOS UNIDOS"
+    if pais in ("RUSIA", "FRANCIA", "ITALIA", "ALEMANIA", "REINO UNIDO"):
+        return "EUROPA"
+    if pais:
+        return "MUNDO"
+    return region_of(titulo, (feed or {}).get("region", "MUNDO"))
 
 
 PREFERENCIAS_ACCESO = {"habitualmente_abierto": 0, "acceso_variable": 1,
@@ -449,6 +543,8 @@ def ordenar_fuentes(noticia, politica):
         prioridad_fuente(f, politica),
         int(es_ingles(f.get("medio", ""))),
     ))
+    if noticia.get("origen") != "hemeroteca_manual" and noticia["fuentes"]:
+        noticia["medio_titular"] = noticia["fuentes"][0].get("medio") or noticia.get("medio_titular")
 
 
 
@@ -499,7 +595,9 @@ def make_story(item, feed, config, correcciones=None, excluidas=None):
     plazo = DAYS_ACCEPT_SPECIALIZED if feed.get("categoria") in ("CRIME SCENE", "FICCIÓN NEGROCRIMINAL") else DAYS_ACCEPT_FEED
     if not (NOW - timedelta(days=plazo) <= date <= NOW + timedelta(hours=8)):
         return None
-    if feed.get("solo_noticias_genero") and not es_noticia_negrocriminal(title):
+    if feed.get("solo_noticias_genero") and not es_noticia_ficcion_de_actualidad(title):
+        return None
+    if es_pieza_formativa_o_promocional(url, title):
         return None
     if feed.get("categoria", "AUTO") == "AUTO" and any(part in urllib.parse.urlsplit(url).path.lower() for part in ("/opinion/", "/podcast/")):
         return None  # Opiniones y debates no constituyen por sí solos una noticia criminal.
@@ -546,13 +644,60 @@ def make_story(item, feed, config, correcciones=None, excluidas=None):
     return {
         "id": sid, "medio_titular": item.get("outlet") or feed["nombre"],
         "titular": editorial[:260], "titular_original": title[:260], "metodo_titular": metodo, "fecha": dt, "actualizado": dt,
-        "categoria": cat, "region": region_of(title, feed.get("region", "MUNDO")),
+        "categoria": cat, "region": region_del_hecho(title, feed),
         "pais": pais_del_hecho(title, feed),
         "temas": list(dict.fromkeys(topics_of(title, cat) + (["Extremismo nihilista violento"] if es_nve else []))),
         "expedientes": cases_of(title, config, summary=item["summary"]),
         "etiquetas_de_deteccion": ["nve"] if es_nve else [],
         "fuentes": [{"medio": item.get("outlet") or (urllib.parse.urlsplit(url).hostname.removeprefix("www.") if "Google Alerts" in feed["nombre"] else feed["nombre"]), "url": url, "fecha": dt}],
     }
+
+
+def consolidar_repetidas(stories):
+    """Agrupa cobertura del mismo hecho publicada por medios distintos.
+
+    Solo fichas RSS automáticas; conserva los documentos manuales, expedientes,
+    fuentes alternativas y metadatos. Requiere el cotejo conservador same_event.
+    """
+    ordenadas = sorted(stories, key=lambda n: (n["fecha"], n["id"]), reverse=True)
+    por_dia = {}
+    resultado = []
+    fusionadas = 0
+    for noticia in ordenadas:
+        fecha = date_parse(noticia.get("fecha"))
+        candidatos = []
+        if fecha:
+            for delta in (-2, -1, 0, 1, 2):
+                k = (fecha + timedelta(days=delta)).strftime("%Y-%m-%d")
+                candidatos.extend(por_dia.get(k, []))
+        target = None
+        if noticia.get("origen") != "hemeroteca_manual":
+            for anterior in candidatos:
+                if anterior.get("origen") == "hemeroteca_manual":
+                    continue
+                if same_event(anterior, noticia):
+                    target = anterior
+                    break
+        if target is None:
+            resultado.append(noticia)
+            if fecha:
+                por_dia.setdefault(fecha.strftime("%Y-%m-%d"), []).append(noticia)
+            continue
+        urls = {x.get("url") for x in target.get("fuentes", [])}
+        for f in noticia.get("fuentes", []):
+            if f.get("url") not in urls:
+                target["fuentes"].append(f)
+                urls.add(f.get("url"))
+        target["temas"] = sorted(set(target.get("temas", [])) | set(noticia.get("temas", [])))
+        target["expedientes"] = sorted(set(target.get("expedientes", [])) | set(noticia.get("expedientes", [])))
+        target["actualizado"] = max(target.get("actualizado", target["fecha"]),
+                                    noticia.get("actualizado", noticia["fecha"]))
+        if not target.get("pais") and noticia.get("pais"):
+            target["pais"] = noticia["pais"]
+        if noticia.get("conservar") is True:
+            target["conservar"] = True
+        fusionadas += 1
+    return resultado, fusionadas
 
 
 def merge_into(stories, new):
@@ -693,7 +838,7 @@ def main():
                     and old.get("metodo_titular") in ("traduccion_automatica", "regla", "revision_editorial")
                     and old.get("titular") and old["titular"] != original):
                 old["titular"], old["metodo_titular"] = candidato, metodo
-        old["region"] = region_of(original, origin.get("region", "MUNDO"))
+        old["region"] = region_del_hecho(original, origin)
         old["pais"] = pais_del_hecho(original, origin)
         old["temas"] = list(dict.fromkeys(topics_of(original, cat) + (["Extremismo nihilista violento"] if es_nve else [])))
         old["expedientes"] = sorted(set(cases_of(original, watch) + (["extremismo-nihilista-violento"] if es_nve and any(c.get("id") == "extremismo-nihilista-violento" and c.get("activo", True) for c in watch) else [])))
@@ -756,6 +901,8 @@ def main():
     if success == 0:
         print("ERROR: ninguna fuente respondió. Se mantienen intactos los JSON.", file=sys.stderr)
         sys.exit(1)
+    stories, fusionadas = consolidar_repetidas(stories)
+    print(f"DEDUPLICACION: {fusionadas} fichas automaticas agrupadas con sus fuentes")
     retencion = read_json(ROOT / "config/retencion.json", {})
     max_ordinary = retencion.get("max_true_crime_ordinarias", DEFAULT_MAX_TRUE_CRIME_ORDINARY)
     before_retention = len(stories)

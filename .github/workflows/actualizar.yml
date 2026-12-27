@@ -12,6 +12,10 @@ on:
     - cron: '17 8,20 * * *'
       timezone: 'Europe/Madrid'
 
+env:
+  # Cada titular es una frase; NONE evita cargar un modelo Stanza ausente.
+  ARGOS_CHUNK_TYPE: NONE
+
 permissions:
   contents: write
 
@@ -35,9 +39,8 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.local/share/argos-translate
-          key: gaceta-argos-en-es-v1
+          key: gaceta-argos-en-es-none-v2
       - name: Instalar traductor local inglés-castellano
-        continue-on-error: true
         timeout-minutes: 8
         run: |
           python -m pip install --disable-pip-version-check argostranslate
@@ -49,6 +52,18 @@ jobs:
           else:
               import subprocess, sys
               subprocess.run(["argospm","install","translate-en_es"], check=True)
+          PY
+      - name: Comprobar traducción real inglés-español
+        run: |
+          python - <<'PY'
+          import sys
+          sys.path.insert(0, "scripts")
+          from traducir import traducir
+          source = "Police arrested two suspects accused of murder."
+          result = traducir(source)
+          print("Prueba de traduccion:", result)
+          if result is None or result.lower() == source.lower():
+              raise SystemExit("ERROR: no funciona el traductor inglés-español; no se publica una actualización incompleta")
           PY
       - name: Recopilar y clasificar noticias
         run: python scripts/actualizar.py

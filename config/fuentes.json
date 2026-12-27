@@ -241,12 +241,13 @@
     "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
     "categoria": "AUTO",
     "region": "ESTADOS UNIDOS",
-    "activo": true,
+    "activo": false,
     "idioma": "en",
     "tipo_fuente": "oficial",
     "pais_fuente": "ESTADOS UNIDOS",
     "ambito_nacional": true,
-    "solo_timos": true
+    "solo_timos": true,
+    "nota": "Desactivado el 27/12/2026: RSS oficial https://www.ftc.gov/feeds/press-release-consumer-protection.xml devuelve 404 desde GitHub Actions. No sustituir sin comprobar XML válido."
   },
   {
     "nombre": "NIST — Ciencia forense",

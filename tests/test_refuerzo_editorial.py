@@ -146,6 +146,56 @@ class TestRefuerzo(unittest.TestCase):
         self.assertFalse(cfg["limitar_crime_scene"])
         self.assertFalse(cfg["limitar_ficcion_negrocriminal"])
 
+
+    def test_descartar_falsos_crime_scene_y_publicidad(self):
+        for titulo in (
+            "Unas monedas galas y restos humanos en un santuario de hace 2000 años",
+            "Hallan restos humanos del surfista atacado por un tiburón",
+            "UPCOMING WEBINAR: forensic mobile tools",
+            "Belkasoft lanza DVR X para vídeo forense",
+            "El actor de Harry Potter, como narcotraficante",
+            "Al menos nueve muertos en una estampida antes del concierto",
+        ):
+            with self.subTest(titulo=titulo):
+                self.assertIsNone(g.category(titulo, "AUTO"))
+        self.assertEqual(g.category("Las huellas dactilares forenses permiten identificar un homicida", "AUTO"), "CRIME SCENE")
+        self.assertEqual(g.category("Finaliza el rodaje de la película sobre el asesinato de Miguel Ángel Blanco", "AUTO"),
+                         "FICCIÓN NEGROCRIMINAL")
+        self.assertTrue(g.es_pieza_formativa_o_promocional("https://x.com/webinars/curso", "Investigación forense"))
+
+    def test_localizacion_conservadora_y_paises_latam(self):
+        self.assertEqual(g.pais_del_hecho("Detenidos por un fraude en Caracas, Venezuela"), "VENEZUELA")
+        self.assertEqual(g.region_del_hecho("Detenidos por fraude en Caracas, Venezuela"), "MUNDO")
+        self.assertEqual(g.pais_del_hecho("Asesinato en Montevideo, Uruguay"), "URUGUAY")
+        self.assertEqual(g.pais_del_hecho("Policía investiga un homicidio en Valencia, Venezuela"), "VENEZUELA")
+        self.assertIsNone(g.pais_del_hecho("Operación en Perú, Colombia y Ecuador"))
+        self.assertIsNone(g.pais_del_hecho("Operación policial", {"pais_fuente":"RUSIA"}))
+        self.assertEqual(g.region_del_hecho("Homicidio en Londres, Reino Unido"), "EUROPA")
+
+    def test_fusion_automaticas_preserva_fuentes_y_expedientes(self):
+        a={"id":"uno","fecha":"2026-12-22T13:00:00+00:00","actualizado":"2026-12-22T13:00:00+00:00",
+           "categoria":"TRUE CRIME","region":"ESPAÑA","pais":"ESPAÑA","medio_titular":"Diario A",
+           "titular":"Red.es sufre un ciberataque y no hay filtración de datos personales",
+           "titular_original":"Red.es sufre un ciberataque y no hay filtración de datos personales",
+           "temas":["Ciberdelincuencia"],"expedientes":[],
+           "fuentes":[{"medio":"Diario A","url":"https://a.org/1","fecha":"2026-12-22T13:00:00+00:00"}]}
+        b={**a,"id":"dos","medio_titular":"Diario B",
+           "titular_original":"Red.es sufre un ciberataque pero niega filtración de datos personales",
+           "titular":"Red.es sufre un ciberataque pero niega filtración de datos personales",
+           "fuentes":[{"medio":"Diario B","url":"https://b.org/2","fecha":"2026-12-22T13:30:00+00:00"}]}
+        cleaned, count=g.consolidar_repetidas([a,b])
+        self.assertEqual(count,1)
+        self.assertEqual(len(cleaned),1)
+        self.assertEqual(len(cleaned[0]["fuentes"]),2)
+        b_manual={**b,"origen":"hemeroteca_manual"}
+        cleaned, count=g.consolidar_repetidas([a,b_manual])
+        self.assertEqual(count,0)
+        self.assertEqual(len(cleaned),2)
+
+    def test_filtrar_presentaciones_rutinarias(self):
+        self.assertFalse(g.es_noticia_ficcion_de_actualidad("Presentación de una novela negra en la biblioteca"))
+        self.assertTrue(g.es_noticia_ficcion_de_actualidad("Premio de novela negra: finalistas anunciados"))
+
     def test_detector_epstein(self):
         from detectar_epstein import coincide
         self.assertTrue(coincide("Jeffrey Epstein files released by US Justice Department"))
