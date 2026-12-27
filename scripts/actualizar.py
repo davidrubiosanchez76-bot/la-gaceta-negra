@@ -33,6 +33,7 @@ LIMIT_BYTES = 3_000_000
 DAYS_KEEP_FRONTPAGE = 60
 DAYS_ACCEPT_FEED = 15
 DAYS_ACCEPT_SPECIALIZED = 90  # investigación y ficción publican con menor frecuencia
+DEFAULT_MAX_TRUE_CRIME_ORDINARY = 750
 
 STOP = set("a al ante bajo con contra de del desde durante e el en entre es esta este estos estas la las le les lo los o para por que se sin sobre su sus un una uno unos unas y ya hoy ayer tras nuevo nueva nuevos nuevas caso crimen investigacion investigan detenido detenida presunto presunta ultima ultimas noticia noticias".split())
 TOPICS = {
@@ -581,6 +582,28 @@ def fetch(url):
         return data
 
 
+def limitar_true_crime(stories, max_ordinarias=DEFAULT_MAX_TRUE_CRIME_ORDINARY):
+    """Tope únicamente para True Crime SIN expediente ni protección manual.
+
+    No se retira ninguna noticia de Crime Scene/Ficción.
+    Las vinculadas a cualquier expediente y las marcadas conservar=true
+    están protegidas; la antigüedad no implica perder su protección.
+    """
+    if not isinstance(max_ordinarias, int) or isinstance(max_ordinarias, bool) or max_ordinarias < 0:
+        raise ValueError("El límite de True Crime debe ser un entero no negativo")
+    ordinary = [n for n in stories
+                if n.get("categoria") == "TRUE CRIME"
+                and not n.get("expedientes")
+                and n.get("conservar") is not True]
+    if len(ordinary) <= max_ordinarias:
+        return stories, 0
+    # Preferimos fecha real de publicación, no fecha del último refresco RSS.
+    newest = sorted(ordinary, key=lambda n: (n["fecha"], n["id"]), reverse=True)
+    to_remove = {n["id"] for n in newest[max_ordinarias:]}
+    kept = [n for n in stories if n["id"] not in to_remove]
+    return kept, len(to_remove)
+
+
 def seleccionar_portada(stories, cutoff, max_medio_dia=3, ventana_equilibrio=20, max_medio_ventana=3):
     """Diversidad editorial solo en portada; la hemeroteca conserva todas las fichas.
 
@@ -733,6 +756,16 @@ def main():
     if success == 0:
         print("ERROR: ninguna fuente respondió. Se mantienen intactos los JSON.", file=sys.stderr)
         sys.exit(1)
+    retencion = read_json(ROOT / "config/retencion.json", {})
+    max_ordinary = retencion.get("max_true_crime_ordinarias", DEFAULT_MAX_TRUE_CRIME_ORDINARY)
+    before_retention = len(stories)
+    stories, removed = limitar_true_crime(stories, max_ordinary)
+    protected = sum(n.get("categoria") == "TRUE CRIME" and
+                    (bool(n.get("expedientes")) or n.get("conservar") is True) for n in stories)
+    print(f"RETENCION: maximo {max_ordinary} True Crime ordinarias; "
+          f"{removed} retiradas de {before_retention}; "
+          f"{protected} True Crime protegidas; "
+          f"{sum(n.get('categoria') != 'TRUE CRIME' for n in stories)} noticias de otras secciones intactas")
     for noticia in stories:
         ordenar_fuentes(noticia, politica_acceso)
     stories.sort(key=lambda s: (s["fecha"], s["id"]), reverse=True)
@@ -755,6 +788,11 @@ def main():
         if read_json(path, None) != month_doc:
             write_json(path, month_doc)
         manifest.append({"mes": month, "total": len(items), "expedientes": sorted({c for s in items for c in s["expedientes"]}), "temas": sorted({t for s in items for t in s["temas"]}), "regiones": sorted({story_region(s) for s in items}), "paises": sorted({s["pais"] for s in items if s.get("pais")})})
+    # Retirar archivos mensuales vacíos; si no, el siguiente proceso volvería
+    # a importar las noticias purgadas desde el archivo persistente.
+    for old_month in folder.glob("????-??.json"):
+        if old_month.stem not in months:
+            old_month.unlink()
     manifest_doc = {"meses": manifest}
     if read_json(folder / "indice.json", None) != manifest_doc:
         write_json(folder / "indice.json", manifest_doc)

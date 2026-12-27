@@ -131,3 +131,15 @@ Desde esta revisión las fuentes de categoría **CRIME SCENE** o **FICCIÓN NEGR
 Se han sembrado **12 fichas de actualidad respaldadas por noticias abiertas de 2026**, con fuente directa y fecha documental: siete Crime Scene (ADN y genealogía, prueba informática, criminología) y cinco Ficción negrocriminal (premios literarios, festival Vallekas Negra, adaptación audiovisual), evitando notas promocionales comerciales salvo documentación primaria de un estreno audiovisual.
 
 El sembrado histórico y las nuevas reglas se reflejarán en Blogger tras la próxima ejecución completa de GitHub Actions, que reconstruye `data/noticias.json` y `archivo/indice.json`. La publicación de nuevas noticias automáticas depende de que los RSS entreguen títulos pertinentes, no de cuotas impuestas.
+
+## Política permanente de conservación — 27/12/2026
+
+**Tope de 750 noticias ordinarias en TRUE CRIME** (configurado en `config/retencion.json`). Las más recientes se conservan; las antiguas se eliminan del archivo JSON y del índice automáticamente durante cada ejecución RSS satisfactoria.
+
+**Protección sin límite:** cualquier noticia asociada a un expediente (`expedientes` no vacío), incluidas las antiguas de Epstein, y toda noticia marcada manualmente con `conservar: true`. No cuentan dentro de las 750 plazas.
+
+**Sin límites:** CRIME SCENE y FICCIÓN NEGROCRIMINAL se preservan íntegramente, incluso publicaciones antiguas.
+
+La limpieza elimina también los archivos mensuales que hayan quedado vacíos. Antes de activar la norma se creó una rama de recuperación permanente: `respaldo-antes-tope-true-crime-2026-12-27`, basada en el commit `66af78210b68e2816a1cb8844c474235cd03bd5c`. Esta rama conserva todos los JSON originales, sin duplicar la información en `main`.
+
+**Seguridad:** si todos los RSS fallan, la ejecución no aplica la poda. Las exclusiones editoriales y las protecciones son independientes del límite; `conservar: true` también sirve para artículos únicos que todavía no formen parte de un expediente.

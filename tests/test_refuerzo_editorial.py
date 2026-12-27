@@ -108,6 +108,44 @@ class TestRefuerzo(unittest.TestCase):
         self.assertEqual(g.DAYS_ACCEPT_FEED,15)
         self.assertGreaterEqual(g.DAYS_ACCEPT_SPECIALIZED,60)
 
+
+    def test_retencion_true_crime_750_y_expedientes(self):
+        from datetime import datetime, timezone, timedelta
+        base = datetime(2026, 12, 27, tzinfo=timezone.utc)
+        ordinary = [{"id": f"t-{i:04d}", "fecha": (base - timedelta(hours=i)).isoformat(),
+                     "categoria": "TRUE CRIME", "expedientes": []} for i in range(780)]
+        fiction = [{"id": f"fiction-{i}", "fecha": (base-timedelta(days=1000+i)).isoformat(),
+                    "categoria": "FICCIÓN NEGROCRIMINAL", "expedientes": []} for i in range(7)]
+        forensic = [{"id": f"forensic-{i}", "fecha": (base-timedelta(days=1500+i)).isoformat(),
+                     "categoria": "CRIME SCENE", "expedientes": []} for i in range(8)]
+        protected = [{"id": "epstein-1996", "fecha": "1996-09-01T00:00:00+00:00",
+                      "categoria": "TRUE CRIME", "expedientes": ["caso-epstein"]},
+                     {"id": "manual-protected", "fecha": "2010-01-01T00:00:00+00:00",
+                      "categoria": "TRUE CRIME", "expedientes": [], "conservar": True}]
+        before = ordinary + protected + fiction + forensic
+        after, removed = g.limitar_true_crime(before, 750)
+        self.assertEqual(removed, 30)
+        self.assertEqual(len([s for s in after if s["categoria"] == "TRUE CRIME"
+                               and not s.get("expedientes") and s.get("conservar") is not True]), 750)
+        self.assertEqual(len([s for s in after if s["categoria"] == "CRIME SCENE"]), 8)
+        self.assertEqual(len([s for s in after if s["categoria"] == "FICCIÓN NEGROCRIMINAL"]), 7)
+        self.assertIn("epstein-1996", {s["id"] for s in after})
+        self.assertIn("manual-protected", {s["id"] for s in after})
+        self.assertNotIn("t-0779", {s["id"] for s in after})
+        again, removed_again = g.limitar_true_crime(after, 750)
+        self.assertEqual(removed_again, 0)
+        self.assertEqual(len(again), len(after))
+        self.assertEqual(len(before), 797) # el listado original permanece intacto
+
+    def test_politica_retencion_configurada(self):
+        cfg = json.loads((Path(__file__).resolve().parents[1] /
+                          "config/retencion.json").read_text(encoding="utf-8"))
+        self.assertEqual(cfg["max_true_crime_ordinarias"], 750)
+        self.assertTrue(cfg["expedientes_siempre_protegidos"])
+        self.assertTrue(cfg["conservar_marcados_manualmente"])
+        self.assertFalse(cfg["limitar_crime_scene"])
+        self.assertFalse(cfg["limitar_ficcion_negrocriminal"])
+
     def test_detector_epstein(self):
         from detectar_epstein import coincide
         self.assertTrue(coincide("Jeffrey Epstein files released by US Justice Department"))

@@ -1,0 +1,8 @@
+{
+  "max_true_crime_ordinarias": 750,
+  "expedientes_siempre_protegidos": true,
+  "conservar_marcados_manualmente": true,
+  "limitar_crime_scene": false,
+  "limitar_ficcion_negrocriminal": false,
+  "comentario": "Conservar las 750 noticias ordinarias True Crime más recientes por fecha de publicación. Las noticias de expediente o conservar:true no consumen plazas. Crime Scene y Ficción Negrocriminal no tienen límite ni caducidad."
+}
