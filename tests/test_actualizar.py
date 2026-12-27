@@ -240,7 +240,7 @@ class TestGaceta(unittest.TestCase):
         self.assertEqual(len(lista),1)
         self.assertEqual(lista[0]["fuentes"][0]["medio"],"Europa Press — España")
         self.assertEqual(lista[0]["fuentes"][1]["medio"],"EL PAÍS — España")
-        self.assertEqual(lista[0]["medio_titular"],"EL PAÍS — España")
+        self.assertEqual(lista[0]["medio_titular"],"Europa Press — España")  # mostrar el medio realmente enlazado
 
     def test_noticias_blogs_de_novela_negra(self):
         self.assertTrue(g.es_noticia_negrocriminal("Pedro Feijoo gana el premio de novela Cartagena Negra"))
