@@ -303,7 +303,7 @@ def category(text, src):
     # Los accidentes, la arqueología y la publicidad no son criminalística.
     if es_publicidad_o_sucesos_ajenos(s):
         return None
-    if re.search(r"^(?:en vivo\\s*[|:]\\s*seguridad, crimen y narcotrafico|guia para proteger|como evitar caer|consejos para proteger)\\b", s):
+    if re.search(r"^(?:en vivo\s*[|:]\s*seguridad, crimen y narcotrafico|guia para proteger|como evitar caer|consejos para proteger)\b", s):
         return None
     if src == "FICCIÓN NEGROCRIMINAL":
         return src
