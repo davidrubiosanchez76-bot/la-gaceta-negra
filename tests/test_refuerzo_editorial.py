@@ -196,6 +196,17 @@ class TestRefuerzo(unittest.TestCase):
         self.assertFalse(g.es_noticia_ficcion_de_actualidad("Presentación de una novela negra en la biblioteca"))
         self.assertTrue(g.es_noticia_ficcion_de_actualidad("Premio de novela negra: finalistas anunciados"))
 
+
+    def test_miniserie_criminal_y_boletin_en_vivo(self):
+        self.assertEqual(g.category(
+            "Netflix confirma estreno de nueva miniserie sobre el asesino",
+            "AUTO"), "FICCIÓN NEGROCRIMINAL")
+        self.assertIsNone(g.category(
+            "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 27 diciembre",
+            "AUTO"))
+        self.assertIsNone(g.category(
+            "Guía para proteger a mayores de posibles fraudes", "AUTO"))
+
     def test_detector_epstein(self):
         from detectar_epstein import coincide
         self.assertTrue(coincide("Jeffrey Epstein files released by US Justice Department"))

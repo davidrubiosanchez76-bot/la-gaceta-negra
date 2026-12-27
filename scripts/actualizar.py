@@ -303,10 +303,12 @@ def category(text, src):
     # Los accidentes, la arqueología y la publicidad no son criminalística.
     if es_publicidad_o_sucesos_ajenos(s):
         return None
+    if re.search(r"^(?:en vivo\\s*[|:]\\s*seguridad, crimen y narcotrafico|guia para proteger|como evitar caer|consejos para proteger)\\b", s):
+        return None
     if src == "FICCIÓN NEGROCRIMINAL":
         return src
     # Un estreno o rodaje de ficción criminal no es una noticia del delito real.
-    if re.search(r"\b(?:pelicula|serie|ficcion|filme)\b", s) and (
+    if re.search(r"\b(?:pelicula|serie|miniserie|ficcion|filme)\b", s) and (
             re.search(r"\b(?:rodaje|estren[oa]|adaptaci[oó]n|tr[aá]iler|producci[oó]n)\b", s)
             and any(k in s for k in ("asesinat", "secuestro", "crimen", "polici",
                                      "thriller", "noir", "negra"))):
@@ -599,7 +601,7 @@ def make_story(item, feed, config, correcciones=None, excluidas=None):
         return None
     if es_pieza_formativa_o_promocional(url, title):
         return None
-    if feed.get("categoria", "AUTO") == "AUTO" and any(part in urllib.parse.urlsplit(url).path.lower() for part in ("/opinion/", "/podcast/")):
+    if feed.get("categoria", "AUTO") == "AUTO" and any(part in urllib.parse.urlsplit(url).path.lower() for part in ("/opinion/", "/podcast/", "/bc/")):
         return None  # Opiniones y debates no constituyen por sí solos una noticia criminal.
     full_text = title + " " + re.sub(r"<[^>]*>", " ", item["summary"])
     if feed.get("solo_timos") and not any(x in normalize(full_text) for x in ("scam", "fraud", "impostor", "deceptive", "phishing", "estafa", "timo", "suplantacion", "identity theft")):
