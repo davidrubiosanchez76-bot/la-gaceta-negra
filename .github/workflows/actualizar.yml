@@ -53,15 +53,33 @@ jobs:
               import subprocess, sys
               subprocess.run(["argospm","install","translate-en_es"], check=True)
           PY
+      - name: Guardar caché de traducción instalada
+        uses: actions/cache/save@v4
+        continue-on-error: true
+        with:
+          path: ~/.local/share/argos-translate
+          key: gaceta-argos-en-es-none-v2
       - name: Comprobar traducción real inglés-español
         run: |
           python - <<'PY'
-          import sys
+          import sys, traceback
           sys.path.insert(0, "scripts")
-          from traducir import traducir
+          from argostranslate import translate, package
+          from traducir import traducir, validar
           source = "Police arrested two suspects accused of murder."
+          print("Paquetes:", [(p.from_code, p.to_code) for p in package.get_installed_packages()])
+          langs = translate.get_installed_languages()
+          print("Idiomas:", [l.code for l in langs])
+          try:
+              en=next(l for l in langs if l.code=="en")
+              es=next(l for l in langs if l.code=="es")
+              raw=en.get_translation(es).translate(source)
+              print("Texto bruto:", repr(raw))
+              print("Validación:", validar(source,raw))
+          except Exception:
+              traceback.print_exc()
           result = traducir(source)
-          print("Prueba de traduccion:", result)
+          print("Prueba de traduccion:", repr(result))
           if result is None or result.lower() == source.lower():
               raise SystemExit("ERROR: no funciona el traductor inglés-español; no se publica una actualización incompleta")
           PY
