@@ -13,8 +13,8 @@ on:
       timezone: 'Europe/Madrid'
 
 env:
-  # Cada titular es una frase; NONE evita cargar un modelo Stanza ausente.
-  ARGOS_CHUNK_TYPE: NONE
+  # MiniSBD está implementado en Argos 1.11.0 y evita el modelo Stanza roto.
+  ARGOS_CHUNK_TYPE: MINISBD
 
 permissions:
   contents: write
@@ -39,11 +39,13 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.local/share/argos-translate
-          key: gaceta-argos-en-es-none-v2
+          key: gaceta-argos-en-es-minisbd-v1
+          restore-keys: |
+            gaceta-argos-en-es-none-v2
       - name: Instalar traductor local inglés-castellano
         timeout-minutes: 8
         run: |
-          python -m pip install --disable-pip-version-check argostranslate
+          python -m pip install --disable-pip-version-check argostranslate==1.11.0
           python - <<'PY'
           from argostranslate import translate
           languages = translate.get_installed_languages()
@@ -53,12 +55,6 @@ jobs:
               import subprocess, sys
               subprocess.run(["argospm","install","translate-en_es"], check=True)
           PY
-      - name: Guardar caché de traducción instalada
-        uses: actions/cache/save@v4
-        continue-on-error: true
-        with:
-          path: ~/.local/share/argos-translate
-          key: gaceta-argos-en-es-none-v2
       - name: Comprobar traducción real inglés-español
         run: |
           python - <<'PY'
