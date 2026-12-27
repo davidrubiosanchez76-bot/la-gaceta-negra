@@ -1,7 +1,31 @@
 {
   "mes": "2026-12",
-  "total": 816,
+  "total": 804,
   "noticias": [
+    {
+      "id": "2a92fccce1ee4542",
+      "medio_titular": "Infobae — RSS",
+      "titular": "A prisión el detenido por la muerte de un hombre apuñalado en Sevilla el día de Nochebuena",
+      "titular_original": "A prisión el detenido por la muerte de un hombre apuñalado en Sevilla el día de Nochebuena",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T18:46:46+00:00",
+      "actualizado": "2026-12-27T18:46:46+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/27/a-prision-el-detenido-por-la-muerte-de-un-hombre-apunalado-en-sevilla-el-dia-de-nochebuena",
+          "fecha": "2026-12-27T18:46:46+00:00"
+        }
+      ]
+    },
     {
       "id": "9acda064fe75faa9",
       "medio_titular": "Infobae — RSS",
@@ -367,30 +391,6 @@
           "medio": "The Guardian — World",
           "url": "https://www.theguardian.com/us-news/2026/dec/27/oregon-police-fatally-shot-woman-video",
           "fecha": "2026-12-27T14:30:26+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5b6759c9cff06ff0",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 27  diciembre: bebé sobreviviente de explosión en la GAM es trasladada a hospital especializado",
-      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 27  diciembre: bebé sobreviviente de explosión en la GAM es trasladada a hospital especializado",
-      "metodo_titular": "original",
-      "fecha": "2026-12-27T14:20:31+00:00",
-      "actualizado": "2026-12-27T18:39:09+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Narcotráfico"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/27/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-27-diciembre-bebe-sobreviviente-de-explosion-en-la-gam-es-trasladada-a-hospital-especializado",
-          "fecha": "2026-12-27T14:20:31+00:00"
         }
       ]
     },
@@ -866,30 +866,6 @@
           "medio": "Infobae — RSS",
           "url": "https://www.infobae.com/honduras/2026/12/26/honduras-registra-segunda-masacre-este-sabado-asesinan-a-tres-integrantes-de-una-familia-en-el-departamento-de-yoro",
           "fecha": "2026-12-26T22:34:42+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3797f7078bab11cf",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 26 diciembre: vinculan a proceso a El Preciso, presunto líder de la Anti Unión Tepito",
-      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 26 diciembre: vinculan a proceso a El Preciso, presunto líder de la Anti Unión Tepito",
-      "metodo_titular": "original",
-      "fecha": "2026-12-26T22:09:51+00:00",
-      "actualizado": "2026-12-26T22:09:51+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Narcotráfico"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/26/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-26-diciembre-marina-asegura-12-toneladas-de-cocaina-en-chiapas-en-plena-navidad",
-          "fecha": "2026-12-26T22:09:51+00:00"
         }
       ]
     },
@@ -2458,37 +2434,6 @@
       ]
     },
     {
-      "id": "911d50384539cea0",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 24 diciembre: Fiscalía CDMX investiga explosión de coche en San Juan de Aragón",
-      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 24 diciembre: Fiscalía CDMX investiga explosión de coche en San Juan de Aragón",
-      "metodo_titular": "original",
-      "fecha": "2026-12-24T14:39:52+00:00",
-      "actualizado": "2026-12-25T22:38:12+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Narcotráfico",
-        "Juicios",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/24/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-24-diciembre-fiscalia-cdmx-investiga-explosion-de-coche-en-san-juan-de-aragon",
-          "fecha": "2026-12-24T14:39:52+00:00"
-        },
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/25/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-25-diciembre",
-          "fecha": "2026-12-25T14:35:34+00:00"
-        }
-      ]
-    },
-    {
       "id": "e5515165efbf66ab",
       "medio_titular": "Infobae — RSS",
       "titular": "¿Dónde denunciar un robo, una estafa o una emergencia durante Navidad? Estos son los canales de atención disponibles",
@@ -3471,30 +3416,6 @@
       ]
     },
     {
-      "id": "9b563761f082959e",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 23 de diciembre: cierran caso contra el escritor Sergio Jesús Rodríguez por supuesta apología del delito",
-      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 23 de diciembre: cierran caso contra el escritor Sergio Jesús Rodríguez por supuesta apología del delito",
-      "metodo_titular": "original",
-      "fecha": "2026-12-23T14:45:03+00:00",
-      "actualizado": "2026-12-23T14:45:03+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Narcotráfico"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/23/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-23-de-diciembre",
-          "fecha": "2026-12-23T14:45:03+00:00"
-        }
-      ]
-    },
-    {
       "id": "800a0bae63256a14",
       "medio_titular": "Infobae — RSS",
       "titular": "Kuwait detiene a un ciudadano vinculado a Estados Islámico acusado de \"complot terrorista\"",
@@ -3604,8 +3525,8 @@
       "region": "EUROPA",
       "pais": null,
       "temas": [
-        "Violencia en la pareja",
-        "Homicidios y asesinatos"
+        "Homicidios y asesinatos",
+        "Violencia en la pareja"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -3990,7 +3911,7 @@
       "fecha": "2026-12-23T10:22:56+00:00",
       "actualizado": "2026-12-23T10:33:26+00:00",
       "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
+      "region": "MUNDO",
       "pais": null,
       "temas": [
         "Estafas y fraudes",
@@ -4704,30 +4625,6 @@
       ]
     },
     {
-      "id": "63a3cace26767015",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy lunes 22 de diciembre: Ejército inhabilita 15 áreas de precursores de Los Mayos en Sinaloa",
-      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy lunes 22 de diciembre: Ejército inhabilita 15 áreas de precursores de Los Mayos en Sinaloa",
-      "metodo_titular": "original",
-      "fecha": "2026-12-22T14:36:23+00:00",
-      "actualizado": "2026-12-22T23:36:03+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Narcotráfico"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/22/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-lunes-22-de-diciembre",
-          "fecha": "2026-12-22T14:36:23+00:00"
-        }
-      ]
-    },
-    {
       "id": "d69e968fd41e7e42",
       "medio_titular": "20minutos",
       "titular": "Borja Alonso, ex Míster España, en prisión sin fianza por un presunto fraude en exámenes de conducir",
@@ -5113,32 +5010,6 @@
           "medio": "Infobae — RSS",
           "url": "https://www.infobae.com/mexico/2026/12/22/sisma-en-el-partido-verde-de-san-luis-potosi-detienen-a-exalcalde-manuel-rivera-fernandez-en-tamazunchale",
           "fecha": "2026-12-22T01:07:01+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9b87bbba8a222744",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy lunes 21 de diciembre: detienen en Oaxaca a “El Charly”, presunto operador del CJNG vinculado con cobro de piso y desaparición de un síndico",
-      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy lunes 21 de diciembre: detienen en Oaxaca a “El Charly”, presunto operador del CJNG vinculado con cobro de piso y desaparición de un síndico",
-      "metodo_titular": "original",
-      "fecha": "2026-12-22T00:18:51+00:00",
-      "actualizado": "2026-12-22T00:18:51+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Narcotráfico",
-        "Desapariciones",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/21/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-lunes-21-de-diciembre-cae-rodolfito-operador-financiero-y-hombre-de-confianza-de-los-hermanos-arzate-garcia-en-mazatlan",
-          "fecha": "2026-12-22T00:18:51+00:00"
         }
       ]
     },
@@ -7149,30 +7020,6 @@
       ]
     },
     {
-      "id": "7488de88978edede",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy sábado 19 de diciembre: dictan prisión preventiva a alcaldesa de Donato Guerra, Edomex, por peculado",
-      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy sábado 19 de diciembre: dictan prisión preventiva a alcaldesa de Donato Guerra, Edomex, por peculado",
-      "metodo_titular": "original",
-      "fecha": "2026-12-19T22:09:07+00:00",
-      "actualizado": "2026-12-19T22:09:07+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Narcotráfico"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/19/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-sabado-19-de-diciembre",
-          "fecha": "2026-12-19T22:09:07+00:00"
-        }
-      ]
-    },
-    {
       "id": "43e64fde1548cf30",
       "medio_titular": "Infobae — RSS",
       "titular": "‘Pedro El Escamoso’ prepara su regreso a la televisión colombiana en 2027: esto le espera a uno de sus personajes más queridos",
@@ -7330,7 +7177,7 @@
       "fecha": "2026-12-19T18:47:59+00:00",
       "actualizado": "2026-12-19T18:47:59+00:00",
       "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
+      "region": "MUNDO",
       "pais": null,
       "temas": [
         "Ciberdelincuencia"
@@ -8196,30 +8043,6 @@
       ]
     },
     {
-      "id": "52eed94b79e2a66a",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 18 de diciembre: intento de asalto a cuentahabiente en Plaza Antara deja un lesionado",
-      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 18 de diciembre: intento de asalto a cuentahabiente en Plaza Antara deja un lesionado",
-      "metodo_titular": "original",
-      "fecha": "2026-12-18T22:45:05+00:00",
-      "actualizado": "2026-12-18T22:45:05+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Narcotráfico"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/18/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-18-de-diciembre",
-          "fecha": "2026-12-18T22:45:05+00:00"
-        }
-      ]
-    },
-    {
       "id": "9d3e1e9f60940250",
       "medio_titular": "Infobae — RSS",
       "titular": "Cinco acusados de asesinar a un joven de 23 años en Florida mientras intentaba escapar del bar por una puerta trasera cerrada",
@@ -8434,8 +8257,7 @@
       "region": "EUROPA",
       "pais": null,
       "temas": [
-        "Actualidad criminal",
-        "Investigación policial"
+        "Actualidad criminal"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -9635,30 +9457,6 @@
       ]
     },
     {
-      "id": "04ecb377e7a58dc6",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 17 de diciembre: Marlen Nieto enfrenta dos causas penales por extorsión y secuestro exprés en el Edomex",
-      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 17 de diciembre: Marlen Nieto enfrenta dos causas penales por extorsión y secuestro exprés en el Edomex",
-      "metodo_titular": "original",
-      "fecha": "2026-12-17T22:07:27+00:00",
-      "actualizado": "2026-12-17T22:07:27+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Narcotráfico"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/17/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-16-de-diciembre-el-tarjetas-se-suma-a-los-narcos-mexicanos-que-han-figurado-entre-los-10-mas-buscados-del-fbi",
-          "fecha": "2026-12-17T22:07:27+00:00"
-        }
-      ]
-    },
-    {
       "id": "095ed2185a0f4e4b",
       "medio_titular": "Infobae — RSS",
       "titular": "El Banco de la Nación de Perú suspende su plataforma digital de pagos por un ciberataque",
@@ -10242,7 +10040,7 @@
       "fecha": "2026-12-17T14:44:18+00:00",
       "actualizado": "2026-12-17T14:44:18+00:00",
       "categoria": "TRUE CRIME",
-      "region": "MUNDO",
+      "region": "ESPAÑA",
       "pais": null,
       "temas": [
         "Investigación policial"
@@ -11335,31 +11133,6 @@
           "medio": "Infobae — RSS",
           "url": "https://www.infobae.com/colombia/2026/12/17/asesinato-de-lider-indigena-provoco-confinamiento-de-una-comunidad-en-el-carmen-de-atrato-exigen-proteccion-por-temor-a-nuevos-ataques",
           "fecha": "2026-12-17T00:49:32+00:00"
-        }
-      ]
-    },
-    {
-      "id": "328b83c33f40991f",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 16 de diciembre: FBI incluye a “El Tarjetas” del CJNG en su lista de los diez más buscados",
-      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 16 de diciembre: FBI incluye a “El Tarjetas” del CJNG en su lista de los diez más buscados",
-      "metodo_titular": "original",
-      "fecha": "2026-12-17T00:34:08+00:00",
-      "actualizado": "2026-12-17T00:34:08+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Narcotráfico",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/16/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-16-de-diciembre-capturan-al-guacho-coordinador-operativo-de-los-rojos-del-cartel-del-golfo",
-          "fecha": "2026-12-17T00:34:08+00:00"
         }
       ]
     },
@@ -13018,30 +12791,6 @@
       ]
     },
     {
-      "id": "8a56fe975efaaaa9",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy martes de 15 diciembre: EEUU otorga otros 60 días a “El Viceroy” para negociar acuerdo de culpabilidad",
-      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy martes de 15 diciembre: EEUU otorga otros 60 días a “El Viceroy” para negociar acuerdo de culpabilidad",
-      "metodo_titular": "original",
-      "fecha": "2026-12-16T02:51:32+00:00",
-      "actualizado": "2026-12-16T02:51:32+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
-      "pais": null,
-      "temas": [
-        "Narcotráfico"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/15/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-martes-de-15-diciembre",
-          "fecha": "2026-12-16T02:51:32+00:00"
-        }
-      ]
-    },
-    {
       "id": "8b82f351ea9bb9f2",
       "medio_titular": "Infobae — RSS",
       "titular": "Takaichi pide ayuda a Trump para liberar al periodista japonés detenido en Rusia",
@@ -14173,11 +13922,12 @@
       "metodo_titular": "original",
       "fecha": "2026-12-15T04:00:00+00:00",
       "actualizado": "2026-12-16T09:06:39+00:00",
-      "categoria": "TRUE CRIME",
+      "categoria": "FICCIÓN NEGROCRIMINAL",
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Homicidios y asesinatos"
+        "Adaptaciones y pantallas",
+        "Ficción negrocriminal"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -14191,30 +13941,6 @@
           "medio": "20minutos",
           "url": "https://www.20minutos.es/cinemania/series/netflix-estreno-circulo-asesino-miniserie-hechos-reales-belen-rueda_7071898_0.html",
           "fecha": "2026-12-16T09:06:39+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8c127172ddea4f88",
-      "medio_titular": "20minutos",
-      "titular": "Guía para proteger a tus mayores de posibles fraudes",
-      "titular_original": "Guía para proteger a tus mayores de posibles fraudes",
-      "metodo_titular": "original",
-      "fecha": "2026-12-15T04:00:00+00:00",
-      "actualizado": "2026-12-15T04:00:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/bc/guia-para-proteger-tus-mayores-posibles-fraudes_7069609_5.html",
-          "fecha": "2026-12-15T04:00:00+00:00"
         }
       ]
     },
@@ -14239,31 +13965,6 @@
           "medio": "20minutos",
           "url": "https://www.20minutos.es/nacional/las-familias-atrapadas-presunta-estafa-las-autocaravanas-osito-hemos-pagado-85-000-euros-no-podemos-ni-utilizarla_7071979_0.html",
           "fecha": "2026-12-15T04:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "747410de0ebcdd21",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy lunes 14 de diciembre: alcalde de Tapilula, Chiapas, entrega a su hermano a la Fiscalía tras acusaciones de presuntas agresiones",
-      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy lunes 14 de diciembre: alcalde de Tapilula, Chiapas, entrega a su hermano a la Fiscalía tras acusaciones de presuntas agresiones",
-      "metodo_titular": "original",
-      "fecha": "2026-12-15T03:41:51+00:00",
-      "actualizado": "2026-12-15T03:41:51+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Narcotráfico",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/14/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-lunes-14-de-diciembre-yolanda-andrade-pide-a-harfuch-investigar-a-una-actriz-y-un-narco-por-casa-con-tuneles-en-bosques-de-las-lomas",
-          "fecha": "2026-12-15T03:41:51+00:00"
         }
       ]
     },
@@ -14862,7 +14563,7 @@
       "fecha": "2026-12-14T16:41:29+00:00",
       "actualizado": "2026-12-14T19:09:03+00:00",
       "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
+      "region": "MUNDO",
       "pais": null,
       "temas": [
         "Corrupción"

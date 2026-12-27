@@ -1,7 +1,31 @@
 {
-  "actualizado": "2026-12-27T18:45:01+00:00",
+  "actualizado": "2026-12-27T18:51:12+00:00",
   "total": 523,
   "noticias": [
+    {
+      "id": "2a92fccce1ee4542",
+      "medio_titular": "Infobae — RSS",
+      "titular": "A prisión el detenido por la muerte de un hombre apuñalado en Sevilla el día de Nochebuena",
+      "titular_original": "A prisión el detenido por la muerte de un hombre apuñalado en Sevilla el día de Nochebuena",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T18:46:46+00:00",
+      "actualizado": "2026-12-27T18:46:46+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/27/a-prision-el-detenido-por-la-muerte-de-un-hombre-apunalado-en-sevilla-el-dia-de-nochebuena",
+          "fecha": "2026-12-27T18:46:46+00:00"
+        }
+      ]
+    },
     {
       "id": "9acda064fe75faa9",
       "medio_titular": "Infobae — RSS",
@@ -71,30 +95,6 @@
           "medio": "Infobae — RSS",
           "url": "https://www.infobae.com/estados-unidos/2026/12/27/trump-anuncio-que-prohibira-los-envios-de-dinero-desde-estados-unidos-a-somalia-por-vinculos-con-el-terrorismo",
           "fecha": "2026-12-27T18:04:51+00:00"
-        }
-      ]
-    },
-    {
-      "id": "23431d55902f079c",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Rubén Albarrán exige frenar acusaciones ante disputa por la Alerta Amber de su hija: “No soy ningún criminal”",
-      "titular_original": "Rubén Albarrán exige frenar acusaciones ante disputa por la Alerta Amber de su hija: “No soy ningún criminal”",
-      "metodo_titular": "original",
-      "fecha": "2026-12-27T18:01:00+00:00",
-      "actualizado": "2026-12-27T18:01:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/27/ruben-albarran-exige-frenar-acusaciones-ante-disputa-por-la-alerta-amber-de-su-hija-no-soy-noy-ningun-criminal",
-          "fecha": "2026-12-27T18:01:00+00:00"
         }
       ]
     },
@@ -549,26 +549,26 @@
       ]
     },
     {
-      "id": "3797f7078bab11cf",
+      "id": "e045b11106aa09bc",
       "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 26 diciembre: vinculan a proceso a El Preciso, presunto líder de la Anti Unión Tepito",
-      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 26 diciembre: vinculan a proceso a El Preciso, presunto líder de la Anti Unión Tepito",
+      "titular": "Trece policías heridos y varios detenidos en las protestas pro-Netanyahu en Tel Aviv",
+      "titular_original": "Trece policías heridos y varios detenidos en las protestas pro-Netanyahu en Tel Aviv",
       "metodo_titular": "original",
-      "fecha": "2026-12-26T22:09:51+00:00",
-      "actualizado": "2026-12-26T22:09:51+00:00",
+      "fecha": "2026-12-26T21:46:00+00:00",
+      "actualizado": "2026-12-26T21:46:00+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
-      "pais": "MÉXICO",
+      "pais": null,
       "temas": [
-        "Narcotráfico"
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/26/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-26-diciembre-marina-asegura-12-toneladas-de-cocaina-en-chiapas-en-plena-navidad",
-          "fecha": "2026-12-26T22:09:51+00:00"
+          "url": "https://www.infobae.com/america/agencias/2026/12/26/trece-policias-heridos-y-varios-detenidos-en-las-protestas-pro-netanyahu-en-tel-aviv",
+          "fecha": "2026-12-26T21:46:00+00:00"
         }
       ]
     },
@@ -1982,8 +1982,8 @@
       "region": "EUROPA",
       "pais": null,
       "temas": [
-        "Violencia en la pareja",
-        "Homicidios y asesinatos"
+        "Homicidios y asesinatos",
+        "Violencia en la pareja"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -3512,30 +3512,6 @@
       ]
     },
     {
-      "id": "7488de88978edede",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy sábado 19 de diciembre: dictan prisión preventiva a alcaldesa de Donato Guerra, Edomex, por peculado",
-      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy sábado 19 de diciembre: dictan prisión preventiva a alcaldesa de Donato Guerra, Edomex, por peculado",
-      "metodo_titular": "original",
-      "fecha": "2026-12-19T22:09:07+00:00",
-      "actualizado": "2026-12-19T22:09:07+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Narcotráfico"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/19/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-sabado-19-de-diciembre",
-          "fecha": "2026-12-19T22:09:07+00:00"
-        }
-      ]
-    },
-    {
       "id": "43e64fde1548cf30",
       "medio_titular": "Infobae — RSS",
       "titular": "‘Pedro El Escamoso’ prepara su regreso a la televisión colombiana en 2027: esto le espera a uno de sus personajes más queridos",
@@ -3693,7 +3669,7 @@
       "fecha": "2026-12-19T18:47:59+00:00",
       "actualizado": "2026-12-19T18:47:59+00:00",
       "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
+      "region": "MUNDO",
       "pais": null,
       "temas": [
         "Ciberdelincuencia"
@@ -3887,6 +3863,30 @@
       ]
     },
     {
+      "id": "5af1bbe5c45cc42a",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Capturaron en Islas Vírgenes a K-Drian, el cantante urbano más buscado de Puerto Rico y condenado a 118 años por un doble crimen",
+      "titular_original": "Capturaron en Islas Vírgenes a K-Drian, el cantante urbano más buscado de Puerto Rico y condenado a 118 años por un doble crimen",
+      "metodo_titular": "original",
+      "fecha": "2026-12-19T13:09:33+00:00",
+      "actualizado": "2026-12-19T13:09:33+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/19/capturaron-en-islas-virgenes-a-k-drian-el-cantante-urbano-mas-buscado-de-puerto-rico-y-condenado-a-118-anos-por-un-doble-crimen",
+          "fecha": "2026-12-19T13:09:33+00:00"
+        }
+      ]
+    },
+    {
       "id": "9de8cd5f302c09a7",
       "medio_titular": "El Debate — Portada",
       "titular": "300 jamones y 189 paletas inmovilizados en Córdoba con tres detenidos por un delito contra la salud pública",
@@ -4076,30 +4076,6 @@
       ]
     },
     {
-      "id": "52eed94b79e2a66a",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 18 de diciembre: intento de asalto a cuentahabiente en Plaza Antara deja un lesionado",
-      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 18 de diciembre: intento de asalto a cuentahabiente en Plaza Antara deja un lesionado",
-      "metodo_titular": "original",
-      "fecha": "2026-12-18T22:45:05+00:00",
-      "actualizado": "2026-12-18T22:45:05+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Narcotráfico"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/18/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-18-de-diciembre",
-          "fecha": "2026-12-18T22:45:05+00:00"
-        }
-      ]
-    },
-    {
       "id": "9d3e1e9f60940250",
       "medio_titular": "Infobae — RSS",
       "titular": "Cinco acusados de asesinar a un joven de 23 años en Florida mientras intentaba escapar del bar por una puerta trasera cerrada",
@@ -4120,6 +4096,33 @@
           "medio": "Infobae — RSS",
           "url": "https://www.infobae.com/estados-unidos/2026/12/18/cinco-acusados-de-asesinar-a-un-joven-de-23-anos-en-florida-mientras-intentaba-escapar-del-bar-por-una-puerta-trasera-cerrada",
           "fecha": "2026-12-18T22:30:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "391831aa4f589c3c",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Condenaron a Luigi Mangione a 35 años de prisión por el asesinato de Brian Thompson",
+      "titular_original": "Condenaron a Luigi Mangione a 35 años de prisión por el asesinato de Brian Thompson",
+      "metodo_titular": "original",
+      "fecha": "2026-12-18T22:13:53+00:00",
+      "actualizado": "2026-12-18T22:13:53+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [
+        "luigi-mangione"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/18/condenaron-a-luigi-mangione-a-35-anos-de-prision-por-el-asesinato-de-brian-thompson",
+          "fecha": "2026-12-18T22:13:53+00:00"
         }
       ]
     },
@@ -4263,8 +4266,7 @@
       "region": "EUROPA",
       "pais": null,
       "temas": [
-        "Actualidad criminal",
-        "Investigación policial"
+        "Actualidad criminal"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -4836,30 +4838,6 @@
       ]
     },
     {
-      "id": "04ecb377e7a58dc6",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 17 de diciembre: Marlen Nieto enfrenta dos causas penales por extorsión y secuestro exprés en el Edomex",
-      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 17 de diciembre: Marlen Nieto enfrenta dos causas penales por extorsión y secuestro exprés en el Edomex",
-      "metodo_titular": "original",
-      "fecha": "2026-12-17T22:07:27+00:00",
-      "actualizado": "2026-12-17T22:07:27+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Narcotráfico"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/17/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-16-de-diciembre-el-tarjetas-se-suma-a-los-narcos-mexicanos-que-han-figurado-entre-los-10-mas-buscados-del-fbi",
-          "fecha": "2026-12-17T22:07:27+00:00"
-        }
-      ]
-    },
-    {
       "id": "095ed2185a0f4e4b",
       "medio_titular": "Infobae — RSS",
       "titular": "El Banco de la Nación de Perú suspende su plataforma digital de pagos por un ciberataque",
@@ -5321,7 +5299,7 @@
       "fecha": "2026-12-17T14:44:18+00:00",
       "actualizado": "2026-12-17T14:44:18+00:00",
       "categoria": "TRUE CRIME",
-      "region": "MUNDO",
+      "region": "ESPAÑA",
       "pais": null,
       "temas": [
         "Investigación policial"
@@ -5419,6 +5397,30 @@
           "medio": "BBC News — World",
           "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
           "fecha": "2026-12-17T14:05:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "90b93bc8208d60cc",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Salvaje crimen en San Martín: un entrenador de fútbol infantil fue asesinado a puñaladas frente a su hija",
+      "titular_original": "Salvaje crimen en San Martín: un entrenador de fútbol infantil fue asesinado a puñaladas frente a su hija",
+      "metodo_titular": "original",
+      "fecha": "2026-12-17T13:57:39+00:00",
+      "actualizado": "2026-12-17T13:57:39+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/17/salvaje-crimen-en-san-martin-un-entrenador-de-futbol-infantil-fue-asesinado-a-punaladas-frente-a-sus-hijos",
+          "fecha": "2026-12-17T13:57:39+00:00"
         }
       ]
     },
@@ -7242,31 +7244,6 @@
       ]
     },
     {
-      "id": "747410de0ebcdd21",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy lunes 14 de diciembre: alcalde de Tapilula, Chiapas, entrega a su hermano a la Fiscalía tras acusaciones de presuntas agresiones",
-      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy lunes 14 de diciembre: alcalde de Tapilula, Chiapas, entrega a su hermano a la Fiscalía tras acusaciones de presuntas agresiones",
-      "metodo_titular": "original",
-      "fecha": "2026-12-15T03:41:51+00:00",
-      "actualizado": "2026-12-15T03:41:51+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Narcotráfico",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/14/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-lunes-14-de-diciembre-yolanda-andrade-pide-a-harfuch-investigar-a-una-actriz-y-un-narco-por-casa-con-tuneles-en-bosques-de-las-lomas",
-          "fecha": "2026-12-15T03:41:51+00:00"
-        }
-      ]
-    },
-    {
       "id": "a849d1be7242a02b",
       "medio_titular": "Infobae — RSS",
       "titular": "Del Cártel de Sinaloa al Cártel del Noreste: suman cinco organizaciones criminales mexicanas designadas como terroristas por el Gobierno argentino",
@@ -7311,6 +7288,30 @@
           "medio": "Infobae — RSS",
           "url": "https://www.infobae.com/honduras/2026/12/15/corrupcion-compromete-el-desarrollo-en-honduras-advierten-organismos-economicos",
           "fecha": "2026-12-15T02:45:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d5f0c1977a7286a4",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Argentina extradita a Perú a Loco Joe, líder de la banda criminal Los Chimbotanos",
+      "titular_original": "Argentina extradita a Perú a Loco Joe, líder de la banda criminal Los Chimbotanos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-15T02:45:39+00:00",
+      "actualizado": "2026-12-15T02:45:39+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Crimen organizado"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/15/argentina-extradita-a-peru-a-loco-joe-lider-de-la-banda-criminal-los-chimbotanos",
+          "fecha": "2026-12-15T02:45:39+00:00"
         }
       ]
     },
@@ -7765,7 +7766,7 @@
       "fecha": "2026-12-14T16:41:29+00:00",
       "actualizado": "2026-12-14T19:09:03+00:00",
       "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
+      "region": "MUNDO",
       "pais": null,
       "temas": [
         "Corrupción"
