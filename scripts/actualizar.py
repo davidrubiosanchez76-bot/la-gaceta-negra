@@ -310,7 +310,7 @@ def category(text, src):
     # Un estreno o rodaje de ficción criminal no es una noticia del delito real.
     if re.search(r"\b(?:pelicula|serie|miniserie|ficcion|filme)\b", s) and (
             re.search(r"\b(?:rodaje|estren[oa]|adaptaci[oó]n|tr[aá]iler|producci[oó]n)\b", s)
-            and any(k in s for k in ("asesinat", "secuestro", "crimen", "polici",
+            and any(k in s for k in ("asesinat", "asesino", "homicid", "secuestro", "crimen", "polici",
                                      "thriller", "noir", "negra"))):
         return "FICCIÓN NEGROCRIMINAL"
     if any(w in s for w in CRIME_SCENE) or adn_forense(s):
