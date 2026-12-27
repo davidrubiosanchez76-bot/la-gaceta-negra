@@ -29,6 +29,8 @@ jobs:
     steps:
       - name: Obtener repositorio
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
@@ -88,5 +90,7 @@ jobs:
           git add data/noticias.json archivo/
           if ! git diff --cached --quiet; then
             git commit -m "Actualización automática de La Gaceta"
-            git push
+            # La rama puede avanzar mientras se recopilan RSS. Rebasar sin forzar.
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
