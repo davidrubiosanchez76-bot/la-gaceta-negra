@@ -1,7 +1,526 @@
 {
   "mes": "2026-12",
-  "total": 1052,
+  "total": 1074,
   "noticias": [
+    {
+      "id": "c3f679526803fe58",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Detenida en Pontevedra la mujer de un guardia civil acusada de apuñalar a su marido y dejarlo gravemente herido en la vivienda familiar",
+      "titular_original": "Detenida en Pontevedra la mujer de un guardia civil acusada de apuñalar a su marido y dejarlo gravemente herido en la vivienda familiar",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T14:35:49+00:00",
+      "actualizado": "2026-12-27T14:35:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Violencia en la pareja",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/2026/12/27/detenida-en-pontevedra-la-mujer-de-un-guardia-civil-acusada-de-apunalar-a-su-marido-y-dejarlo-gravemente-herido-en-la-vivienda-familiar",
+          "fecha": "2026-12-27T14:35:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6f5f7ab283ab1523",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Muere la pianista Rosa Capilla como consecuencia de las heridas de un robo con violencia",
+      "titular_original": "Muere la pianista Rosa Capilla como consecuencia de las heridas de un robo con violencia",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T14:30:38+00:00",
+      "actualizado": "2026-12-27T14:30:38+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Robos y atracos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/27/muere-la-pianista-rosa-capilla-como-consecuencia-de-las-heridas-de-un-robo-con-violencia",
+          "fecha": "2026-12-27T14:30:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5b6759c9cff06ff0",
+      "medio_titular": "Infobae — RSS",
+      "titular": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 27  diciembre: bebé sobreviviente de explosión en la GAM es trasladada a hospital especializado",
+      "titular_original": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 27  diciembre: bebé sobreviviente de explosión en la GAM es trasladada a hospital especializado",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T14:20:31+00:00",
+      "actualizado": "2026-12-27T14:20:31+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/27/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-27-diciembre-bebe-sobreviviente-de-explosion-en-la-gam-es-trasladada-a-hospital-especializado",
+          "fecha": "2026-12-27T14:20:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "04c188a468944049",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Detenida la mujer del guardia civil apuñalado en Poio (Pontevedra)",
+      "titular_original": "Detenida la mujer del guardia civil apuñalado en Poio (Pontevedra)",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T14:01:43+00:00",
+      "actualizado": "2026-12-27T14:01:43+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/27/detenida-la-mujer-del-guardia-civil-apunalado-en-poio-pontevedra",
+          "fecha": "2026-12-27T14:01:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f0f2c5843dcd3c01",
+      "medio_titular": "Infobae — RSS",
+      "titular": "El Gobierno camerunés confirma 20 muertos en la estampida previa al concierto de un rapero",
+      "titular_original": "El Gobierno camerunés confirma 20 muertos en la estampida previa al concierto de un rapero",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T14:01:09+00:00",
+      "actualizado": "2026-12-27T14:01:09+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/27/el-gobierno-camerunes-confirma-20-muertos-en-la-estampida-previa-al-concierto-de-un-rapero",
+          "fecha": "2026-12-27T14:01:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "861708975a15c97e",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Asesinaron de una puñalada a un futbolista en Salta e investigan si fue un robo",
+      "titular_original": "Asesinaron de una puñalada a un futbolista en Salta e investigan si fue un robo",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T13:57:13+00:00",
+      "actualizado": "2026-12-27T13:57:13+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Robos y atracos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/27/asesinaron-de-una-punalada-a-un-joven-durante-una-pelea-en-salta-y-hay-un-detenido",
+          "fecha": "2026-12-27T13:57:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0309b8d3f796bdce",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Detenido por agredir a un policía local cuando este trataba de identificarlo tras cometer una infracción",
+      "titular_original": "Detenido por agredir a un policía local cuando este trataba de identificarlo tras cometer una infracción",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T13:31:16+00:00",
+      "actualizado": "2026-12-27T13:31:16+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/27/detenido-por-agredir-a-un-policia-local-cuando-este-trataba-de-identificarlo-tras-cometer-una-infraccion",
+          "fecha": "2026-12-27T13:31:16+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c15f7a5277e241fd",
+      "medio_titular": "Infobae — RSS",
+      "titular": "La escalada del crimen organizado amenaza a la fuerza pública y a la sociedad en Bolivia",
+      "titular_original": "La escalada del crimen organizado amenaza a la fuerza pública y a la sociedad en Bolivia",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T13:16:59+00:00",
+      "actualizado": "2026-12-27T13:16:59+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Crimen organizado"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/27/la-escalada-del-crimen-organizado-amenaza-a-la-fuerza-publica-y-a-la-sociedad-en-bolivia",
+          "fecha": "2026-12-27T13:16:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0d74d0d0495b5bce",
+      "medio_titular": "20minutos",
+      "titular": "Detenido un hombre en Teruel por captar a menores en redes con falsas ofertas de modelaje para obtener imágenes sexuales",
+      "titular_original": "Detenido un hombre en Teruel por captar a menores en redes con falsas ofertas de modelaje para obtener imágenes sexuales",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T10:27:22+00:00",
+      "actualizado": "2026-12-27T10:27:22+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/aragon/teruel/detenido-un-hombre-teruel-por-captar-menores-redes-con-falsas-ofertas-modelaje-para-obtener-imagenes-sexuales_7078018_0.html",
+          "fecha": "2026-12-27T10:27:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8bcafbc20b569f8a",
+      "medio_titular": "20minutos",
+      "titular": "Detenido por intentar apuñalar a un hombre para robarle el móvil en una fiesta",
+      "titular_original": "Detenido por intentar apuñalar a un hombre para robarle el móvil en una fiesta",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T10:12:33+00:00",
+      "actualizado": "2026-12-27T10:12:33+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/baleares/detenido-por-intentar-apunalar-un-hombre-para-robarle-movil-una-fiesta-palma_7078015_0.html",
+          "fecha": "2026-12-27T10:12:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "df0d50217cb10f2d",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Al menos nueve mujeres muertas en una estampida en Camerún antes del concierto de un rapero",
+      "titular_original": "Al menos nueve mujeres muertas en una estampida en Camerún antes del concierto de un rapero",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T09:31:51+00:00",
+      "actualizado": "2026-12-27T09:31:51+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/internacional/20261227/menos-nueve-mujeres-muertas-estampida-camerun-antes-concierto-rapero_495581.html",
+          "fecha": "2026-12-27T09:31:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e0d077cef2e61695",
+      "medio_titular": "Europa Press — España",
+      "titular": "La lucha contra el yihadismo marca récord en 2026 con 125 detenidos, nueve de ellos menores de edad",
+      "titular_original": "La lucha contra el yihadismo marca récord en 2026 con 125 detenidos, nueve de ellos menores de edad",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T09:29:51+00:00",
+      "actualizado": "2026-12-27T12:30:50+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial",
+        "Terrorismo y extremismo"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — España",
+          "url": "https://www.europapress.es/nacional/noticia-lucha-contra-yihadismo-marca-record-2026-125-detenidos-nueve-ellos-menores-edad-20261227102951.html",
+          "fecha": "2026-12-27T09:29:51+00:00"
+        },
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/nacional/lucha-contra-yihadismo-espana-marca-record-2026-con-125-detenidos-nueve-ellos-menores-edad_7078050_0.html",
+          "fecha": "2026-12-27T12:30:50+00:00"
+        },
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/2026-12-27/lucha-yihadismo-record-detenidos",
+          "fecha": "2026-12-27T10:57:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "01f6ae44d8d6314e",
+      "medio_titular": "20minutos",
+      "titular": "Tres detenidos en Barcelona y Alicante por cometer estafas con apuestas deportivas",
+      "titular_original": "Tres detenidos en Barcelona y Alicante por cometer estafas con apuestas deportivas",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T08:47:32+00:00",
+      "actualizado": "2026-12-27T08:47:32+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Estafas y fraudes",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/nacional/tres-detenidos-barcelona-alicante-por-cometer-estafas-con-apuestas-deportivas_7077997_0.html",
+          "fecha": "2026-12-27T08:47:32+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ed0e1dd989dc3c09",
+      "medio_titular": "elDiario.es",
+      "titular": "Acceden al canal de Telegram oficial de la Ertzaintza y del Departamento de Seguridad para publicar una estafa",
+      "titular_original": "Acceden al canal de Telegram oficial de la Ertzaintza y del Departamento de Seguridad para publicar una estafa",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T08:39:41+00:00",
+      "actualizado": "2026-12-27T08:39:41+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/euskadi/acceden-canal-telegram-oficial-ertzaintza-departamento-seguridad-publicar-estafa-informatica_1_13760297.html",
+          "fecha": "2026-12-27T08:39:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "653da6d3bb027c42",
+      "medio_titular": "elDiario.es",
+      "titular": "Hizbulá confirma el asesinato de su jefe del Estado Mayor y levanta el bloqueo del aeropuerto de Beirut",
+      "titular_original": "Hizbulá confirma el asesinato de su jefe del Estado Mayor y levanta el bloqueo del aeropuerto de Beirut",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T07:46:04+00:00",
+      "actualizado": "2026-12-27T07:46:04+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/internacional/hizbula-confirma-asesinato-jefe-mayor-levanta-bloqueos-libano_1_13760282.html",
+          "fecha": "2026-12-27T07:46:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5c55b8d78d6a021a",
+      "medio_titular": "20minutos",
+      "titular": "Del crimen de Sueca al asesinato del cirujano Aslani: cinco casos de la crónica negra española",
+      "titular_original": "Del crimen de Sueca al asesinato del cirujano Aslani: cinco casos de la crónica negra española",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T07:44:48+00:00",
+      "actualizado": "2026-12-27T07:44:48+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/nacional/crimen-sueca-asesinato-cirujano-aslani-cinco-casos-cronica-negra-espanola-2026_7077981_0.html",
+          "fecha": "2026-12-27T07:44:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "28f792ce22c8bf90",
+      "medio_titular": "20minutos",
+      "titular": "Madrid reforzará su escudo digital ante los ciberataques y trabajará en acelerar parches de seguridad para adelantarse a los hackers",
+      "titular_original": "Madrid reforzará su escudo digital ante los ciberataques y trabajará en acelerar parches de seguridad para adelantarse a los hackers",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T07:20:20+00:00",
+      "actualizado": "2026-12-27T07:20:20+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/madrid/madrid-reforzara-su-escudo-digital-ante-los-ciberataques-trabajara-acelerar-parches-seguridad-para-adelantarse-los-hackers_7077391_0.html",
+          "fecha": "2026-12-27T07:20:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f04b66ae72ec0285",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "Hezbolá suspende el bloqueo del aeropuerto de Beirut por el funeral del jefe militar asesinado por Israel",
+      "titular_original": "Hezbolá suspende el bloqueo del aeropuerto de Beirut por el funeral del jefe militar asesinado por Israel",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T06:43:59+00:00",
+      "actualizado": "2026-12-27T06:43:59+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-hezbola-suspende-bloqueo-aeropuerto-beirut-funeral-jefe-militar-asesinado-israel-20261227074359.html",
+          "fecha": "2026-12-27T06:43:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f42b94cb8470a15b",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Las protestas en Tel Aviv contra Eisenkot se saldan con 31 policías heridos y un centenar de detenidos",
+      "titular_original": "Las protestas en Tel Aviv contra Eisenkot se saldan con 31 policías heridos y un centenar de detenidos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T05:11:13+00:00",
+      "actualizado": "2026-12-27T05:11:13+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/internacional/20261227/protestas-tel-aviv-contra-eisenkot-saldan-31-policias-heridos-centenar-detenidos_495564.html",
+          "fecha": "2026-12-27T05:11:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "75b5415dca1e796c",
+      "medio_titular": "20minutos",
+      "titular": "El descuido que puede facilitar un ciberataque y exponer tu información privada sin que te des cuenta",
+      "titular_original": "El descuido que puede facilitar un ciberataque y exponer tu información privada sin que te des cuenta",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T05:01:00+00:00",
+      "actualizado": "2026-12-27T05:01:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/ciberseguridad/descuido-habitual-facilitar-ciberataque-exponer-informacion-privada_7077240_0.html",
+          "fecha": "2026-12-27T05:01:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7ed35365d9c38933",
+      "medio_titular": "20minutos",
+      "titular": "En plena oleada de ciberataques, el dinero puede ser lo menos valioso de un banco",
+      "titular_original": "En plena oleada de ciberataques, el dinero puede ser lo menos valioso de un banco",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T04:00:00+00:00",
+      "actualizado": "2026-12-27T04:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/plena-oleada-ciberataques-dinero-puede-ser-menos-valioso-un-banco_7077549_0.html",
+          "fecha": "2026-12-27T04:00:00+00:00"
+        }
+      ]
+    },
     {
       "id": "eecb2cf50aea20ba",
       "medio_titular": "Infobae — RSS",
@@ -95,6 +614,30 @@
           "medio": "Infobae — RSS",
           "url": "https://www.infobae.com/america/agencias/2026/12/26/trece-policias-heridos-y-varios-detenidos-en-las-protestas-pro-netanyahu-en-tel-aviv",
           "fecha": "2026-12-26T21:46:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d5bf05ab479387c3",
+      "medio_titular": "elDiario.es",
+      "titular": "La ola de ciberataques desborda el \"escudo digital\" del Gobierno",
+      "titular_original": "La ola de ciberataques desborda el \"escudo digital\" del Gobierno",
+      "metodo_titular": "original",
+      "fecha": "2026-12-26T20:29:35+00:00",
+      "actualizado": "2026-12-26T20:29:35+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/tecnologia/ola-ciberataques-desborda-escudo-digital-gobierno_1_13757653.html",
+          "fecha": "2026-12-26T20:29:35+00:00"
         }
       ]
     },
