@@ -154,3 +154,5 @@ La limpieza elimina también los archivos mensuales que hayan quedado vacíos. A
 - Geografía: amplía el reconocimiento de países de América Latina y de Canadá, Australia, India y Japón, prefiriendo un país explícito a una ciudad homónima. No atribuye el país del periódico al país del hecho salvo canales inequívocamente nacionales.
 - Se preserva en todo momento el tope de 750 True Crime ordinarias, junto con la protección de expedientes y la conservación de Crime Scene/Ficción.
 - Respaldo previo a la ejecución: `respaldo-antes-ajustes-calidad-2026-12-27`.
+
+**Rectificación de compatibilidad (27/12/2026):** Argos Translate 1.11.0 no implementa `ARGOS_CHUNK_TYPE=NONE` pese a documentarse en la rama de desarrollo posterior. Se cambia al modo `MINISBD`, compatible con la versión instalada, conservando el ensayo real de traducción antes de publicar.
