@@ -1,7 +1,665 @@
 {
   "mes": "2026-12",
-  "total": 809,
+  "total": 817,
   "noticias": [
+    {
+      "id": "6c3fff14eb656420",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Yahir Acuña, alcalde de Sincelejo capturado por presunta corrupción, fue internado nuevamente en un hospital: alegó fuertes dolores lumbares",
+      "titular_original": "Yahir Acuña, alcalde de Sincelejo capturado por presunta corrupción, fue internado nuevamente en un hospital: alegó fuertes dolores lumbares",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T17:46:25+00:00",
+      "actualizado": "2026-12-28T17:46:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/colombia/2026/12/28/yahir-acuna-alcalde-de-sincelejo-capturado-por-presunta-corrupcion-fue-internado-nuevamente-en-un-hospital-alego-fuertes-dolores-lumbares",
+          "fecha": "2026-12-28T17:46:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e20a0bc31e39a69f",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Familias de desaparecidos en México viven la Navidad entre el dolor y el acompañamiento",
+      "titular_original": "Familias de desaparecidos en México viven la Navidad entre el dolor y el acompañamiento",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T17:45:31+00:00",
+      "actualizado": "2026-12-28T17:45:31+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/28/familias-de-desaparecidos-en-mexico-viven-la-navidad-entre-el-dolor-y-el-acompanamiento",
+          "fecha": "2026-12-28T17:45:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cd3cdaef13d6696b",
+      "medio_titular": "20minutos",
+      "titular": "Las webs de 'Nature', una de las referencias científicas, sufren un ciberataque y se quedan fuera de servicio",
+      "titular_original": "Las webs de 'Nature', una de las referencias científicas, sufren un ciberataque y se quedan fuera de servicio",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T17:42:34+00:00",
+      "actualizado": "2026-12-28T17:42:34+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/ciberseguridad/las-webs-nature-mayores-referencias-cientificas-sufren-ciberataque-permanecen-fuera-servicio_7078474_0.html",
+          "fecha": "2026-12-28T17:42:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b386eb2144c1d6c6",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Día de los Inocentes 2026: cómo distinguir una broma de una estafa por internet",
+      "titular_original": "Día de los Inocentes 2026: cómo distinguir una broma de una estafa por internet",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T17:32:23+00:00",
+      "actualizado": "2026-12-28T17:32:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/tecno/2026/12/28/dia-de-los-inocentes-2026-como-distinguir-una-broma-de-una-estafa-por-internet",
+          "fecha": "2026-12-28T17:32:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c858fce2ea27a1cc",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "La Guardia Civil detiene a un hombre de 52 años por la desaparición en octubre de un vecino de un pueblo de Badajoz",
+      "titular_original": "La Guardia Civil detiene a un hombre de 52 años por la desaparición en octubre de un vecino de un pueblo de Badajoz",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T17:27:35+00:00",
+      "actualizado": "2026-12-28T17:27:35+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Desapariciones",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/extremadura/2026/12/28/6b328e05e4d4d8c64c8b4587.html",
+          "fecha": "2026-12-28T17:27:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "056f0bb89010b165",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Reabren la investigación del asesinato de Pasolini más de medio siglo después de su muerte",
+      "titular_original": "Reabren la investigación del asesinato de Pasolini más de medio siglo después de su muerte",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T17:14:43+00:00",
+      "actualizado": "2026-12-28T17:14:43+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/cultura/20261228/reabren-investigacion-asesinato-pasolini-medio-siglo-despues-muerte_496094.html",
+          "fecha": "2026-12-28T17:14:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a112bc90609a8d67",
+      "medio_titular": "20minutos",
+      "titular": "Arrestado un hombre por la desaparición de un vecino en el municipio pacense de Ribera del Fresno",
+      "titular_original": "Arrestado un hombre por la desaparición de un vecino en el municipio pacense de Ribera del Fresno",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T16:44:55+00:00",
+      "actualizado": "2026-12-28T16:44:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/extremadura/badajoz/guardia-civil-detiene-un-hombre-por-desaparicion-un-vecino-municipio-pacense-ribera-fresno_7078442_0.html",
+          "fecha": "2026-12-28T16:44:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "08329f0b434a1572",
+      "medio_titular": "20minutos",
+      "titular": "Detenido un hombre por engañar a varias personas con la 'estafa del amor' en varias zonas de Lugo",
+      "titular_original": "Detenido un hombre por engañar a varias personas con la 'estafa del amor' en varias zonas de Lugo",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T16:27:49+00:00",
+      "actualizado": "2026-12-28T16:27:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/galicia/lugo/guardia-civil-detiene-un-hombre-lugo-por-enganar-varias-personas-con-estafa-amor-suplantar-identidades_7078443_0.html",
+          "fecha": "2026-12-28T16:27:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a0bd0aa753c5f1a5",
+      "medio_titular": "The Guardian — World",
+      "titular": "Dos arrestados después de que el hombre y la adolescente mueren en jetski incidente en la playa de Melbourne",
+      "titular_original": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-28T16:16:31+00:00",
+      "actualizado": "2026-12-28T16:16:31+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "AUSTRALIA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
+          "fecha": "2026-12-28T16:16:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "714d94a626e5763d",
+      "medio_titular": "20minutos",
+      "titular": "Detenido un hombre por apuñalar a otro tras una discusión por la pelea entre dos perros en Granada",
+      "titular_original": "Detenido un hombre por apuñalar a otro tras una discusión por la pelea entre dos perros en Granada",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T16:16:20+00:00",
+      "actualizado": "2026-12-28T16:16:20+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/granada/detenido-un-hombre-por-apunalar-otro-tras-una-discusion-por-pelea-entre-dos-perros-sueltos-granada_7078433_0.html",
+          "fecha": "2026-12-28T16:16:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f92b31e4d135ea1b",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Nuevo varapalo al exjuez Garzón: el Supremo rechaza revisar su condena por prevaricar",
+      "titular_original": "Nuevo varapalo al exjuez Garzón: el Supremo rechaza revisar su condena por prevaricar",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T16:00:43+00:00",
+      "actualizado": "2026-12-28T16:00:43+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/20261228/nuevo-varapalo-exjuez-garzon-supremo-rechaza-revisar-condena-prevaricar_496052.html",
+          "fecha": "2026-12-28T16:00:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "240f29be23b78aaf",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Feijóo pide a Trump «respeto al Derecho internacional» mientras Abascal apoya «cualquier acción» en Cuba que ponga fin a la «dictadura criminal»",
+      "titular_original": "Feijóo pide a Trump «respeto al Derecho internacional» mientras Abascal apoya «cualquier acción» en Cuba que ponga fin a la «dictadura criminal»",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T13:34:42+00:00",
+      "actualizado": "2026-12-28T13:34:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "CUBA",
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/feijoo-pide-trump-contencion-respeto-derecho-internacional-mientras-abascal-apoya-cualquier-accion-que-ponga-fin-dictadura-criminal-21479838",
+          "fecha": "2026-12-28T13:34:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f79f9ab5ffde2af5",
+      "medio_titular": "20minutos",
+      "titular": "La empresa de alarmas ADT pide a sus clientes en España que cambien sus claves tras un ciberataque",
+      "titular_original": "La empresa de alarmas ADT pide a sus clientes en España que cambien sus claves tras un ciberataque",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T13:03:38+00:00",
+      "actualizado": "2026-12-28T13:03:38+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/ciberseguridad/empresa-alarmas-adt-pide-clientes-espana-cambien-claves-tras-ciberataque_7078226_0.html",
+          "fecha": "2026-12-28T13:03:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "432760914cef35f1",
+      "medio_titular": "20minutos",
+      "titular": "Cuba detiene al opositor Cuesta Morúa horas después de los ataques de Estados Unidos sobre la isla",
+      "titular_original": "Cuba detiene al opositor Cuesta Morúa horas después de los ataques de Estados Unidos sobre la isla",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T12:56:31+00:00",
+      "actualizado": "2026-12-28T16:51:22+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/cuba-detiene-opositor-cuesta-morua-horas-despues-los-ataques-estados-unidos-sobre-isla_7078347_0.html",
+          "fecha": "2026-12-28T12:56:31+00:00"
+        },
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/internacional/20261228/cuba-detiene-lider-opositor-cuesta-morua-horas-despues-ataques-eeuu_496081.html",
+          "fecha": "2026-12-28T16:51:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7a5de04598610402",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "La Policía busca a José María Iglesias, el hombre de 74 años desaparecido en Salamanca",
+      "titular_original": "La Policía busca a José María Iglesias, el hombre de 74 años desaparecido en Salamanca",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T12:56:26+00:00",
+      "actualizado": "2026-12-28T12:56:26+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Desapariciones",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/28/6b325871fdddffda588b4590.html",
+          "fecha": "2026-12-28T12:56:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e64d3a33456269c8",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Abascal apoya «cualquier acción» de EEUU que ponga fin a la «dictadura criminal» que sufre el pueblo cubano",
+      "titular_original": "Abascal apoya «cualquier acción» de EEUU que ponga fin a la «dictadura criminal» que sufre el pueblo cubano",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T11:53:23+00:00",
+      "actualizado": "2026-12-28T11:53:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/abascal-apoya-cualquier-accion-eeuu-que-ponga-fin-dictadura-criminal-que-sufre-pueblo-cubano-21478674",
+          "fecha": "2026-12-28T11:53:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0254ea84c0c0df01",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Tres detenidos y 4 toneladas de cobre recuperados tras su robo en instalaciones ferroviarias de Villarrobledo",
+      "titular_original": "Tres detenidos y 4 toneladas de cobre recuperados tras su robo en instalaciones ferroviarias de Villarrobledo",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T11:36:34+00:00",
+      "actualizado": "2026-12-28T11:36:34+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Robos y atracos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/castilla-la-mancha/20261228/tres-detenidos-4-toneladas-cobre-recuperados-robo-instalaciones-ferroviarias-villarrobledo_495882.html",
+          "fecha": "2026-12-28T11:36:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2b64e0824864316d",
+      "medio_titular": "ANSA — English",
+      "titular": "Ganador de cinco veces Palio encontró muerto en 45, posible suicidio",
+      "titular_original": "Five-time Palio winner found dead at 45, possible suicide",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-28T11:25:19+00:00",
+      "actualizado": "2026-12-28T11:25:19+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "ANSA — English",
+          "url": "https://www.ansa.it/english/news/lifestyle/arts/2026/12/28/five-time-palio-winner-found-dead-at-45-possible-suicide_44fdbce5-7c94-45f9-80e0-4d1e1b07e3cc.html",
+          "fecha": "2026-12-28T11:25:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "eeda52add8da16f4",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "El líder de Adelante Andalucía arremete contra Trump: «Su régimen criminal quiere convertirla en su colonia»",
+      "titular_original": "El líder de Adelante Andalucía arremete contra Trump: «Su régimen criminal quiere convertirla en su colonia»",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T11:16:53+00:00",
+      "actualizado": "2026-12-28T11:16:53+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/andalucia/lider-adelante-andalucia-arremete-contra-trump-regimen-criminal-quiere-convertirla-colonia-21478410",
+          "fecha": "2026-12-28T11:16:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4c4f1db1b55adca1",
+      "medio_titular": "ANSA — English",
+      "titular": "Mujer encontrada muerta en un Milan B plagaB, hombre detenido por presunto femicidio",
+      "titular_original": "Woman found dead in a Milan B&B, man held for suspected femicide",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-28T10:33:01+00:00",
+      "actualizado": "2026-12-28T10:33:01+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "ITALIA",
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "ANSA — English",
+          "url": "https://www.ansa.it/english/news/general_news/2026/12/28/woman-found-dead-in-a-milan-bb-man-held-for-suspected-femicide_05856c4d-a80c-4549-b02a-9e062b438329.html",
+          "fecha": "2026-12-28T10:33:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fcb2c4b03bcd8370",
+      "medio_titular": "20minutos",
+      "titular": "Detienen a un hombre por robar a mujeres mayores en menos de dos horas en un mercadillo de Alicante",
+      "titular_original": "Detienen a un hombre por robar a mujeres mayores en menos de dos horas en un mercadillo de Alicante",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T10:04:42+00:00",
+      "actualizado": "2026-12-28T10:04:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/comunidad-valenciana/alicante/detienen-un-hombre-por-robar-seis-mujeres-mayores-menos-dos-horas-mercadillo-alicantino-callosa-segura_7078238_0.html",
+          "fecha": "2026-12-28T10:04:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "da6eab9a49f67e8d",
+      "medio_titular": "El Debate — Portada",
+      "titular": "La extrema izquierda española acusa a Trump de «terrorismo» por Cuba y el PSOE se aferra al «no a la guerra»",
+      "titular_original": "La extrema izquierda española acusa a Trump de «terrorismo» por Cuba y el PSOE se aferra al «no a la guerra»",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T09:57:52+00:00",
+      "actualizado": "2026-12-28T09:57:52+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "CUBA",
+      "temas": [
+        "Terrorismo y extremismo"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/20261228/extrema-izquierda-espanola-acusa-trump-terrorismo-cuba-psoe-aferra-no-guerra_495795.html",
+          "fecha": "2026-12-28T09:57:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b0b6904433218ee6",
+      "medio_titular": "elDiario.es",
+      "titular": "El 'apagón' digital de la DGT por un ciberataque paraliza la entrega de vehículos",
+      "titular_original": "El 'apagón' digital de la DGT por un ciberataque paraliza la entrega de vehículos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T09:33:37+00:00",
+      "actualizado": "2026-12-28T09:33:37+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/motor/tecnologia/apagon-digital-dgt-ciberataque-paraliza-entrega-vehiculos_1_13761320.html",
+          "fecha": "2026-12-28T09:33:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fc0a0a38b0ee6f0a",
+      "medio_titular": "20minutos",
+      "titular": "Marcelino Medina, embajador de Cuba en España, tilda de \"acción criminal e ilegal\" el ataque de Estados Unidos contra la isla",
+      "titular_original": "Marcelino Medina, embajador de Cuba en España, tilda de \"acción criminal e ilegal\" el ataque de Estados Unidos contra la isla",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T08:11:08+00:00",
+      "actualizado": "2026-12-28T08:11:08+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/nacional/embajador-cuba-espana-tilda-accion-criminal-ilegal-ataque-anunciado-por-trump_7078188_0.html",
+          "fecha": "2026-12-28T08:11:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8c123aa8829d9e4e",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Detenida la mujer del guardia civil que apareció apuñalado e inconsciente en Pontevedra",
+      "titular_original": "Detenida la mujer del guardia civil que apareció apuñalado e inconsciente en Pontevedra",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T07:38:46+00:00",
+      "actualizado": "2026-12-28T07:38:46+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/galicia/20261228/detenida-mujer-guardia-civil-aparecio-apunalado-e-inconsciente-puente-pontevedra_495760.html",
+          "fecha": "2026-12-28T07:38:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "820e12decf14be69",
+      "medio_titular": "20minutos",
+      "titular": "NACEX alerta de un ciberataque que ha podido exponer los DNI y las direcciones de sus clientes",
+      "titular_original": "NACEX alerta de un ciberataque que ha podido exponer los DNI y las direcciones de sus clientes",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T07:30:16+00:00",
+      "actualizado": "2026-12-28T07:30:16+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/ciberseguridad/nacex-alerta-ciberataque-ha-podido-exponer-dni-direcciones-clientes_7078169_0.html",
+          "fecha": "2026-12-28T07:30:16+00:00"
+        }
+      ]
+    },
+    {
+      "id": "49a297fc21efc803",
+      "medio_titular": "BBC News — World",
+      "titular": "Japón ejecuta hombre que apuñaló a 19 personas en un hogar de cuidado",
+      "titular_original": "Japan executes man who stabbed 19 people in a care home",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-28T07:15:27+00:00",
+      "actualizado": "2026-12-28T07:15:27+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "JAPÓN",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-28T07:15:27+00:00"
+        }
+      ]
+    },
     {
       "id": "470247603ef9fbbc",
       "medio_titular": "Infobae — RSS",
@@ -76,6 +734,30 @@
           "medio": "Infobae — RSS",
           "url": "https://www.infobae.com/tecno/2026/12/27/estafan-a-seguidores-de-rawayana-con-entradas-falsas-y-consiguen-mas-de-12000-dolares-en-criptomonedas",
           "fecha": "2026-12-27T22:05:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "063268d06c2ebb7a",
+      "medio_titular": "elDiario.es",
+      "titular": "Un dossier del PP sobre corrupción, los líos de su entorno y la guerra interna complican la candidatura de Pérez Llorca a la Generalitat",
+      "titular_original": "Un dossier del PP sobre corrupción, los líos de su entorno y la guerra interna complican la candidatura de Pérez Llorca a la Generalitat",
+      "metodo_titular": "original",
+      "fecha": "2026-12-27T20:56:49+00:00",
+      "actualizado": "2026-12-27T20:56:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/comunitat-valenciana/politica/dossier-pp-corrupcion-lios-entorno-guerra-interna-complican-candidatura-perez-llorca-generalitat_1_13755759.html",
+          "fecha": "2026-12-27T20:56:49+00:00"
         }
       ]
     },
@@ -683,8 +1365,8 @@
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
-        "Investigación policial",
-        "Terrorismo y extremismo"
+        "Terrorismo y extremismo",
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -1541,8 +2223,8 @@
       "region": "ESPAÑA",
       "pais": "ESPAÑA",
       "temas": [
-        "Investigación policial",
-        "Robos y atracos"
+        "Robos y atracos",
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -1864,8 +2546,8 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Corrupción",
         "Estafas y fraudes",
+        "Corrupción",
         "Juicios"
       ],
       "expedientes": [],
@@ -2719,8 +3401,8 @@
       "region": "ESPAÑA",
       "pais": "ESPAÑA",
       "temas": [
-        "Investigación policial",
-        "Terrorismo y extremismo"
+        "Terrorismo y extremismo",
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -3431,8 +4113,8 @@
       "region": "ESPAÑA",
       "pais": "ESPAÑA",
       "temas": [
-        "Ciberdelincuencia",
-        "Estafas y fraudes"
+        "Estafas y fraudes",
+        "Ciberdelincuencia"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -3651,8 +4333,8 @@
       "region": "EUROPA",
       "pais": null,
       "temas": [
-        "Homicidios y asesinatos",
-        "Violencia en la pareja"
+        "Violencia en la pareja",
+        "Homicidios y asesinatos"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -19169,490 +19851,6 @@
           "medio": "20minutos",
           "url": "https://www.20minutos.es/comunidad-valenciana/valencia/prision-los-tres-detenidos-por-crimen-hombre-que-defendio-una-joven-que-habian-agredido-sexualmente_7070910_0.html",
           "fecha": "2026-12-08T21:05:48+00:00"
-        }
-      ]
-    },
-    {
-      "id": "830578a3ba8fb906",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "Prisión sin fianza para los tres detenidos por la muerte de José Vicente en Valencia al intentar defender a una joven de una agresión sexual",
-      "titular_original": "Prisión sin fianza para los tres detenidos por la muerte de José Vicente en Valencia al intentar defender a una joven de una agresión sexual",
-      "metodo_titular": "original",
-      "fecha": "2026-12-08T20:16:36+00:00",
-      "actualizado": "2026-12-08T20:16:36+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Agresiones sexuales",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/08/6b18624ae85eceaf368b4584.html",
-          "fecha": "2026-12-08T20:16:36+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1b8e40f86cc8f422",
-      "medio_titular": "Infobae — RSS",
-      "titular": "‘Bruno Mars The Romantic Tour’ en CDMX deja 14 detenidos por reventa de boletos y robo de celulares",
-      "titular_original": "‘Bruno Mars The Romantic Tour’ en CDMX deja 14 detenidos por reventa de boletos y robo de celulares",
-      "metodo_titular": "original",
-      "fecha": "2026-12-08T19:23:39+00:00",
-      "actualizado": "2026-12-08T19:23:39+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Robos y atracos",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/08/bruno-mars-the-romantic-tour-en-cdmx-deja-14-detenidos-por-reventa-de-boletos-y-robo-de-celulares",
-          "fecha": "2026-12-08T19:23:39+00:00"
-        }
-      ]
-    },
-    {
-      "id": "30f45ba05e8410a0",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Hallan muerta a la turista argentina desaparecida en un cerro de la Patagonia",
-      "titular_original": "Hallan muerta a la turista argentina desaparecida en un cerro de la Patagonia",
-      "metodo_titular": "original",
-      "fecha": "2026-12-08T19:17:20+00:00",
-      "actualizado": "2026-12-08T19:17:20+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "ARGENTINA",
-      "temas": [
-        "Desapariciones"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/agencias/2026/12/08/hallan-muerta-a-la-turista-argentina-desaparecida-en-un-cerro-de-la-patagonia",
-          "fecha": "2026-12-08T19:17:20+00:00"
-        }
-      ]
-    },
-    {
-      "id": "75ab043e6ec7947a",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Encontraron el cuerpo sin vida de Romina Soledad Lescano Díaz, la turista desaparecida en El Calafate",
-      "titular_original": "Encontraron el cuerpo sin vida de Romina Soledad Lescano Díaz, la turista desaparecida en El Calafate",
-      "metodo_titular": "original",
-      "fecha": "2026-12-08T19:05:15+00:00",
-      "actualizado": "2026-12-08T19:05:15+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Desapariciones"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/sociedad/policiales/2026/12/08/encontraron-muerta-a-la-turista-de-38-anos-que-habia-desaparecido-en-el-calafate",
-          "fecha": "2026-12-08T19:05:15+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2b7a3a80a1b0e56a",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Regidora de Tenango del Valle detenida en Operación Enjambre se decía “comadre” de “El Fresa”, líder de la Familia Michoacana",
-      "titular_original": "Regidora de Tenango del Valle detenida en Operación Enjambre se decía “comadre” de “El Fresa”, líder de la Familia Michoacana",
-      "metodo_titular": "original",
-      "fecha": "2026-12-08T19:01:10+00:00",
-      "actualizado": "2026-12-08T19:01:10+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/08/regidora-de-tenango-del-valle-detenida-en-operacion-enjambre-se-decia-comadre-de-el-fresa-lider-la-familia-michoacana",
-          "fecha": "2026-12-08T19:01:10+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9c857523a902980a",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Bolivia pide la extradición a Brasil de una exministra acusada de corrupción",
-      "titular_original": "Bolivia pide la extradición a Brasil de una exministra acusada de corrupción",
-      "metodo_titular": "original",
-      "fecha": "2026-12-08T18:48:19+00:00",
-      "actualizado": "2026-12-08T18:48:19+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Corrupción"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/agencias/2026/12/08/bolivia-pide-la-extradicion-a-brasil-de-una-exministra-acusada-de-corrupcion",
-          "fecha": "2026-12-08T18:48:19+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7ea9066e59362dbf",
-      "medio_titular": "The Guardian — World",
-      "titular": "Abogado dice que no hay evidencia de que el asesinato del chef de Nueva York fue un crimen de odio",
-      "titular_original": "Lawyer says there’s no evidence New York chef’s subway killing was a hate crime",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-08T18:34:15+00:00",
-      "actualizado": "2026-12-08T18:34:15+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
-      "pais": "ESTADOS UNIDOS",
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence",
-          "fecha": "2026-12-08T18:34:15+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3a33ade920708521",
-      "medio_titular": "Meduza — English",
-      "titular": "Durante años, los comediantes rusos bromearon sobre violación y abuso infantil en YouTube para reírse mucho. Ahora los clips están resurfacing — y costando a sus patrocinadores y shows",
-      "titular_original": "For years, Russian comedians joked about rape and child abuse on YouTube to big laughs. Now the clips are resurfacing — and costing them their sponsors and shows.",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-08T18:24:02+00:00",
-      "actualizado": "2026-12-08T18:24:02+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "RUSIA",
-      "temas": [
-        "Agresiones sexuales",
-        "Violencia familiar"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Meduza — English",
-          "url": "https://meduza.io/en/feature/2026/12/08/for-years-russian-comedians-joked-about-rape-and-child-abuse-on-youtube-to-big-laughs-now-the-clips-are-resurfacing-and-costing-them-their-sponsors-and-shows",
-          "fecha": "2026-12-08T18:24:02+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6d5bd02c0bed99be",
-      "medio_titular": "Europa Press — Internacional",
-      "titular": "Hezbolá convoca para este miércoles una huelga general contra \"la corrupción y el nepotismo\" del Gobierno libanés",
-      "titular_original": "Hezbolá convoca para este miércoles una huelga general contra \"la corrupción y el nepotismo\" del Gobierno libanés",
-      "metodo_titular": "original",
-      "fecha": "2026-12-08T17:55:48+00:00",
-      "actualizado": "2026-12-08T17:55:48+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Corrupción"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Europa Press — Internacional",
-          "url": "https://www.europapress.es/internacional/noticia-hezbola-convoca-miercoles-huelga-general-contra-corrupcion-nepotismo-gobierno-libanes-20261208185548.html",
-          "fecha": "2026-12-08T17:55:48+00:00"
-        }
-      ]
-    },
-    {
-      "id": "02a37a73bde4c47c",
-      "medio_titular": "The Guardian — UK",
-      "titular": "Dos arrestados por negligencia sospechosa después del cuerpo del niño de cuatro años encontrado en Guildford pond",
-      "titular_original": "Two arrested for suspected neglect after four-year-old boy’s body found in Guildford pond",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-08T17:46:45+00:00",
-      "actualizado": "2026-12-08T17:46:45+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — UK",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/08/two-arrested-suspected-neglect-four-year-old-boy-body-found-guildford-pond",
-          "fecha": "2026-12-08T17:46:45+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c50ce7ef30bb4ea4",
-      "medio_titular": "20minutos",
-      "titular": "Prisión para el detenido por la muerte de un compañero de trabajo en Santander",
-      "titular_original": "Prisión para el detenido por la muerte de un compañero de trabajo en Santander",
-      "metodo_titular": "original",
-      "fecha": "2026-12-08T17:03:42+00:00",
-      "actualizado": "2026-12-08T17:03:42+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/cantabria/prision-para-detenido-por-muerte-un-companero-trabajo-santander_7070862_0.html",
-          "fecha": "2026-12-08T17:03:42+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b3a2db1c2a757ee0",
-      "medio_titular": "The Guardian — UK",
-      "titular": "Boy, 14, declarado culpable de asesinar a Lilly Jones en el sur de Gales",
-      "titular_original": "Boy, 14, found guilty of murdering Lilly Jones in south Wales",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-08T16:54:39+00:00",
-      "actualizado": "2026-12-08T16:54:39+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — UK",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/08/boy-14-guilty-murdering-lilly-jones-blaina-south-wales",
-          "fecha": "2026-12-08T16:54:39+00:00"
-        }
-      ]
-    },
-    {
-      "id": "56822d1b5093a708",
-      "medio_titular": "BBC News — World",
-      "titular": "Atleta etíope Frehiwot Gesese encontrado muerto en casa",
-      "titular_original": "Ethiopian athlete Frehiwot Gesese found killed at home",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-08T16:42:33+00:00",
-      "actualizado": "2026-12-08T16:42:33+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-          "fecha": "2026-12-08T16:42:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "12f84c7e6d894c5f",
-      "medio_titular": "20minutos",
-      "titular": "El joven español detenido por el ICE relata su encierro tras regresar: \"Lo peor era no saber qué iba a pasar\"",
-      "titular_original": "El joven español detenido por el ICE relata su encierro tras regresar: \"Lo peor era no saber qué iba a pasar\"",
-      "metodo_titular": "original",
-      "fecha": "2026-12-08T16:11:18+00:00",
-      "actualizado": "2026-12-08T16:11:18+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/cataluna/joven-catalan-detenido-por-ice-eeuu-relata-su-encierro-tras-regresar-espana-peor-era-no-saber-que-pasaria_7070833_0.html",
-          "fecha": "2026-12-08T16:11:18+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b19c224343a40813",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Bofetón de escándalo al multimillonario francés Vincent Bolloré antes de un juicio por corrupción",
-      "titular_original": "Bofetón de escándalo al multimillonario francés Vincent Bolloré antes de un juicio por corrupción",
-      "metodo_titular": "original",
-      "fecha": "2026-12-08T15:00:15+00:00",
-      "actualizado": "2026-12-08T15:00:15+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Corrupción",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/internacional/20261208/bofeton-multimillonario-frances-vincent-bollore-antes-juicio-corrupcion_489587.html",
-          "fecha": "2026-12-08T15:00:15+00:00"
-        }
-      ]
-    },
-    {
-      "id": "aea7412105143d46",
-      "medio_titular": "Meduza — English",
-      "titular": "Un edificio de apartamentos colapsó en Rusia, matando al menos cuatro personas. Las autoridades tomaron una semana para revelar el número de muertos, y los rumores son desconcertados de que un jet militar chocó contra él",
-      "titular_original": "An apartment building collapsed in Russia, killing at least four people. Authorities took a week to reveal the death toll — and rumors are swirling that a military jet crashed into it.",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-08T14:36:27+00:00",
-      "actualizado": "2026-12-08T14:36:27+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "RUSIA",
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Meduza — English",
-          "url": "https://meduza.io/en/feature/2026/12/08/an-apartment-building-collapsed-in-russia-killing-at-least-four-people-authorities-took-a-week-to-reveal-the-death-toll-and-rumors-are-swirling-that-a-military-jet-crashed-into-it",
-          "fecha": "2026-12-08T14:36:27+00:00"
-        }
-      ]
-    },
-    {
-      "id": "abba208b5f91a857",
-      "medio_titular": "BBC News — World",
-      "titular": "Cargos contra sospechosos adolescentes en el asesinato de Liang Jie Cai en Nueva York",
-      "titular_original": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-08T12:34:08+00:00",
-      "actualizado": "2026-12-08T12:34:08+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-          "fecha": "2026-12-08T12:34:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "fba700bf1b3a4c55",
-      "medio_titular": "OKDIARIO — España",
-      "titular": "Ataque proetarra en Álava: lanzan petardos contra la casa de un ertzaina al grito de «¡zipaio!»",
-      "titular_original": "Ataque proetarra en Álava: lanzan petardos contra la casa de un ertzaina al grito de «¡zipaio!»",
-      "metodo_titular": "original",
-      "fecha": "2026-12-08T12:26:15+00:00",
-      "actualizado": "2026-12-08T12:26:15+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "OKDIARIO — España",
-          "url": "https://okdiario.com/espana/ataque-proetarra-alava-lanzan-petardos-contra-casa-ertzaina-grito-cipayo-21360080",
-          "fecha": "2026-12-08T12:26:15+00:00"
-        }
-      ]
-    },
-    {
-      "id": "85d2c972221c76f3",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Operación Cayena: nueve detenidos en Palma por ofrecer droga a menores a cambio de sexo en un 'after' ilegal",
-      "titular_original": "Operación Cayena: nueve detenidos en Palma por ofrecer droga a menores a cambio de sexo en un 'after' ilegal",
-      "metodo_titular": "original",
-      "fecha": "2026-12-08T12:19:45+00:00",
-      "actualizado": "2026-12-08T12:19:45+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/baleares/20261208/operacion-cayena-nueve-detenidos-palma-ofrecer-droga-menores-cambio-sexo-after-ilegal_489558.html",
-          "fecha": "2026-12-08T12:19:45+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f5ff2612423ac397",
-      "medio_titular": "El Debate — Portada",
-      "titular": "El Papa alerta contra la corrupción que «deshumaniza» y apela a la «santa audacia» en la fiesta de la Inmaculada",
-      "titular_original": "El Papa alerta contra la corrupción que «deshumaniza» y apela a la «santa audacia» en la fiesta de la Inmaculada",
-      "metodo_titular": "original",
-      "fecha": "2026-12-08T11:15:16+00:00",
-      "actualizado": "2026-12-08T11:15:16+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Corrupción"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/religion/vaticano/20261208/papa-alerta-contra-corrupcion-deshumaniza-apela-santa-audacia-fiesta-inmaculada_489534.html",
-          "fecha": "2026-12-08T11:15:16+00:00"
         }
       ]
     },
