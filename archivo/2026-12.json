@@ -1,6 +1,6 @@
 {
   "mes": "2026-12",
-  "total": 819,
+  "total": 823,
   "noticias": [
     {
       "id": "df9e0b8a0bebb1c8",
@@ -6307,21 +6307,28 @@
     },
     {
       "id": "b7c3c863b33ea4bf",
-      "medio_titular": "20minutos",
-      "titular": "Decretan prisión sin fianza para las dos hermanas detenidas por la muerte de un ganadero en Ribadesella",
+      "medio_titular": "Europa Press — Asturias (prueba biológica)",
+      "titular": "Ribadesella: detectan restos de sangre en una maza lavada durante la investigación del asesinato de un ganadero",
       "titular_original": "Decretan prisión sin fianza para las dos hermanas detenidas por la muerte de un ganadero en Ribadesella",
-      "metodo_titular": "original",
+      "metodo_titular": "revision_editorial",
       "fecha": "2026-12-22T20:08:05+00:00",
       "actualizado": "2026-12-22T20:08:05+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
+      "categoria": "CRIME SCENE",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
       "temas": [
+        "Criminalística",
+        "Pruebas forenses",
         "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
+        {
+          "medio": "Europa Press — Asturias (prueba biológica)",
+          "url": "https://www.europapress.es/asturias/noticia-maza-lavada-conservaba-sangre-ganadero-cuevas-ribadesella-clave-esclarecer-crimen-20261222170235.html",
+          "fecha": "2026-12-22T17:02:00+00:00"
+        },
         {
           "medio": "20minutos",
           "url": "https://www.20minutos.es/asturias/decretan-prision-sin-fianza-para-las-dos-hermanas-detenidas-por-muerte-un-ganadero-ribadesella_7076819_0.html",
@@ -6331,8 +6338,15 @@
           "medio": "El Debate — Portada",
           "url": "https://www.eldebate.com/espana/20261222/jueza-decreta-prision-fianza-dos-hermanas-detenidas-muerte-ganadero-ribadesella_494558.html",
           "fecha": "2026-12-22T15:44:09+00:00"
+        },
+        {
+          "medio": "RTPA — Actualidad judicial",
+          "url": "https://www.rtpa.es/noticias-asturias/2026-12-22/Prision-sin-fianza-para-la-viuda-y-la-cu%C3%B1ada-del-ganadero-asesinado-en-Cueves_111797963437.html",
+          "fecha": "2026-12-22T12:00:00+00:00"
         }
-      ]
+      ],
+      "nota_contexto": "Recategorizada desde True Crime: la noticia original del 22/12/2026 sobre prisión provisional se amplía con el hallazgo en la maza previamente lavada de restos biológicos y sangre atribuidos a la víctima, según la Guardia Civil. La prueba se valora junto con otros indicios; las investigadas están en fase de instrucción, no condenadas.",
+      "origen": "hemeroteca_manual"
     },
     {
       "id": "66066d903e3e2215",
@@ -7818,6 +7832,33 @@
           "medio": "20minutos",
           "url": "https://www.20minutos.es/comunidad-valenciana/valencia/dos-detenidos-por-muerte-un-trabajador-tras-caer-un-tejado-que-no-era-firme-poligono-valenciano-silla_7076189_0.html",
           "fecha": "2026-12-21T12:09:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "seleccion-20261221-operacion-toldo",
+      "medio_titular": "El País — Reportaje",
+      "titular": "Operación Toldo: una huella dactilar identifica a una víctima y conduce a una investigación entre Madrid y Guatemala",
+      "titular_original": "Operación Toldo: una huella dactilar identifica a una víctima y conduce a una investigación entre Madrid y Guatemala",
+      "metodo_titular": "revision_editorial",
+      "origen": "hemeroteca_manual",
+      "fecha": "2026-12-21T12:00:00+00:00",
+      "actualizado": "2026-12-21T12:00:00+00:00",
+      "categoria": "CRIME SCENE",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Criminalística",
+        "Investigación policial",
+        "Informática forense"
+      ],
+      "expedientes": [],
+      "nota_contexto": "El reportaje explica la identificación de Kevin, el análisis de movimientos digitales y la cooperación policial para la detención en Guatemala. El sospechoso espera juicio. Enlace a El País: el acceso completo puede requerir suscripción.",
+      "fuentes": [
+        {
+          "medio": "El País — Reportaje",
+          "url": "https://elpais.com/espana/madrid/2026-12-21/una-investigacion-que-arranca-en-madrid-y-acaba-en-guatemala-el-crimen-de-kevin-apunta-a-su-mejor-amigo.html",
+          "fecha": "2026-12-21T12:00:00+00:00"
         }
       ]
     },
@@ -9621,6 +9662,34 @@
           "medio": "elDiario.es",
           "url": "https://www.eldiario.es/economia/gls-denuncia-ciberataque-extraido-direcciones-numeros-telefono-nombres-destinatarios-envios_1_13748384.html",
           "fecha": "2026-12-19T12:03:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "seleccion-20261219-antonio-spraggs-chicago",
+      "medio_titular": "Associated Press",
+      "titular": "Antonio Spraggs reconstruye su vida tras 23 años preso y la anulación de sus condenas en Chicago",
+      "titular_original": "Antonio Spraggs reconstruye su vida tras 23 años preso y la anulación de sus condenas en Chicago",
+      "metodo_titular": "revision_editorial",
+      "origen": "hemeroteca_manual",
+      "fecha": "2026-12-19T12:00:00+00:00",
+      "actualizado": "2026-12-19T12:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Juicios",
+        "Investigación policial",
+        "ADN y genética forense"
+      ],
+      "expedientes": [],
+      "conservar": true,
+      "nota_contexto": "El reportaje de Associated Press documenta anulación de la condena por asesinato en 2024 mediante ADN y de la condena por robo de vehículo al año siguiente; la reclamación de declaración formal de inocencia seguía litigándose. Las acusaciones sobre prácticas irregulares del detective Reynaldo Guevara deben atribuirse a los afectados y documentos judiciales.",
+      "fuentes": [
+        {
+          "medio": "Associated Press",
+          "url": "https://apnews.com/article/0a8e3561fe11722c69836be4b698153c",
+          "fecha": "2026-12-19T12:00:00+00:00"
         }
       ]
     },
@@ -15477,6 +15546,39 @@
       ]
     },
     {
+      "id": "seleccion-20261215-helena-jubany-juicio",
+      "medio_titular": "Europa Press — Catalunya",
+      "titular": "El juicio por el asesinato de Helena Jubany está previsto del 20 de septiembre al 15 de octubre de 2027",
+      "titular_original": "El juicio por el asesinato de Helena Jubany está previsto del 20 de septiembre al 15 de octubre de 2027",
+      "metodo_titular": "revision_editorial",
+      "origen": "hemeroteca_manual",
+      "fecha": "2026-12-15T12:00:00+00:00",
+      "actualizado": "2026-12-15T12:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Juicios",
+        "Investigación policial",
+        "ADN y genética forense"
+      ],
+      "expedientes": [],
+      "conservar": true,
+      "nota_contexto": "Calendario de juicio previsto, no sentencia. El acusado impugna la interpretación y custodia de la prueba de ADN; son alegaciones de defensa, rechazadas por la representación de la familia. La noticia principal es de 15/12/2026 y el antecedente genético de 16/10/2026.",
+      "fuentes": [
+        {
+          "medio": "Europa Press — Catalunya",
+          "url": "https://www.europapress.es/catalunya/noticia-juicio-oral-caso-jubany-sera-septiembre-octubre-2027-20261215091033.html",
+          "fecha": "2026-12-15T12:00:00+00:00"
+        },
+        {
+          "medio": "La Vanguardia — Sucesos (contexto ADN)",
+          "url": "https://www.lavanguardia.com/sucesos/20261016/11660717/acusado-asesinato-helena-jubany-alega-muestra-adn-incrimina-contaminada.html",
+          "fecha": "2026-10-16T12:00:00+00:00"
+        }
+      ]
+    },
+    {
       "id": "211b509c111b77d1",
       "medio_titular": "EL MUNDO — España",
       "titular": "Detenidos un concejal del PP de Ribeira y el hijo de Laureano Oubiña en la operación contra el narcotraficante Sito Miñanco",
@@ -20237,6 +20339,34 @@
           "medio": "Deutsche Welle — English",
           "url": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-all-1573-rdf",
           "fecha": "2026-12-02T19:43:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "seleccion-20261202-susqueda-defensa",
+      "medio_titular": "Europa Press — Catalunya",
+      "titular": "La defensa del acusado por el doble crimen de Susqueda denuncia un supuesto sesgo policial y pide su absolución",
+      "titular_original": "La defensa del acusado por el doble crimen de Susqueda denuncia un supuesto sesgo policial y pide su absolución",
+      "metodo_titular": "revision_editorial",
+      "origen": "hemeroteca_manual",
+      "fecha": "2026-12-02T12:00:00+00:00",
+      "actualizado": "2026-12-02T12:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Juicios",
+        "Investigación policial",
+        "Pruebas forenses"
+      ],
+      "expedientes": [],
+      "conservar": true,
+      "nota_contexto": "Las afirmaciones de mala praxis y sesgo de confirmación proceden de un escrito de defensa, no de hechos judicialmente probados. La acusación y la Fiscalía mantienen posiciones contrarias; no hay sentencia.",
+      "fuentes": [
+        {
+          "medio": "Europa Press — Catalunya",
+          "url": "https://www.europapress.es/catalunya/noticia-defensa-acusado-crimen-susqueda-girona-ve-mala-praxis-policial-pide-absolucion-20261202110936.html",
+          "fecha": "2026-12-02T12:00:00+00:00"
         }
       ]
     },

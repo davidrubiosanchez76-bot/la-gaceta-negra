@@ -1,6 +1,6 @@
 {
   "mes": "2026-11",
-  "total": 53,
+  "total": 54,
   "noticias": [
     {
       "id": "c8838ae2da0cc2a0",
@@ -1017,6 +1017,33 @@
           "medio": "CBS News",
           "url": "https://www.cbsnews.com/news/jeffrey-epstein-death-suicide-forensics-expert-analysis/",
           "fecha": "2026-11-18T19:16:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "seleccion-20261116-emili-quera-girona",
+      "medio_titular": "Biblioteques de Girona — Hemeroteca",
+      "titular": "La hemeroteca reconstruye el asesinato sin resolver del joyero Emili Quera en Girona en 1979",
+      "titular_original": "La hemeroteca reconstruye el asesinato sin resolver del joyero Emili Quera en Girona en 1979",
+      "metodo_titular": "revision_editorial",
+      "origen": "hemeroteca_manual",
+      "fecha": "2026-11-16T12:00:00+00:00",
+      "actualizado": "2026-11-16T12:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "conservar": true,
+      "nota_contexto": "Crimen ocurrido el 10/04/1979; esta ficha corresponde a la recuperación hemerográfica publicada el 16/11/2026. La hipótesis de un crimen por encargo no está acreditada. Documento público de Biblioteques de Girona que reproduce reportaje de Diari de Girona.",
+      "fuentes": [
+        {
+          "medio": "Biblioteques de Girona — Hemeroteca",
+          "url": "https://bibgirona.cat/documents/638614/view#page=1",
+          "fecha": "2026-11-16T12:00:00+00:00"
         }
       ]
     },

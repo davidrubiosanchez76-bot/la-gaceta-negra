@@ -156,3 +156,9 @@ La limpieza elimina también los archivos mensuales que hayan quedado vacíos. A
 - Respaldo previo a la ejecución: `respaldo-antes-ajustes-calidad-2026-12-27`.
 
 **Rectificación de compatibilidad (27/12/2026):** Argos Translate 1.11.0 no implementa `ARGOS_CHUNK_TYPE=NONE` pese a documentarse en la rama de desarrollo posterior. Se cambia al modo `MINISBD`, compatible con la versión instalada, conservando el ensayo real de traducción antes de publicar.
+
+## Selección documental de 9 noticias — 29/12/2026
+
+Se cotejaron nueve propuestas de True Crime y Crime Scene con `archivo/2026-10.json`, `2026-11.json` y `2026-12.json`. Se incorporaron ocho fichas editoriales nuevas y se amplió/reclasificó una existente (Ribadesella). Se conservaron los enlaces y las posiciones procesales atribuidas a las partes.
+
+Las cinco noticias nuevas de True Crime quedan marcadas `conservar: true`, por tratarse de casos históricos, garantías judiciales y revisiones con valor documental. No consumen una plaza del tope de 750 True Crime ordinarias. Crime Scene no tiene límite de almacenamiento. El enlace de la operación Toldo pertenece a El País, con acceso potencialmente restringido: no se presenta como lectura gratuita garantizada.

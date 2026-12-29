@@ -1,6 +1,6 @@
 {
   "mes": "2026-10",
-  "total": 9,
+  "total": 12,
   "noticias": [
     {
       "id": "lm-2026-10-31-18",
@@ -51,6 +51,60 @@
         }
       ],
       "nota_fecha": "La noticia original se publicó el 29 de septiembre y anunció el estreno para el 30 de octubre; la fecha de esta ficha corresponde al estreno, no a la nota de prensa."
+    },
+    {
+      "id": "seleccion-20261028-rinconada-huella-plantar",
+      "medio_titular": "Diario de Sevilla",
+      "titular": "Una huella plantar cotejada con un pelmatograma resultó clave en la investigación de un asesinato en La Rinconada",
+      "titular_original": "Una huella plantar cotejada con un pelmatograma resultó clave en la investigación de un asesinato en La Rinconada",
+      "metodo_titular": "revision_editorial",
+      "origen": "hemeroteca_manual",
+      "fecha": "2026-10-28T12:00:00+00:00",
+      "actualizado": "2026-10-28T12:00:00+00:00",
+      "categoria": "CRIME SCENE",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Criminalística",
+        "Investigación policial",
+        "Pruebas forenses"
+      ],
+      "expedientes": [],
+      "nota_contexto": "El informe de la Guardia Civil recoge doce puntos característicos en la comparación plantar. El acusado declaró haber matado a su amigo, pero la confesión y la identificación pericial no equivalen a sentencia condenatoria firme.",
+      "fuentes": [
+        {
+          "medio": "Diario de Sevilla",
+          "url": "https://www.diariodesevilla.es/juzgado_de_guardia/actualidad/giro-crimen-huella-pie-asesino-confiesa-mato-amigo-ricardo_0_2008357109.html",
+          "fecha": "2026-10-28T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "seleccion-20261027-melissa-smith-bundy",
+      "medio_titular": "KPCW — Summit County",
+      "titular": "El análisis de ADN permite atribuir a Ted Bundy el asesinato de Melissa Ann Smith ocurrido en Utah en 1974",
+      "titular_original": "El análisis de ADN permite atribuir a Ted Bundy el asesinato de Melissa Ann Smith ocurrido en Utah en 1974",
+      "metodo_titular": "revision_editorial",
+      "origen": "hemeroteca_manual",
+      "fecha": "2026-10-27T12:00:00+00:00",
+      "actualizado": "2026-10-27T12:00:00+00:00",
+      "categoria": "CRIME SCENE",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Criminalística",
+        "ADN y genética forense",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "nota_contexto": "La fiscalía atribuyó oficialmente el crimen a Bundy al combinar la evidencia genética con patrón, medios, motivo y oportunidad; no existe juicio por esos hechos, dado que Bundy murió en 1989. Confirmación institucional anunciada el 27/10/2026.",
+      "fuentes": [
+        {
+          "medio": "KPCW — Summit County",
+          "url": "https://www.kpcw.org/state-regional/2026-10-27/dna-analysis-solves-ted-bundy-cold-case-in-summit-county",
+          "fecha": "2026-10-27T12:00:00+00:00"
+        }
+      ]
     },
     {
       "id": "epstein-20261026-supl",
@@ -127,6 +181,38 @@
           "medio": "Flinders University",
           "url": "https://news.flinders.edu.au/blog/2026/10/21/new-ways-to-catch-a-thief/",
           "fecha": "2026-10-21T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "seleccion-20261020-toforest-johnson",
+      "medio_titular": "Equal Justice Initiative",
+      "titular": "Alabama conmuta la pena de muerte de Toforest Johnson por prisión perpetua sin libertad condicional",
+      "titular_original": "Alabama conmuta la pena de muerte de Toforest Johnson por prisión perpetua sin libertad condicional",
+      "metodo_titular": "revision_editorial",
+      "origen": "hemeroteca_manual",
+      "fecha": "2026-10-20T12:00:00+00:00",
+      "actualizado": "2026-10-20T12:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Juicios",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "conservar": true,
+      "nota_contexto": "Conmutación por la gobernadora Kay Ivey el 20/10/2026; no equivale a absolución ni declaración de inocencia. La nota de Equal Justice Initiative es del 21/10/2026 y explica las dudas relativas a la fiabilidad de pruebas y testigos.",
+      "fuentes": [
+        {
+          "medio": "Equal Justice Initiative",
+          "url": "https://eji.org/news/alabama-gov-commutes-death-sentence-of-toforest-johnson/",
+          "fecha": "2026-10-21T12:00:00+00:00"
+        },
+        {
+          "medio": "Associated Press",
+          "url": "https://apnews.com/article/c4f6b2cf4afea4e60b56181a538f220d",
+          "fecha": "2026-10-20T12:00:00+00:00"
         }
       ]
     },
