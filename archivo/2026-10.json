@@ -205,14 +205,14 @@
       "nota_contexto": "Conmutación por la gobernadora Kay Ivey el 20/10/2026; no equivale a absolución ni declaración de inocencia. La nota de Equal Justice Initiative es del 21/10/2026 y explica las dudas relativas a la fiabilidad de pruebas y testigos.",
       "fuentes": [
         {
-          "medio": "Equal Justice Initiative",
-          "url": "https://eji.org/news/alabama-gov-commutes-death-sentence-of-toforest-johnson/",
-          "fecha": "2026-10-21T12:00:00+00:00"
-        },
-        {
           "medio": "Associated Press",
           "url": "https://apnews.com/article/c4f6b2cf4afea4e60b56181a538f220d",
           "fecha": "2026-10-20T12:00:00+00:00"
+        },
+        {
+          "medio": "Equal Justice Initiative",
+          "url": "https://eji.org/news/alabama-gov-commutes-death-sentence-of-toforest-johnson/",
+          "fecha": "2026-10-21T12:00:00+00:00"
         }
       ]
     },

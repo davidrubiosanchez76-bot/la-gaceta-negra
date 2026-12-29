@@ -1,20 +1,44 @@
 {
-  "actualizado": "2026-12-29T15:50:47+00:00",
-  "total": 526,
+  "actualizado": "2026-12-29T21:30:32+00:00",
+  "total": 518,
   "noticias": [
     {
-      "id": "df9e0b8a0bebb1c8",
+      "id": "a9e5548362f858d1",
       "medio_titular": "Infobae — RSS",
-      "titular": "Condenado a muerte en China un ex alto cargo del Partido Comunista por corrupción",
-      "titular_original": "Condenado a muerte en China un ex alto cargo del Partido Comunista por corrupción",
+      "titular": "Excomandante del Batallón Barbacoas admitió su responsabilidad en crímenes cometidos en Antioquia",
+      "titular_original": "Excomandante del Batallón Barbacoas admitió su responsabilidad en crímenes cometidos en Antioquia",
       "metodo_titular": "original",
-      "fecha": "2026-12-29T15:46:47+00:00",
-      "actualizado": "2026-12-29T15:46:47+00:00",
+      "fecha": "2026-12-29T21:23:57+00:00",
+      "actualizado": "2026-12-29T21:23:57+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
-      "pais": "CHINA",
+      "pais": null,
       "temas": [
-        "Corrupción",
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/colombia/2023/10/13/excomandante-del-batallon-barbacoas-admitio-su-responsabilidad-en-crimenes-cometidos-en-antioquia",
+          "fecha": "2026-12-29T21:23:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7963746da5be751d",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Jorge Winckler vuelve a quedar tras las rejas: dictan prisión preventiva al exfiscal por tortura, desaparición forzada y secuestro",
+      "titular_original": "Jorge Winckler vuelve a quedar tras las rejas: dictan prisión preventiva al exfiscal por tortura, desaparición forzada y secuestro",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T21:04:40+00:00",
+      "actualizado": "2026-12-29T21:04:40+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones",
         "Juicios"
       ],
       "expedientes": [],
@@ -22,19 +46,92 @@
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/agencias/2026/12/29/condenado-a-muerte-en-china-un-ex-alto-cargo-del-partido-comunista-por-corrupcion",
-          "fecha": "2026-12-29T15:46:47+00:00"
+          "url": "https://www.infobae.com/mexico/2026/12/29/jorge-winckler-vuelve-a-quedar-tras-las-rejas-dictan-prision-preventiva-al-exfiscal-por-tortura-desaparicion-forzada-y-secuestro",
+          "fecha": "2026-12-29T21:04:40+00:00"
         }
       ]
     },
     {
-      "id": "7e4a9a7f3885c2e9",
+      "id": "9b511182d5123906",
       "medio_titular": "Infobae — RSS",
-      "titular": "“¿Es mejor ser temido o respetado?”: la inquietante publicación del ‘Unicornio Negro’, el brujo de Catemaco asesinado",
-      "titular_original": "“¿Es mejor ser temido o respetado?”: la inquietante publicación del ‘Unicornio Negro’, el brujo de Catemaco asesinado",
+      "titular": "Policías de Hidalgo detenidos por presunto despojo en la Cuauhtémoc realizaban servicio de custodia para empresa privada, dice SSP",
+      "titular_original": "Policías de Hidalgo detenidos por presunto despojo en la Cuauhtémoc realizaban servicio de custodia para empresa privada, dice SSP",
       "metodo_titular": "original",
-      "fecha": "2026-12-29T15:38:09+00:00",
-      "actualizado": "2026-12-29T15:38:09+00:00",
+      "fecha": "2026-12-29T20:58:33+00:00",
+      "actualizado": "2026-12-29T20:58:33+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/29/policias-de-hidalgo-detenidos-por-presunto-despojo-en-la-cuauhtemoc-realizaban-servicio-de-custodia-para-empresa-privada-dice-ssp",
+          "fecha": "2026-12-29T20:58:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2e5300193108d595",
+      "medio_titular": "elDiario.es",
+      "titular": "La Guardia Civil detiene en Barcelona a un 'hacker' chino por el ciberataque contra la DGT",
+      "titular_original": "La Guardia Civil detiene en Barcelona a un 'hacker' chino por el ciberataque contra la DGT",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T20:51:28+00:00",
+      "actualizado": "2026-12-29T20:51:28+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Ciberdelincuencia",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/guardia-civil-detiene-barcelona-hacker-chino-ciberataque-dgt_1_13765410.html",
+          "fecha": "2026-12-29T20:51:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5bb1c2a7ceb0b6cc",
+      "medio_titular": "20minutos",
+      "titular": "El Colegio de Abogados de Valencia denuncia un ciberataque que puede haber comprometido datos de antecedentes penales",
+      "titular_original": "El Colegio de Abogados de Valencia denuncia un ciberataque que puede haber comprometido datos de antecedentes penales",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T20:36:38+00:00",
+      "actualizado": "2026-12-29T20:36:38+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/comunidad-valenciana/colegio-abogados-valencia-denuncia-un-ciberataque-que-puede-haber-comprometido-informacion-colegiados_7078900_0.html",
+          "fecha": "2026-12-29T20:36:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4ab32de2ee07dd8a",
+      "medio_titular": "The Guardian — World",
+      "titular": "Tres muertos como ni el este golpea la costa este de Estados Unidos mientras que poderosas tormentas apuntan hacia el oeste",
+      "titular_original": "Three killed as nor’easter hits US east coast while powerful storms target west",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-29T18:57:36+00:00",
+      "actualizado": "2026-12-29T18:57:36+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
@@ -45,20 +142,69 @@
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/29/es-mejor-ser-temido-o-respetado-la-inquietante-publicacion-del-unicornio-negro-el-brujo-de-catemaco-asesinado",
-          "fecha": "2026-12-29T15:38:09+00:00"
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+          "fecha": "2026-12-29T18:57:36+00:00"
         }
       ]
     },
     {
-      "id": "402950ef1d8ba0e2",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Claudia Sheinbaum responde a Trump tras posicionamiento sobre Cuba: “Nos estamos encargando del narcotráfico en México”",
-      "titular_original": "Claudia Sheinbaum responde a Trump tras posicionamiento sobre Cuba: “Nos estamos encargando del narcotráfico en México”",
+      "id": "e42f5bad5fc9c1b5",
+      "medio_titular": "20minutos",
+      "titular": "Detenido el presunto autor del incendio de 12 vehículos aparcados en Lorca",
+      "titular_original": "Detenido el presunto autor del incendio de 12 vehículos aparcados en Lorca",
       "metodo_titular": "original",
-      "fecha": "2026-12-29T15:21:55+00:00",
-      "actualizado": "2026-12-29T15:21:55+00:00",
+      "fecha": "2026-12-29T18:53:13+00:00",
+      "actualizado": "2026-12-29T18:53:13+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/murcia/policia-detiene-presunto-autor-incendio-12-vehiculos-aparcados-lorca_7078871_0.html",
+          "fecha": "2026-12-29T18:53:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7617d523c66327fd",
+      "medio_titular": "The Guardian — UK",
+      "titular": "Hombre arrestado por sospecha de asesinato de la silla del club de tenis de Londres",
+      "titular_original": "Man arrested on suspicion of murder of London tennis club chair",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-29T18:35:34+00:00",
+      "actualizado": "2026-12-29T18:35:34+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "REINO UNIDO",
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/29/man-arrested-on-suspicion-of-of-london-tennis-club-chair",
+          "fecha": "2026-12-29T18:35:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d936ea37cc91148a",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Trasladan al narcotraficante Sito Miñanco desde Pontevedra a la cárcel de Córdoba",
+      "titular_original": "Trasladan al narcotraficante Sito Miñanco desde Pontevedra a la cárcel de Córdoba",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T17:57:24+00:00",
+      "actualizado": "2026-12-29T17:57:24+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
@@ -69,9 +215,108 @@
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/29/claudia-sheinbaum-responde-a-trump-tras-posicionamiento-sobre-cuba-nos-estamos-encargando-del-narcotrafico-en-mexico",
-          "fecha": "2026-12-29T15:21:55+00:00"
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/galicia/20261229/trasladan-narcotraficante-sito-minanco-desde-pontevedra-carcel-cordoba_496475.html",
+          "fecha": "2026-12-29T17:57:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d04243e0555aaf8c",
+      "medio_titular": "20minutos",
+      "titular": "Detenida una mujer por el asesinato de su madre en el municipio onubense de Bollullos Par del Condado",
+      "titular_original": "Detenida una mujer por el asesinato de su madre en el municipio onubense de Bollullos Par del Condado",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T17:51:09+00:00",
+      "actualizado": "2026-12-29T17:51:09+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/huelva/detenida-una-mujer-por-presunto-asesinato-su-madre-municipio-onubense-bollullos-par-condado_7078855_0.html",
+          "fecha": "2026-12-29T17:51:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "27248f36faec8952",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Golpe a la IA de Google en plena Navidad: un ciberataque logra robar el código de dos modelos de Gemini 4",
+      "titular_original": "Golpe a la IA de Google en plena Navidad: un ciberataque logra robar el código de dos modelos de Gemini 4",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T17:46:58+00:00",
+      "actualizado": "2026-12-29T17:46:58+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/tecnologia/20261229/golpe-ia-google-plena-navidad-ciberataque-logra-robar-codigo-dos-modelos-gemini-4_496470.html",
+          "fecha": "2026-12-29T17:46:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "27155383b05e48c3",
+      "medio_titular": "elDiario.es",
+      "titular": "Google revela que sufrió un ciberataque los pasados 24 y 25 de diciembre",
+      "titular_original": "Google revela que sufrió un ciberataque los pasados 24 y 25 de diciembre",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T17:46:41+00:00",
+      "actualizado": "2026-12-29T17:46:41+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/tecnologia/google-revela-sufrio-ciberataque-pasados-24-25-diciembre_1_13765220.html",
+          "fecha": "2026-12-29T17:46:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bf24f88b92106d0e",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Fiscalía pide internamiento para los dos menores detenidos por la muerte violenta de Capilla",
+      "titular_original": "Fiscalía pide internamiento para los dos menores detenidos por la muerte violenta de Capilla",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T16:36:41+00:00",
+      "actualizado": "2026-12-29T16:36:41+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/cataluna/20261229/fiscalia-pide-internamiento-dos-menores-detenidos-muerte-violenta-capilla_496447.html",
+          "fecha": "2026-12-29T16:36:41+00:00"
         }
       ]
     },
@@ -101,31 +346,6 @@
       ]
     },
     {
-      "id": "8ab9097980765ea5",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Un detenido en Valverde (Huelva) tras varias denuncias por agresión sexual a cinco menores",
-      "titular_original": "Un detenido en Valverde (Huelva) tras varias denuncias por agresión sexual a cinco menores",
-      "metodo_titular": "original",
-      "fecha": "2026-12-29T14:33:21+00:00",
-      "actualizado": "2026-12-29T14:33:21+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Agresiones sexuales",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/andalucia/20261229/detenido-valverde-huelva-varias-denuncias-agresion-sexual-cinco-menores_496377.html",
-          "fecha": "2026-12-29T14:33:21+00:00"
-        }
-      ]
-    },
-    {
       "id": "5c69986d650e9474",
       "medio_titular": "BBC News — World",
       "titular": "Uno muerto y cinco heridos después del asesinato del templo de California Sikh",
@@ -146,30 +366,6 @@
           "medio": "BBC News — World",
           "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
           "fecha": "2026-12-29T14:27:41+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6eb87d2b54e66929",
-      "medio_titular": "El Debate — Portada",
-      "titular": "El PSOE da plantón al homenaje a los 75 asesinados por la represión republicana en el ‘Atlante’",
-      "titular_original": "El PSOE da plantón al homenaje a los 75 asesinados por la represión republicana en el ‘Atlante’",
-      "metodo_titular": "original",
-      "fecha": "2026-12-29T14:08:15+00:00",
-      "actualizado": "2026-12-29T14:08:15+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/baleares/20261229/psoe-da-planton-homenaje-75-asesinados-represion-republicana-atlante_496370.html",
-          "fecha": "2026-12-29T14:08:15+00:00"
         }
       ]
     },
@@ -222,54 +418,6 @@
       ]
     },
     {
-      "id": "6363b007ba31b5d4",
-      "medio_titular": "El Debate — Portada",
-      "titular": "El plan de Valladolid contra los empadronamientos falsos y el fraude en las ayudas públicas",
-      "titular_original": "El plan de Valladolid contra los empadronamientos falsos y el fraude en las ayudas públicas",
-      "metodo_titular": "original",
-      "fecha": "2026-12-29T12:24:03+00:00",
-      "actualizado": "2026-12-29T12:24:03+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/castilla-y-leon/20261229/plan-valladolid-contra-empadronamientos-falsos-fraude-ayudas-publicas_496224.html",
-          "fecha": "2026-12-29T12:24:03+00:00"
-        }
-      ]
-    },
-    {
-      "id": "47d63761e5ab764c",
-      "medio_titular": "20minutos",
-      "titular": "Detenida una tercera persona por la muerte de la pianista Rosa Capilla",
-      "titular_original": "Detenida una tercera persona por la muerte de la pianista Rosa Capilla",
-      "metodo_titular": "original",
-      "fecha": "2026-12-29T12:23:55+00:00",
-      "actualizado": "2026-12-29T12:23:55+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/cataluna/barcelona/detienen-una-tercera-persona-relacionada-con-muerte-pianista-rosa-capilla-vilassar-mar_7078725_0.html",
-          "fecha": "2026-12-29T12:23:55+00:00"
-        }
-      ]
-    },
-    {
       "id": "df195cf167c1bed7",
       "medio_titular": "EL MUNDO — España",
       "titular": "El acusado de matar al logopeda de su hijo en Valencia podrá salir de prisión seis meses después del crimen con fianza de 20.000 euros",
@@ -318,30 +466,6 @@
       ]
     },
     {
-      "id": "08f76314ed143b94",
-      "medio_titular": "20minutos",
-      "titular": "El inicio de las rebajas acaba con una pelea y detenidos por agresión en Canadá",
-      "titular_original": "El inicio de las rebajas acaba con una pelea y detenidos por agresión en Canadá",
-      "metodo_titular": "original",
-      "fecha": "2026-12-29T11:56:45+00:00",
-      "actualizado": "2026-12-29T11:56:45+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "CANADÁ",
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/gonzoo/inicio-las-rebajas-acaba-con-una-pelea-multitudinaria-heridos-detenidos-por-agresion-canada_7078708_0.html",
-          "fecha": "2026-12-29T11:56:45+00:00"
-        }
-      ]
-    },
-    {
       "id": "8e485dabb259f8f3",
       "medio_titular": "Meduza — English",
       "titular": "Las huelgas rusas en el Zaporizhzhia de Ucrania destruyen dos plantas de un dormitorio, matando al menos tres",
@@ -386,54 +510,6 @@
           "medio": "ANSA — English",
           "url": "https://www.ansa.it/english/news/general_news/2026/12/29/one-dead-one-wounded-in-shooting-on-outskirts-of-rome_f45acb01-b115-4aca-b12e-aa3474cd7ed7.html",
           "fecha": "2026-12-29T10:23:49+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b609a0847d562029",
-      "medio_titular": "20minutos",
-      "titular": "Detenido el presunto autor del apuñalamiento mortal del sábado en Carabanchel: es un joven de 33 años",
-      "titular_original": "Detenido el presunto autor del apuñalamiento mortal del sábado en Carabanchel: es un joven de 33 años",
-      "metodo_titular": "original",
-      "fecha": "2026-12-29T09:41:50+00:00",
-      "actualizado": "2026-12-29T09:41:50+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/madrid/detenido-presunto-autor-apunalamiento-mortal-sabado-carabanchel_7078610_0.html",
-          "fecha": "2026-12-29T09:41:50+00:00"
-        }
-      ]
-    },
-    {
-      "id": "45b6b571c7a3a167",
-      "medio_titular": "elDiario.es",
-      "titular": "Detenido por al menos cinco agresiones sexuales a menores en Huelva",
-      "titular_original": "Detenido por al menos cinco agresiones sexuales a menores en Huelva",
-      "metodo_titular": "original",
-      "fecha": "2026-12-29T09:39:14+00:00",
-      "actualizado": "2026-12-29T09:39:14+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/andalucia/huelva/detenido-cinco-agresiones-sexuales-menores-huelva_1_13763484.html",
-          "fecha": "2026-12-29T09:39:14+00:00"
         }
       ]
     },
@@ -556,30 +632,6 @@
           "medio": "The Guardian — World",
           "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
           "fecha": "2026-12-29T01:33:04+00:00"
-        }
-      ]
-    },
-    {
-      "id": "29ed7cca8d31aa27",
-      "medio_titular": "The Guardian — World",
-      "titular": "Una persona asesinada y otros heridos en el asesinato del templo de Sikh California",
-      "titular_original": "One person killed and others injured in California Sikh temple shooting",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-29T00:34:30+00:00",
-      "actualizado": "2026-12-29T00:34:30+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
-      "pais": "ESTADOS UNIDOS",
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
-          "fecha": "2026-12-29T00:34:30+00:00"
         }
       ]
     },
@@ -3534,21 +3586,28 @@
     },
     {
       "id": "b7c3c863b33ea4bf",
-      "medio_titular": "20minutos",
-      "titular": "Decretan prisión sin fianza para las dos hermanas detenidas por la muerte de un ganadero en Ribadesella",
+      "medio_titular": "Europa Press — Asturias (prueba biológica)",
+      "titular": "Ribadesella: detectan restos de sangre en una maza lavada durante la investigación del asesinato de un ganadero",
       "titular_original": "Decretan prisión sin fianza para las dos hermanas detenidas por la muerte de un ganadero en Ribadesella",
-      "metodo_titular": "original",
+      "metodo_titular": "revision_editorial",
       "fecha": "2026-12-22T20:08:05+00:00",
       "actualizado": "2026-12-22T20:08:05+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
+      "categoria": "CRIME SCENE",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
       "temas": [
+        "Criminalística",
+        "Pruebas forenses",
         "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
+        {
+          "medio": "Europa Press — Asturias (prueba biológica)",
+          "url": "https://www.europapress.es/asturias/noticia-maza-lavada-conservaba-sangre-ganadero-cuevas-ribadesella-clave-esclarecer-crimen-20261222170235.html",
+          "fecha": "2026-12-22T17:02:00+00:00"
+        },
         {
           "medio": "20minutos",
           "url": "https://www.20minutos.es/asturias/decretan-prision-sin-fianza-para-las-dos-hermanas-detenidas-por-muerte-un-ganadero-ribadesella_7076819_0.html",
@@ -3558,8 +3617,15 @@
           "medio": "El Debate — Portada",
           "url": "https://www.eldebate.com/espana/20261222/jueza-decreta-prision-fianza-dos-hermanas-detenidas-muerte-ganadero-ribadesella_494558.html",
           "fecha": "2026-12-22T15:44:09+00:00"
+        },
+        {
+          "medio": "RTPA — Actualidad judicial",
+          "url": "https://www.rtpa.es/noticias-asturias/2026-12-22/Prision-sin-fianza-para-la-viuda-y-la-cu%C3%B1ada-del-ganadero-asesinado-en-Cueves_111797963437.html",
+          "fecha": "2026-12-22T12:00:00+00:00"
         }
-      ]
+      ],
+      "nota_contexto": "Recategorizada desde True Crime: la noticia original del 22/12/2026 sobre prisión provisional se amplía con el hallazgo en la maza previamente lavada de restos biológicos y sangre atribuidos a la víctima, según la Guardia Civil. La prueba se valora junto con otros indicios; las investigadas están en fase de instrucción, no condenadas.",
+      "origen": "hemeroteca_manual"
     },
     {
       "id": "66066d903e3e2215",
@@ -3582,6 +3648,31 @@
           "medio": "20minutos",
           "url": "https://www.20minutos.es/tecnologia/ciberseguridad/como-saber-si-sms-es-estafa-detectar-mensajes-falsos_5140696_0.html",
           "fecha": "2026-12-22T18:51:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0151f11258766296",
+      "medio_titular": "20minutos",
+      "titular": "Detenido en Xàtiva el menor de 15 años acusado de matar a puñaladas a un joven en Bolbaite",
+      "titular_original": "Detenido en Xàtiva el menor de 15 años acusado de matar a puñaladas a un joven en Bolbaite",
+      "metodo_titular": "original",
+      "fecha": "2026-12-22T17:12:56+00:00",
+      "actualizado": "2026-12-22T17:12:56+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/comunidad-valenciana/valencia/detenido-xativa-menor-15-anos-acusado-matar-punaladas-un-joven-bolbaite_7076854_0.html",
+          "fecha": "2026-12-22T17:12:56+00:00"
         }
       ]
     },
@@ -4212,6 +4303,33 @@
           "medio": "OKDIARIO — España",
           "url": "https://okdiario.com/espana/finaliza-rodaje-blanco-pelicula-sobre-48h-del-secuestro-asesinato-miguel-angel-blanco-eta-21443823",
           "fecha": "2026-12-21T12:43:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "seleccion-20261221-operacion-toldo",
+      "medio_titular": "El País — Reportaje",
+      "titular": "Operación Toldo: una huella dactilar identifica a una víctima y conduce a una investigación entre Madrid y Guatemala",
+      "titular_original": "Operación Toldo: una huella dactilar identifica a una víctima y conduce a una investigación entre Madrid y Guatemala",
+      "metodo_titular": "revision_editorial",
+      "origen": "hemeroteca_manual",
+      "fecha": "2026-12-21T12:00:00+00:00",
+      "actualizado": "2026-12-21T12:00:00+00:00",
+      "categoria": "CRIME SCENE",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Criminalística",
+        "Investigación policial",
+        "Informática forense"
+      ],
+      "expedientes": [],
+      "nota_contexto": "El reportaje explica la identificación de Kevin, el análisis de movimientos digitales y la cooperación policial para la detención en Guatemala. El sospechoso espera juicio. Enlace a El País: el acceso completo puede requerir suscripción.",
+      "fuentes": [
+        {
+          "medio": "El País — Reportaje",
+          "url": "https://elpais.com/espana/madrid/2026-12-21/una-investigacion-que-arranca-en-madrid-y-acaba-en-guatemala-el-crimen-de-kevin-apunta-a-su-mejor-amigo.html",
+          "fecha": "2026-12-21T12:00:00+00:00"
         }
       ]
     },
@@ -5165,6 +5283,34 @@
           "medio": "Infobae — RSS",
           "url": "https://www.infobae.com/espana/agencias/2026/12/19/tres-detenidos-e-inmovilizados-300-jamones-y-189-paletas-por-falta-de-trazabilidad",
           "fecha": "2026-12-19T12:17:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "seleccion-20261219-antonio-spraggs-chicago",
+      "medio_titular": "Associated Press",
+      "titular": "Antonio Spraggs reconstruye su vida tras 23 años preso y la anulación de sus condenas en Chicago",
+      "titular_original": "Antonio Spraggs reconstruye su vida tras 23 años preso y la anulación de sus condenas en Chicago",
+      "metodo_titular": "revision_editorial",
+      "origen": "hemeroteca_manual",
+      "fecha": "2026-12-19T12:00:00+00:00",
+      "actualizado": "2026-12-19T12:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Juicios",
+        "Investigación policial",
+        "ADN y genética forense"
+      ],
+      "expedientes": [],
+      "conservar": true,
+      "nota_contexto": "El reportaje de Associated Press documenta anulación de la condena por asesinato en 2024 mediante ADN y de la condena por robo de vehículo al año siguiente; la reclamación de declaración formal de inocencia seguía litigándose. Las acusaciones sobre prácticas irregulares del detective Reynaldo Guevara deben atribuirse a los afectados y documentos judiciales.",
+      "fuentes": [
+        {
+          "medio": "Associated Press",
+          "url": "https://apnews.com/article/0a8e3561fe11722c69836be4b698153c",
+          "fecha": "2026-12-19T12:00:00+00:00"
         }
       ]
     },
@@ -8394,6 +8540,39 @@
       ]
     },
     {
+      "id": "seleccion-20261215-helena-jubany-juicio",
+      "medio_titular": "Europa Press — Catalunya",
+      "titular": "El juicio por el asesinato de Helena Jubany está previsto del 20 de septiembre al 15 de octubre de 2027",
+      "titular_original": "El juicio por el asesinato de Helena Jubany está previsto del 20 de septiembre al 15 de octubre de 2027",
+      "metodo_titular": "revision_editorial",
+      "origen": "hemeroteca_manual",
+      "fecha": "2026-12-15T12:00:00+00:00",
+      "actualizado": "2026-12-15T12:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Juicios",
+        "Investigación policial",
+        "ADN y genética forense"
+      ],
+      "expedientes": [],
+      "conservar": true,
+      "nota_contexto": "Calendario de juicio previsto, no sentencia. El acusado impugna la interpretación y custodia de la prueba de ADN; son alegaciones de defensa, rechazadas por la representación de la familia. La noticia principal es de 15/12/2026 y el antecedente genético de 16/10/2026.",
+      "fuentes": [
+        {
+          "medio": "Europa Press — Catalunya",
+          "url": "https://www.europapress.es/catalunya/noticia-juicio-oral-caso-jubany-sera-septiembre-octubre-2027-20261215091033.html",
+          "fecha": "2026-12-15T12:00:00+00:00"
+        },
+        {
+          "medio": "La Vanguardia — Sucesos (contexto ADN)",
+          "url": "https://www.lavanguardia.com/sucesos/20261016/11660717/acusado-asesinato-helena-jubany-alega-muestra-adn-incrimina-contaminada.html",
+          "fecha": "2026-10-16T12:00:00+00:00"
+        }
+      ]
+    },
+    {
       "id": "211b509c111b77d1",
       "medio_titular": "EL MUNDO — España",
       "titular": "Detenidos un concejal del PP de Ribeira y el hijo de Laureano Oubiña en la operación contra el narcotraficante Sito Miñanco",
@@ -11007,418 +11186,29 @@
       ]
     },
     {
-      "id": "3219c5d0faa86516",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Anne Carson recoge con botas de 'cowboy' el Premio Nobel de Literatura de manos del rey de Suecia",
-      "titular_original": "Anne Carson recoge con botas de 'cowboy' el Premio Nobel de Literatura de manos del rey de Suecia",
+      "id": "f36f7722f3701de5",
+      "medio_titular": "elDiario.es",
+      "titular": "El juez rechaza el argumento de la doble incriminación y permite que siga el juicio en Nueva York contra Luigi Mangione por asesinato",
+      "titular_original": "El juez rechaza el argumento de la doble incriminación y permite que siga el juicio en Nueva York contra Luigi Mangione por asesinato",
       "metodo_titular": "original",
-      "fecha": "2026-12-10T19:12:55+00:00",
-      "actualizado": "2026-12-10T19:12:55+00:00",
+      "fecha": "2026-12-10T15:12:51+00:00",
+      "actualizado": "2026-12-10T15:12:51+00:00",
       "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": null,
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/cultura/20261210/anne-carson-recoge-botas-cowboy-premio-nobel-literatura-manos-rey-suecia_490508.html",
-          "fecha": "2026-12-10T19:12:55+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f73d66bc00a052a6",
-      "medio_titular": "ANSA — English",
-      "titular": "Se confirmó la vida del ex comandante de policía en asesinato policial",
-      "titular_original": "Life term upheld for former police commander in cop murder",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-10T18:40:33+00:00",
-      "actualizado": "2026-12-10T18:40:33+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
+      "region": "ESTADOS UNIDOS",
       "pais": null,
       "temas": [
         "Homicidios y asesinatos",
-        "Investigación policial"
+        "Juicios"
       ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "ANSA — English",
-          "url": "https://www.ansa.it/english/news/general_news/2026/12/10/life-term-upheld-for-former-police-commander-in-cop-murder_6d3824af-cd61-4148-bb30-c1c849609e2f.html",
-          "fecha": "2026-12-10T18:40:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a279f56b6aaae1d6",
-      "medio_titular": "20minutos",
-      "titular": "La Guardia Civil detiene en Cárcer al preso fugado de la prisión de Picassent el lunes",
-      "titular_original": "La Guardia Civil detiene en Cárcer al preso fugado de la prisión de Picassent el lunes",
-      "metodo_titular": "original",
-      "fecha": "2026-12-10T17:58:37+00:00",
-      "actualizado": "2026-12-10T17:58:37+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Investigación policial"
+      "expedientes": [
+        "luigi-mangione"
       ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/comunidad-valenciana/valencia/guardia-civil-detiene-carcer-preso-fugado-prision-picassent-lunes_7071918_0.html",
-          "fecha": "2026-12-10T17:58:37+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4fdb4b4e11c5fc61",
-      "medio_titular": "20minutos",
-      "titular": "Detienen a 33 personas en Valencia, Oviedo y Algeciras por la presunta trama de corrupción portuaria",
-      "titular_original": "Detienen a 33 personas en Valencia, Oviedo y Algeciras por la presunta trama de corrupción portuaria",
-      "metodo_titular": "original",
-      "fecha": "2026-12-10T17:50:02+00:00",
-      "actualizado": "2026-12-10T17:50:02+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Corrupción",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/comunidad-valenciana/valencia/detenidas-33-personas-por-nueva-trama-narcotrafico-que-afecta-los-puertos-valencia-oviedo-canarias_7071903_0.html",
-          "fecha": "2026-12-10T17:50:02+00:00"
-        }
-      ]
-    },
-    {
-      "id": "adefc101e3a867a9",
-      "medio_titular": "Meduza — English",
-      "titular": "Reuters identifica a seis empleados asesinados en la explosión accidental de la semana pasada en el laboratorio de armas nucleares de Rusia. Dos científicos habían estado trabajando en sistemas experimentales para el Ministerio de Defensa",
-      "titular_original": "Reuters identifies six employees killed in last week’s accidental blast at Russia’s top nuclear weapons lab. Two scientists had been working on experimental systems for the Defense Ministry.",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-10T17:20:50+00:00",
-      "actualizado": "2026-12-10T17:20:50+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "RUSIA",
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Meduza — English",
-          "url": "https://meduza.io/en/feature/2026/12/10/reuters-identifies-six-employees-killed-in-last-week-s-accidental-blast-at-russia-s-top-nuclear-weapons-lab-two-scientists-had-been-working-on-experimental-systems-for-the-defense-ministry",
-          "fecha": "2026-12-10T17:20:50+00:00"
-        }
-      ]
-    },
-    {
-      "id": "cf052e086e769f6a",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Seis años de desfalco en la sombra: detenida la secretaria de un taller de Valencia por estafar 400.000 euros",
-      "titular_original": "Seis años de desfalco en la sombra: detenida la secretaria de un taller de Valencia por estafar 400.000 euros",
-      "metodo_titular": "original",
-      "fecha": "2026-12-10T17:14:43+00:00",
-      "actualizado": "2026-12-10T17:14:43+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Estafas y fraudes",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261210/seis-anos-desfalco-sombra-detenida-secretaria-taller-valencia-estafar-400000-euros_490310.html",
-          "fecha": "2026-12-10T17:14:43+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a8cdcda8f84b5989",
-      "medio_titular": "THE OBJECTIVE — España",
-      "titular": "Detenido el ‘dos’ de la mayor naviera de China en la trama de narcos del Puerto de Valencia",
-      "titular_original": "Detenido el ‘dos’ de la mayor naviera de China en la trama de narcos del Puerto de Valencia",
-      "metodo_titular": "original",
-      "fecha": "2026-12-10T17:03:10+00:00",
-      "actualizado": "2026-12-10T17:03:10+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "CHINA",
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "THE OBJECTIVE — España",
-          "url": "https://theobjective.com/espana/comunidad-valenciana/2026-12-10/detenido-vicepresidente-cosco-narcotrafico-puerto-valencia",
-          "fecha": "2026-12-10T17:03:10+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8dd0b854819a3e93",
-      "medio_titular": "elDiario.es",
-      "titular": "Así cayó Sito Miñanco en A Guarda: 167 fardos de cocaína, una planeadora de 1.800 caballos y 15 detenidos",
-      "titular_original": "Así cayó Sito Miñanco en A Guarda: 167 fardos de cocaína, una planeadora de 1.800 caballos y 15 detenidos",
-      "metodo_titular": "original",
-      "fecha": "2026-12-10T16:40:37+00:00",
-      "actualizado": "2026-12-10T16:40:37+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Narcotráfico",
-        "Investigación policial"
-      ],
-      "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
           "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/galicia/167-fardos-cocaina-planeadora-1-800-caballos-15-detenidos-cayo-sito-minanco-guarda_1_13728213.html",
-          "fecha": "2026-12-10T16:40:37+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e65e227b966b3f8a",
-      "medio_titular": "ANSA — English",
-      "titular": "Hombre, 21, confiesa el asesinato de un niño de 16 años en Milán",
-      "titular_original": "Man, 21, confesses to murder of 16-year-old boy in Milan",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-10T15:57:36+00:00",
-      "actualizado": "2026-12-10T15:57:36+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "ITALIA",
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "ANSA — English",
-          "url": "https://www.ansa.it/english/news/general_news/2026/12/10/man-21-confesses-to-murder-of-16-year-old-boy-in-milan_da416f62-79f8-4bd1-aeb0-b38929813adc.html",
-          "fecha": "2026-12-10T15:57:36+00:00"
-        }
-      ]
-    },
-    {
-      "id": "47c979b26f6e196a",
-      "medio_titular": "El Debate — Portada",
-      "titular": "El cardenal Ravasi recuerda que en ocasiones «es legítimo suspender cuidados» para evitar el «encarnizamiento terapéutico»",
-      "titular_original": "El cardenal Ravasi recuerda que en ocasiones «es legítimo suspender cuidados» para evitar el «encarnizamiento terapéutico»",
-      "metodo_titular": "original",
-      "fecha": "2026-12-10T14:51:06+00:00",
-      "actualizado": "2026-12-10T14:51:06+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Agresiones sexuales"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/religion/iglesia/20261210/cardenal-ravasi-recuerda-ocasiones-legitimo-suspender-cuidados-evitar-encarnizamiento-terapeutico_490192.html",
-          "fecha": "2026-12-10T14:51:06+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5836af032f7f9245",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "La Fiscalía recurre el tercer grado penitenciario de la etarra Ainhoa Múgica Goñi, acusada de varios delitos de terrorismo",
-      "titular_original": "La Fiscalía recurre el tercer grado penitenciario de la etarra Ainhoa Múgica Goñi, acusada de varios delitos de terrorismo",
-      "metodo_titular": "original",
-      "fecha": "2026-12-10T14:23:11+00:00",
-      "actualizado": "2026-12-10T14:23:11+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Terrorismo y extremismo",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/espana/2026/12/10/6b1ab5cce85ece55668b45be.html",
-          "fecha": "2026-12-10T14:23:11+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4e7177036ed7209b",
-      "medio_titular": "THE OBJECTIVE — España",
-      "titular": "La Fiscalía recurre el tercer grado a la etarra Ainhoa Múgica por considerarla prematura",
-      "titular_original": "La Fiscalía recurre el tercer grado a la etarra Ainhoa Múgica por considerarla prematura",
-      "metodo_titular": "original",
-      "fecha": "2026-12-10T14:10:02+00:00",
-      "actualizado": "2026-12-10T14:10:02+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "THE OBJECTIVE — España",
-          "url": "https://theobjective.com/espana/tribunales/2026-12-10/fiscalia-recurso-tercer-grado-etarra-mugica",
-          "fecha": "2026-12-10T14:10:02+00:00"
-        }
-      ]
-    },
-    {
-      "id": "dc7d470b76639da8",
-      "medio_titular": "THE OBJECTIVE — España",
-      "titular": "La Fiscalía alerta del aumento de la ciberdelincuencia y el narcotráfico en Andalucía",
-      "titular_original": "La Fiscalía alerta del aumento de la ciberdelincuencia y el narcotráfico en Andalucía",
-      "metodo_titular": "original",
-      "fecha": "2026-12-10T13:51:54+00:00",
-      "actualizado": "2026-12-10T13:51:54+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Narcotráfico",
-        "Ciberdelincuencia",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "THE OBJECTIVE — España",
-          "url": "https://theobjective.com/espana/tribunales/2026-12-10/fiscalia-aumento-ciberdelincuencia-narcotrafico-andalucia",
-          "fecha": "2026-12-10T13:51:54+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3f4fcb80e3fd27ac",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "Detenida por encerrar a sus tres hijas sin luz ni comida, golpearlas y permitir que las agredieran sexualmente",
-      "titular_original": "Detenida por encerrar a sus tres hijas sin luz ni comida, golpearlas y permitir que las agredieran sexualmente",
-      "metodo_titular": "original",
-      "fecha": "2026-12-10T13:06:07+00:00",
-      "actualizado": "2026-12-10T13:06:07+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/espana/2026/12/10/6b1aa2cee85ece07498b4570.html",
-          "fecha": "2026-12-10T13:06:07+00:00"
-        }
-      ]
-    },
-    {
-      "id": "640e424aaa167ea3",
-      "medio_titular": "BBC News — World",
-      "titular": "Nigeria exige justicia después de que la policía sudafricana mate a un ciudadano",
-      "titular_original": "Nigeria demands justice after citizen is shot dead by South African police",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-10T12:14:04+00:00",
-      "actualizado": "2026-12-10T12:14:04+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
-          "fecha": "2026-12-10T12:14:04+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c3ac65a248009257",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "Detenidos en Ceuta tres subsaharianos acusados de agredir sexualmente a dos marroquíes",
-      "titular_original": "Detenidos en Ceuta tres subsaharianos acusados de agredir sexualmente a dos marroquíes",
-      "metodo_titular": "original",
-      "fecha": "2026-12-10T10:30:34+00:00",
-      "actualizado": "2026-12-10T10:30:34+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/espana/2026/12/10/6b1a7f1cfc6c83ed108b459b.html",
-          "fecha": "2026-12-10T10:30:34+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8ab6a0d8df400983",
-      "medio_titular": "The Moscow Times — English",
-      "titular": "La explosión de plantas nucleares rusas mató a científicos detrás del proyecto militar experimental – Reuters",
-      "titular_original": "Russian Nuclear Plant Blast Killed Scientists Behind Experimental Military Project – Reuters",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-10T10:03:48+00:00",
-      "actualizado": "2026-12-10T10:03:48+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "RUSIA",
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Moscow Times — English",
-          "url": "https://www.themoscowtimes.com/2026/12/10/russian-nuclear-plant-blast-killed-scientists-behind-experimental-military-a812496",
-          "fecha": "2026-12-10T10:03:48+00:00"
+          "url": "https://www.eldiario.es/internacional/juez-rechaza-argumento-doble-incriminacion-permite-siga-juicio-nueva-york-luigi-mangione-asesinato_1_13727863.html",
+          "fecha": "2026-12-10T15:12:51+00:00"
         }
       ]
     },
@@ -11802,6 +11592,34 @@
           "medio": "Deutsche Welle — English",
           "url": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-all-1573-rdf",
           "fecha": "2026-12-02T19:43:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "seleccion-20261202-susqueda-defensa",
+      "medio_titular": "Europa Press — Catalunya",
+      "titular": "La defensa del acusado por el doble crimen de Susqueda denuncia un supuesto sesgo policial y pide su absolución",
+      "titular_original": "La defensa del acusado por el doble crimen de Susqueda denuncia un supuesto sesgo policial y pide su absolución",
+      "metodo_titular": "revision_editorial",
+      "origen": "hemeroteca_manual",
+      "fecha": "2026-12-02T12:00:00+00:00",
+      "actualizado": "2026-12-02T12:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Juicios",
+        "Investigación policial",
+        "Pruebas forenses"
+      ],
+      "expedientes": [],
+      "conservar": true,
+      "nota_contexto": "Las afirmaciones de mala praxis y sesgo de confirmación proceden de un escrito de defensa, no de hechos judicialmente probados. La acusación y la Fiscalía mantienen posiciones contrarias; no hay sentencia.",
+      "fuentes": [
+        {
+          "medio": "Europa Press — Catalunya",
+          "url": "https://www.europapress.es/catalunya/noticia-defensa-acusado-crimen-susqueda-girona-ve-mala-praxis-policial-pide-absolucion-20261202110936.html",
+          "fecha": "2026-12-02T12:00:00+00:00"
         }
       ]
     },
@@ -12751,6 +12569,33 @@
           "medio": "CBS News",
           "url": "https://www.cbsnews.com/news/jeffrey-epstein-death-suicide-forensics-expert-analysis/",
           "fecha": "2026-11-18T19:16:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "seleccion-20261116-emili-quera-girona",
+      "medio_titular": "Biblioteques de Girona — Hemeroteca",
+      "titular": "La hemeroteca reconstruye el asesinato sin resolver del joyero Emili Quera en Girona en 1979",
+      "titular_original": "La hemeroteca reconstruye el asesinato sin resolver del joyero Emili Quera en Girona en 1979",
+      "metodo_titular": "revision_editorial",
+      "origen": "hemeroteca_manual",
+      "fecha": "2026-11-16T12:00:00+00:00",
+      "actualizado": "2026-11-16T12:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "conservar": true,
+      "nota_contexto": "Crimen ocurrido el 10/04/1979; esta ficha corresponde a la recuperación hemerográfica publicada el 16/11/2026. La hipótesis de un crimen por encargo no está acreditada. Documento público de Biblioteques de Girona que reproduce reportaje de Diari de Girona.",
+      "fuentes": [
+        {
+          "medio": "Biblioteques de Girona — Hemeroteca",
+          "url": "https://bibgirona.cat/documents/638614/view#page=1",
+          "fecha": "2026-11-16T12:00:00+00:00"
         }
       ]
     },
