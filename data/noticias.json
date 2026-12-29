@@ -1,15 +1,234 @@
 {
-  "actualizado": "2026-12-29T02:30:11+00:00",
-  "total": 529,
+  "actualizado": "2026-12-29T15:50:47+00:00",
+  "total": 526,
   "noticias": [
     {
-      "id": "0fc2a68a9f148095",
+      "id": "df9e0b8a0bebb1c8",
       "medio_titular": "Infobae — RSS",
-      "titular": "¿Esperas un paquete o un pago?: así operan las 5 estafas virtuales más comunes de fin de año",
-      "titular_original": "¿Esperas un paquete o un pago?: así operan las 5 estafas virtuales más comunes de fin de año",
+      "titular": "Condenado a muerte en China un ex alto cargo del Partido Comunista por corrupción",
+      "titular_original": "Condenado a muerte en China un ex alto cargo del Partido Comunista por corrupción",
       "metodo_titular": "original",
-      "fecha": "2026-12-29T01:41:51+00:00",
-      "actualizado": "2026-12-29T01:41:51+00:00",
+      "fecha": "2026-12-29T15:46:47+00:00",
+      "actualizado": "2026-12-29T15:46:47+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "CHINA",
+      "temas": [
+        "Corrupción",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/29/condenado-a-muerte-en-china-un-ex-alto-cargo-del-partido-comunista-por-corrupcion",
+          "fecha": "2026-12-29T15:46:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7e4a9a7f3885c2e9",
+      "medio_titular": "Infobae — RSS",
+      "titular": "“¿Es mejor ser temido o respetado?”: la inquietante publicación del ‘Unicornio Negro’, el brujo de Catemaco asesinado",
+      "titular_original": "“¿Es mejor ser temido o respetado?”: la inquietante publicación del ‘Unicornio Negro’, el brujo de Catemaco asesinado",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T15:38:09+00:00",
+      "actualizado": "2026-12-29T15:38:09+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/29/es-mejor-ser-temido-o-respetado-la-inquietante-publicacion-del-unicornio-negro-el-brujo-de-catemaco-asesinado",
+          "fecha": "2026-12-29T15:38:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "402950ef1d8ba0e2",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Claudia Sheinbaum responde a Trump tras posicionamiento sobre Cuba: “Nos estamos encargando del narcotráfico en México”",
+      "titular_original": "Claudia Sheinbaum responde a Trump tras posicionamiento sobre Cuba: “Nos estamos encargando del narcotráfico en México”",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T15:21:55+00:00",
+      "actualizado": "2026-12-29T15:21:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/29/claudia-sheinbaum-responde-a-trump-tras-posicionamiento-sobre-cuba-nos-estamos-encargando-del-narcotrafico-en-mexico",
+          "fecha": "2026-12-29T15:21:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ceee333d23d879b1",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "La AN reduce a 153 millones la responsabilidad civil de la empresa de Hamlyn por fraude fiscal",
+      "titular_original": "La AN reduce a 153 millones la responsabilidad civil de la empresa de Hamlyn por fraude fiscal",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T15:03:37+00:00",
+      "actualizado": "2026-12-29T15:03:37+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/tribunales/2026-12-29/audiencia-nacional-responsabilidad-hamlyn-fraude",
+          "fecha": "2026-12-29T15:03:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8ab9097980765ea5",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Un detenido en Valverde (Huelva) tras varias denuncias por agresión sexual a cinco menores",
+      "titular_original": "Un detenido en Valverde (Huelva) tras varias denuncias por agresión sexual a cinco menores",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T14:33:21+00:00",
+      "actualizado": "2026-12-29T14:33:21+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/andalucia/20261229/detenido-valverde-huelva-varias-denuncias-agresion-sexual-cinco-menores_496377.html",
+          "fecha": "2026-12-29T14:33:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5c69986d650e9474",
+      "medio_titular": "BBC News — World",
+      "titular": "Uno muerto y cinco heridos después del asesinato del templo de California Sikh",
+      "titular_original": "One dead and five injured after California Sikh temple shooting",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-29T14:27:41+00:00",
+      "actualizado": "2026-12-29T14:27:41+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-29T14:27:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6eb87d2b54e66929",
+      "medio_titular": "El Debate — Portada",
+      "titular": "El PSOE da plantón al homenaje a los 75 asesinados por la represión republicana en el ‘Atlante’",
+      "titular_original": "El PSOE da plantón al homenaje a los 75 asesinados por la represión republicana en el ‘Atlante’",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T14:08:15+00:00",
+      "actualizado": "2026-12-29T14:08:15+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/baleares/20261229/psoe-da-planton-homenaje-75-asesinados-represion-republicana-atlante_496370.html",
+          "fecha": "2026-12-29T14:08:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6bd1641aa6f5b0e5",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Detenidos más de 100 inmigrantes ilegales por usar DNI españoles para pasar de Ceuta a la península",
+      "titular_original": "Detenidos más de 100 inmigrantes ilegales por usar DNI españoles para pasar de Ceuta a la península",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T13:07:23+00:00",
+      "actualizado": "2026-12-29T13:07:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/detenidos-mas-100-inmigrantes-ilegales-usar-dni-espanoles-pasar-ceuta-peninsula-21486680",
+          "fecha": "2026-12-29T13:07:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0e5e468fb129cf42",
+      "medio_titular": "elDiario.es",
+      "titular": "La DGT bloquea el acceso a su web por \"tareas de actualización\" tras el ciberataque",
+      "titular_original": "La DGT bloquea el acceso a su web por \"tareas de actualización\" tras el ciberataque",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T12:39:40+00:00",
+      "actualizado": "2026-12-29T12:39:40+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/motor/tecnologia/web-dgt-cae-ciberataque_1_13764241.html",
+          "fecha": "2026-12-29T12:39:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6363b007ba31b5d4",
+      "medio_titular": "El Debate — Portada",
+      "titular": "El plan de Valladolid contra los empadronamientos falsos y el fraude en las ayudas públicas",
+      "titular_original": "El plan de Valladolid contra los empadronamientos falsos y el fraude en las ayudas públicas",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T12:24:03+00:00",
+      "actualizado": "2026-12-29T12:24:03+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
@@ -20,20 +239,309 @@
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/tecno/2026/12/29/esperas-un-paquete-o-un-pago-asi-operan-las-5-estafas-virtuales-mas-comunes-de-fin-de-ano",
-          "fecha": "2026-12-29T01:41:51+00:00"
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/castilla-y-leon/20261229/plan-valladolid-contra-empadronamientos-falsos-fraude-ayudas-publicas_496224.html",
+          "fecha": "2026-12-29T12:24:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "47d63761e5ab764c",
+      "medio_titular": "20minutos",
+      "titular": "Detenida una tercera persona por la muerte de la pianista Rosa Capilla",
+      "titular_original": "Detenida una tercera persona por la muerte de la pianista Rosa Capilla",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T12:23:55+00:00",
+      "actualizado": "2026-12-29T12:23:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cataluna/barcelona/detienen-una-tercera-persona-relacionada-con-muerte-pianista-rosa-capilla-vilassar-mar_7078725_0.html",
+          "fecha": "2026-12-29T12:23:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "df195cf167c1bed7",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "El acusado de matar al logopeda de su hijo en Valencia podrá salir de prisión seis meses después del crimen con fianza de 20.000 euros",
+      "titular_original": "El acusado de matar al logopeda de su hijo en Valencia podrá salir de prisión seis meses después del crimen con fianza de 20.000 euros",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T12:19:55+00:00",
+      "actualizado": "2026-12-29T12:19:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/29/6b33a161fdddff79598b457f.html",
+          "fecha": "2026-12-29T12:19:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c3773ab7e8ad6c4d",
+      "medio_titular": "The Guardian — UK",
+      "titular": "¿De quién? A quién le importa: el estudio encuentra a los fanáticos de la ficción criminal leídos para la gente, no el rompecabezas",
+      "titular_original": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-29T12:04:52+00:00",
+      "actualizado": "2026-12-29T12:04:52+00:00",
+      "categoria": "FICCIÓN NEGROCRIMINAL",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Ficción negrocriminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/books/2026/dec/29/crime-fiction-fans-read-for-the-people-not-the-puzzle",
+          "fecha": "2026-12-29T12:04:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "08f76314ed143b94",
+      "medio_titular": "20minutos",
+      "titular": "El inicio de las rebajas acaba con una pelea y detenidos por agresión en Canadá",
+      "titular_original": "El inicio de las rebajas acaba con una pelea y detenidos por agresión en Canadá",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T11:56:45+00:00",
+      "actualizado": "2026-12-29T11:56:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "CANADÁ",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/gonzoo/inicio-las-rebajas-acaba-con-una-pelea-multitudinaria-heridos-detenidos-por-agresion-canada_7078708_0.html",
+          "fecha": "2026-12-29T11:56:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8e485dabb259f8f3",
+      "medio_titular": "Meduza — English",
+      "titular": "Las huelgas rusas en el Zaporizhzhia de Ucrania destruyen dos plantas de un dormitorio, matando al menos tres",
+      "titular_original": "Russian strikes on Ukraine’s Zaporizhzhia destroy two floors of a dormitory, killing at least three",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-29T11:13:03+00:00",
+      "actualizado": "2026-12-29T11:13:03+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/news/2026/12/29/russian-strikes-on-ukraine-s-zaporizhzhia-destroy-two-floors-of-a-dormitory-killing-at-least-three",
+          "fecha": "2026-12-29T11:13:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ab3738950dba258e",
+      "medio_titular": "ANSA — English",
+      "titular": "Un muerto, uno herido en tiroteo en las afueras de Roma",
+      "titular_original": "One dead, one wounded in shooting on outskirts of Rome",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-29T10:23:49+00:00",
+      "actualizado": "2026-12-29T10:23:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "ANSA — English",
+          "url": "https://www.ansa.it/english/news/general_news/2026/12/29/one-dead-one-wounded-in-shooting-on-outskirts-of-rome_f45acb01-b115-4aca-b12e-aa3474cd7ed7.html",
+          "fecha": "2026-12-29T10:23:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b609a0847d562029",
+      "medio_titular": "20minutos",
+      "titular": "Detenido el presunto autor del apuñalamiento mortal del sábado en Carabanchel: es un joven de 33 años",
+      "titular_original": "Detenido el presunto autor del apuñalamiento mortal del sábado en Carabanchel: es un joven de 33 años",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T09:41:50+00:00",
+      "actualizado": "2026-12-29T09:41:50+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/madrid/detenido-presunto-autor-apunalamiento-mortal-sabado-carabanchel_7078610_0.html",
+          "fecha": "2026-12-29T09:41:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "45b6b571c7a3a167",
+      "medio_titular": "elDiario.es",
+      "titular": "Detenido por al menos cinco agresiones sexuales a menores en Huelva",
+      "titular_original": "Detenido por al menos cinco agresiones sexuales a menores en Huelva",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T09:39:14+00:00",
+      "actualizado": "2026-12-29T09:39:14+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/andalucia/huelva/detenido-cinco-agresiones-sexuales-menores-huelva_1_13763484.html",
+          "fecha": "2026-12-29T09:39:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dec4a80e18e551dc",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Detenido en Sevilla por incitar al odio y la violencia contra musulmanes y magrebíes en redes sociales",
+      "titular_original": "Detenido en Sevilla por incitar al odio y la violencia contra musulmanes y magrebíes en redes sociales",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T09:20:15+00:00",
+      "actualizado": "2026-12-29T09:20:15+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/andalucia/detenido-sevilla-incitar-odio-violencia-contra-musulmanes-magrebies-redes-sociales-21484278",
+          "fecha": "2026-12-29T09:20:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a770a0579bc59b0c",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "India news: Siete hombres de Naga muertos en Manipur",
+      "titular_original": "India news: Seven Naga men shot dead in Manipur",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-29T06:44:00+00:00",
+      "actualizado": "2026-12-29T06:44:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "INDIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/india-news-seven-naga-men-shot-dead-in-manipur/live-80311455?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-12-29T06:44:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f1f1043902c3c4fb",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "El ciberataque a la DGT desata el caos en la Policía: no puede consultar datos de los vehículos para perseguir delitos",
+      "titular_original": "El ciberataque a la DGT desata el caos en la Policía: no puede consultar datos de los vehículos para perseguir delitos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T04:49:10+00:00",
+      "actualizado": "2026-12-29T04:49:10+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/ciberataque-dgt-desata-caos-policia-no-puede-consultar-datos-vehiculos-perseguir-delitos-21480748",
+          "fecha": "2026-12-29T04:49:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dac915d3f77a84ab",
+      "medio_titular": "The Guardian — World",
+      "titular": "Al menos tres muertos como poderosos bateadores de la costa este de EE.UU",
+      "titular_original": "At least three killed as powerful storm batters US east coast",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-29T03:38:53+00:00",
+      "actualizado": "2026-12-29T03:38:53+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+          "fecha": "2026-12-29T03:38:53+00:00"
         }
       ]
     },
     {
       "id": "da1678d1f384f4f0",
       "medio_titular": "The Guardian — World",
-      "titular": "‘Alojado por todos’: el hombre y la chica asesinadas por jetski en la playa de Melbourne lloraban mientras la policía investigaba las muertes",
+      "titular": "‘Alojado por todos’: el hombre y la niña asesinadas por jetski en la playa de Melbourne lloraban mientras la policía investigaba las muertes",
       "titular_original": "‘Loved by everyone’: man and girl killed by jetski at Melbourne beach mourned as police investigate deaths",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-29T01:33:04+00:00",
-      "actualizado": "2026-12-29T01:33:04+00:00",
+      "actualizado": "2026-12-29T08:56:50+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": "AUSTRALIA",
@@ -52,33 +560,9 @@
       ]
     },
     {
-      "id": "ded9a6e1441e7dab",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Procuraduría le dio un ultimátum a alcaldes y gobernadores para responder tras conocer 1.069 alertas de feminicidio en Colombia durante 2026",
-      "titular_original": "Procuraduría le dio un ultimátum a alcaldes y gobernadores para responder tras conocer 1.069 alertas de feminicidio en Colombia durante 2026",
-      "metodo_titular": "original",
-      "fecha": "2026-12-29T01:15:36+00:00",
-      "actualizado": "2026-12-29T01:15:36+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "COLOMBIA",
-      "temas": [
-        "Violencia en la pareja"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/colombia/2026/12/29/procuraduria-le-dio-un-ultimatum-a-alcaldes-y-gobernadores-para-responder-tras-conocer-1069-alertas-de-feminicidio-en-colombia-durante-2026",
-          "fecha": "2026-12-29T01:15:36+00:00"
-        }
-      ]
-    },
-    {
       "id": "29ed7cca8d31aa27",
       "medio_titular": "The Guardian — World",
-      "titular": "Una persona asesinada y otras heridas en el templo de Sikh California",
+      "titular": "Una persona asesinada y otros heridos en el asesinato del templo de Sikh California",
       "titular_original": "One person killed and others injured in California Sikh temple shooting",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-29T00:34:30+00:00",
@@ -96,30 +580,6 @@
           "medio": "The Guardian — World",
           "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
           "fecha": "2026-12-29T00:34:30+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7d458c84c737d56d",
-      "medio_titular": "Infobae — RSS",
-      "titular": "El juez Rafecas indagará a 13 represores por el secuestro y cautiverio de menores en Atlético, Banco y Olimpo",
-      "titular_original": "El juez Rafecas indagará a 13 represores por el secuestro y cautiverio de menores en Atlético, Banco y Olimpo",
-      "metodo_titular": "original",
-      "fecha": "2026-12-29T00:31:28+00:00",
-      "actualizado": "2026-12-29T00:31:28+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/judiciales/2026/12/29/el-juez-rafecas-indagara-a-13-represores-por-el-secuestro-y-cautiverio-de-menores-en-atletico-banco-y-olimpo",
-          "fecha": "2026-12-29T00:31:28+00:00"
         }
       ]
     },
@@ -159,8 +619,8 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Investigación policial",
-        "Robos y atracos"
+        "Robos y atracos",
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -174,6 +634,57 @@
           "medio": "El Debate — Portada",
           "url": "https://www.eldebate.com/espana/cataluna/20261228/detienen-menor-relacionado-muerte-pianista-rosa-capilla-robo-plena-calle_496146.html",
           "fecha": "2026-12-28T21:17:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bdef6716df29ab23",
+      "medio_titular": "The Guardian — World",
+      "titular": "Hombre acusado de asesinato después del cuerpo encontrado en congelador en NSW Snowy Mountains",
+      "titular_original": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-28T21:19:55+00:00",
+      "actualizado": "2026-12-28T21:19:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+          "fecha": "2026-12-28T21:19:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "144884e777527036",
+      "medio_titular": "elDiario.es",
+      "titular": "Trump contra Cuba: la Segunda Guerra de Epstein",
+      "titular_original": "Trump contra Cuba: la Segunda Guerra de Epstein",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T21:02:05+00:00",
+      "actualizado": "2026-12-28T21:02:05+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "CUBA",
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/internacional/trump-cuba-segunda-guerra-epstein_129_13762523.html",
+          "fecha": "2026-12-28T21:02:05+00:00"
         }
       ]
     },
@@ -250,6 +761,78 @@
       ]
     },
     {
+      "id": "6c3fff14eb656420",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Yahir Acuña, alcalde de Sincelejo capturado por presunta corrupción, fue internado nuevamente en un hospital: alegó fuertes dolores lumbares",
+      "titular_original": "Yahir Acuña, alcalde de Sincelejo capturado por presunta corrupción, fue internado nuevamente en un hospital: alegó fuertes dolores lumbares",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T17:46:25+00:00",
+      "actualizado": "2026-12-28T17:46:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/colombia/2026/12/28/yahir-acuna-alcalde-de-sincelejo-capturado-por-presunta-corrupcion-fue-internado-nuevamente-en-un-hospital-alego-fuertes-dolores-lumbares",
+          "fecha": "2026-12-28T17:46:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e20a0bc31e39a69f",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Familias de desaparecidos en México viven la Navidad entre el dolor y el acompañamiento",
+      "titular_original": "Familias de desaparecidos en México viven la Navidad entre el dolor y el acompañamiento",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T17:45:31+00:00",
+      "actualizado": "2026-12-28T17:45:31+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/28/familias-de-desaparecidos-en-mexico-viven-la-navidad-entre-el-dolor-y-el-acompanamiento",
+          "fecha": "2026-12-28T17:45:31+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b386eb2144c1d6c6",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Día de los Inocentes 2026: cómo distinguir una broma de una estafa por internet",
+      "titular_original": "Día de los Inocentes 2026: cómo distinguir una broma de una estafa por internet",
+      "metodo_titular": "original",
+      "fecha": "2026-12-28T17:32:23+00:00",
+      "actualizado": "2026-12-28T17:32:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/tecno/2026/12/28/dia-de-los-inocentes-2026-como-distinguir-una-broma-de-una-estafa-por-internet",
+          "fecha": "2026-12-28T17:32:23+00:00"
+        }
+      ]
+    },
+    {
       "id": "e414628d4b01ce2b",
       "medio_titular": "elDiario.es",
       "titular": "Gaza supera los 75.000 asesinados por Israel desde 2023",
@@ -320,6 +903,30 @@
           "medio": "El Debate — Portada",
           "url": "https://www.eldebate.com/cultura/20261228/reabren-investigacion-asesinato-pasolini-medio-siglo-despues-muerte_496094.html",
           "fecha": "2026-12-28T17:14:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a0bd0aa753c5f1a5",
+      "medio_titular": "The Guardian — World",
+      "titular": "Dos arrestados después de que el hombre y la adolescente mueren en jetski incidente en la playa de Melbourne",
+      "titular_original": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-28T16:16:31+00:00",
+      "actualizado": "2026-12-28T22:36:53+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "AUSTRALIA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
+          "fecha": "2026-12-28T16:16:31+00:00"
         }
       ]
     },
@@ -432,8 +1039,8 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Investigación policial",
-        "Robos y atracos"
+        "Robos y atracos",
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -490,127 +1097,6 @@
           "medio": "OKDIARIO — España",
           "url": "https://okdiario.com/andalucia/lider-adelante-andalucia-arremete-contra-trump-regimen-criminal-quiere-convertirla-colonia-21478410",
           "fecha": "2026-12-28T11:16:53+00:00"
-        }
-      ]
-    },
-    {
-      "id": "bdef6716df29ab23",
-      "medio_titular": "The Guardian — World",
-      "titular": "Hombre acusado de asesinato después del cuerpo encontrado en congelador en NSW Snowy Mountains",
-      "titular_original": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-28T21:19:55+00:00",
-      "actualizado": "2026-12-28T21:19:55+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
-          "fecha": "2026-12-28T21:19:55+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6c3fff14eb656420",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Yahir Acuña, alcalde de Sincelejo capturado por presunta corrupción, fue internado nuevamente en un hospital: alegó fuertes dolores lumbares",
-      "titular_original": "Yahir Acuña, alcalde de Sincelejo capturado por presunta corrupción, fue internado nuevamente en un hospital: alegó fuertes dolores lumbares",
-      "metodo_titular": "original",
-      "fecha": "2026-12-28T17:46:25+00:00",
-      "actualizado": "2026-12-28T17:46:25+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Corrupción"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/colombia/2026/12/28/yahir-acuna-alcalde-de-sincelejo-capturado-por-presunta-corrupcion-fue-internado-nuevamente-en-un-hospital-alego-fuertes-dolores-lumbares",
-          "fecha": "2026-12-28T17:46:25+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e20a0bc31e39a69f",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Familias de desaparecidos en México viven la Navidad entre el dolor y el acompañamiento",
-      "titular_original": "Familias de desaparecidos en México viven la Navidad entre el dolor y el acompañamiento",
-      "metodo_titular": "original",
-      "fecha": "2026-12-28T17:45:31+00:00",
-      "actualizado": "2026-12-28T17:45:31+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Desapariciones"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/agencias/2026/12/28/familias-de-desaparecidos-en-mexico-viven-la-navidad-entre-el-dolor-y-el-acompanamiento",
-          "fecha": "2026-12-28T17:45:31+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b386eb2144c1d6c6",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Día de los Inocentes 2026: cómo distinguir una broma de una estafa por internet",
-      "titular_original": "Día de los Inocentes 2026: cómo distinguir una broma de una estafa por internet",
-      "metodo_titular": "original",
-      "fecha": "2026-12-28T17:32:23+00:00",
-      "actualizado": "2026-12-28T17:32:23+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/tecno/2026/12/28/dia-de-los-inocentes-2026-como-distinguir-una-broma-de-una-estafa-por-internet",
-          "fecha": "2026-12-28T17:32:23+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a0bd0aa753c5f1a5",
-      "medio_titular": "The Guardian — World",
-      "titular": "Dos arrestados después de que el hombre y la adolescente mueren en jetski incidente en la playa de Melbourne",
-      "titular_original": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-28T16:16:31+00:00",
-      "actualizado": "2026-12-28T22:36:53+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "AUSTRALIA",
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
-          "fecha": "2026-12-28T16:16:31+00:00"
         }
       ]
     },
@@ -814,7 +1300,7 @@
     {
       "id": "412d2382b08a7c2d",
       "medio_titular": "Law & Crime",
-      "titular": "'No expresaba emoción': el padrastro de 19 años mató a una niña de 3 años en el día de Navidad, la oficina del sheriff dice",
+      "titular": "'No expresó emoción': el padrastro de 19 años mató a una niña de 3 años en el día de Navidad, la oficina del sheriff dice",
       "titular_original": "'Did not express emotion': 19-year-old stepfather killed 3-year-old girl on Christmas Day, sheriff's office says",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-27T19:41:03+00:00",
@@ -964,7 +1450,7 @@
     {
       "id": "e780277b7ec9ee87",
       "medio_titular": "The Guardian — World",
-      "titular": "Las autoridades de Colorado detienen a un hombre de 75 años más de 1970 por asesinato de una adolescente",
+      "titular": "Las autoridades de Colorado detienen a un hombre de 75 años más de 1970 por asesinato de adolescente",
       "titular_original": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-27T16:38:26+00:00",
@@ -2584,7 +3070,7 @@
     {
       "id": "80380722d29bcb23",
       "medio_titular": "Law & Crime",
-      "titular": "Papá conduciendo a casa de Walmart asesinado en \"explosión\" ardiente por corredor de la calle con una chica de 8 años en su coche, el conductor aprende el destino",
+      "titular": "Papá conduciendo a casa de Walmart asesinado en \"explosión\" ardiente por corredor de la calle con chica de 8 años en su coche, conductor aprende el destino",
       "titular_original": "Dad driving home from Walmart killed in fiery 'explosion' by street racer with 8-year-old girl in his car, driver learns fate",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-23T20:21:06+00:00",
@@ -2735,7 +3221,7 @@
     {
       "id": "9b49a92300032dd7",
       "medio_titular": "ANSA — English",
-      "titular": "Hombre que mató a 22 hijas cerca de Pescara había matado a su esposa en Liguria",
+      "titular": "Hombre que mató a una hija de 22 años cerca de Pescara había matado a su esposa en Liguria",
       "titular_original": "Man who killed 22-yr-old daughter near Pescara had previously killed wife in Liguria",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-23T13:39:58+00:00",
@@ -4709,7 +5195,7 @@
     {
       "id": "da380ac11dbcde9a",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Thomas Massie en la ‘mafia’ de Trump, los archivos de Epstein y el futuro del partido republicano",
+      "titular": "Thomas Massie en la ‘mafia’ de Trump, los archivos Epstein y el futuro del partido republicano",
       "titular_original": "Thomas Massie on the Trump ‘mafia’, the Epstein files and the future of the Republican party",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-19T11:00:34+00:00",
@@ -4764,7 +5250,7 @@
     {
       "id": "e8e49365252838c0",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Trump afirma que su voto de Epstein fue \"popular\" con legisladores republicanos que llamaron para darle las gracias – como sucedió",
+      "titular": "Trump afirma que su voto de Epstein fue “popular” con legisladores republicanos que lo llamaron a agradecer – como sucedió",
       "titular_original": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – as it happened",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-19T02:55:44+00:00",
@@ -4790,7 +5276,7 @@
     {
       "id": "f0c77a59520cdfed",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Oklahoma profundamente conservadora se convierte en el primer estado en demandar a la administración Trump sobre archivos Epstein",
+      "titular": "Deeply conservador Oklahoma se convierte en el primer estado en demandar a la administración Trump sobre archivos Epstein",
       "titular_original": "Deeply conservative Oklahoma becomes first state to sue Trump administration over Epstein files",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-19T02:25:50+00:00",
@@ -5528,7 +6014,7 @@
     {
       "id": "b076583f66ecac22",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Trump vuelve a ser su peor enemigo con el veto inexplicable de Epstein",
+      "titular": "Trump se convierte una vez más en su propio peor enemigo con el veto inexplicable de Epstein",
       "titular_original": "Trump once again becomes his own worst enemy with inexplicable Epstein veto",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-17T23:11:40+00:00",
@@ -5930,7 +6416,7 @@
     {
       "id": "0c290d428bc280c2",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Casa anula el veto de Trump a Epstein bill – video",
+      "titular": "Casa anula el veto de Trump sobre la ley de Epstein – video",
       "titular_original": "House overrides Trump’s veto of Epstein bill – video",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-17T17:27:36+00:00",
@@ -6388,7 +6874,7 @@
     {
       "id": "a9b15d22e4e44d70",
       "medio_titular": "The Guardian — World",
-      "titular": "Fiscales de la UE allanan el cuartel general del partido Vox de extrema derecha en medio de investigación de fraude",
+      "titular": "Fiscales de la UE allanan Madrid HQ del partido Vox de extrema derecha en medio de investigación de fraude",
       "titular_original": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-17T11:23:09+00:00",
@@ -6437,7 +6923,7 @@
     {
       "id": "b9ee7a2270d2e285",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "El presidente de EE.UU. Donald Trump veta Epstein",
+      "titular": "El presidente estadounidense Donald Trump veta Epstein",
       "titular_original": "US President Donald Trump vetoes Epstein files bill",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-17T07:06:00+00:00",
@@ -6514,7 +7000,7 @@
     {
       "id": "474430c754c500a3",
       "medio_titular": "The Guardian — UK",
-      "titular": "Bajar el bar para la indemnización de los condenados injustamente, dice la Comisión Jurídica",
+      "titular": "Bajar el bar para la indemnización de los condenados injustamente, dice la Comisión de Derecho",
       "titular_original": "Lower the bar for compensation for those wrongfully convicted, says Law Commission",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-17T00:01:58+00:00",
@@ -7078,7 +7564,7 @@
     {
       "id": "0c5d20830e5b2034",
       "medio_titular": "Forensic Focus",
-      "titular": "Forenses del vehículo: Cómo el IMEI de un coche, Bluetooth y datos del GPS resuelven los crímenes",
+      "titular": "Forenses del vehículo: Cómo un IMEI del coche, Bluetooth y datos del GPS resuelven los crímenes",
       "titular_original": "Vehicle Forensics: How a Car’s IMEI, Bluetooth and GPS Data Solve Crimes",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-16T14:35:27+00:00",
@@ -8320,7 +8806,7 @@
     {
       "id": "bba8d64158889f2e",
       "medio_titular": "Meduza — English",
-      "titular": "Escritos dedicados a soldados asesinados en Ucrania, museos de “operación militar especial”, y cursos de entrenamiento militar. Estas fotos muestran cómo la guerra está apretando su control en las aulas rusas",
+      "titular": "Escritos dedicados a soldados asesinados en Ucrania, museos de “operación militar especial” y cursos de entrenamiento militar. Estas fotos muestran cómo la guerra está apretando su control en las aulas rusas",
       "titular_original": "Desks dedicated to soldiers killed in Ukraine, ‘special military operation’ museums, and military training courses. These photos show how the war is tightening its grip on Russian classrooms.",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-14T18:54:08+00:00",
@@ -8722,7 +9208,7 @@
     {
       "id": "628648eba7335cf6",
       "medio_titular": "NPR — Noticias",
-      "titular": "Padre recuerda a hijo asesinado en Milwaukee tiroteo en mezquita",
+      "titular": "Padre recuerda a su hijo muerto en Milwaukee tiroteo en mezquita",
       "titular_original": "Father remembers son killed in Milwaukee mosque shooting",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-14T09:16:45+00:00",
@@ -9627,7 +10113,7 @@
     {
       "id": "325cfa1ba8ac7006",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "India, Canadá busca reconstruir lazos después de 2023 muertes, escupida diplomática",
+      "titular": "India, Canadá busca reconstruir vínculos después de 2023 muertes, escupido diplomático",
       "titular_original": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-12T14:06:00+00:00",
@@ -9675,7 +10161,7 @@
     {
       "id": "55dc461aaf3ed971",
       "medio_titular": "BBC News — World",
-      "titular": "Médicos de Gaza salvan al bebé de la madre muerta en el ataque aéreo israelí",
+      "titular": "Los médicos de Gaza salvan al bebé de la madre muerta en la huelga aérea israelí",
       "titular_original": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-12T12:44:39+00:00",
@@ -9748,7 +10234,7 @@
     {
       "id": "1b038341100b1134",
       "medio_titular": "The Guardian — UK",
-      "titular": "El uso de pesticidas que matan a las abejas en el Reino Unido siendo aprobado ‘en secreto’, dicen los activistas",
+      "titular": "El uso de pesticidas que matan a la abeja en el Reino Unido siendo aprobado ‘en secreto’, dicen los activistas",
       "titular_original": "Use of bee-killing pesticides in UK being approved ‘in secret’, campaigners say",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-12T07:00:30+00:00",
@@ -9847,7 +10333,7 @@
     {
       "id": "ab2469dd446ae4bd",
       "medio_titular": "The Guardian — World",
-      "titular": "Milwaukee Centro islámico tiroteo: una persona muerta y tirador también muerto después de “ataque a la comunidad musulmana” – como sucedió",
+      "titular": "Milwaukee Centro islámico tiroteo: una persona muerta y tirador también muerto después de “ataque contra la comunidad musulmana” – como sucedió",
       "titular_original": "Milwaukee Islamic center shooting: one person killed and shooter also dead after ‘targeted attack on the Muslim community’ – as it happened",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-11T23:12:29+00:00",
@@ -9991,7 +10477,7 @@
     {
       "id": "dedfe259c2bf6b9f",
       "medio_titular": "Meduza — English",
-      "titular": "“Escuchamos tres explosiones: la sirena sólo se fue después”: Los residentes del Taganrog ruso describen la huelga ucraniana que mató a 16 personas y lesionó a más de 100",
+      "titular": "“Oímos tres explosiones: la sirena se apagaba más tarde”: Los residentes del Taganrog ruso describen la huelga ucraniana que mató a 16 personas e hirió a más de 100",
       "titular_original": "‘We heard three explosions — the siren only went off later’: Residents of Russia’s Taganrog describe the Ukrainian strike that killed 16 people and injured more than 100",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-11T16:47:38+00:00",
@@ -10547,7 +11033,7 @@
     {
       "id": "f73d66bc00a052a6",
       "medio_titular": "ANSA — English",
-      "titular": "Se confirmó la vida del ex comandante de policía en el asesinato policial",
+      "titular": "Se confirmó la vida del ex comandante de policía en asesinato policial",
       "titular_original": "Life term upheld for former police commander in cop murder",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-10T18:40:33+00:00",
@@ -10962,54 +11448,6 @@
       ]
     },
     {
-      "id": "6089b170f8a89f39",
-      "medio_titular": "BBC News — World",
-      "titular": "El presidente colombiano dice que su helicóptero fue atacado por drones que mataron a una mujer",
-      "titular_original": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-10T06:07:39+00:00",
-      "actualizado": "2026-12-10T06:07:39+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-          "fecha": "2026-12-10T06:07:39+00:00"
-        }
-      ]
-    },
-    {
-      "id": "65e1ed82ec22409d",
-      "medio_titular": "Deutsche Welle — English",
-      "titular": "¿Qué papel jugó ChatGPT en el tiroteo escolar canadiense?",
-      "titular_original": "What role did ChatGPT play in Canadian school shooting?",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-10T05:43:00+00:00",
-      "actualizado": "2026-12-10T05:43:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "CANADÁ",
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Deutsche Welle — English",
-          "url": "https://www.dw.com/en/what-role-did-chatgpt-play-in-canadian-school-shooting/a-80184856?maca=en-rss-en-all-1573-rdf",
-          "fecha": "2026-12-10T05:43:00+00:00"
-        }
-      ]
-    },
-    {
       "id": "35ceb3a30bc47275",
       "medio_titular": "Solo Novela Negra",
       "titular": "Presentación de LA ÚLTIMA LUCIÉRNAGA de Noelia Lorenzo Pino por Miguel Izu",
@@ -11031,496 +11469,6 @@
           "medio": "Solo Novela Negra",
           "url": "https://www.solonovelanegra.es/presentacion-de-la-ultima-luciernaga-de-noelia-lorenzo-pino-por-miguel-izu",
           "fecha": "2026-12-10T05:29:36+00:00"
-        }
-      ]
-    },
-    {
-      "id": "80d6d400ff2f8d1e",
-      "medio_titular": "BBC News — World",
-      "titular": "Los graduados chinos están pagando para asegurar trabajos de oficina - sólo para encontrar que están siendo estafados",
-      "titular_original": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-09T23:05:22+00:00",
-      "actualizado": "2026-12-09T23:05:22+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "CHINA",
-      "temas": [
-        "Estafas y fraudes"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-          "fecha": "2026-12-09T23:05:22+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b81e1da5d967e9d2",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "Detienen a un hombre en Usera que repartía caramelos de cocaína en un VTC",
-      "titular_original": "Detienen a un hombre en Usera que repartía caramelos de cocaína en un VTC",
-      "metodo_titular": "original",
-      "fecha": "2026-12-09T23:05:12+00:00",
-      "actualizado": "2026-12-09T23:05:12+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Narcotráfico",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/madrid/2026/12/10/6b19a48e21efa091648b45a5.html",
-          "fecha": "2026-12-09T23:05:12+00:00"
-        }
-      ]
-    },
-    {
-      "id": "388f89740330e6fe",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Córdoba: un hombre chocó con su moto, golpeó a un médico que fue a asistirlo y terminó detenido",
-      "titular_original": "Córdoba: un hombre chocó con su moto, golpeó a un médico que fue a asistirlo y terminó detenido",
-      "metodo_titular": "original",
-      "fecha": "2026-12-09T22:16:24+00:00",
-      "actualizado": "2026-12-09T22:16:24+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/sociedad/2026/12/09/cordoba-un-hombre-choco-con-su-moto-golpeo-a-un-medico-que-fue-a-asistirlo-y-termino-detenido",
-          "fecha": "2026-12-09T22:16:24+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2c17a1d22fc5003b",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Ministerio Público ordena capturas contra exfuncionarios de Honduras por presunta corrupción en el “gramillazo” y la OABI",
-      "titular_original": "Ministerio Público ordena capturas contra exfuncionarios de Honduras por presunta corrupción en el “gramillazo” y la OABI",
-      "metodo_titular": "original",
-      "fecha": "2026-12-09T22:15:20+00:00",
-      "actualizado": "2026-12-09T22:15:20+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "HONDURAS",
-      "temas": [
-        "Corrupción"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/honduras/2026/12/09/ministerio-publico-ordena-capturas-contra-exfuncionarios-de-honduras-por-presunta-corrupcion-en-el-gramillazo-y-la-oabi",
-          "fecha": "2026-12-09T22:15:20+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a50d1acec02f1243",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 9 de diciembre: EEUU sanciona a exfuncionarios y policías mexicanos por nexos con el CJNG",
-      "titular_original": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 9 de diciembre: EEUU sanciona a exfuncionarios y policías mexicanos por nexos con el CJNG",
-      "metodo_titular": "original",
-      "fecha": "2026-12-09T22:08:36+00:00",
-      "actualizado": "2026-12-09T22:08:36+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
-      "pais": null,
-      "temas": [
-        "Narcotráfico",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/09/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-9-de-diciembre-procesan-a-la-alcaldesa-de-valla-de-bravo-por-extorsion-agravada",
-          "fecha": "2026-12-09T22:08:36+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a2146bb893f302a1",
-      "medio_titular": "20minutos",
-      "titular": "De la Espriella denuncia un \"atentado\" en su contra: una mujer ha sido asesinada y otra persona está crítica",
-      "titular_original": "De la Espriella denuncia un \"atentado\" en su contra: una mujer ha sido asesinada y otra persona está crítica",
-      "metodo_titular": "original",
-      "fecha": "2026-12-09T22:00:04+00:00",
-      "actualizado": "2026-12-09T22:00:04+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Terrorismo y extremismo",
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/internacional/abelardo-espriella-denuncia-un-atentado-terrorista-su-contra-una-mujer-ha-sido-asesinada-otra-persona-esta-critica_7071461_0.html",
-          "fecha": "2026-12-09T22:00:04+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8d453f472348b67f",
-      "medio_titular": "elDiario.es",
-      "titular": "Del videoclip al Goya: por qué los raperos españoles saltan al cine",
-      "titular_original": "Del videoclip al Goya: por qué los raperos españoles saltan al cine",
-      "metodo_titular": "original",
-      "fecha": "2026-12-09T21:52:02+00:00",
-      "actualizado": "2026-12-09T21:52:02+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Agresiones sexuales"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/cultura/cine/videoclip-goya-raperos-espanoles-saltan-cine_1_13723760.html",
-          "fecha": "2026-12-09T21:52:02+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1d4d5125156aa58b",
-      "medio_titular": "The Guardian — World",
-      "titular": "Australia en juicio por asesinato en Tailandia dice que la víctima adolescente murió durante la lucha y \"sentir\" en maleta",
-      "titular_original": "Australian on trial for murder in Thailand says teen victim died during struggle and ‘fell’ into suitcase",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-09T21:04:15+00:00",
-      "actualizado": "2026-12-09T21:04:15+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "AUSTRALIA",
-      "temas": [
-        "Homicidios y asesinatos",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/10/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
-          "fecha": "2026-12-09T21:04:15+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3000db13b8e0250b",
-      "medio_titular": "20minutos",
-      "titular": "Un juez investiga una presunta trama para infiltrar a supuestos narcotraficantes entre los trabajadores del Puerto de Valencia",
-      "titular_original": "Un juez investiga una presunta trama para infiltrar a supuestos narcotraficantes entre los trabajadores del Puerto de Valencia",
-      "metodo_titular": "original",
-      "fecha": "2026-12-09T19:37:00+00:00",
-      "actualizado": "2026-12-09T19:37:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Narcotráfico",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/comunidad-valenciana/valencia/un-juez-investiga-una-presunta-trama-para-infiltrar-supuestos-narcotraficantes-entre-los-empleados-puerto-valencia_7071424_0.html",
-          "fecha": "2026-12-09T19:37:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0b0f193b15648ea7",
-      "medio_titular": "The Guardian — UK",
-      "titular": "El hombre que se suicidó después del interrogatorio fue decepcionado por la policía, dicen amigos",
-      "titular_original": "Man who killed himself after questioning was let down by police, say friends",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-09T19:11:13+00:00",
-      "actualizado": "2026-12-09T19:11:13+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — UK",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/09/man-who-who-killed-himself-after-police-questioning-was-let-down-by-police-say-friends",
-          "fecha": "2026-12-09T19:11:13+00:00"
-        }
-      ]
-    },
-    {
-      "id": "22ff250f37cb6569",
-      "medio_titular": "20minutos",
-      "titular": "Tres años de cárcel por participar en una estafa de 100.000 euros a una empresa mediante una factura falsa",
-      "titular_original": "Tres años de cárcel por participar en una estafa de 100.000 euros a una empresa mediante una factura falsa",
-      "metodo_titular": "original",
-      "fecha": "2026-12-09T18:37:33+00:00",
-      "actualizado": "2026-12-09T18:37:33+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/galicia/coruna/tres-anos-carcel-por-participar-una-estafa-mas-100-000-euros-una-empresa-mediante-una-factura-falsa_7071401_0.html",
-          "fecha": "2026-12-09T18:37:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7a95153947502e97",
-      "medio_titular": "The Moscow Times — English",
-      "titular": "Sospechoso en el caso del Banco Central Húngaro arrestado en Moscú, Policía",
-      "titular_original": "Suspect in Hungarian Central Bank Case Arrested in Moscow, Police Say",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-09T17:07:31+00:00",
-      "actualizado": "2026-12-09T17:07:31+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "RUSIA",
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Moscow Times — English",
-          "url": "https://www.themoscowtimes.com/2026/12/09/suspect-in-hungarian-central-bank-case-arrested-in-moscow-police-say-a812491",
-          "fecha": "2026-12-09T17:07:31+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5bb15cb70f3e2f01",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Queda en libertad condicional el etarra José Ignacio Guridi Lasa, asesino del periodista López de Lacalle",
-      "titular_original": "Queda en libertad condicional el etarra José Ignacio Guridi Lasa, asesino del periodista López de Lacalle",
-      "metodo_titular": "original",
-      "fecha": "2026-12-09T15:31:29+00:00",
-      "actualizado": "2026-12-09T15:31:29+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/pais-vasco/20261209/queda-libertad-condicional-etarra-jose-ignacio-guridi-lasa-asesino-periodista-lopez-lacalle_489765.html",
-          "fecha": "2026-12-09T15:31:29+00:00"
-        }
-      ]
-    },
-    {
-      "id": "749459ae80dd333c",
-      "medio_titular": "THE OBJECTIVE — España",
-      "titular": "Detenidas 15 personas en la operación contra el narcotráfico en la que cayó Sito Miñanco",
-      "titular_original": "Detenidas 15 personas en la operación contra el narcotráfico en la que cayó Sito Miñanco",
-      "metodo_titular": "original",
-      "fecha": "2026-12-09T15:28:11+00:00",
-      "actualizado": "2026-12-09T15:28:11+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Narcotráfico",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "THE OBJECTIVE — España",
-          "url": "https://theobjective.com/espana/2026-12-09/detenidas-15-personas-operacion-sito-minanco",
-          "fecha": "2026-12-09T15:28:11+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8dc127d37feb5d78",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Valencia otorgará un reconocimiento «extraordinario» a José Vicente Riba, el exmilitar asesinado al defender a una joven de un abuso sexual",
-      "titular_original": "Valencia otorgará un reconocimiento «extraordinario» a José Vicente Riba, el exmilitar asesinado al defender a una joven de un abuso sexual",
-      "metodo_titular": "original",
-      "fecha": "2026-12-09T14:26:59+00:00",
-      "actualizado": "2026-12-09T14:26:59+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Agresiones sexuales",
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261209/maria-jose-catala-anuncia-reconocimiento-extraordinario-jose-vicente-riba-exmilitar-asesinado-defender-joven-abuso-sexual_489875.html",
-          "fecha": "2026-12-09T14:26:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "39ae5e82a85768c1",
-      "medio_titular": "ANSA — English",
-      "titular": "Niño de 16 años apuñalado a muerte en Milán",
-      "titular_original": "16-year-old boy stabbed to death in Milan",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-09T14:00:24+00:00",
-      "actualizado": "2026-12-09T14:00:24+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "ITALIA",
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "ANSA — English",
-          "url": "https://www.ansa.it/english/news/general_news/2026/12/09/16-year-old-boy-stabbed-to-death-in-milan_4f04354a-6616-4b0e-99df-1f5da4ab5f7e.html",
-          "fecha": "2026-12-09T14:00:24+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a87e4db6bb2d50ec",
-      "medio_titular": "elDiario.es",
-      "titular": "Operación policial en el Puerto de València comandada por la Fiscalía Anticorrupción",
-      "titular_original": "Operación policial en el Puerto de València comandada por la Fiscalía Anticorrupción",
-      "metodo_titular": "original",
-      "fecha": "2026-12-09T13:58:47+00:00",
-      "actualizado": "2026-12-09T13:58:47+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Corrupción",
-        "Juicios",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/comunitat-valenciana/decena-detenidos-operacion-policial-puerto-valencia-comandada-anticorrupcion_1_13724378.html",
-          "fecha": "2026-12-09T13:58:47+00:00"
-        }
-      ]
-    },
-    {
-      "id": "22a57123d34683e2",
-      "medio_titular": "THE OBJECTIVE — España",
-      "titular": "El líder de Revuelta fue detenido por un supuesto delito de odio contra los inmigrantes",
-      "titular_original": "El líder de Revuelta fue detenido por un supuesto delito de odio contra los inmigrantes",
-      "metodo_titular": "original",
-      "fecha": "2026-12-09T13:42:51+00:00",
-      "actualizado": "2026-12-09T13:42:51+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "THE OBJECTIVE — España",
-          "url": "https://theobjective.com/espana/tribunales/2026-12-09/lider-revuelta-detenido-inmigrantes",
-          "fecha": "2026-12-09T13:42:51+00:00"
-        }
-      ]
-    },
-    {
-      "id": "fd21e775b1f4c487",
-      "medio_titular": "The Moscow Times — English",
-      "titular": "8 personas asesinadas en huelga ucraniana ‘Mayor’ en Taganrog, dicen oficiales",
-      "titular_original": "8 People Killed in ‘Major’ Ukrainian Strike on Taganrog, Officials Say",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-09T12:29:20+00:00",
-      "actualizado": "2026-12-09T12:29:20+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Moscow Times — English",
-          "url": "https://www.themoscowtimes.com/2026/12/09/8-people-killed-in-major-ukrainian-strike-on-taganrog-officials-say-a812486",
-          "fecha": "2026-12-09T12:29:20+00:00"
-        }
-      ]
-    },
-    {
-      "id": "194f04e14cf9ed0c",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Vox recurre el recuento del voto exterior en todas las provincias por sospechas de fraude en el CERA",
-      "titular_original": "Vox recurre el recuento del voto exterior en todas las provincias por sospechas de fraude en el CERA",
-      "metodo_titular": "original",
-      "fecha": "2026-12-09T11:14:43+00:00",
-      "actualizado": "2026-12-09T11:14:43+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/20261209/vox-recurre-recuento-voto-exterior-todas-provincias-sospechas-fraude-cera_489767.html",
-          "fecha": "2026-12-09T11:14:43+00:00"
         }
       ]
     },
@@ -11782,7 +11730,7 @@
     {
       "id": "2ac12b1ad8c84154",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Jimmy Kimmel en los nuevos archivos de Epstein actúan: ‘El DoJ trata estos como tarjetas de Navidad de un compañero de trabajo’",
+      "titular": "Jimmy Kimmel en nuevos archivos de Epstein actúan: \"El DoJ trata estos como tarjetas de Navidad de un compañero de trabajo\"",
       "titular_original": "Jimmy Kimmel on new Epstein files act: ‘The DoJ treats these like Christmas cards from a co-worker’",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-03T15:45:21+00:00",
@@ -11834,7 +11782,7 @@
     {
       "id": "869fdffac7796cbf",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "Congreso de EE.UU. busca más liberación de archivos de Epstein",
+      "titular": "Congreso de EE.UU. busca más liberación de archivos Epstein",
       "titular_original": "US Congress seeks further 'Epstein files' release",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-02T19:43:00+00:00",
@@ -12064,7 +12012,7 @@
     {
       "id": "79582c328d349801",
       "medio_titular": "Forensic Focus",
-      "titular": "Automatización de flujos de trabajo forenses: Atola TaskForce 2 Web API + Autopsia",
+      "titular": "Automatización de flujos de trabajo forenses: Atola TaskForce 2 API web + Autopsia",
       "titular_original": "Automating Forensic Workflows: Atola TaskForce 2 Web API + Autopsy",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T12:31:26+00:00",
@@ -12234,7 +12182,7 @@
     {
       "id": "8e9c790a528c5870",
       "medio_titular": "CrimeReads",
-      "titular": "La Marina de los Estados Unidos retira el pavo real, el tipo que Robert Redford usó en tres días del Cóndor",
+      "titular": "La Marina de los Estados Unidos retira el pavo real, el tipo que Robert Redford llevaba en tres días del Cóndor",
       "titular_original": "The U.S. Navy is retiring the peacoat—the kind that Robert Redford wore in Three Days of the Condor",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-24T22:50:48+00:00",
@@ -12403,7 +12351,7 @@
     {
       "id": "6bca7cd3efc630a7",
       "medio_titular": "CrimeReads",
-      "titular": "Sara Paretsky en el invento de idiomas y el sentimiento de parentesco con personajes mayores",
+      "titular": "Sara Paretsky en idiomas inventando y sintiendo parentesco con personajes mayores",
       "titular_original": "Sara Paretsky on inventing languages and feeling kinship with older characters",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-23T09:09:20+00:00",
@@ -13131,31 +13079,6 @@
         }
       ],
       "pais": null
-    },
-    {
-      "id": "gaceta-20261030-fn-12",
-      "titular": "Se estrena Nocturne, serie criminal basada en una novela de Lars Kepler",
-      "titular_original": "Se estrena Nocturne, serie criminal basada en una novela de Lars Kepler",
-      "metodo_titular": "editorial",
-      "origen": "hemeroteca_manual",
-      "fecha": "2026-10-30T12:00:00+00:00",
-      "actualizado": "2026-10-30T12:00:00+00:00",
-      "categoria": "FICCIÓN NEGROCRIMINAL",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Adaptaciones y pantallas",
-        "Ficción negrocriminal"
-      ],
-      "expedientes": [],
-      "fuentes": [
-        {
-          "medio": "Apple TV Press",
-          "url": "https://www.apple.com/tv-pr/news/2026/09/apple-tv-unveils-trailer-for-nocturne-the-gripping-new-drama-led-by-liev-schreiber-and-zazie-beetz-and-stars-stephen-graham/",
-          "fecha": "2026-09-29T12:00:00+00:00"
-        }
-      ],
-      "nota_fecha": "La noticia original se publicó el 29 de septiembre y anunció el estreno para el 30 de octubre; la fecha de esta ficha corresponde al estreno, no a la nota de prensa."
     }
   ]
 }
