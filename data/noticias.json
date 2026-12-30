@@ -1,15 +1,87 @@
 {
-  "actualizado": "2026-12-30T00:46:43+00:00",
-  "total": 515,
+  "actualizado": "2026-12-30T15:16:38+00:00",
+  "total": 507,
   "noticias": [
     {
-      "id": "d1eb459aebaeabb7",
+      "id": "7604098f45c06974",
       "medio_titular": "Infobae — RSS",
-      "titular": "Así fue la hermosa boda maya del Brujo Mayor Unicornio Negro y su esposa antes de ser asesinados",
-      "titular_original": "Así fue la hermosa boda maya del Brujo Mayor Unicornio Negro y su esposa antes de ser asesinados",
+      "titular": "\"¡Dame todo, dame todo!\": el audio que descarta un ajuste de cuentas en el crimen del empleado municipal de Mar del Plata",
+      "titular_original": "\"¡Dame todo, dame todo!\": el audio que descarta un ajuste de cuentas en el crimen del empleado municipal de Mar del Plata",
       "metodo_titular": "original",
-      "fecha": "2026-12-30T00:34:01+00:00",
-      "actualizado": "2026-12-30T00:34:01+00:00",
+      "fecha": "2026-12-30T15:03:53+00:00",
+      "actualizado": "2026-12-30T15:03:53+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/30/dame-todo-dame-todo-el-audio-que-descarta-un-ajuste-de-cuentas-en-el-crimen-del-empleado-municipal-de-mar-del-plata",
+          "fecha": "2026-12-30T15:03:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d5dd0c70ebf2025d",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Colombiana habría sido víctima de feminicidio en España: su pareja la habría estrangulado en un hotel de Madrid",
+      "titular_original": "Colombiana habría sido víctima de feminicidio en España: su pareja la habría estrangulado en un hotel de Madrid",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T14:52:46+00:00",
+      "actualizado": "2026-12-30T14:52:46+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Violencia en la pareja"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/colombia/2026/12/30/colombiana-habria-sido-victima-de-feminicidio-en-espana-su-pareja-la-habria-estrangulado-en-un-hotel-de-madrid",
+          "fecha": "2026-12-30T14:52:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b39615c86b1ce1b5",
+      "medio_titular": "The Guardian — UK",
+      "titular": "Familia de Yorkshire sentenciada por mantener a 84 perros en ‘lleno y miseria’",
+      "titular_original": "Yorkshire family sentenced for keeping 84 dogs in ‘filth and squalor’",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-30T14:51:50+00:00",
+      "actualizado": "2026-12-30T15:06:32+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/world/2026/dec/30/yorkshire-family-sentenced-for-keeping-84-dogs-in-filth-and-squalor",
+          "fecha": "2026-12-30T14:51:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5b81d2218f192b6e",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Comparten extraña foto de un “ojo rojo” en el cielo de Catemaco tras asesinato del Brujo Mayor y su esposa",
+      "titular_original": "Comparten extraña foto de un “ojo rojo” en el cielo de Catemaco tras asesinato del Brujo Mayor y su esposa",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T14:47:28+00:00",
+      "actualizado": "2026-12-30T14:47:28+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
@@ -22,32 +94,425 @@
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/30/asi-fue-la-hermosa-boda-maya-del-brujo-mayor-unicornio-negro-y-su-esposa-antes-de-ser-asesinados",
-          "fecha": "2026-12-30T00:34:01+00:00"
+          "url": "https://www.infobae.com/mexico/2026/12/30/captan-foto-de-un-extrano-ojo-rojo-en-el-cielo-de-catemaco-tras-asesinato-del-brujo-mayor-y-su-esposa",
+          "fecha": "2026-12-30T14:47:28+00:00"
         }
       ]
     },
     {
-      "id": "e250b7b2f04f9b81",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Conmoción en Brasil: el arquero del Santos está desaparecido tras un fatal accidente que involucró a dos lanchas",
-      "titular_original": "Conmoción en Brasil: el arquero del Santos está desaparecido tras un fatal accidente que involucró a dos lanchas",
+      "id": "e1449b96df1efdce",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Siete detenidos en Badalona por entrar violentamente en un piso para echar a quienes estaban dentro",
+      "titular_original": "Siete detenidos en Badalona por entrar violentamente en un piso para echar a quienes estaban dentro",
       "metodo_titular": "original",
-      "fecha": "2026-12-30T00:19:46+00:00",
-      "actualizado": "2026-12-30T00:19:46+00:00",
+      "fecha": "2026-12-30T14:37:35+00:00",
+      "actualizado": "2026-12-30T14:37:35+00:00",
       "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "BRASIL",
+      "region": "ESPAÑA",
+      "pais": null,
       "temas": [
-        "Desapariciones"
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/deportes/2026/12/30/conmocion-en-brasil-el-arquero-del-santos-esta-desaparecido-tras-un-fatal-accidente-que-involucro-a-dos-lanchas",
-          "fecha": "2026-12-30T00:19:46+00:00"
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/cataluna/20261230/siete-detenidos-badalona-entrar-violentamente-piso-echar-quienes-estaban-dentro_496706.html",
+          "fecha": "2026-12-30T14:37:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3873346bb5c3a01f",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "Prisión sin fianza para el joven detenido por el ciberataque a la DGT en Barcelona",
+      "titular_original": "Prisión sin fianza para el joven detenido por el ciberataque a la DGT en Barcelona",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T13:23:49+00:00",
+      "actualizado": "2026-12-30T13:23:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Ciberdelincuencia",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/tribunales/2026-12-30/prision-fianza-ciberataque-dgt",
+          "fecha": "2026-12-30T13:23:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7799b4d0c3eb1eeb",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Detenido un conductor sudamericano con síntomas de ir drogado tras intentar pegar a guardias civiles en Mallorca",
+      "titular_original": "Detenido un conductor sudamericano con síntomas de ir drogado tras intentar pegar a guardias civiles en Mallorca",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T13:20:54+00:00",
+      "actualizado": "2026-12-30T13:20:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/baleares/20261230/detenido-conductor-sudamericano-sintomas-drogado-intentar-pegar-guardias-civiles-mallorca_496691.html",
+          "fecha": "2026-12-30T13:20:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0400582611ab9f10",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Prisión provisional para el joven detenido como presunto autor del ciberataque a la DGT",
+      "titular_original": "Prisión provisional para el joven detenido como presunto autor del ciberataque a la DGT",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T13:10:25+00:00",
+      "actualizado": "2026-12-30T13:10:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/motor/20261230/detenido-barcelona-presunto-autor-ciberataque-dgt_496521.html",
+          "fecha": "2026-12-30T07:26:13+00:00"
+        },
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/catalunya/prision-provisional-joven-detenido-presunto-autor-ciberataque-dgt_1_13766651.html",
+          "fecha": "2026-12-30T13:10:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "77404e509cea8f56",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Prisión provisional para el detenido por la desaparición de un vecino de Ribera del Fresno  (Badajoz)",
+      "titular_original": "Prisión provisional para el detenido por la desaparición de un vecino de Ribera del Fresno  (Badajoz)",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T13:08:05+00:00",
+      "actualizado": "2026-12-30T13:08:05+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Desapariciones",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/extremadura/2026/12/30/6b350048e4d4d8e3788b4582.html",
+          "fecha": "2026-12-30T13:08:05+00:00"
+        }
+      ]
+    },
+    {
+      "id": "68a2a3bec8e017b8",
+      "medio_titular": "ANSA — English",
+      "titular": "Casi 80 mujeres murieron en Italia en 2026",
+      "titular_original": "Nearly 80 women killed in Italy in 2026",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-30T11:51:26+00:00",
+      "actualizado": "2026-12-30T11:51:26+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "ITALIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "ANSA — English",
+          "url": "https://www.ansa.it/english/news/general_news/2026/12/30/nearly-80-women-killed-in-italy-in-2026_937b59a9-d372-495b-aec3-a2930c0da1f7.html",
+          "fecha": "2026-12-30T11:51:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6a6cd02acb716a6f",
+      "medio_titular": "BBC News — World",
+      "titular": "La figura del crimen corsiano murió en la Riviera Francesa",
+      "titular_original": "Corsican crime figure shot dead in French Riviera",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-30T11:50:23+00:00",
+      "actualizado": "2026-12-30T11:50:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-30T11:50:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "af06380942dc72d0",
+      "medio_titular": "20minutos",
+      "titular": "Detenidos nueve jóvenes por hacer grafitis en trenes de Cercanías Madrid, daños en la red y agredir a viajeros",
+      "titular_original": "Detenidos nueve jóvenes por hacer grafitis en trenes de Cercanías Madrid, daños en la red y agredir a viajeros",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T11:41:18+00:00",
+      "actualizado": "2026-12-30T11:41:18+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/madrid/detenidos-nueve-jovenes-por-hacer-grafitis-trenes-cercanias-madrid-causar-danos-red-agredir-viajeros_7079102_0.html",
+          "fecha": "2026-12-30T11:41:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4a13cdcd06f4cd73",
+      "medio_titular": "ANSA — English",
+      "titular": "Mujer brasileña, 22 años, encontrada muerta en Bolonia en el último femicidio",
+      "titular_original": "Brazilian woman, 22, found dead in Bologna in latest femicide",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-30T11:37:55+00:00",
+      "actualizado": "2026-12-30T11:37:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "ANSA — English",
+          "url": "https://www.ansa.it/english/news/general_news/2026/12/30/brazilian-woman-22-found-dead-in-bologna-in-latest-femicide_c19210cd-948c-439e-be97-765c2c0531d3.html",
+          "fecha": "2026-12-30T11:37:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c90465986a0c0cb0",
+      "medio_titular": "BBC News — World",
+      "titular": "Resident investigó después de ocho muertos en el colapso del edificio alemán",
+      "titular_original": "Resident investigated after eight killed in German building collapse",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-30T11:30:30+00:00",
+      "actualizado": "2026-12-30T11:30:30+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-30T11:30:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c751b26ec0b41342",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "Alemania: Los fiscales federales se apoderan de la sonda de arson de Rusia",
+      "titular_original": "Germany: Federal prosecutors take over Russia-linked arson plot probe",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-30T11:30:00+00:00",
+      "actualizado": "2026-12-30T11:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/germany-federal-prosecutors-take-over-russia-linked-arson-plot-probe/a-80319659?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-12-30T11:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1be4535320a5ff04",
+      "medio_titular": "20minutos",
+      "titular": "De luchar contra la pederastia a defender al asesino confeso del logopeda de Valencia: quién es Raúl Castañeda, 'El Gran Preicano'",
+      "titular_original": "De luchar contra la pederastia a defender al asesino confeso del logopeda de Valencia: quién es Raúl Castañeda, 'El Gran Preicano'",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T11:03:39+00:00",
+      "actualizado": "2026-12-30T11:03:39+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/comunidad-valenciana/valencia/luchar-contra-pederastia-defender-asesino-confeso-logopeda-valencia-quien-raul-castaneda-gran-preicano_7079037_0.html",
+          "fecha": "2026-12-30T11:03:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6988110f26dd5d03",
+      "medio_titular": "The Moscow Times — English",
+      "titular": "Al menos 10 muertos en huelga ucraniana en la región de Kursk",
+      "titular_original": "At Least 10 Killed in Ukrainian Strike on Kursk Region",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-30T10:45:10+00:00",
+      "actualizado": "2026-12-30T10:45:10+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Moscow Times — English",
+          "url": "https://www.themoscowtimes.com/2026/12/30/at-least-10-killed-in-ukrainian-strike-on-kursk-region-a812641",
+          "fecha": "2026-12-30T10:45:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9cb7e57dcdbccd3d",
+      "medio_titular": "20minutos",
+      "titular": "Desarticulada en Murcia una red de narcotráfico que usaba camiones frigoríficos para el transporte",
+      "titular_original": "Desarticulada en Murcia una red de narcotráfico que usaba camiones frigoríficos para el transporte",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T10:23:16+00:00",
+      "actualizado": "2026-12-30T10:23:16+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/murcia/desarticulada-murcia-una-red-narcotrafico-internacional-que-usaba-camiones-frigorificos-para-transporte_7079020_0.html",
+          "fecha": "2026-12-30T10:23:16+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d68c5d089c3cae62",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "La DGT reactiva las matriculaciones tras dejar 60.000 coches nuevos sin fecha de entrega por el ciberataque",
+      "titular_original": "La DGT reactiva las matriculaciones tras dejar 60.000 coches nuevos sin fecha de entrega por el ciberataque",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T10:17:51+00:00",
+      "actualizado": "2026-12-30T10:17:51+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/dgt-reactiva-matriculaciones-dejar-60-000-coches-nuevos-sin-fecha-entrega-ciberataque-21491224",
+          "fecha": "2026-12-30T10:17:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8e0aa19591d88375",
+      "medio_titular": "elDiario.es",
+      "titular": "La DGT anuncia que ha reanudado la matriculación de vehículos tras el ciberataque",
+      "titular_original": "La DGT anuncia que ha reanudado la matriculación de vehículos tras el ciberataque",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T09:19:29+00:00",
+      "actualizado": "2026-12-30T09:19:29+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/motor/tecnologia/dgt-anuncia-reanudado-matriculacion-vehiculos-ciberataque_1_13765784.html",
+          "fecha": "2026-12-30T09:19:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a7ad494d9bf9ad44",
+      "medio_titular": "BBC News — World",
+      "titular": "'Rig and die': El controvertido lema de las redes sociales de Nigeria contra el fraude electoral",
+      "titular_original": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-30T03:31:51+00:00",
+      "actualizado": "2026-12-30T03:31:51+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-30T03:31:51+00:00"
         }
       ]
     },
@@ -72,6 +537,30 @@
           "medio": "Infobae — RSS",
           "url": "https://www.infobae.com/mexico/2026/12/29/sigue-desmantelamiento-contra-la-nueva-familia-michoacana-ejecutan-orden-de-aprehension-contra-el-tejus-y-la-argentina-por-extorsion",
           "fecha": "2026-12-29T23:50:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3da02dba758f1451",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Detuvieron a un adolescente de 14 años por el crimen del joven atacado cuando iba a trabajar en La Matanza",
+      "titular_original": "Detuvieron a un adolescente de 14 años por el crimen del joven atacado cuando iba a trabajar en La Matanza",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T23:41:05+00:00",
+      "actualizado": "2026-12-29T23:41:05+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/29/detuvieron-a-un-adolescente-de-14-anos-por-el-crimen-del-joven-atacado-cuando-iba-a-trabajar-en-la-matanza",
+          "fecha": "2026-12-29T23:41:05+00:00"
         }
       ]
     },
@@ -122,6 +611,54 @@
           "medio": "OKDIARIO — España",
           "url": "https://okdiario.com/espana/detienen-hacker-chino-barcelona-ciberataque-que-colapsado-dgt-21489539",
           "fecha": "2026-12-29T22:00:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a9e5548362f858d1",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Excomandante del Batallón Barbacoas admitió su responsabilidad en crímenes cometidos en Antioquia",
+      "titular_original": "Excomandante del Batallón Barbacoas admitió su responsabilidad en crímenes cometidos en Antioquia",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T21:23:57+00:00",
+      "actualizado": "2026-12-29T21:23:57+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/colombia/2023/10/13/excomandante-del-batallon-barbacoas-admitio-su-responsabilidad-en-crimenes-cometidos-en-antioquia",
+          "fecha": "2026-12-29T21:23:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "310fc2b4ecf0d568",
+      "medio_titular": "elDiario.es",
+      "titular": "Una estafa en una feria de autocaravanas deja a decenas de afectados por toda España: \"Era mi sueño y me engañaron\"",
+      "titular_original": "Una estafa en una feria de autocaravanas deja a decenas de afectados por toda España: \"Era mi sueño y me engañaron\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-29T21:01:27+00:00",
+      "actualizado": "2026-12-29T21:01:27+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/catalunya/estafa-feria-autocaravanas-deja-decenas-afectados-espana-sueno-enganaron_1_13698386.html",
+          "fecha": "2026-12-29T21:01:27+00:00"
         }
       ]
     },
@@ -418,30 +955,6 @@
       ]
     },
     {
-      "id": "0e5e468fb129cf42",
-      "medio_titular": "elDiario.es",
-      "titular": "La DGT bloquea el acceso a su web por \"tareas de actualización\" tras el ciberataque",
-      "titular_original": "La DGT bloquea el acceso a su web por \"tareas de actualización\" tras el ciberataque",
-      "metodo_titular": "original",
-      "fecha": "2026-12-29T12:39:40+00:00",
-      "actualizado": "2026-12-29T12:39:40+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/motor/tecnologia/web-dgt-cae-ciberataque_1_13764241.html",
-          "fecha": "2026-12-29T12:39:40+00:00"
-        }
-      ]
-    },
-    {
       "id": "df195cf167c1bed7",
       "medio_titular": "EL MUNDO — España",
       "titular": "El acusado de matar al logopeda de su hijo en Valencia podrá salir de prisión seis meses después del crimen con fianza de 20.000 euros",
@@ -486,54 +999,6 @@
           "medio": "The Guardian — UK",
           "url": "https://www.theguardian.com/books/2026/dec/29/crime-fiction-fans-read-for-the-people-not-the-puzzle",
           "fecha": "2026-12-29T12:04:52+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3da02dba758f1451",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Detuvieron a un adolescente de 14 años por el crimen del joven atacado cuando iba a trabajar en La Matanza",
-      "titular_original": "Detuvieron a un adolescente de 14 años por el crimen del joven atacado cuando iba a trabajar en La Matanza",
-      "metodo_titular": "original",
-      "fecha": "2026-12-29T23:41:05+00:00",
-      "actualizado": "2026-12-29T23:41:05+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/sociedad/policiales/2026/12/29/detuvieron-a-un-adolescente-de-14-anos-por-el-crimen-del-joven-atacado-cuando-iba-a-trabajar-en-la-matanza",
-          "fecha": "2026-12-29T23:41:05+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a9e5548362f858d1",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Excomandante del Batallón Barbacoas admitió su responsabilidad en crímenes cometidos en Antioquia",
-      "titular_original": "Excomandante del Batallón Barbacoas admitió su responsabilidad en crímenes cometidos en Antioquia",
-      "metodo_titular": "original",
-      "fecha": "2026-12-29T21:23:57+00:00",
-      "actualizado": "2026-12-29T21:23:57+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/colombia/2023/10/13/excomandante-del-batallon-barbacoas-admitio-su-responsabilidad-en-crimenes-cometidos-en-antioquia",
-          "fecha": "2026-12-29T21:23:57+00:00"
         }
       ]
     },
@@ -758,32 +1223,6 @@
           "medio": "The Guardian — World",
           "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
           "fecha": "2026-12-28T21:19:55+00:00"
-        }
-      ]
-    },
-    {
-      "id": "144884e777527036",
-      "medio_titular": "elDiario.es",
-      "titular": "Trump contra Cuba: la Segunda Guerra de Epstein",
-      "titular_original": "Trump contra Cuba: la Segunda Guerra de Epstein",
-      "metodo_titular": "original",
-      "fecha": "2026-12-28T21:02:05+00:00",
-      "actualizado": "2026-12-28T21:02:05+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "CUBA",
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [
-        "caso-epstein"
-      ],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/internacional/trump-cuba-segunda-guerra-epstein_129_13762523.html",
-          "fecha": "2026-12-28T21:02:05+00:00"
         }
       ]
     },
@@ -10478,636 +10917,6 @@
           "medio": "The Guardian — UK",
           "url": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
           "fecha": "2026-12-12T07:00:30+00:00"
-        }
-      ]
-    },
-    {
-      "id": "09e7e0dd801f32eb",
-      "medio_titular": "BBC News — World",
-      "titular": "Una mujer que mató a su marido escapó de la cárcel por culpar a su hija. Entonces desapareció",
-      "titular_original": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-12T00:32:35+00:00",
-      "actualizado": "2026-12-12T00:32:35+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Violencia en la pareja",
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
-          "fecha": "2026-12-12T00:32:35+00:00"
-        }
-      ]
-    },
-    {
-      "id": "94a4c991882f6c64",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Operación Enjambre: Fiscalía Edomex logra 19 vinculaciones a proceso de los 28 objetivos detenidos",
-      "titular_original": "Operación Enjambre: Fiscalía Edomex logra 19 vinculaciones a proceso de los 28 objetivos detenidos",
-      "metodo_titular": "original",
-      "fecha": "2026-12-11T23:40:58+00:00",
-      "actualizado": "2026-12-11T23:40:58+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Juicios",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/11/operacion-enjambre-fiscalia-edomex-logra-19-vinculaciones-a-proceso-de-los-28-objetivos-detenidos",
-          "fecha": "2026-12-11T23:40:58+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3cd6196920f9e271",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Tres costarricenses y un panameño detenidos cuando transportaban 1,3 toneladas de cocaína",
-      "titular_original": "Tres costarricenses y un panameño detenidos cuando transportaban 1,3 toneladas de cocaína",
-      "metodo_titular": "original",
-      "fecha": "2026-12-11T23:16:30+00:00",
-      "actualizado": "2026-12-11T23:16:30+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Narcotráfico",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/agencias/2026/12/11/tres-costarricenses-y-un-panameno-detenidos-cuando-transportaban-13-toneladas-de-cocaina",
-          "fecha": "2026-12-11T23:16:30+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ab2469dd446ae4bd",
-      "medio_titular": "The Guardian — World",
-      "titular": "Milwaukee Centro islámico tiroteo: una persona muerta y tirador también muerto después de “ataque a la comunidad musulmana” – como sucedió",
-      "titular_original": "Milwaukee Islamic center shooting: one person killed and shooter also dead after ‘targeted attack on the Muslim community’ – as it happened",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-11T23:12:29+00:00",
-      "actualizado": "2026-12-11T23:12:29+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — World",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
-          "fecha": "2026-12-11T23:12:29+00:00"
-        }
-      ]
-    },
-    {
-      "id": "75300d1dd8bde1ee",
-      "medio_titular": "Meduza — English",
-      "titular": "Lenkom presidente Mark Varshaver, 79, pasos hacia abajo, citando su salud, después de que uno de los propios ejecutivos del teatro supuestamente lo acusa de fraude",
-      "titular_original": "Lenkom president Mark Varshaver, 79, steps down, citing his health, after one of the theater’s own executives reportedly accused him of fraud",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-11T22:40:39+00:00",
-      "actualizado": "2026-12-11T22:40:39+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Meduza — English",
-          "url": "https://meduza.io/en/news/2026/12/12/lenkom-president-mark-varshaver-79-steps-down-citing-his-health-after-one-of-the-theater-s-own-executives-reportedly-accused-him-of-fraud",
-          "fecha": "2026-12-11T22:40:39+00:00"
-        }
-      ]
-    },
-    {
-      "id": "198404e7318b38f0",
-      "medio_titular": "The Guardian — UK",
-      "titular": "Fraudster encarcelado después de usar identidades falsas para evitar pagar a los acreedores casi £3m",
-      "titular_original": "Fraudster jailed after using false identities to avoid paying creditors nearly £3m",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-11T18:56:54+00:00",
-      "actualizado": "2026-12-11T18:56:54+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — UK",
-          "url": "https://www.theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors",
-          "fecha": "2026-12-11T18:56:54+00:00"
-        }
-      ]
-    },
-    {
-      "id": "723183348fcbfd14",
-      "medio_titular": "20minutos",
-      "titular": "Detenidos dos soldados de la Armada alemana por cánticos de extrema derecha en un karaoke al sonar \"L'amour toujours\"",
-      "titular_original": "Detenidos dos soldados de la Armada alemana por cánticos de extrema derecha en un karaoke al sonar \"L'amour toujours\"",
-      "metodo_titular": "original",
-      "fecha": "2026-12-11T17:12:35+00:00",
-      "actualizado": "2026-12-11T17:12:35+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/internacional/detenidos-dos-soldados-armada-alemana-por-canticos-extrema-derecha-un-karaoke-sonar-l-amour-toujours_7072449_0.html",
-          "fecha": "2026-12-11T17:12:35+00:00"
-        }
-      ]
-    },
-    {
-      "id": "186d959cbacf980c",
-      "medio_titular": "Meduza — English",
-      "titular": "La explosión del coche en Kiev mata a cuatro militares ucranianos, incluyendo a un general. Entre los muertos estaba el general Serhiy Sirchenko. Rusia abrió una causa penal contra él en 2022 sobre el presunto bombardeo de infraestructura civil en el Done autoproclamado",
-      "titular_original": "Car explosion in Kyiv kills four Ukrainian servicemen, including a general. Among those killed was General Serhiy Sirchenko. Russia opened a criminal case against him back in 2022 over the alleged shelling of civilian infrastructure in the self-proclaimed Done",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-11T17:07:49+00:00",
-      "actualizado": "2026-12-11T17:07:49+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "RUSIA",
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Meduza — English",
-          "url": "https://meduza.io/en/feature/2026/12/11/car-explosion-in-kyiv-kills-four-ukrainian-servicemen-including-a-general",
-          "fecha": "2026-12-11T17:07:49+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a217e485da23e3ad",
-      "medio_titular": "20minutos",
-      "titular": "Detenidos dos cardiólogos en Alicante por recetar testosterona a culturistas en el Hospital del Vinalopó",
-      "titular_original": "Detenidos dos cardiólogos en Alicante por recetar testosterona a culturistas en el Hospital del Vinalopó",
-      "metodo_titular": "original",
-      "fecha": "2026-12-11T17:02:47+00:00",
-      "actualizado": "2026-12-11T17:02:47+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/comunidad-valenciana/alicante/detenidos-dos-cardiologos-alicante-por-recetar-testosterona-culturistas-hospital-vinalopo_7072440_0.html",
-          "fecha": "2026-12-11T17:02:47+00:00"
-        }
-      ]
-    },
-    {
-      "id": "dedfe259c2bf6b9f",
-      "medio_titular": "Meduza — English",
-      "titular": "“Escuchamos tres explosiones: la sirena sólo se fue después”: Los residentes del Taganrog ruso describen la huelga ucraniana que mató a 16 personas y lesionó a más de 100",
-      "titular_original": "‘We heard three explosions — the siren only went off later’: Residents of Russia’s Taganrog describe the Ukrainian strike that killed 16 people and injured more than 100",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-11T16:47:38+00:00",
-      "actualizado": "2026-12-11T16:47:38+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "RUSIA",
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Meduza — English",
-          "url": "https://meduza.io/en/feature/2026/12/11/we-heard-three-explosions-the-siren-only-went-off-later-residents-of-russia-s-taganrog-describe-the-ukrainian-strike-that-killed-16-people-and-injured-more-than-100",
-          "fecha": "2026-12-11T16:47:38+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9d15680eb3d2bf04",
-      "medio_titular": "20minutos",
-      "titular": "El juez envía a prisión provisional a cuatro detenidos por la presunta infiltración de 'narcos' en el Puerto de Valencia",
-      "titular_original": "El juez envía a prisión provisional a cuatro detenidos por la presunta infiltración de 'narcos' en el Puerto de Valencia",
-      "metodo_titular": "original",
-      "fecha": "2026-12-11T16:43:54+00:00",
-      "actualizado": "2026-12-11T16:43:54+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/comunidad-valenciana/valencia/juez-envia-prision-provisional-cuatro-detenidos-por-presunta-infiltracion-narcos-puerto-valencia_7072434_0.html",
-          "fecha": "2026-12-11T16:43:54+00:00"
-        }
-      ]
-    },
-    {
-      "id": "865cb277d70376ba",
-      "medio_titular": "El Debate — Portada",
-      "titular": "La ridícula realidad de los abridores escamoteados que usan casi todos los coches nuevos",
-      "titular_original": "La ridícula realidad de los abridores escamoteados que usan casi todos los coches nuevos",
-      "metodo_titular": "original",
-      "fecha": "2026-12-11T16:42:13+00:00",
-      "actualizado": "2026-12-11T16:42:13+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/motor/20261211/ridicula-realidad-abridores-escamoteados-casi-todos-coches-nuevos_490595.html",
-          "fecha": "2026-12-11T16:42:13+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1772e9353a34372d",
-      "medio_titular": "The Guardian — World",
-      "titular": "Las huelgas rusas en los autobuses de Zaporizhzhia matan a 25, como el general ucraniano asesinado en Kiev – como sucedió",
-      "titular_original": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-11T16:40:42+00:00",
-      "actualizado": "2026-12-11T16:40:42+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "RUSIA",
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — World",
-          "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-          "fecha": "2026-12-11T16:40:42+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5e3c4970c531cfd8",
-      "medio_titular": "elDiario.es",
-      "titular": "El juez envía a prisión al vicepresidente de Cosco en España detenido en la causa de los narcoestibadores de València",
-      "titular_original": "El juez envía a prisión al vicepresidente de Cosco en España detenido en la causa de los narcoestibadores de València",
-      "metodo_titular": "original",
-      "fecha": "2026-12-11T15:35:07+00:00",
-      "actualizado": "2026-12-11T15:35:07+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/comunitat-valenciana/juez-envia-prision-vicepresidente-cosco-espana-detenido-causa-narcoestibadores-valencia_1_13730129.html",
-          "fecha": "2026-12-11T15:35:07+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3c636e9311f80be3",
-      "medio_titular": "El Debate — Portada",
-      "titular": "La Organización Nacional de Trasplantes sufre un ciberataque: «Hemos tenido que interrumpir el servicio»",
-      "titular_original": "La Organización Nacional de Trasplantes sufre un ciberataque: «Hemos tenido que interrumpir el servicio»",
-      "metodo_titular": "original",
-      "fecha": "2026-12-11T15:33:50+00:00",
-      "actualizado": "2026-12-11T15:33:50+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/sociedad/20261211/organizacion-nacional-trasplantes-sufre-ciberataquehemos-tenido-interrumpir-servicio_490828.html",
-          "fecha": "2026-12-11T15:33:50+00:00"
-        }
-      ]
-    },
-    {
-      "id": "40bc266a9fce7e51",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Detenido un menor por la muerte de un joven durante una pelea en Huelva: se le pide un internamiento cautelar",
-      "titular_original": "Detenido un menor por la muerte de un joven durante una pelea en Huelva: se le pide un internamiento cautelar",
-      "metodo_titular": "original",
-      "fecha": "2026-12-11T15:04:56+00:00",
-      "actualizado": "2026-12-11T15:04:56+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/andalucia/20261211/detenido-menor-muerte-joven-durante-pelea-huelva-le-pide-internamiento-cautelar_490809.html",
-          "fecha": "2026-12-11T15:04:56+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8519608fba9d4421",
-      "medio_titular": "elDiario.es",
-      "titular": "Un ciberataque ralentiza los sistemas de la Organización Nacional de Trasplantes",
-      "titular_original": "Un ciberataque ralentiza los sistemas de la Organización Nacional de Trasplantes",
-      "metodo_titular": "original",
-      "fecha": "2026-12-11T14:51:26+00:00",
-      "actualizado": "2026-12-11T14:51:26+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/tecnologia/ciberataque-ralentiza-sistemas-organizacion-nacional-trasplantes_1_13730651.html",
-          "fecha": "2026-12-11T14:51:26+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c92c348741600b2d",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "Detenidos en Oviedo tres inmigrantes que se hicieron pasar por menores no acompañados y causaron un fraude a las arcas públicas de 93.000 euros",
-      "titular_original": "Detenidos en Oviedo tres inmigrantes que se hicieron pasar por menores no acompañados y causaron un fraude a las arcas públicas de 93.000 euros",
-      "metodo_titular": "original",
-      "fecha": "2026-12-11T13:52:48+00:00",
-      "actualizado": "2026-12-11T13:52:48+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/espana/2026/12/11/6b1bff61fc6c83c4588b4576.html",
-          "fecha": "2026-12-11T13:52:48+00:00"
-        }
-      ]
-    },
-    {
-      "id": "54ea4bad853500f3",
-      "medio_titular": "The Guardian — World",
-      "titular": "David Jones es la última víctima de piratería como el gobierno culpa a ‘AI en manos de bandas criminales’",
-      "titular_original": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-11T13:08:44+00:00",
-      "actualizado": "2026-12-11T13:08:44+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — World",
-          "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-          "fecha": "2026-12-11T13:08:44+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9752326760924bb7",
-      "medio_titular": "Deutsche Welle — English",
-      "titular": "General ucraniano entre los muertos en la explosión del coche en Kiev",
-      "titular_original": "Ukrainian general among those killed in car blast in Kyiv",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-11T12:55:00+00:00",
-      "actualizado": "2026-12-11T12:55:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Deutsche Welle — English",
-          "url": "https://www.dw.com/en/ukrainian-general-among-those-killed-in-car-blast-in-kyiv/a-80200258?maca=en-rss-en-all-1573-rdf",
-          "fecha": "2026-12-11T12:55:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d06d1af684863d41",
-      "medio_titular": "OKDIARIO — España",
-      "titular": "El sanguinario etarra Parot en semilibertad y Ternera sin juzgar tras 39 años del atentado contra la casa cuartel de Zaragoza",
-      "titular_original": "El sanguinario etarra Parot en semilibertad y Ternera sin juzgar tras 39 años del atentado contra la casa cuartel de Zaragoza",
-      "metodo_titular": "original",
-      "fecha": "2026-12-11T12:50:28+00:00",
-      "actualizado": "2026-12-11T12:50:28+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Terrorismo y extremismo"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "OKDIARIO — España",
-          "url": "https://okdiario.com/espana/sanguinario-etarra-parot-semilibertad-ternera-sin-juzgar-39-anos-del-atentado-contra-casa-cuartel-zaragoza-21380966",
-          "fecha": "2026-12-11T12:50:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8491dab34d658dc8",
-      "medio_titular": "OKDIARIO — España",
-      "titular": "Detenidos tres subsaharianos en Oviedo por hacerse pasar por menas y beneficiarse de 93.400 € en ayudas sociales",
-      "titular_original": "Detenidos tres subsaharianos en Oviedo por hacerse pasar por menas y beneficiarse de 93.400 € en ayudas sociales",
-      "metodo_titular": "original",
-      "fecha": "2026-12-11T10:56:44+00:00",
-      "actualizado": "2026-12-11T10:56:44+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "OKDIARIO — España",
-          "url": "https://okdiario.com/espana/detenidos-tres-subsaharianos-oviedo-hacerse-pasar-menas-cobrar-93-400-ayudas-sociales-21380360",
-          "fecha": "2026-12-11T10:56:44+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e3886b6a4a1ef7d6",
-      "medio_titular": "OKDIARIO — España",
-      "titular": "Detenido en Tarragona uno de los recaudadores que financia a los terroristas de Hamás",
-      "titular_original": "Detenido en Tarragona uno de los recaudadores que financia a los terroristas de Hamás",
-      "metodo_titular": "original",
-      "fecha": "2026-12-11T10:42:47+00:00",
-      "actualizado": "2026-12-11T10:42:47+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Terrorismo y extremismo",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "OKDIARIO — España",
-          "url": "https://okdiario.com/espana/detenido-tarragona-uno-recaudadores-que-financia-terroristas-hamas-21379910",
-          "fecha": "2026-12-11T10:42:47+00:00"
-        }
-      ]
-    },
-    {
-      "id": "06bc3207051b0fcd",
-      "medio_titular": "Infobae — RSS",
-      "titular": "El crimen organizado se consolida como la principal amenaza regional para la gobernabilidad, la seguridad y la inversión",
-      "titular_original": "El crimen organizado se consolida como la principal amenaza regional para la gobernabilidad, la seguridad y la inversión",
-      "metodo_titular": "original",
-      "fecha": "2026-12-11T00:02:31+00:00",
-      "actualizado": "2026-12-11T00:02:31+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Crimen organizado"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/america-latina/2026/12/11/el-crimen-organizado-se-consolida-como-la-principal-amenaza-regional-para-la-gobernabilidad-la-seguridad-y-la-inversion",
-          "fecha": "2026-12-11T00:02:31+00:00"
-        }
-      ]
-    },
-    {
-      "id": "fafe7a7965d6c582",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy jueves 10 de diciembre: protesta de repartidores termina con un detenido por disparar un arma de fuego",
-      "titular_original": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy jueves 10 de diciembre: protesta de repartidores termina con un detenido por disparar un arma de fuego",
-      "metodo_titular": "original",
-      "fecha": "2026-12-10T23:57:10+00:00",
-      "actualizado": "2026-12-10T23:57:10+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/10/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-jueves-10-de-diciembre",
-          "fecha": "2026-12-10T23:57:10+00:00"
-        }
-      ]
-    },
-    {
-      "id": "67fbff1e220f611b",
-      "medio_titular": "Infobae — RSS",
-      "titular": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy jueves 10 de diciembre: Fernando “N” enfrenta proceso por feminicidio en 2019, arrojó a su pareja desde un tercer piso en Cuauhtémoc",
-      "titular_original": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy jueves 10 de diciembre: Fernando “N” enfrenta proceso por feminicidio en 2019, arrojó a su pareja desde un tercer piso en Cuauhtémoc",
-      "metodo_titular": "original",
-      "fecha": "2026-12-10T23:50:58+00:00",
-      "actualizado": "2026-12-10T23:50:58+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Violencia en la pareja",
-        "Narcotráfico"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/10/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-jueves-10-de-diciembre-estos-son-los-narcos-que-han-sido-detenidos-en-diciembre",
-          "fecha": "2026-12-10T23:50:58+00:00"
         }
       ]
     },
