@@ -1,7 +1,591 @@
 {
   "mes": "2026-12",
-  "total": 824,
+  "total": 826,
   "noticias": [
+    {
+      "id": "17853a95c00c2c51",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Ricardo Martinelli, el expresidente de Panamá refugiado en Colombia, se declaró inocente tras la condena por lavado de dinero en el caso Odebrecht: “Las circunstancias me obligan a hacerlo”",
+      "titular_original": "Ricardo Martinelli, el expresidente de Panamá refugiado en Colombia, se declaró inocente tras la condena por lavado de dinero en el caso Odebrecht: “Las circunstancias me obligan a hacerlo”",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T15:21:26+00:00",
+      "actualizado": "2026-12-31T15:21:26+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/colombia/2026/12/31/ricardo-martinelli-el-expresidente-de-panama-refugiado-en-colombia-se-declaro-inocente-tras-la-condena-por-lavado-de-dinero-en-el-caso-odebrecht-las-circunstancias-me-obligan-a-hacerlo",
+          "fecha": "2026-12-31T15:21:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5909ca204ad5bda5",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Trece detenidos por la Policía en operativo en la mayor universidad pública colombiana",
+      "titular_original": "Trece detenidos por la Policía en operativo en la mayor universidad pública colombiana",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T15:02:41+00:00",
+      "actualizado": "2026-12-31T15:02:41+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2026/12/31/trece-detenidos-por-la-policia-en-operativo-en-la-mayor-universidad-publica-colombiana",
+          "fecha": "2026-12-31T15:02:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e439ec3c3c042b5d",
+      "medio_titular": "The Guardian — UK",
+      "titular": "Madre supuestamente asesinada por hijo ayudó a las mujeres a ‘volar la violencia de los hombres’, dicen familia",
+      "titular_original": "Mother allegedly killed by son helped women ‘flee the violence of men’, say family",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-31T15:02:37+00:00",
+      "actualizado": "2026-12-31T15:02:37+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/31/mother-allegedly-killed-by-son-helped-women-flee-the-violence-of-men-say-family",
+          "fecha": "2026-12-31T15:02:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7787981ec4f5b95d",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Buscan a cuatro adolescentes que desaparecieron el mismo día en Guadalajara",
+      "titular_original": "Buscan a cuatro adolescentes que desaparecieron el mismo día en Guadalajara",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T14:52:15+00:00",
+      "actualizado": "2026-12-31T14:52:15+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/31/buscan-a-cuatro-adolescentes-que-desaparecieron-el-mismo-dia-en-guadalajara",
+          "fecha": "2026-12-31T14:52:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fc16d92264df8306",
+      "medio_titular": "El Debate — Portada",
+      "titular": "El régimen cubano libera al opositor Manuel Cuesta Morúa tras 57 horas detenido",
+      "titular_original": "El régimen cubano libera al opositor Manuel Cuesta Morúa tras 57 horas detenido",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T14:46:38+00:00",
+      "actualizado": "2026-12-31T14:46:38+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/internacional/20261231/liberan-opositor-cubano-manuel-cuesta-morua-57-horas-detenido_497019.html",
+          "fecha": "2026-12-31T14:46:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "23839917e743df12",
+      "medio_titular": "Infobae — RSS",
+      "titular": "La Matanza sangrienta: la guerra entra bandas de monoblocks que terminó con la hermana de un capo asesinada",
+      "titular_original": "La Matanza sangrienta: la guerra entra bandas de monoblocks que terminó con la hermana de un capo asesinada",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T14:36:58+00:00",
+      "actualizado": "2026-12-31T14:36:58+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/31/la-matanza-sangrienta-la-guerra-entra-bandas-de-monoblocks-que-termino-con-una-mujer-asesinada",
+          "fecha": "2026-12-31T14:36:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "41cbe4cfac65176d",
+      "medio_titular": "Infobae — RSS",
+      "titular": "“La Liendra” trató de llevar regalos al barrio donde nació en La Tebaida, Quindío, pero no pudo ir por amenazas y extorsiones: “No quise pagar vacuna”",
+      "titular_original": "“La Liendra” trató de llevar regalos al barrio donde nació en La Tebaida, Quindío, pero no pudo ir por amenazas y extorsiones: “No quise pagar vacuna”",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T14:35:11+00:00",
+      "actualizado": "2026-12-31T14:35:11+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/colombia/2026/12/31/la-liendra-trato-de-llevar-regalos-al-barrio-donde-nacio-en-la-tebaida-quindio-pero-no-pudo-ir-por-amenazas-y-extorsiones-no-quise-pagar-vacuna",
+          "fecha": "2026-12-31T14:35:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8148748c60651186",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Agreden a un menor detenido por la muerte de Rosa Capilla tras jactarse de lo ocurrido",
+      "titular_original": "Agreden a un menor detenido por la muerte de Rosa Capilla tras jactarse de lo ocurrido",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T13:52:58+00:00",
+      "actualizado": "2026-12-31T13:52:58+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/cataluna/barcelona/20261231/agreden-menor-detenido-muerte-rosa-capilla-jactarse-ocurrido_497005.html",
+          "fecha": "2026-12-31T13:52:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d14f00fd4dc9a5e0",
+      "medio_titular": "ANSA — English",
+      "titular": "Mujer de 80 años muerta con un martillo, marido confiesa",
+      "titular_original": "80-year-old woman killed with a hammer, husband confesses",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-31T13:49:33+00:00",
+      "actualizado": "2026-12-31T13:49:33+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "ANSA — English",
+          "url": "https://www.ansa.it/english/news/general_news/2026/12/31/80-year-old-woman-killed-with-a-hammer-husband-confesses_6a9c7f26-57ce-4f2b-8215-f20ed181d626.html",
+          "fecha": "2026-12-31T13:49:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "302bf54947c3fa7c",
+      "medio_titular": "The Guardian — World",
+      "titular": "Hombre de detención policial húngaro después de nueve años de edad",
+      "titular_original": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-31T13:41:41+00:00",
+      "actualizado": "2026-12-31T13:41:41+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "ITALIA",
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
+          "fecha": "2026-12-31T13:41:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2cc5bec91a864a65",
+      "medio_titular": "NPR — Noticias",
+      "titular": "La tormenta de California interrumpe los planes de Año Nuevo. Y, faltaron oportunidades para investigar a Epstein",
+      "titular_original": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-31T12:23:21+00:00",
+      "actualizado": "2026-12-31T12:23:21+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "NPR — Noticias",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+          "fecha": "2026-12-31T12:23:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cf0e223b35fe1c0c",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Hallan \"abundantes\" restos de sangre en un corralón al que solía acudir el vecino desaparecido en octubre en un pueblo de Badajoz",
+      "titular_original": "Hallan \"abundantes\" restos de sangre en un corralón al que solía acudir el vecino desaparecido en octubre en un pueblo de Badajoz",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T12:21:17+00:00",
+      "actualizado": "2026-12-31T12:21:17+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/extremadura/2026/12/31/6b3644b3e4d4d8bc178b456e.html",
+          "fecha": "2026-12-31T12:21:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "430313a1c26a67c4",
+      "medio_titular": "elDiario.es",
+      "titular": "Adelante e IU critican que Moreno dé su discurso en la casa de Lorca: \"Gobierna con los herederos de sus asesinos\"",
+      "titular_original": "Adelante e IU critican que Moreno dé su discurso en la casa de Lorca: \"Gobierna con los herederos de sus asesinos\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T12:12:28+00:00",
+      "actualizado": "2026-12-31T12:12:28+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/andalucia/adelante-e-iu-critican-moreno-discurso-casa-lorca-gobierna-herederos-asesinos_1_13768324.html",
+          "fecha": "2026-12-31T12:12:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0ec0140f208a3663",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "El ministro de Hacienda en funciones admite que hay que \"correr más\" para prevenir los ciberataques",
+      "titular_original": "El ministro de Hacienda en funciones admite que hay que \"correr más\" para prevenir los ciberataques",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T11:50:54+00:00",
+      "actualizado": "2026-12-31T11:50:54+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/31/6b3553b9e4d4d84a0c8b456f.html",
+          "fecha": "2026-12-31T11:50:54+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fb1a6beb8ee1da17",
+      "medio_titular": "20minutos",
+      "titular": "Tres detenidos, uno de ellos menor, por apuñalar a un Papá Noel en la Nochebuena de la localidad de Cullera",
+      "titular_original": "Tres detenidos, uno de ellos menor, por apuñalar a un Papá Noel en la Nochebuena de la localidad de Cullera",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T11:47:40+00:00",
+      "actualizado": "2026-12-31T11:47:40+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/comunidad-valenciana/valencia/tres-detenidos-uno-ellos-menor-acusados-apunalar-un-papa-noel-otro-hombre-durante-nochebuena-cullera_7079474_0.html",
+          "fecha": "2026-12-31T11:47:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9659657c2bbc2f4a",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Declaran culpable por «blanqueo de capitales» en el caso Odebrecht al expresidente panameño Ricardo Martinelli",
+      "titular_original": "Declaran culpable por «blanqueo de capitales» en el caso Odebrecht al expresidente panameño Ricardo Martinelli",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T11:37:29+00:00",
+      "actualizado": "2026-12-31T11:37:29+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/internacional/20261231/expresidente-ricardo-martinelli-declarado-culpable-caso-odebrecht-panama_496958.html",
+          "fecha": "2026-12-31T11:37:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f4e001679084ef0e",
+      "medio_titular": "NPR — Noticias",
+      "titular": "El ministro de la India dice que al menos 65 personas han sido asesinadas en una avalancha en Himalayan Kashmir",
+      "titular_original": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-31T11:13:35+00:00",
+      "actualizado": "2026-12-31T11:13:35+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "INDIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "NPR — Noticias",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+          "fecha": "2026-12-31T11:13:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "73ec7291bcd4ec44",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Detenido en Zuera (Zaragoza) un hombre por acosar y grabar en la calle a 33 niñas y amenazar de muerte a sus padres",
+      "titular_original": "Detenido en Zuera (Zaragoza) un hombre por acosar y grabar en la calle a 33 niñas y amenazar de muerte a sus padres",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T11:12:16+00:00",
+      "actualizado": "2026-12-31T11:12:16+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/20261231/detenido-zuera-hombre-acosar-grabar-calle-33-ninas-amenazar-muerte-padres_496921.html",
+          "fecha": "2026-12-31T11:12:16+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0ed0c0133268bb3a",
+      "medio_titular": "BBC News — World",
+      "titular": "Tour bus se estrella en Turquía, matando 23 e hiriendo 25",
+      "titular_original": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-31T11:08:35+00:00",
+      "actualizado": "2026-12-31T11:08:35+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+          "fecha": "2026-12-31T11:08:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1f5610e4a3394d05",
+      "medio_titular": "The Guardian — UK",
+      "titular": "Epstein presuntamente traficante mujer del Reino Unido al rancho de Nuevo México, reporta",
+      "titular_original": "Epstein allegedly trafficked woman from UK to New Mexico ranch, report says",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-31T10:47:07+00:00",
+      "actualizado": "2026-12-31T10:47:07+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says",
+          "fecha": "2026-12-31T10:47:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "32005cb163c02753",
+      "medio_titular": "ANSA — English",
+      "titular": "Hombre encontrado muerto en la calle en Florencia",
+      "titular_original": "Man found dead in the street in Florence",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-31T10:46:47+00:00",
+      "actualizado": "2026-12-31T10:46:47+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "ANSA — English",
+          "url": "https://www.ansa.it/english/news/general_news/2026/12/31/man-found-dead-in-the-street-in-florence_4ef4c0df-aabb-4a75-a76b-ece19478dde0.html",
+          "fecha": "2026-12-31T10:46:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f7e617d3b2681ca7",
+      "medio_titular": "20minutos",
+      "titular": "Detenido un hombre de 41 años por acoso continuado a 33 niñas en Zuera: las grababa con un móvil y usaba gafas inteligentes",
+      "titular_original": "Detenido un hombre de 41 años por acoso continuado a 33 niñas en Zuera: las grababa con un móvil y usaba gafas inteligentes",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T09:00:13+00:00",
+      "actualizado": "2026-12-31T09:00:13+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/aragon/zaragoza/detenido-un-hombre-41-anos-por-acoso-continuado-33-ninas-zuera-las-grababa-con-un-movil-usaba-gafas-inteligentes_7079377_0.html",
+          "fecha": "2026-12-31T09:00:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7d50a043a8e734ea",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "Feijóo arrancará el 7 de enero una ronda de contactos con los partidos y excluye a Bildu \"por no condenar los años de sufrimiento por el terrorismo\"",
+      "titular_original": "Feijóo arrancará el 7 de enero una ronda de contactos con los partidos y excluye a Bildu \"por no condenar los años de sufrimiento por el terrorismo\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T08:54:44+00:00",
+      "actualizado": "2026-12-31T08:54:44+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Terrorismo y extremismo",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2026/12/31/6b3612e5fc6c83935a8b45bf.html",
+          "fecha": "2026-12-31T08:54:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a21b5067523e8804",
+      "medio_titular": "elDiario.es",
+      "titular": "Detenido un hombre en Zuera por acosar presuntamente a 33 niñas y amenazar de muerte a sus progenitores",
+      "titular_original": "Detenido un hombre en Zuera por acosar presuntamente a 33 niñas y amenazar de muerte a sus progenitores",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T08:23:03+00:00",
+      "actualizado": "2026-12-31T08:23:03+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/aragon/politica/detenido-hombre-zuera-acosar-presuntamente-33-ninas-amenazar-muerte-progenitores_1_13767759.html",
+          "fecha": "2026-12-31T08:23:03+00:00"
+        }
+      ]
+    },
     {
       "id": "82a490086a2bb63d",
       "medio_titular": "Infobae — RSS",
@@ -144,6 +728,30 @@
           "medio": "THE OBJECTIVE — España",
           "url": "https://theobjective.com/espana/politica/2026-12-31/igualdad-detecta-mal-uso-violencia-de-genero",
           "fecha": "2026-12-31T04:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3fb7034b3f54c0ff",
+      "medio_titular": "20minutos",
+      "titular": "Un ciberataque pone en riesgo las claves con las que las empresas gestionan los dispositivos",
+      "titular_original": "Un ciberataque pone en riesgo las claves con las que las empresas gestionan los dispositivos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T04:00:00+00:00",
+      "actualizado": "2026-12-31T04:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataque-citrix-robo-datos-contrasenas-dispositivos-empresas_7079219_0.html",
+          "fecha": "2026-12-31T04:00:00+00:00"
         }
       ]
     },
@@ -478,9 +1086,9 @@
       "region": "ESPAÑA",
       "pais": "ESPAÑA",
       "temas": [
-        "Narcotráfico",
+        "Investigación policial",
         "Juicios",
-        "Investigación policial"
+        "Narcotráfico"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -698,8 +1306,8 @@
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Investigación policial",
-        "Violencia en la pareja"
+        "Violencia en la pareja",
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -19339,369 +19947,6 @@
       ]
     },
     {
-      "id": "9bba0898e29088ed",
-      "medio_titular": "elDiario.es",
-      "titular": "La Guardia Civil detiene a un hombre por ofrecer 8.000 euros a un sicario para asesinar a su hermano en Talavera de la Reina",
-      "titular_original": "La Guardia Civil detiene a un hombre por ofrecer 8.000 euros a un sicario para asesinar a su hermano en Talavera de la Reina",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T08:18:23+00:00",
-      "actualizado": "2026-12-14T08:18:23+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Crimen organizado",
-        "Homicidios y asesinatos",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/castilla-la-mancha/provincias/toledo/ofrecio-8-000-euros-sicario-asesinar-hermano-disputa-herencia-familiar_1_13733942.html",
-          "fecha": "2026-12-14T08:18:23+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b04d3f4a06bacad9",
-      "medio_titular": "20minutos",
-      "titular": "\"Mi pareja me disparó y me quedé tetrapléjica\": cuando la violencia de género provoca una discapacidad",
-      "titular_original": "\"Mi pareja me disparó y me quedé tetrapléjica\": cuando la violencia de género provoca una discapacidad",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T04:00:00+00:00",
-      "actualizado": "2026-12-14T04:00:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Violencia en la pareja"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/nacional/cuando-violencia-machista-deja-una-discapacidad-por-vida-mi-pareja-me-disparo-cuello-me-quede-tetraplejica_7072838_0.html",
-          "fecha": "2026-12-14T04:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1354aa052c091106",
-      "medio_titular": "20minutos",
-      "titular": "Sobrevivió a un intento de asesinato pagado por su ex y ahora debuta como director de cine: \"Recibí 4 disparos\"",
-      "titular_original": "Sobrevivió a un intento de asesinato pagado por su ex y ahora debuta como director de cine: \"Recibí 4 disparos\"",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T04:00:00+00:00",
-      "actualizado": "2026-12-14T04:00:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/cinemania/noticias/garrett-warren-superviviente-intento-asesinato-director-4-disparos-2000_7071692_0.html",
-          "fecha": "2026-12-14T04:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "00e01eea23972df0",
-      "medio_titular": "BBC News — World",
-      "titular": "Los salvavidas de surf Bondi reflejan el primer aniversario de disparos",
-      "titular_original": "Bondi surf lifesavers reflect on first anniversary of shooting",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-14T01:45:17+00:00",
-      "actualizado": "2026-12-14T01:45:17+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
-          "fecha": "2026-12-14T01:45:17+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8ff9d09c736a6fb0",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Condenan a 10 años de cárcel a una presidenta de vecinos de Florida que perdió USD 170.000 en una estafa romántica",
-      "titular_original": "Condenan a 10 años de cárcel a una presidenta de vecinos de Florida que perdió USD 170.000 en una estafa romántica",
-      "metodo_titular": "original",
-      "fecha": "2026-12-13T22:34:41+00:00",
-      "actualizado": "2026-12-13T22:34:41+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
-      "pais": "ESTADOS UNIDOS",
-      "temas": [
-        "Estafas y fraudes",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/estados-unidos/2026/12/13/condenan-a-10-anos-de-carcel-a-una-presidenta-de-vecinos-de-florida-que-perdio-usd-170000-en-una-estafa-romantica",
-          "fecha": "2026-12-13T22:34:41+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a36e6d0bdb05565f",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Investigan un brutal crimen en González Catán: lo mataron sin mediar palabra mientras estacionaba su auto",
-      "titular_original": "Investigan un brutal crimen en González Catán: lo mataron sin mediar palabra mientras estacionaba su auto",
-      "metodo_titular": "original",
-      "fecha": "2026-12-13T22:25:40+00:00",
-      "actualizado": "2026-12-13T22:25:40+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/sociedad/policiales/2026/12/13/investigan-un-brutal-crimen-en-gonzalez-catan-lo-mataron-sin-mediar-palabra-mientras-estacionaba-su-auto",
-          "fecha": "2026-12-13T22:25:40+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7065e4fd3cac65b6",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Ecuador halla 2,5 toneladas de droga en barco pesquero en el mar y detiene a 20 personas",
-      "titular_original": "Ecuador halla 2,5 toneladas de droga en barco pesquero en el mar y detiene a 20 personas",
-      "metodo_titular": "original",
-      "fecha": "2026-12-13T22:16:48+00:00",
-      "actualizado": "2026-12-13T22:16:48+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "ECUADOR",
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/agencias/2026/12/13/ecuador-halla-25-toneladas-de-droga-en-barco-pesquero-en-el-mar-y-detiene-a-20-personas",
-          "fecha": "2026-12-13T22:16:48+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8a683387e9c82b58",
-      "medio_titular": "elDiario.es",
-      "titular": "El nieto de un diputado asesinado por la dictadura en Brasil: \"El falso espíritu conciliador fertiliza el autoritarismo\"",
-      "titular_original": "El nieto de un diputado asesinado por la dictadura en Brasil: \"El falso espíritu conciliador fertiliza el autoritarismo\"",
-      "metodo_titular": "original",
-      "fecha": "2026-12-13T20:14:18+00:00",
-      "actualizado": "2026-12-13T20:14:18+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "BRASIL",
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/internacional/nieto-diputado-asesinado-dictadura-brasil-falso-espiritu-conciliador-fertiliza-autoritarismo_128_13689799.html",
-          "fecha": "2026-12-13T20:14:18+00:00"
-        }
-      ]
-    },
-    {
-      "id": "771eb1a34775cd07",
-      "medio_titular": "elDiario.es",
-      "titular": "Roma, donde estallan las bombas: el pulso silencioso del crimen organizado por el control del menudeo de droga",
-      "titular_original": "Roma, donde estallan las bombas: el pulso silencioso del crimen organizado por el control del menudeo de droga",
-      "metodo_titular": "original",
-      "fecha": "2026-12-13T20:14:16+00:00",
-      "actualizado": "2026-12-13T20:14:16+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "ITALIA",
-      "temas": [
-        "Crimen organizado"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/internacional/roma-estallan-bombas-pulso-silencioso-crimen-organizado-control-menudeo-droga_1_13724920.html",
-          "fecha": "2026-12-13T20:14:16+00:00"
-        }
-      ]
-    },
-    {
-      "id": "671bc0cd7afeec6c",
-      "medio_titular": "BBC News — World",
-      "titular": "Familia del chef asesinado Liang Jie Cai llama a la unidad como los rallyes lo honran a través de EE.UU",
-      "titular_original": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-13T19:22:18+00:00",
-      "actualizado": "2026-12-13T19:22:18+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-          "fecha": "2026-12-13T19:22:18+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a313ad0760ce1883",
-      "medio_titular": "The Guardian — World",
-      "titular": "La mujer asesinada por un oficial de patrulla fronteriza de Estados Unidos fuera de servicio era un paraeducador y madre",
-      "titular_original": "Woman killed by off-duty US border patrol officer was a paraeducator and mother",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-13T19:17:55+00:00",
-      "actualizado": "2026-12-13T19:17:55+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/13/woman-killed-off-duty-border-patrol-officer-san-francisco",
-          "fecha": "2026-12-13T19:17:55+00:00"
-        }
-      ]
-    },
-    {
-      "id": "61e96acbed2f7a7d",
-      "medio_titular": "BBC News — World",
-      "titular": "Un año después del tiroteo de Bondi, una Australia dividida busca esperanza",
-      "titular_original": "A year on from Bondi shooting, a divided Australia looks for hope",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-13T19:02:42+00:00",
-      "actualizado": "2026-12-13T19:02:42+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "AUSTRALIA",
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-          "fecha": "2026-12-13T19:02:42+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1388d4fb48642e52",
-      "medio_titular": "20minutos",
-      "titular": "Detienen en Tailandia a una joven de Murcia con 33 kilos de droga en dos maletas",
-      "titular_original": "Detienen en Tailandia a una joven de Murcia con 33 kilos de droga en dos maletas",
-      "metodo_titular": "original",
-      "fecha": "2026-12-13T18:18:16+00:00",
-      "actualizado": "2026-12-13T18:18:16+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/internacional/detienen-tailandia-una-joven-murcia-con-33-kilos-droga-dos-maletas_7072882_0.html",
-          "fecha": "2026-12-13T18:18:16+00:00"
-        }
-      ]
-    },
-    {
-      "id": "79fa52e34b9522f4",
-      "medio_titular": "The Guardian — World",
-      "titular": "Mamdani llama a la “normalización de la intolerancia” tras disparos de mezquita Milwaukee",
-      "titular_original": "Mamdani calls out ‘normalization of bigotry’ in wake of Milwaukee mosque shooting",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-13T16:32:15+00:00",
-      "actualizado": "2026-12-13T16:32:15+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/13/mamdani-milwaukee-mosque-shooting",
-          "fecha": "2026-12-13T16:32:15+00:00"
-        }
-      ]
-    },
-    {
-      "id": "882eb759072970fd",
-      "medio_titular": "OKDIARIO — España",
-      "titular": "Dos profesores intentan boicotear la firma del libro de Ayuso y resultan detenidos",
-      "titular_original": "Dos profesores intentan boicotear la firma del libro de Ayuso y resultan detenidos",
-      "metodo_titular": "original",
-      "fecha": "2026-12-13T16:00:54+00:00",
-      "actualizado": "2026-12-13T16:00:54+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "OKDIARIO — España",
-          "url": "https://okdiario.com/espana/dos-profesores-detenidos-boicotear-firma-del-libro-ayuso-21391635",
-          "fecha": "2026-12-13T16:00:54+00:00"
-        }
-      ]
-    },
-    {
       "id": "e6bf3843da54ef4d",
       "medio_titular": "20minutos",
       "titular": "Las impactantes grabaciones sobre encuentros sexuales de Virginia Giuffre con el expríncipe Andrés en una \"mazmorra\"",
@@ -19728,152 +19973,6 @@
       ]
     },
     {
-      "id": "88b9451fcdd3d8da",
-      "medio_titular": "elDiario.es",
-      "titular": "Dos profesores madrileños intentan que Ayuso dedique su libro a la educación pública y acaban detenidos",
-      "titular_original": "Dos profesores madrileños intentan que Ayuso dedique su libro a la educación pública y acaban detenidos",
-      "metodo_titular": "original",
-      "fecha": "2026-12-13T15:16:59+00:00",
-      "actualizado": "2026-12-13T15:16:59+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/madrid/profesores-madrilenos-ayuso-dedique-libro-educacion-publica-acaba-detenido_1_13733320.html",
-          "fecha": "2026-12-13T15:16:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "513ea22f971598fd",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "Cosco suspende a un alto cargo en España encarcelado por la trama para infiltrar a narcotraficantes en el Puerto de Valencia",
-      "titular_original": "Cosco suspende a un alto cargo en España encarcelado por la trama para infiltrar a narcotraficantes en el Puerto de Valencia",
-      "metodo_titular": "original",
-      "fecha": "2026-12-13T14:42:09+00:00",
-      "actualizado": "2026-12-13T14:42:09+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Narcotráfico"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/13/6b1ea7fdfc6c8351628b4571.html",
-          "fecha": "2026-12-13T14:42:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9120064e2ed44675",
-      "medio_titular": "THE OBJECTIVE — España",
-      "titular": "Detenidos dos profesores por irrumpir en la firma de libros de Ayuso en El Corte Inglés",
-      "titular_original": "Detenidos dos profesores por irrumpir en la firma de libros de Ayuso en El Corte Inglés",
-      "metodo_titular": "original",
-      "fecha": "2026-12-13T14:27:47+00:00",
-      "actualizado": "2026-12-13T14:27:47+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "THE OBJECTIVE — España",
-          "url": "https://theobjective.com/espana/madrid/2026-12-13/detenidos-profesores-libros-ayuso-corte-ingles",
-          "fecha": "2026-12-13T14:27:47+00:00"
-        }
-      ]
-    },
-    {
-      "id": "08cec7d16fb7f80c",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Málaga triplica el ritmo de crecimiento de las violaciones en España y registra un 33 % más de homicidios",
-      "titular_original": "Málaga triplica el ritmo de crecimiento de las violaciones en España y registra un 33 % más de homicidios",
-      "metodo_titular": "original",
-      "fecha": "2026-12-13T13:59:32+00:00",
-      "actualizado": "2026-12-13T13:59:32+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Agresiones sexuales",
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/andalucia/malaga/20261213/malaga-triplica-ritmo-crecimiento-violaciones-espana-registra-33-homicidios_491165.html",
-          "fecha": "2026-12-13T13:59:32+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7ad6d73d3f8acc60",
-      "medio_titular": "20minutos",
-      "titular": "Así es el 'peor lugar del mundo' para vivir: bandas criminales, contaminación y una esperanza de vida de 35",
-      "titular_original": "Así es el 'peor lugar del mundo' para vivir: bandas criminales, contaminación y una esperanza de vida de 35",
-      "metodo_titular": "original",
-      "fecha": "2026-12-13T12:29:44+00:00",
-      "actualizado": "2026-12-13T12:29:44+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/internacional/asi-es-peor-lugar-mundo-vivir-bandas-criminales-contaminacion-esperanza-vida-anos_7072793_0.html",
-          "fecha": "2026-12-13T12:29:44+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a962f5ca6052157e",
-      "medio_titular": "elDiario.es",
-      "titular": "Ocho detenidos por cobrar hasta 150 euros por empadronamientos fraudulentos para solicitar la regularización extraordinaria",
-      "titular_original": "Ocho detenidos por cobrar hasta 150 euros por empadronamientos fraudulentos para solicitar la regularización extraordinaria",
-      "metodo_titular": "original",
-      "fecha": "2026-12-13T12:18:23+00:00",
-      "actualizado": "2026-12-13T12:18:23+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/comunitat-valenciana/sociedad/ocho-detenidos-cobrar-150-euros-empadronamientos-fraudulentos-solicitar-regularizacion-extraordinaria_1_13733104.html",
-          "fecha": "2026-12-13T12:18:23+00:00"
-        }
-      ]
-    },
-    {
       "id": "c993f555681ae6a8",
       "medio_titular": "elDiario.es",
       "titular": "Nuevo escándalo del expríncipe Andrés: la policía investiga su supuesta mediación entre Epstein y Gadafi",
@@ -19896,54 +19995,6 @@
           "medio": "elDiario.es",
           "url": "https://www.eldiario.es/internacional/nuevo-escandalo-exprincipe-andres-policia-investiga-supuesta-mediacion-epstein-gadafi_1_13732955.html",
           "fecha": "2026-12-13T10:54:58+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c6d401d406cef772",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Con su hijo de 12 años y 7.000 litros de gasolina: la peligrosa carga de un matrimonio detenido en Almería",
-      "titular_original": "Con su hijo de 12 años y 7.000 litros de gasolina: la peligrosa carga de un matrimonio detenido en Almería",
-      "metodo_titular": "original",
-      "fecha": "2026-12-13T09:43:47+00:00",
-      "actualizado": "2026-12-13T09:43:47+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/andalucia/20261213/hijo-12-anos-7000-litros-gasolina-peligrosa-carga-matrimonio-detenido-almeria_491145.html",
-          "fecha": "2026-12-13T09:43:47+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d3cdcc41b0b5d85a",
-      "medio_titular": "20minutos",
-      "titular": "Detenido un matrimonio en El Ejido que circulaba con su hijo de 12 años con 7.000 litros de gasolina",
-      "titular_original": "Detenido un matrimonio en El Ejido que circulaba con su hijo de 12 años con 7.000 litros de gasolina",
-      "metodo_titular": "original",
-      "fecha": "2026-12-13T09:21:38+00:00",
-      "actualizado": "2026-12-13T09:21:38+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/andalucia/almeria/detenido-un-matrimonio-ejido-que-circulaba-con-su-hijo-12-anos-con-7-000-litros-gasolina_7072735_0.html",
-          "fecha": "2026-12-13T09:21:38+00:00"
         }
       ]
     },
