@@ -1,15 +1,39 @@
 {
-  "actualizado": "2026-12-31T00:30:42+00:00",
-  "total": 504,
+  "actualizado": "2026-12-31T07:21:44+00:00",
+  "total": 508,
   "noticias": [
     {
-      "id": "a8d96c9c5f859431",
+      "id": "82a490086a2bb63d",
       "medio_titular": "Infobae — RSS",
-      "titular": "Una pareja que se hacía pasar por el CJNG fue capturada en Chiapas luego de extorsionar a una familia por más de 250 mil pesos",
-      "titular_original": "Una pareja que se hacía pasar por el CJNG fue capturada en Chiapas luego de extorsionar a una familia por más de 250 mil pesos",
+      "titular": "Denunció haber sido violado y cuando pidió protección policial, lo humillaron en el interrogatorio: el brutal crimen de un joven trans",
+      "titular_original": "Denunció haber sido violado y cuando pidió protección policial, lo humillaron en el interrogatorio: el brutal crimen de un joven trans",
       "metodo_titular": "original",
-      "fecha": "2026-12-31T00:25:09+00:00",
-      "actualizado": "2026-12-31T00:25:09+00:00",
+      "fecha": "2026-12-31T07:16:00+00:00",
+      "actualizado": "2026-12-31T07:16:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/historias/2026/12/31/denuncio-haber-sido-violado-y-cuando-pidio-proteccion-policial-lo-humillaron-en-el-interrogatorio-el-brutal-crimen-de-un-joven-trans",
+          "fecha": "2026-12-31T07:16:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "908cf9abde372abc",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Triple crimen narco en Florencio Varela: ofrecieron $10 millones por datos sobre el acusado de torturar a Lara Gutiérrez",
+      "titular_original": "Triple crimen narco en Florencio Varela: ofrecieron $10 millones por datos sobre el acusado de torturar a Lara Gutiérrez",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T07:04:47+00:00",
+      "actualizado": "2026-12-31T07:04:47+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
@@ -21,56 +45,155 @@
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/31/una-pareja-que-se-hacia-pasar-por-el-cjng-fue-capturada-en-chiapas-luego-de-extorsionar-a-una-familia-por-mas-de-250-mil-pesos",
-          "fecha": "2026-12-31T00:25:09+00:00"
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/31/triple-crimen-narco-en-florencio-varela-ofrecieron-10-millones-por-datos-sobre-el-acusado-de-torturar-a-lara-gutierrez",
+          "fecha": "2026-12-31T07:04:47+00:00"
         }
       ]
     },
     {
-      "id": "9eab4e743e42bdc8",
+      "id": "7d37f92980c2b442",
       "medio_titular": "Infobae — RSS",
-      "titular": "Familia de Abel David Cote hizo un plantón para exigir un plan de búsqueda tras 20 días de su desaparición en Alemania",
-      "titular_original": "Familia de Abel David Cote hizo un plantón para exigir un plan de búsqueda tras 20 días de su desaparición en Alemania",
+      "titular": "“Fue la sensación más horrible que sentí en mi vida”: encontró fotos de ella desnuda en la computadora de su padrastro y lo asesinó",
+      "titular_original": "“Fue la sensación más horrible que sentí en mi vida”: encontró fotos de ella desnuda en la computadora de su padrastro y lo asesinó",
       "metodo_titular": "original",
-      "fecha": "2026-12-31T00:23:53+00:00",
-      "actualizado": "2026-12-31T00:23:53+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "ALEMANIA",
-      "temas": [
-        "Desapariciones"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/colombia/2026/12/31/familia-de-abel-david-cote-hizo-un-planton-para-exigir-un-plan-de-busqueda-tras-20-dias-de-su-desaparicion-en-alemania",
-          "fecha": "2026-12-31T00:23:53+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5a9831132d7fbdbc",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Un ciberataque a Ecuador genera temores de un futuro turbulento de hackeos",
-      "titular_original": "Un ciberataque a Ecuador genera temores de un futuro turbulento de hackeos",
-      "metodo_titular": "original",
-      "fecha": "2026-12-31T00:15:15+00:00",
-      "actualizado": "2026-12-31T00:15:15+00:00",
+      "fecha": "2026-12-31T06:18:25+00:00",
+      "actualizado": "2026-12-31T06:18:25+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
-      "pais": "ECUADOR",
+      "pais": null,
       "temas": [
-        "Ciberdelincuencia"
+        "Homicidios y asesinatos"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/the-new-york-times/2026/12/31/un-ciberataque-a-ecuador-genera-temores-de-un-futuro-turbulento-de-hackeos",
-          "fecha": "2026-12-31T00:15:15+00:00"
+          "url": "https://www.infobae.com/historias/2026/12/31/fue-la-sensacion-mas-horrible-que-senti-en-mi-vida-encontro-fotos-de-ella-desnuda-en-la-computadora-de-su-padrastro-y-lo-asesino",
+          "fecha": "2026-12-31T06:18:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2ec2470b17b5fafe",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "Igualdad detecta mal uso de fondos contra la violencia de género en 1.349 ayuntamientos",
+      "titular_original": "Igualdad detecta mal uso de fondos contra la violencia de género en 1.349 ayuntamientos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T04:25:00+00:00",
+      "actualizado": "2026-12-31T04:25:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/politica/2026-12-31/igualdad-detecta-mal-uso-violencia-de-genero",
+          "fecha": "2026-12-31T04:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e07299b56f66cb73",
+      "medio_titular": "The Guardian — World",
+      "titular": "Conductor Ute acusado de asesinato después de presunto golpe y fuga que mató a motorista en NSW",
+      "titular_original": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-31T03:56:28+00:00",
+      "actualizado": "2026-12-31T03:56:28+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
+          "fecha": "2026-12-31T03:56:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "837ba1ce211e1744",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Del niño asesino de Valladolid al triple crimen de Miranda, la crónica negra de Castilla y León en 2026",
+      "titular_original": "Del niño asesino de Valladolid al triple crimen de Miranda, la crónica negra de Castilla y León en 2026",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T03:30:00+00:00",
+      "actualizado": "2026-12-31T03:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/castilla-y-leon/20261231/nino-asesino-valladolid-triple-crimen-miranda-cronica-negra-castilla-leon-2026_495293.html",
+          "fecha": "2026-12-31T03:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6faf9be27862a2f1",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Inés Serrano, psicoterapeuta: «Estas son las preguntas que deberíamos hacernos para empezar bien 2027»",
+      "titular_original": "Inés Serrano, psicoterapeuta: «Estas son las preguntas que deberíamos hacernos para empezar bien 2027»",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T03:30:00+00:00",
+      "actualizado": "2026-12-31T03:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/familia/20261231/ines-serrano-psicoterapeuta-estas-son-preguntas-deberiamos-hacernos-empezar-bien-2027_494631.html",
+          "fecha": "2026-12-31T03:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b17617f6bc80379e",
+      "medio_titular": "The Guardian — World",
+      "titular": "“Un día de cálculo”: un informe histórico condena los fracasos para investigar abusos en el rancho Nuevo México de Epstein",
+      "titular_original": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-31T01:09:30+00:00",
+      "actualizado": "2026-12-31T01:09:30+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
+          "fecha": "2026-12-31T01:09:30+00:00"
         }
       ]
     },
@@ -149,6 +272,56 @@
       ]
     },
     {
+      "id": "31ce3775b76f2f01",
+      "medio_titular": "elDiario.es",
+      "titular": "'The Boss', el capitán de la Guardia Civil procesado por narcotráfico que cayó gracias a la pericia de un policía encubierto",
+      "titular_original": "'The Boss', el capitán de la Guardia Civil procesado por narcotráfico que cayó gracias a la pericia de un policía encubierto",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T20:53:25+00:00",
+      "actualizado": "2026-12-30T20:53:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Narcotráfico",
+        "Juicios",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/comunitat-valenciana/the-boss-capitan-guardia-civil-procesado-narcotrafico-cayo-gracias-pericia-policia-encubierto_1_13767349.html",
+          "fecha": "2026-12-30T20:53:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8fb45e824d4663ae",
+      "medio_titular": "elDiario.es",
+      "titular": "Seis años de cárcel para 'Anita la Fantástica', la estafadora en serie que engañó hasta a su compañera de prisión",
+      "titular_original": "Seis años de cárcel para 'Anita la Fantástica', la estafadora en serie que engañó hasta a su compañera de prisión",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T20:53:24+00:00",
+      "actualizado": "2026-12-30T20:53:24+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/seis-anos-carcel-anita-fantastica-estafadora-serie-engano-companera-prision_1_13757464.html",
+          "fecha": "2026-12-30T20:53:24+00:00"
+        }
+      ]
+    },
+    {
       "id": "212380a1403623d7",
       "medio_titular": "Meduza — English",
       "titular": "La activista rusa Yulia Emelyanova es libre y en Francia después de que Kazajstán la arrestó y aprobó su extradición a Rusia, informes de la BBC",
@@ -223,7 +396,7 @@
     {
       "id": "1acb1cc25eeade69",
       "medio_titular": "The Guardian — UK",
-      "titular": "Son acusado de asesinato de madre después del cuerpo encontrado en el sur de Londres",
+      "titular": "Son acusado de asesinato de madre tras cuerpo encontrado en el sur de Londres",
       "titular_original": "Son charged with murder of mother after body found in south London home",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-30T18:01:00+00:00",
@@ -320,6 +493,56 @@
       ]
     },
     {
+      "id": "be14031b5441927a",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Las cámaras de seguridad y la intervención de sus padres: así cayeron los dos menores acusados del crimen en Mar del Plata",
+      "titular_original": "Las cámaras de seguridad y la intervención de sus padres: así cayeron los dos menores acusados del crimen en Mar del Plata",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T23:37:35+00:00",
+      "actualizado": "2026-12-30T23:37:35+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/30/las-camaras-de-seguridad-y-la-intervencion-de-sus-padres-asi-cayeron-los-dos-menores-acusados-del-crimen-en-mar-del-plata",
+          "fecha": "2026-12-30T23:37:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cb13004d1d9ad23c",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Hondureño acusado de asesinar a su expareja embarazada fue detenido en El Salvador",
+      "titular_original": "Hondureño acusado de asesinar a su expareja embarazada fue detenido en El Salvador",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T23:02:59+00:00",
+      "actualizado": "2026-12-30T23:02:59+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "EL SALVADOR",
+      "temas": [
+        "Violencia en la pareja",
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/el-salvador/2026/12/30/hondureno-acusado-de-asesinar-a-su-expareja-embarazada-fue-detenido-en-el-salvador",
+          "fecha": "2026-12-30T23:02:59+00:00"
+        }
+      ]
+    },
+    {
       "id": "c92cd531f442ea58",
       "medio_titular": "El Debate — Portada",
       "titular": "95 años desaparecido y estaba en su propia casa: una pareja descubre un ejemplar de 'Moby Dick' robado en 1931",
@@ -364,6 +587,30 @@
           "medio": "elDiario.es",
           "url": "https://www.eldiario.es/castilla-y-leon/politica/cesion-pp-vox-castilla-leon-junta-elimina-proteccion-especifica-victimas-violencia-genero-bono-concilia_1_13766795.html",
           "fecha": "2026-12-30T15:35:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7604098f45c06974",
+      "medio_titular": "Infobae — RSS",
+      "titular": "\"¡Dame todo, dame todo!\": el audio que descarta un ajuste de cuentas en el crimen del empleado municipal de Mar del Plata",
+      "titular_original": "\"¡Dame todo, dame todo!\": el audio que descarta un ajuste de cuentas en el crimen del empleado municipal de Mar del Plata",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T15:03:53+00:00",
+      "actualizado": "2026-12-30T15:03:53+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/30/dame-todo-dame-todo-el-audio-que-descarta-un-ajuste-de-cuentas-en-el-crimen-del-empleado-municipal-de-mar-del-plata",
+          "fecha": "2026-12-30T15:03:53+00:00"
         }
       ]
     },
@@ -486,80 +733,6 @@
           "medio": "EL MUNDO — España",
           "url": "https://www.elmundo.es/espana/extremadura/2026/12/30/6b350048e4d4d8e3788b4582.html",
           "fecha": "2026-12-30T13:08:05+00:00"
-        }
-      ]
-    },
-    {
-      "id": "be14031b5441927a",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Las cámaras de seguridad y la intervención de sus padres: así cayeron los dos menores acusados del crimen en Mar del Plata",
-      "titular_original": "Las cámaras de seguridad y la intervención de sus padres: así cayeron los dos menores acusados del crimen en Mar del Plata",
-      "metodo_titular": "original",
-      "fecha": "2026-12-30T23:37:35+00:00",
-      "actualizado": "2026-12-30T23:37:35+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/sociedad/policiales/2026/12/30/las-camaras-de-seguridad-y-la-intervencion-de-sus-padres-asi-cayeron-los-dos-menores-acusados-del-crimen-en-mar-del-plata",
-          "fecha": "2026-12-30T23:37:35+00:00"
-        }
-      ]
-    },
-    {
-      "id": "cb13004d1d9ad23c",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Hondureño acusado de asesinar a su expareja embarazada fue detenido en El Salvador",
-      "titular_original": "Hondureño acusado de asesinar a su expareja embarazada fue detenido en El Salvador",
-      "metodo_titular": "original",
-      "fecha": "2026-12-30T23:02:59+00:00",
-      "actualizado": "2026-12-30T23:02:59+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "EL SALVADOR",
-      "temas": [
-        "Violencia en la pareja",
-        "Homicidios y asesinatos",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/el-salvador/2026/12/30/hondureno-acusado-de-asesinar-a-su-expareja-embarazada-fue-detenido-en-el-salvador",
-          "fecha": "2026-12-30T23:02:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7604098f45c06974",
-      "medio_titular": "Infobae — RSS",
-      "titular": "\"¡Dame todo, dame todo!\": el audio que descarta un ajuste de cuentas en el crimen del empleado municipal de Mar del Plata",
-      "titular_original": "\"¡Dame todo, dame todo!\": el audio que descarta un ajuste de cuentas en el crimen del empleado municipal de Mar del Plata",
-      "metodo_titular": "original",
-      "fecha": "2026-12-30T15:03:53+00:00",
-      "actualizado": "2026-12-30T15:03:53+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/sociedad/policiales/2026/12/30/dame-todo-dame-todo-el-audio-que-descarta-un-ajuste-de-cuentas-en-el-crimen-del-empleado-municipal-de-mar-del-plata",
-          "fecha": "2026-12-30T15:03:53+00:00"
         }
       ]
     },
@@ -743,26 +916,27 @@
       ]
     },
     {
-      "id": "8e0aa19591d88375",
-      "medio_titular": "elDiario.es",
-      "titular": "La DGT anuncia que ha reanudado la matriculación de vehículos tras el ciberataque",
-      "titular_original": "La DGT anuncia que ha reanudado la matriculación de vehículos tras el ciberataque",
-      "metodo_titular": "original",
-      "fecha": "2026-12-30T09:19:29+00:00",
-      "actualizado": "2026-12-30T09:19:29+00:00",
+      "id": "bae59ec728646dc8",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "Hombre acusado de asesinato sobre el colapso del edificio Leverkusen",
+      "titular_original": "Man charged with murder over Leverkusen building collapse",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-30T07:18:00+00:00",
+      "actualizado": "2026-12-30T07:18:00+00:00",
       "categoria": "TRUE CRIME",
-      "region": "MUNDO",
+      "region": "EUROPA",
       "pais": null,
       "temas": [
-        "Ciberdelincuencia"
+        "Homicidios y asesinatos",
+        "Juicios"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/motor/tecnologia/dgt-anuncia-reanudado-matriculacion-vehiculos-ciberataque_1_13765784.html",
-          "fecha": "2026-12-30T09:19:29+00:00"
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/man-charged-with-murder-over-leverkusen-building-collapse/a-79708217?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-12-30T07:18:00+00:00"
         }
       ]
     },
@@ -988,7 +1162,7 @@
     {
       "id": "4ab32de2ee07dd8a",
       "medio_titular": "The Guardian — World",
-      "titular": "Tres muertos como ni el este golpea la costa este de Estados Unidos mientras las tormentas poderosas apuntan hacia el oeste",
+      "titular": "Tres muertos como ni el este golpea la costa este de Estados Unidos mientras que poderosas tormentas apuntan hacia el oeste",
       "titular_original": "Three killed as nor’easter hits US east coast while powerful storms target west",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-29T18:57:36+00:00",
@@ -1303,7 +1477,7 @@
     {
       "id": "ab3738950dba258e",
       "medio_titular": "ANSA — English",
-      "titular": "Uno muerto, otro herido en tiroteo en las afueras de Roma",
+      "titular": "Un muerto, uno herido en tiroteo en las afueras de Roma",
       "titular_original": "One dead, one wounded in shooting on outskirts of Rome",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-29T10:23:49+00:00",
@@ -1399,7 +1573,7 @@
     {
       "id": "da1678d1f384f4f0",
       "medio_titular": "The Guardian — World",
-      "titular": "‘Alojado por todos’: el hombre y la chica asesinadas por jetski en la playa de Melbourne lloraban mientras la policía investigaba las muertes",
+      "titular": "‘Alojado por todos’: el hombre y la niña asesinadas por jetski en la playa de Melbourne lloraban mientras la policía investigaba las muertes",
       "titular_original": "‘Loved by everyone’: man and girl killed by jetski at Melbourne beach mourned as police investigate deaths",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-29T01:33:04+00:00",
@@ -2112,7 +2286,7 @@
     {
       "id": "412d2382b08a7c2d",
       "medio_titular": "Law & Crime",
-      "titular": "'No expresaba emoción': el padrastro de 19 años mató a una niña de 3 años en el día de Navidad, la oficina del sheriff dice",
+      "titular": "'No expresó emoción': el padrastro de 19 años mató a una niña de 3 años en el día de Navidad, la oficina del sheriff dice",
       "titular_original": "'Did not express emotion': 19-year-old stepfather killed 3-year-old girl on Christmas Day, sheriff's office says",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-27T19:41:03+00:00",
@@ -2262,7 +2436,7 @@
     {
       "id": "e780277b7ec9ee87",
       "medio_titular": "The Guardian — World",
-      "titular": "Las autoridades de Colorado detienen a un hombre de 75 años más de 1970 por asesinato de una adolescente",
+      "titular": "Las autoridades de Colorado detienen a un hombre de 75 años más de 1970 por asesinato de adolescente",
       "titular_original": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-27T16:38:26+00:00",
@@ -3882,7 +4056,7 @@
     {
       "id": "80380722d29bcb23",
       "medio_titular": "Law & Crime",
-      "titular": "Papá conduciendo a casa de Walmart asesinado en \"explosión\" ardiente por corredor de la calle con una chica de 8 años en su coche, el conductor aprende el destino",
+      "titular": "Papá conduciendo a casa de Walmart asesinado en \"explosión\" ardiente por corredor de la calle con chica de 8 años en su coche, conductor aprende el destino",
       "titular_original": "Dad driving home from Walmart killed in fiery 'explosion' by street racer with 8-year-old girl in his car, driver learns fate",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-23T20:21:06+00:00",
@@ -4033,7 +4207,7 @@
     {
       "id": "9b49a92300032dd7",
       "medio_titular": "ANSA — English",
-      "titular": "Hombre que mató a 22 hijas cerca de Pescara había matado a su esposa en Liguria",
+      "titular": "Hombre que mató a una hija de 22 años cerca de Pescara había matado a su esposa en Liguria",
       "titular_original": "Man who killed 22-yr-old daughter near Pescara had previously killed wife in Liguria",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-23T13:39:58+00:00",
@@ -6101,7 +6275,7 @@
     {
       "id": "da380ac11dbcde9a",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Thomas Massie en la ‘mafia’ de Trump, los archivos de Epstein y el futuro del partido republicano",
+      "titular": "Thomas Massie en la ‘mafia’ de Trump, los archivos Epstein y el futuro del partido republicano",
       "titular_original": "Thomas Massie on the Trump ‘mafia’, the Epstein files and the future of the Republican party",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-19T11:00:34+00:00",
@@ -6156,7 +6330,7 @@
     {
       "id": "e8e49365252838c0",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Trump afirma que su voto de Epstein fue \"popular\" con legisladores republicanos que llamaron para darle las gracias – como sucedió",
+      "titular": "Trump afirma que su voto de Epstein fue “popular” con legisladores republicanos que lo llamaron a agradecer – como sucedió",
       "titular_original": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – as it happened",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-19T02:55:44+00:00",
@@ -6182,7 +6356,7 @@
     {
       "id": "f0c77a59520cdfed",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Oklahoma profundamente conservadora se convierte en el primer estado en demandar a la administración Trump sobre archivos Epstein",
+      "titular": "Deeply conservador Oklahoma se convierte en el primer estado en demandar a la administración Trump sobre archivos Epstein",
       "titular_original": "Deeply conservative Oklahoma becomes first state to sue Trump administration over Epstein files",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-19T02:25:50+00:00",
@@ -6920,7 +7094,7 @@
     {
       "id": "b076583f66ecac22",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Trump vuelve a ser su peor enemigo con el veto inexplicable de Epstein",
+      "titular": "Trump se convierte una vez más en su propio peor enemigo con el veto inexplicable de Epstein",
       "titular_original": "Trump once again becomes his own worst enemy with inexplicable Epstein veto",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-17T23:11:40+00:00",
@@ -7316,32 +7490,6 @@
           "medio": "elDiario.es",
           "url": "https://www.eldiario.es/tecnologia/roban-documentos-identidad-fotografias-usuarios-booking-ciberataque_1_13744827.html",
           "fecha": "2026-12-17T18:03:53+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0c290d428bc280c2",
-      "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Casa anula el veto de Trump a Epstein bill – video",
-      "titular_original": "House overrides Trump’s veto of Epstein bill – video",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-17T17:27:36+00:00",
-      "actualizado": "2026-12-17T17:27:36+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [
-        "caso-epstein"
-      ],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — Caso Epstein",
-          "url": "https://www.theguardian.com/us-news/video/2026/dec/17/house-overrides-trumps-veto-of-epstein-bill-video",
-          "fecha": "2026-12-17T17:27:36+00:00"
         }
       ]
     },
@@ -7780,7 +7928,7 @@
     {
       "id": "a9b15d22e4e44d70",
       "medio_titular": "The Guardian — World",
-      "titular": "Fiscales de la UE allanan el cuartel general del partido Vox de extrema derecha en medio de investigación de fraude",
+      "titular": "Fiscales de la UE allanan Madrid HQ del partido Vox de extrema derecha en medio de investigación de fraude",
       "titular_original": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-17T11:23:09+00:00",
@@ -7827,9 +7975,35 @@
       ]
     },
     {
+      "id": "aab249fd56c61209",
+      "medio_titular": "The Guardian — Caso Epstein",
+      "titular": "La declaración de Donald Trump sobre el veto de los archivos de Epstein se lee en el Congreso - video",
+      "titular_original": "Donald Trump's statement on veto of Epstein files bill is read in Congress - video",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-17T09:40:12+00:00",
+      "actualizado": "2026-12-17T09:40:12+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — Caso Epstein",
+          "url": "https://www.theguardian.com/us-news/video/2026/dec/17/donald-trumps-statement-on-veto-of-epstein-files-bill-is-read-in-congress-video",
+          "fecha": "2026-12-17T09:40:12+00:00"
+        }
+      ]
+    },
+    {
       "id": "b9ee7a2270d2e285",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "El presidente de EE.UU. Donald Trump veta Epstein",
+      "titular": "El presidente estadounidense Donald Trump veta Epstein",
       "titular_original": "US President Donald Trump vetoes Epstein files bill",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-17T07:06:00+00:00",
@@ -7906,7 +8080,7 @@
     {
       "id": "474430c754c500a3",
       "medio_titular": "The Guardian — UK",
-      "titular": "Bajar el bar para la indemnización de los condenados injustamente, dice la Comisión Jurídica",
+      "titular": "Bajar el bar para la indemnización de los condenados injustamente, dice la Comisión de Derecho",
       "titular_original": "Lower the bar for compensation for those wrongfully convicted, says Law Commission",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-17T00:01:58+00:00",
@@ -8470,7 +8644,7 @@
     {
       "id": "0c5d20830e5b2034",
       "medio_titular": "Forensic Focus",
-      "titular": "Forenses del vehículo: Cómo el IMEI de un coche, Bluetooth y datos del GPS resuelven los crímenes",
+      "titular": "Forenses del vehículo: Cómo un IMEI del coche, Bluetooth y datos del GPS resuelven los crímenes",
       "titular_original": "Vehicle Forensics: How a Car’s IMEI, Bluetooth and GPS Data Solve Crimes",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-16T14:35:27+00:00",
@@ -9745,7 +9919,7 @@
     {
       "id": "bba8d64158889f2e",
       "medio_titular": "Meduza — English",
-      "titular": "Escritos dedicados a soldados asesinados en Ucrania, museos de “operación militar especial”, y cursos de entrenamiento militar. Estas fotos muestran cómo la guerra está apretando su control en las aulas rusas",
+      "titular": "Escritos dedicados a soldados asesinados en Ucrania, museos de “operación militar especial” y cursos de entrenamiento militar. Estas fotos muestran cómo la guerra está apretando su control en las aulas rusas",
       "titular_original": "Desks dedicated to soldiers killed in Ukraine, ‘special military operation’ museums, and military training courses. These photos show how the war is tightening its grip on Russian classrooms.",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-14T18:54:08+00:00",
@@ -10147,7 +10321,7 @@
     {
       "id": "628648eba7335cf6",
       "medio_titular": "NPR — Noticias",
-      "titular": "Padre recuerda a hijo asesinado en Milwaukee tiroteo en mezquita",
+      "titular": "Padre recuerda a su hijo muerto en Milwaukee tiroteo en mezquita",
       "titular_original": "Father remembers son killed in Milwaukee mosque shooting",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-14T09:16:45+00:00",
@@ -10656,206 +10830,6 @@
       ]
     },
     {
-      "id": "25524f60d9e4d8e2",
-      "medio_titular": "THE OBJECTIVE — España",
-      "titular": "Lo mejor de la semana: nacionalizaciones, gasto público y nuevas sospechas de corrupción",
-      "titular_original": "Lo mejor de la semana: nacionalizaciones, gasto público y nuevas sospechas de corrupción",
-      "metodo_titular": "original",
-      "fecha": "2026-12-13T04:25:00+00:00",
-      "actualizado": "2026-12-13T04:25:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Corrupción"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "THE OBJECTIVE — España",
-          "url": "https://theobjective.com/espana/2026-12-13/mejor-semana-aceleron-corrupcion-desbocada",
-          "fecha": "2026-12-13T04:25:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b362ea548962d1bb",
-      "medio_titular": "El Debate — Portada",
-      "titular": "El Seprona se desfonda contra los autores de incendios forestales y eleva a récord los detenidos en Castilla y León",
-      "titular_original": "El Seprona se desfonda contra los autores de incendios forestales y eleva a récord los detenidos en Castilla y León",
-      "metodo_titular": "original",
-      "fecha": "2026-12-13T03:30:00+00:00",
-      "actualizado": "2026-12-13T03:30:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/castilla-y-leon/20261213/seprona-desfonda-contra-autores-incendios-forestales-eleva-record-detenidos-castilla-leon_491018.html",
-          "fecha": "2026-12-13T03:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8fe40a1a84600947",
-      "medio_titular": "Deutsche Welle — English",
-      "titular": "Rallies y recriminación tras la brutal matanza de NY de cocinero asiático",
-      "titular_original": "Rallies and recrimination in wake of brutal NY killing of Asian cook",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-12T23:35:00+00:00",
-      "actualizado": "2026-12-12T23:35:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Deutsche Welle — English",
-          "url": "https://www.dw.com/en/rallies-and-recrimination-in-wake-of-brutal-ny-killing-of-asian-cook/a-80210725?maca=en-rss-en-all-1573-rdf",
-          "fecha": "2026-12-12T23:35:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9453e2069e33651e",
-      "medio_titular": "THE OBJECTIVE — España",
-      "titular": "El rapero Valtònyc ha sido el conductor que ha recogido a Puigdemont del aeropuerto",
-      "titular_original": "El rapero Valtònyc ha sido el conductor que ha recogido a Puigdemont del aeropuerto",
-      "metodo_titular": "original",
-      "fecha": "2026-12-12T22:55:35+00:00",
-      "actualizado": "2026-12-12T22:55:35+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Agresiones sexuales"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "THE OBJECTIVE — España",
-          "url": "https://theobjective.com/espana/2026-12-12/valtonyc-conductor-puigdemont-aeropuerto",
-          "fecha": "2026-12-12T22:55:35+00:00"
-        }
-      ]
-    },
-    {
-      "id": "d31d7b2222678bcf",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Un jurado condenó por asesinato a un joven de 20 años acusado también de matar a un pasante del Congreso",
-      "titular_original": "Un jurado condenó por asesinato a un joven de 20 años acusado también de matar a un pasante del Congreso",
-      "metodo_titular": "original",
-      "fecha": "2026-12-12T22:50:08+00:00",
-      "actualizado": "2026-12-12T22:50:08+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/estados-unidos/2026/12/12/un-jurado-condeno-por-asesinato-a-un-joven-de-20-anos-acusado-tambien-de-matar-a-un-pasante-del-congreso",
-          "fecha": "2026-12-12T22:50:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0189248fea9572cd",
-      "medio_titular": "20minutos",
-      "titular": "El Tesoro francés es víctima de un nuevo ciberataque tras los robos de datos fiscales este verano",
-      "titular_original": "El Tesoro francés es víctima de un nuevo ciberataque tras los robos de datos fiscales este verano",
-      "metodo_titular": "original",
-      "fecha": "2026-12-12T22:45:04+00:00",
-      "actualizado": "2026-12-12T22:45:04+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Robos y atracos",
-        "Ciberdelincuencia",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/internacional/tesoro-frances-victima-nuevo-ciberataque-robos-verano_7072712_0.html",
-          "fecha": "2026-12-12T22:45:04+00:00"
-        },
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/agencias/2026/12/12/tesoro-frances-es-victima-de-nuevo-ciberataque-tras-robos-de-datos-fiscales-en-el-verano",
-          "fecha": "2026-12-12T22:32:16+00:00"
-        }
-      ]
-    },
-    {
-      "id": "aa17bbf154e79a69",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Una nueva jornada de protestas en Roma terminó con disturbios, policías heridos y manifestantes detenidos",
-      "titular_original": "Una nueva jornada de protestas en Roma terminó con disturbios, policías heridos y manifestantes detenidos",
-      "metodo_titular": "original",
-      "fecha": "2026-12-12T22:44:58+00:00",
-      "actualizado": "2026-12-12T22:44:58+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "ITALIA",
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/mundo/2026/12/12/una-nueva-jornada-de-protestas-en-roma-termino-con-disturbios-policias-heridos-y-manifestantes-detenidos",
-          "fecha": "2026-12-12T22:44:58+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ded0fdc2449db594",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Detienen en Tabasco a sujeto acusado de vender material de abuso sexual infantil: Australia fue clave",
-      "titular_original": "Detienen en Tabasco a sujeto acusado de vender material de abuso sexual infantil: Australia fue clave",
-      "metodo_titular": "original",
-      "fecha": "2026-12-12T22:41:47+00:00",
-      "actualizado": "2026-12-12T22:41:47+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "AUSTRALIA",
-      "temas": [
-        "Agresiones sexuales",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/12/detienen-en-tabasco-a-sujeto-acusado-de-vender-material-de-abuso-sexual-infantil-australia-fue-clave",
-          "fecha": "2026-12-12T22:41:47+00:00"
-        }
-      ]
-    },
-    {
       "id": "f36f7722f3701de5",
       "medio_titular": "elDiario.es",
       "titular": "El juez rechaza el argumento de la doble incriminación y permite que siga el juicio en Nueva York contra Luigi Mangione por asesinato",
@@ -11219,7 +11193,7 @@
     {
       "id": "2ac12b1ad8c84154",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Jimmy Kimmel en los nuevos archivos de Epstein actúan: ‘El DoJ trata estos como tarjetas de Navidad de un compañero de trabajo’",
+      "titular": "Jimmy Kimmel en nuevos archivos de Epstein actúan: \"El DoJ trata estos como tarjetas de Navidad de un compañero de trabajo\"",
       "titular_original": "Jimmy Kimmel on new Epstein files act: ‘The DoJ treats these like Christmas cards from a co-worker’",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-03T15:45:21+00:00",
@@ -11271,7 +11245,7 @@
     {
       "id": "869fdffac7796cbf",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "Congreso de EE.UU. busca más liberación de archivos de Epstein",
+      "titular": "Congreso de EE.UU. busca más liberación de archivos Epstein",
       "titular_original": "US Congress seeks further 'Epstein files' release",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-02T19:43:00+00:00",
@@ -11529,7 +11503,7 @@
     {
       "id": "79582c328d349801",
       "medio_titular": "Forensic Focus",
-      "titular": "Automatización de flujos de trabajo forenses: Atola TaskForce 2 Web API + Autopsia",
+      "titular": "Automatización de flujos de trabajo forenses: Atola TaskForce 2 API web + Autopsia",
       "titular_original": "Automating Forensic Workflows: Atola TaskForce 2 Web API + Autopsy",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T12:31:26+00:00",
@@ -11699,7 +11673,7 @@
     {
       "id": "8e9c790a528c5870",
       "medio_titular": "CrimeReads",
-      "titular": "La Marina de los Estados Unidos retira el pavo real, el tipo que Robert Redford usó en tres días del Cóndor",
+      "titular": "La Marina de los Estados Unidos retira el pavo real, el tipo que Robert Redford llevaba en tres días del Cóndor",
       "titular_original": "The U.S. Navy is retiring the peacoat—the kind that Robert Redford wore in Three Days of the Condor",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-24T22:50:48+00:00",
@@ -11868,7 +11842,7 @@
     {
       "id": "6bca7cd3efc630a7",
       "medio_titular": "CrimeReads",
-      "titular": "Sara Paretsky en el invento de idiomas y el sentimiento de parentesco con personajes mayores",
+      "titular": "Sara Paretsky en idiomas inventando y sintiendo parentesco con personajes mayores",
       "titular_original": "Sara Paretsky on inventing languages and feeling kinship with older characters",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-23T09:09:20+00:00",
@@ -12596,6 +12570,132 @@
           "medio": "Stanford Report",
           "url": "https://news.stanford.edu/stories/2026/11/professor-found-faster-way-crack-cold-cases",
           "fecha": "2026-11-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "seleccion-20261028-rinconada-huella-plantar",
+      "medio_titular": "Diario de Sevilla",
+      "titular": "Una huella plantar cotejada con un pelmatograma resultó clave en la investigación de un asesinato en La Rinconada",
+      "titular_original": "Una huella plantar cotejada con un pelmatograma resultó clave en la investigación de un asesinato en La Rinconada",
+      "metodo_titular": "revision_editorial",
+      "origen": "hemeroteca_manual",
+      "fecha": "2026-10-28T12:00:00+00:00",
+      "actualizado": "2026-10-28T12:00:00+00:00",
+      "categoria": "CRIME SCENE",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Criminalística",
+        "Investigación policial",
+        "Pruebas forenses"
+      ],
+      "expedientes": [],
+      "nota_contexto": "El informe de la Guardia Civil recoge doce puntos característicos en la comparación plantar. El acusado declaró haber matado a su amigo, pero la confesión y la identificación pericial no equivalen a sentencia condenatoria firme.",
+      "fuentes": [
+        {
+          "medio": "Diario de Sevilla",
+          "url": "https://www.diariodesevilla.es/juzgado_de_guardia/actualidad/giro-crimen-huella-pie-asesino-confiesa-mato-amigo-ricardo_0_2008357109.html",
+          "fecha": "2026-10-28T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "seleccion-20261027-melissa-smith-bundy",
+      "medio_titular": "KPCW — Summit County",
+      "titular": "El análisis de ADN permite atribuir a Ted Bundy el asesinato de Melissa Ann Smith ocurrido en Utah en 1974",
+      "titular_original": "El análisis de ADN permite atribuir a Ted Bundy el asesinato de Melissa Ann Smith ocurrido en Utah en 1974",
+      "metodo_titular": "revision_editorial",
+      "origen": "hemeroteca_manual",
+      "fecha": "2026-10-27T12:00:00+00:00",
+      "actualizado": "2026-10-27T12:00:00+00:00",
+      "categoria": "CRIME SCENE",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Criminalística",
+        "ADN y genética forense",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "nota_contexto": "La fiscalía atribuyó oficialmente el crimen a Bundy al combinar la evidencia genética con patrón, medios, motivo y oportunidad; no existe juicio por esos hechos, dado que Bundy murió en 1989. Confirmación institucional anunciada el 27/10/2026.",
+      "fuentes": [
+        {
+          "medio": "KPCW — Summit County",
+          "url": "https://www.kpcw.org/state-regional/2026-10-27/dna-analysis-solves-ted-bundy-cold-case-in-summit-county",
+          "fecha": "2026-10-27T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "gaceta-20261021-cs-05",
+      "titular": "Un estudio explora el ADN humano capturado del aire como posible prueba en robos domiciliarios",
+      "titular_original": "Un estudio explora el ADN humano capturado del aire como posible prueba en robos domiciliarios",
+      "metodo_titular": "editorial",
+      "origen": "hemeroteca_manual",
+      "fecha": "2026-10-21T12:00:00+00:00",
+      "actualizado": "2026-10-21T12:00:00+00:00",
+      "categoria": "CRIME SCENE",
+      "region": "MUNDO",
+      "pais": "AUSTRALIA",
+      "temas": [
+        "ADN y genética forense",
+        "Criminalística"
+      ],
+      "expedientes": [],
+      "fuentes": [
+        {
+          "medio": "Flinders University",
+          "url": "https://news.flinders.edu.au/blog/2026/10/21/new-ways-to-catch-a-thief/",
+          "fecha": "2026-10-21T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "gaceta-20261016-cs-07",
+      "titular": "Un estudio oficial sitúa la reincidencia penitenciaria en España en el 13,3 % durante cuatro años",
+      "titular_original": "Un estudio oficial sitúa la reincidencia penitenciaria en España en el 13,3 % durante cuatro años",
+      "metodo_titular": "editorial",
+      "origen": "hemeroteca_manual",
+      "fecha": "2026-10-16T12:00:00+00:00",
+      "actualizado": "2026-10-16T12:00:00+00:00",
+      "categoria": "CRIME SCENE",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Criminología",
+        "Reincidencia"
+      ],
+      "expedientes": [],
+      "fuentes": [
+        {
+          "medio": "Ministerio del Interior",
+          "url": "https://www.interior.gob.es/opencms/va/detalle/articulo/El-nuevo-estudio-de-reincidencia-penitenciaria-recoge-que-casi-9-de-cada-10-excarcelados-en-2020-no-volvieron-a-prision-durante-el-periodo-examinado/",
+          "fecha": "2026-10-16T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "gaceta-20261016-cs-06",
+      "titular": "Europol identifica carencias en la obtención y el análisis de pruebas digitales en Europa",
+      "titular_original": "Europol identifica carencias en la obtención y el análisis de pruebas digitales en Europa",
+      "metodo_titular": "editorial",
+      "origen": "hemeroteca_manual",
+      "fecha": "2026-10-16T12:00:00+00:00",
+      "actualizado": "2026-10-16T12:00:00+00:00",
+      "categoria": "CRIME SCENE",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Informática forense",
+        "Criminalística"
+      ],
+      "expedientes": [],
+      "fuentes": [
+        {
+          "medio": "Europol",
+          "url": "https://www.europol.europa.eu/media-press/newsroom/news/keeping-pace-e-evidence-new-report-examines-europes-digital-forensic-capabilities",
+          "fecha": "2026-10-16T12:00:00+00:00"
         }
       ]
     }
