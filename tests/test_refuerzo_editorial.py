@@ -207,6 +207,31 @@ class TestRefuerzo(unittest.TestCase):
         self.assertIsNone(g.category(
             "Guía para proteger a mayores de posibles fraudes", "AUTO"))
 
+    def test_crime_scene_visible_un_ano_sin_alterar_true_crime(self):
+        from datetime import timedelta
+        base = g.NOW
+        def noticia(ident, cat, dias):
+            fecha = (base - timedelta(days=dias)).isoformat()
+            return {"id":ident,"titular":ident,"categoria":cat,"fecha":fecha,
+                    "medio_titular":"Fuente " + ident,"fuentes":[{"medio":"Fuente " + ident,"url":"https://example.org/" + ident}]}
+        ejemplos = [
+            noticia("forense-octubre", "CRIME SCENE", 66),
+            noticia("forense-antiguo", "CRIME SCENE", 355),
+            noticia("forense-caducado", "CRIME SCENE", 390),
+            noticia("suceso-octubre", "TRUE CRIME", 66),
+            noticia("suceso-actual", "TRUE CRIME", 5),
+            noticia("ficcion-antigua", "FICCIÓN NEGROCRIMINAL", 66),
+        ]
+        salida = g.seleccionar_portada(ejemplos, base - timedelta(days=60))
+        ids = {x["id"] for x in salida}
+        self.assertIn("forense-octubre", ids)
+        self.assertIn("forense-antiguo", ids)
+        self.assertIn("suceso-actual", ids)
+        self.assertNotIn("forense-caducado", ids)
+        self.assertNotIn("suceso-octubre", ids)
+        self.assertNotIn("ficcion-antigua", ids)
+        self.assertEqual(len(ejemplos), 6)
+
     def test_detector_epstein(self):
         from detectar_epstein import coincide
         self.assertTrue(coincide("Jeffrey Epstein files released by US Justice Department"))

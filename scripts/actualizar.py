@@ -31,6 +31,7 @@ NOW = datetime.now(UTC)
 HEADER = {"User-Agent": "LaGacetaNegra/0.1 (+BalasyEstrellas RSS reader)"}
 LIMIT_BYTES = 3_000_000
 DAYS_KEEP_FRONTPAGE = 60
+DAYS_KEEP_CRIME_SCENE = 365  # las noticias forenses tienen mayor vigencia documental
 DAYS_ACCEPT_FEED = 15
 DAYS_ACCEPT_SPECIALIZED = 90  # investigación y ficción publican con menor frecuencia
 DEFAULT_MAX_TRUE_CRIME_ORDINARY = 750
@@ -761,7 +762,9 @@ def seleccionar_portada(stories, cutoff, max_medio_dia=3, ventana_equilibrio=20,
     del_dia = {}
     visibles = []
     for noticia in stories:
-        if date_parse(noticia["fecha"]) < cutoff:
+        limite = (NOW - timedelta(days=DAYS_KEEP_CRIME_SCENE)
+                  if noticia.get("categoria") == "CRIME SCENE" else cutoff)
+        if date_parse(noticia["fecha"]) < limite:
             continue
         medio = noticia.get("medio_titular") or (noticia.get("fuentes") or [{}])[0].get("medio", "")
         clave = (medio, noticia["fecha"][:10])

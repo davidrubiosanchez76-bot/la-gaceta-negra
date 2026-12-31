@@ -162,3 +162,7 @@ La limpieza elimina también los archivos mensuales que hayan quedado vacíos. A
 Se cotejaron nueve propuestas de True Crime y Crime Scene con `archivo/2026-10.json`, `2026-11.json` y `2026-12.json`. Se incorporaron ocho fichas editoriales nuevas y se amplió/reclasificó una existente (Ribadesella). Se conservaron los enlaces y las posiciones procesales atribuidas a las partes.
 
 Las cinco noticias nuevas de True Crime quedan marcadas `conservar: true`, por tratarse de casos históricos, garantías judiciales y revisiones con valor documental. No consumen una plaza del tope de 750 True Crime ordinarias. Crime Scene no tiene límite de almacenamiento. El enlace de la operación Toldo pertenece a El País, con acceso potencialmente restringido: no se presenta como lectura gratuita garantizada.
+
+## Visibilidad especial de Crime Scene — 31/12/2026
+
+Las fichas de Crime Scene se conservan sin límite en la hemeroteca, pero el feed público de `data/noticias.json` las ocultaba a partir de los 60 días, igual que los sucesos ordinarios. Para mantener a la vista aplicaciones forenses relevantes (p. ej., casos de ADN y huella plantar de octubre de 2026), ahora Crime Scene tiene **365 días de visibilidad en el feed**, sin alterar el plazo de 60 días de True Crime y Ficción Negrocriminal. No se modifican fechas reales, fuentes, protecciones ni la regla de máximo de 750 True Crime ordinarias.
