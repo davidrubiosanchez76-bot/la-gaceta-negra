@@ -1,7 +1,567 @@
 {
   "mes": "2026-12",
-  "total": 823,
+  "total": 824,
   "noticias": [
+    {
+      "id": "a8d96c9c5f859431",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Una pareja que se hacía pasar por el CJNG fue capturada en Chiapas luego de extorsionar a una familia por más de 250 mil pesos",
+      "titular_original": "Una pareja que se hacía pasar por el CJNG fue capturada en Chiapas luego de extorsionar a una familia por más de 250 mil pesos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T00:25:09+00:00",
+      "actualizado": "2026-12-31T00:25:09+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/31/una-pareja-que-se-hacia-pasar-por-el-cjng-fue-capturada-en-chiapas-luego-de-extorsionar-a-una-familia-por-mas-de-250-mil-pesos",
+          "fecha": "2026-12-31T00:25:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9eab4e743e42bdc8",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Familia de Abel David Cote hizo un plantón para exigir un plan de búsqueda tras 20 días de su desaparición en Alemania",
+      "titular_original": "Familia de Abel David Cote hizo un plantón para exigir un plan de búsqueda tras 20 días de su desaparición en Alemania",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T00:23:53+00:00",
+      "actualizado": "2026-12-31T00:23:53+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "ALEMANIA",
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/colombia/2026/12/31/familia-de-abel-david-cote-hizo-un-planton-para-exigir-un-plan-de-busqueda-tras-20-dias-de-su-desaparicion-en-alemania",
+          "fecha": "2026-12-31T00:23:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5a9831132d7fbdbc",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Un ciberataque a Ecuador genera temores de un futuro turbulento de hackeos",
+      "titular_original": "Un ciberataque a Ecuador genera temores de un futuro turbulento de hackeos",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T00:15:15+00:00",
+      "actualizado": "2026-12-31T00:15:15+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "ECUADOR",
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/the-new-york-times/2026/12/31/un-ciberataque-a-ecuador-genera-temores-de-un-futuro-turbulento-de-hackeos",
+          "fecha": "2026-12-31T00:15:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e02c443fc914004a",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Se quedan en prisión preventiva 14 integrantes de “La Unión Tepito” acusados de narcomenudeo y cohecho: un juez los vinculó a proceso",
+      "titular_original": "Se quedan en prisión preventiva 14 integrantes de “La Unión Tepito” acusados de narcomenudeo y cohecho: un juez los vinculó a proceso",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T00:11:30+00:00",
+      "actualizado": "2026-12-31T00:11:30+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/31/se-quedan-en-prision-preventiva-14-integrantes-de-la-union-tepito-acusados-de-narcomenudeo-y-cohecho-un-juez-los-vinculo-a-proceso",
+          "fecha": "2026-12-31T00:11:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "be14031b5441927a",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Las cámaras de seguridad y la intervención de sus padres: así cayeron los dos menores acusados del crimen en Mar del Plata",
+      "titular_original": "Las cámaras de seguridad y la intervención de sus padres: así cayeron los dos menores acusados del crimen en Mar del Plata",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T23:37:35+00:00",
+      "actualizado": "2026-12-30T23:37:35+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2026/12/30/las-camaras-de-seguridad-y-la-intervencion-de-sus-padres-asi-cayeron-los-dos-menores-acusados-del-crimen-en-mar-del-plata",
+          "fecha": "2026-12-30T23:37:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cb13004d1d9ad23c",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Hondureño acusado de asesinar a su expareja embarazada fue detenido en El Salvador",
+      "titular_original": "Hondureño acusado de asesinar a su expareja embarazada fue detenido en El Salvador",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T23:02:59+00:00",
+      "actualizado": "2026-12-30T23:02:59+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "EL SALVADOR",
+      "temas": [
+        "Violencia en la pareja",
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/el-salvador/2026/12/30/hondureno-acusado-de-asesinar-a-su-expareja-embarazada-fue-detenido-en-el-salvador",
+          "fecha": "2026-12-30T23:02:59+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a80ac13852664932",
+      "medio_titular": "NPR — Noticias",
+      "titular": "Fallo institucional permitido para el abuso de Epstein en el rancho de Nuevo México, nuevo informe muestra",
+      "titular_original": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-30T22:44:09+00:00",
+      "actualizado": "2026-12-30T22:44:09+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [
+        "caso-epstein"
+      ],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "NPR — Noticias",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+          "fecha": "2026-12-30T22:44:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0478066c54567c01",
+      "medio_titular": "20minutos",
+      "titular": "Cinco detenidos en Almería con seis toneladas de hachís destinadas al mercado europeo a través de Francia",
+      "titular_original": "Cinco detenidos en Almería con seis toneladas de hachís destinadas al mercado europeo a través de Francia",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T21:16:46+00:00",
+      "actualizado": "2026-12-30T21:16:46+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "FRANCIA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/almeria/cinco-detenidos-almeria-con-seis-toneladas-hachis-marroqui-destinadas-mercado-europeo-traves-francia_7079324_0.html",
+          "fecha": "2026-12-30T21:16:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "30de29594783800a",
+      "medio_titular": "20minutos",
+      "titular": "Localizan sin vida a la fotoperiodista mexicana Paola Santoy, desaparecida desde hace dos semanas",
+      "titular_original": "Localizan sin vida a la fotoperiodista mexicana Paola Santoy, desaparecida desde hace dos semanas",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T21:06:43+00:00",
+      "actualizado": "2026-12-30T21:06:43+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/hallan-muerta-fotoperiodista-mexicana-paola-santoy-desaparecida-desde-hace-mas-dos-semanas_7079321_0.html",
+          "fecha": "2026-12-30T21:06:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "212380a1403623d7",
+      "medio_titular": "Meduza — English",
+      "titular": "La activista rusa Yulia Emelyanova es libre y en Francia después de que Kazajstán la arrestó y aprobó su extradición a Rusia, informes de la BBC",
+      "titular_original": "Russian activist Yulia Emelyanova is free and in France after Kazakhstan arrested her and approved her extradition to Russia, BBC reports",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-30T20:45:04+00:00",
+      "actualizado": "2026-12-30T20:45:04+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/news/2026/12/30/russian-activist-yulia-emelyanova-is-free-and-in-france-after-kazakhstan-arrested-her-and-approved-her-extradition-to-russia-bbc-reports",
+          "fecha": "2026-12-30T20:45:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a7070a088d68a352",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "El Supremo de Brasil rechaza rebajar la condena por golpismo del expresidente Jair Bolsonaro",
+      "titular_original": "El Supremo de Brasil rechaza rebajar la condena por golpismo del expresidente Jair Bolsonaro",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T19:14:46+00:00",
+      "actualizado": "2026-12-30T19:14:46+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "BRASIL",
+      "temas": [
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-supremo-brasil-rechaza-rebajar-condena-golpismo-expresidente-jair-bolsonaro-20261230201446.html",
+          "fecha": "2026-12-30T19:14:46+00:00"
+        }
+      ]
+    },
+    {
+      "id": "22ef8749a82ced09",
+      "medio_titular": "20minutos",
+      "titular": "La RFEF anuncia que ha sufrido un ciberataque: \"Ha afectado al sistema Fénix\"",
+      "titular_original": "La RFEF anuncia que ha sufrido un ciberataque: \"Ha afectado al sistema Fénix\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T18:33:45+00:00",
+      "actualizado": "2026-12-30T18:33:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/deportes/futbol/rfef-denuncia-un-ciberataque-ha-afectado-sistema-fenix_7079280_0.html",
+          "fecha": "2026-12-30T18:33:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1acb1cc25eeade69",
+      "medio_titular": "The Guardian — UK",
+      "titular": "Son acusado de asesinato de madre después del cuerpo encontrado en el sur de Londres",
+      "titular_original": "Son charged with murder of mother after body found in south London home",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-30T18:01:00+00:00",
+      "actualizado": "2026-12-30T18:01:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "REINO UNIDO",
+      "temas": [
+        "Homicidios y asesinatos",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home",
+          "fecha": "2026-12-30T18:01:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "af0c7fb5f486ca9e",
+      "medio_titular": "OKDIARIO — España",
+      "titular": "Detenido un inmigrante marroquí con antecedentes por prender fuego a un edificio al intentar asesinar a una familia en Gerona",
+      "titular_original": "Detenido un inmigrante marroquí con antecedentes por prender fuego a un edificio al intentar asesinar a una familia en Gerona",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T17:53:18+00:00",
+      "actualizado": "2026-12-30T17:53:18+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "OKDIARIO — España",
+          "url": "https://okdiario.com/espana/detenido-inmigrante-marroqui-antecedentes-prender-fuego-edificio-intentar-asesinar-familia-gerona-21493493",
+          "fecha": "2026-12-30T17:53:18+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2cad631a6ea5e211",
+      "medio_titular": "20minutos",
+      "titular": "Una estafa del amor acaba con 40.000 euros perdidos y amenazas: \"Me dijo que me iba a enviar un prestamista\"",
+      "titular_original": "Una estafa del amor acaba con 40.000 euros perdidos y amenazas: \"Me dijo que me iba a enviar un prestamista\"",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T17:41:34+00:00",
+      "actualizado": "2026-12-30T17:41:34+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/television/una-estafa-amor-acaba-con-mas-40-000-euros-perdidos-amenazas-me-dijo-que-me-iba-mandar-un-prestamista_7079254_0.html",
+          "fecha": "2026-12-30T17:41:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "34591459edd05d1f",
+      "medio_titular": "20minutos",
+      "titular": "Desarticulan una red de narcotráfico tras intervenir seis toneladas de cocaína: iban en cajas de bananas",
+      "titular_original": "Desarticulan una red de narcotráfico tras intervenir seis toneladas de cocaína: iban en cajas de bananas",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T17:05:45+00:00",
+      "actualizado": "2026-12-30T17:05:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Narcotráfico"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/malaga/desarticulan-una-red-narcotrafico-tras-intervenir-seis-toneladas-cocaina-iban-cajas-bananas-impregnadas-curcuma_7079244_0.html",
+          "fecha": "2026-12-30T17:05:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bbf5c484e08e105d",
+      "medio_titular": "20minutos",
+      "titular": "Detenido un hombre en Tudela tras quebrantar una orden de alejamiento sobre su expareja y abofetearla",
+      "titular_original": "Detenido un hombre en Tudela tras quebrantar una orden de alejamiento sobre su expareja y abofetearla",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T16:47:15+00:00",
+      "actualizado": "2026-12-30T16:47:15+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/navarra/detenido-un-hombre-tudela-tras-quebrantar-una-orden-alejamiento-sobre-su-expareja-abofetearla_7079221_0.html",
+          "fecha": "2026-12-30T16:47:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9decd95419ef3b65",
+      "medio_titular": "20minutos",
+      "titular": "La familia de José María, el hombre desaparecido este domingo en Salamanca, recrea con IA su fotografía",
+      "titular_original": "La familia de José María, el hombre desaparecido este domingo en Salamanca, recrea con IA su fotografía",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T16:28:21+00:00",
+      "actualizado": "2026-12-30T16:28:21+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/castilla-y-leon/salamanca/familia-jose-maria-hombre-74-anos-desaparecido-este-domingo-salamanca-recrea-con-ia-una-imagen-suya_7079202_0.html",
+          "fecha": "2026-12-30T16:28:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "463f52af7d4168e6",
+      "medio_titular": "The Moscow Times — English",
+      "titular": "Ex Funcionarios de la Guardia Nacional Rusa sentenciados a prisión en juicio de Bribery",
+      "titular_original": "Former Russian National Guard Officials Sentenced to Prison in Bribery Trial",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-30T16:17:51+00:00",
+      "actualizado": "2026-12-30T16:17:51+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Corrupción",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Moscow Times — English",
+          "url": "https://www.themoscowtimes.com/2026/12/30/former-russian-national-guard-officials-sentenced-to-prison-in-bribery-trial-a812645",
+          "fecha": "2026-12-30T16:17:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1f62790bb68d8b28",
+      "medio_titular": "ANSA — English",
+      "titular": "Mujeres encontradas muertas en Umbria, hijo de cuidador ubicado en Polonia",
+      "titular_original": "Women found dead in Umbria, son of caregiver located in Poland",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-30T15:57:43+00:00",
+      "actualizado": "2026-12-30T15:57:43+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "ANSA — English",
+          "url": "https://www.ansa.it/english/news/general_news/2026/12/30/women-found-dead-in-umbria-son-of-caregiver-located-in-poland_a58f8374-9d2e-45f1-b596-81a006192020.html",
+          "fecha": "2026-12-30T15:57:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c92cd531f442ea58",
+      "medio_titular": "El Debate — Portada",
+      "titular": "95 años desaparecido y estaba en su propia casa: una pareja descubre un ejemplar de 'Moby Dick' robado en 1931",
+      "titular_original": "95 años desaparecido y estaba en su propia casa: una pareja descubre un ejemplar de 'Moby Dick' robado en 1931",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T15:54:07+00:00",
+      "actualizado": "2026-12-30T15:54:07+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/cultura/20261230/pareja-long-island-encuentra-casa-ejemplar-moby-dick-robado-1931_496558.html",
+          "fecha": "2026-12-30T15:54:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6a0e9617b305d62e",
+      "medio_titular": "elDiario.es",
+      "titular": "Otra cesión del PP a Vox en Castilla y León: eliminan la protección a las víctimas de violencia de género en las ayudas a la conciliación",
+      "titular_original": "Otra cesión del PP a Vox en Castilla y León: eliminan la protección a las víctimas de violencia de género en las ayudas a la conciliación",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T15:35:13+00:00",
+      "actualizado": "2026-12-30T15:35:13+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/castilla-y-leon/politica/cesion-pp-vox-castilla-leon-junta-elimina-proteccion-especifica-victimas-violencia-genero-bono-concilia_1_13766795.html",
+          "fecha": "2026-12-30T15:35:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c6aa0a1b000cf2c8",
+      "medio_titular": "20minutos",
+      "titular": "Detenido un hombre por robar 50.000 euros a punta de pistola en una falsa compra de criptomonedas",
+      "titular_original": "Detenido un hombre por robar 50.000 euros a punta de pistola en una falsa compra de criptomonedas",
+      "metodo_titular": "original",
+      "fecha": "2026-12-30T15:08:06+00:00",
+      "actualizado": "2026-12-30T15:08:06+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cataluna/barcelona/detenido-un-hombre-por-robar-50-000-euros-punta-pistola-una-falsa-compraventa-criptomonedas-barcelona_7079191_0.html",
+          "fecha": "2026-12-30T15:08:06+00:00"
+        }
+      ]
+    },
     {
       "id": "7604098f45c06974",
       "medio_titular": "Infobae — RSS",
@@ -57,7 +617,7 @@
       "titular_original": "Yorkshire family sentenced for keeping 84 dogs in ‘filth and squalor’",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-30T14:51:50+00:00",
-      "actualizado": "2026-12-30T15:06:32+00:00",
+      "actualizado": "2026-12-30T16:49:05+00:00",
       "categoria": "TRUE CRIME",
       "region": "EUROPA",
       "pais": null,
@@ -307,7 +867,7 @@
       "titular_original": "Nearly 80 women killed in Italy in 2026",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-30T11:51:26+00:00",
-      "actualizado": "2026-12-30T11:51:26+00:00",
+      "actualizado": "2026-12-30T15:57:55+00:00",
       "categoria": "TRUE CRIME",
       "region": "EUROPA",
       "pais": "ITALIA",
@@ -321,6 +881,11 @@
           "medio": "ANSA — English",
           "url": "https://www.ansa.it/english/news/general_news/2026/12/30/nearly-80-women-killed-in-italy-in-2026_937b59a9-d372-495b-aec3-a2930c0da1f7.html",
           "fecha": "2026-12-30T11:51:26+00:00"
+        },
+        {
+          "medio": "ANSA — English",
+          "url": "https://www.ansa.it/english/news/general_news/2026/12/30/82-women-killed-in-italy-in-2026_346f1435-1655-44da-b988-b459ddebc3ba.html",
+          "fecha": "2026-12-30T15:57:55+00:00"
         }
       ]
     },
@@ -489,6 +1054,11 @@
         {
           "medio": "The Moscow Times — English",
           "url": "https://www.themoscowtimes.com/2026/12/30/at-least-10-killed-in-ukrainian-strike-on-kursk-region-a812641",
+          "fecha": "2026-12-30T10:45:10+00:00"
+        },
+        {
+          "medio": "The Moscow Times — English",
+          "url": "https://www.themoscowtimes.com/2026/12/30/at-least-15-killed-in-ukrainian-strike-on-kursk-region-a812641",
           "fecha": "2026-12-30T10:45:10+00:00"
         }
       ]
@@ -19378,541 +19948,6 @@
           "medio": "Infobae — RSS",
           "url": "https://www.infobae.com/espana/agencias/2026/12/12/se-detiene-el-breogan-real-madrid-para-atender-a-un-espectador",
           "fecha": "2026-12-12T22:01:16+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a884be143bd5d1bf",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Fuerzas Especiales detienen en Tecámac a “El Balak”, jefe regional del CJNG con presencia en cinco municipios del Edomex",
-      "titular_original": "Fuerzas Especiales detienen en Tecámac a “El Balak”, jefe regional del CJNG con presencia en cinco municipios del Edomex",
-      "metodo_titular": "original",
-      "fecha": "2026-12-12T22:00:21+00:00",
-      "actualizado": "2026-12-12T22:00:21+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/12/fuerzas-especiales-detienen-en-tecamac-a-el-balak-jefe-regional-del-cjng-con-presencia-en-cinco-municipios-del-edomex",
-          "fecha": "2026-12-12T22:00:21+00:00"
-        }
-      ]
-    },
-    {
-      "id": "17f4d399127d2c22",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Pasos para activar la nueva alerta de WhatsApp contra estafas",
-      "titular_original": "Pasos para activar la nueva alerta de WhatsApp contra estafas",
-      "metodo_titular": "original",
-      "fecha": "2026-12-12T21:48:41+00:00",
-      "actualizado": "2026-12-12T21:48:41+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/tecno/2026/12/12/pasos-para-activar-la-nueva-alerta-de-whatsapp-contra-estafas",
-          "fecha": "2026-12-12T21:48:41+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e1ad088a28792b31",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Trump pide cambiar rápido las leyes de justicia juvenil tras el asesinato en el metro de Nueva York",
-      "titular_original": "Trump pide cambiar rápido las leyes de justicia juvenil tras el asesinato en el metro de Nueva York",
-      "metodo_titular": "original",
-      "fecha": "2026-12-12T21:38:04+00:00",
-      "actualizado": "2026-12-12T21:38:04+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/internacional/20261212/trump-pide-cambiar-rapido-leyes-justicia-juvenil-asesinato-metro-nueva-york_491118.html",
-          "fecha": "2026-12-12T21:38:04+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8bc1c89c0fd6ff4d",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Capturaron en Ecuador al padre de Fito, el líder narco de Los Choneros que se encuentra detenido en Estados Unidos",
-      "titular_original": "Capturaron en Ecuador al padre de Fito, el líder narco de Los Choneros que se encuentra detenido en Estados Unidos",
-      "metodo_titular": "original",
-      "fecha": "2026-12-12T21:35:47+00:00",
-      "actualizado": "2026-12-12T21:35:47+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/america-latina/2026/12/12/capturaron-en-ecuador-al-padre-de-fito-el-lider-narco-de-los-choneros-que-se-encuentra-detenido-en-estados-unidos",
-          "fecha": "2026-12-12T21:35:47+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f4416024224b33ad",
-      "medio_titular": "20minutos",
-      "titular": "Cinco detenidos en los disturbios producidos en una manifestación contra el nuevo Gobierno de Gadi Eisenkot en Tel Aviv",
-      "titular_original": "Cinco detenidos en los disturbios producidos en una manifestación contra el nuevo Gobierno de Gadi Eisenkot en Tel Aviv",
-      "metodo_titular": "original",
-      "fecha": "2026-12-12T20:59:27+00:00",
-      "actualizado": "2026-12-12T20:59:27+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/internacional/detenidos-disturbios-producidos-manifestacion-conta-nuevo-gobierno-gadi-eisenkot-tel-aviv_7072694_0.html",
-          "fecha": "2026-12-12T20:59:27+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8b4a37b87e90f77b",
-      "medio_titular": "elDiario.es",
-      "titular": "Virginia Mendoza, escritora: “Llevamos demasiado tiempo contándonos que venimos de monos asesinos”",
-      "titular_original": "Virginia Mendoza, escritora: “Llevamos demasiado tiempo contándonos que venimos de monos asesinos”",
-      "metodo_titular": "original",
-      "fecha": "2026-12-12T20:53:26+00:00",
-      "actualizado": "2026-12-12T20:53:26+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/cultura/virginia-mendoza-escritora-llevamos-tiempo-contandonos-venimos-monos-asesinos_128_13703408.html",
-          "fecha": "2026-12-12T20:53:26+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ebcbc61362291a3e",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Detienen a un hombre por intentar matar a su mujer en una calle de Valladolid",
-      "titular_original": "Detienen a un hombre por intentar matar a su mujer en una calle de Valladolid",
-      "metodo_titular": "original",
-      "fecha": "2026-12-12T20:20:03+00:00",
-      "actualizado": "2026-12-12T20:20:03+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Violencia en la pareja",
-        "Homicidios y asesinatos",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/castilla-y-leon/20261212/detienen-hombre-intentar-matar-mujer-calle-valladolid_491116.html",
-          "fecha": "2026-12-12T20:20:03+00:00"
-        }
-      ]
-    },
-    {
-      "id": "03e632209ebc3283",
-      "medio_titular": "NPR — Noticias",
-      "titular": "Rallies de todo el país para honrar a Jacky Liang, chef chino asesinado en el metro de Nueva York",
-      "titular_original": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-12T18:21:24+00:00",
-      "actualizado": "2026-12-12T18:21:24+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "NPR — Noticias",
-          "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
-          "fecha": "2026-12-12T18:21:24+00:00"
-        }
-      ]
-    },
-    {
-      "id": "53f680512b9bffd7",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Se elevan a 46 los inmigrantes desaparecidos en el Mediterráneo a bordo de dos pateras",
-      "titular_original": "Se elevan a 46 los inmigrantes desaparecidos en el Mediterráneo a bordo de dos pateras",
-      "metodo_titular": "original",
-      "fecha": "2026-12-12T17:32:06+00:00",
-      "actualizado": "2026-12-12T17:32:06+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Desapariciones"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/internacional/20261212/elevan-46-inmigrantes-desaparecidos-mediterraneo-bordo-dos-pateras_491100.html",
-          "fecha": "2026-12-12T17:32:06+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7b719160f1eff559",
-      "medio_titular": "El Debate — Portada",
-      "titular": "La Policía Nacional detiene en Soria a 14 pandilleros de una violenta facción de los Dominican Don't Play",
-      "titular_original": "La Policía Nacional detiene en Soria a 14 pandilleros de una violenta facción de los Dominican Don't Play",
-      "metodo_titular": "original",
-      "fecha": "2026-12-12T17:22:34+00:00",
-      "actualizado": "2026-12-12T17:22:34+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/castilla-y-leon/20261212/policia-nacional-detiene-soria-14-pandilleros-violenta-faccion-dominican-dont-play_491094.html",
-          "fecha": "2026-12-12T17:22:34+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7edba9f0c582fed4",
-      "medio_titular": "El Debate — Portada",
-      "titular": "El rapero mallorquín Valtònyc, condenado por enaltecer el terrorismo, ejerce de chófer de Puigdemont en su regreso a España",
-      "titular_original": "El rapero mallorquín Valtònyc, condenado por enaltecer el terrorismo, ejerce de chófer de Puigdemont en su regreso a España",
-      "metodo_titular": "original",
-      "fecha": "2026-12-12T17:03:33+00:00",
-      "actualizado": "2026-12-12T17:03:33+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Agresiones sexuales",
-        "Terrorismo y extremismo",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/baleares/20261212/rapero-mallorquin-valtonyc-condenado-enaltecer-terrorismo-ejerce-chofer-puigdemont-regreso-espana_491091.html",
-          "fecha": "2026-12-12T17:03:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c6c601a9da4739a1",
-      "medio_titular": "20minutos",
-      "titular": "Hallan muerta a la mujer octogenaria desaparecida en julio en Zalamea la Real",
-      "titular_original": "Hallan muerta a la mujer octogenaria desaparecida en julio en Zalamea la Real",
-      "metodo_titular": "original",
-      "fecha": "2026-12-12T16:47:13+00:00",
-      "actualizado": "2026-12-12T16:47:13+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Desapariciones"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/andalucia/huelva/hallan-muerta-mujer-octogenaria-desaparecida-julio-zalamea-real_7072656_0.html",
-          "fecha": "2026-12-12T16:47:13+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9710f31996d2c639",
-      "medio_titular": "The Guardian — World",
-      "titular": "Los detalles emergen de disparos mortales de mezquita Milwaukee – y respuesta heroica de los guardias de seguridad",
-      "titular_original": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-12T15:26:45+00:00",
-      "actualizado": "2026-12-12T15:26:45+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting",
-          "fecha": "2026-12-12T15:26:45+00:00"
-        }
-      ]
-    },
-    {
-      "id": "325cfa1ba8ac7006",
-      "medio_titular": "Deutsche Welle — English",
-      "titular": "India, Canadá busca reconstruir lazos después de 2023 muertes, escupida diplomática",
-      "titular_original": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-12T14:06:00+00:00",
-      "actualizado": "2026-12-12T14:06:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Deutsche Welle — English",
-          "url": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-all-1573-rdf",
-          "fecha": "2026-12-12T14:06:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3a6b2bf73b30c3c4",
-      "medio_titular": "The Guardian — UK",
-      "titular": "Hombre arrestado bajo sospecha de intentar secuestrar a una niña de tres años en el sur de Londres",
-      "titular_original": "Man arrested on suspicion of trying to kidnap three-year-old girl in south London",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-12T13:56:21+00:00",
-      "actualizado": "2026-12-12T13:56:21+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "REINO UNIDO",
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — UK",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/12/man-arrested-on-suspicion-of-trying-to-kidnap-three-year-old-girl-in-south-london",
-          "fecha": "2026-12-12T13:56:21+00:00"
-        }
-      ]
-    },
-    {
-      "id": "55dc461aaf3ed971",
-      "medio_titular": "BBC News — World",
-      "titular": "Médicos de Gaza salvan al bebé de la madre muerta en el ataque aéreo israelí",
-      "titular_original": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-12T12:44:39+00:00",
-      "actualizado": "2026-12-12T12:44:39+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-          "fecha": "2026-12-12T12:44:39+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e92fab07922bd1c8",
-      "medio_titular": "20minutos",
-      "titular": "La más buscada en Bélgica: una mujer condenada a 30 años por asesinar a su marido escapa de prisión al cambiarse por su hija",
-      "titular_original": "La más buscada en Bélgica: una mujer condenada a 30 años por asesinar a su marido escapa de prisión al cambiarse por su hija",
-      "metodo_titular": "original",
-      "fecha": "2026-12-12T12:03:02+00:00",
-      "actualizado": "2026-12-12T12:03:02+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": null,
-      "temas": [
-        "Violencia en la pareja",
-        "Homicidios y asesinatos",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/internacional/mas-buscada-belgica-una-mujer-condenada-30-anos-por-asesinar-su-marido-escapa-prision-cambiarse-por-su-hija_7072602_0.html",
-          "fecha": "2026-12-12T12:03:02+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7d9b004fc500c00d",
-      "medio_titular": "elDiario.es",
-      "titular": "Once detenidos y 13 toneladas de hachís intervenidas en tres golpes consecutivos contra el narcotráfico en Huelva",
-      "titular_original": "Once detenidos y 13 toneladas de hachís intervenidas en tres golpes consecutivos contra el narcotráfico en Huelva",
-      "metodo_titular": "original",
-      "fecha": "2026-12-12T11:48:21+00:00",
-      "actualizado": "2026-12-12T11:48:21+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Narcotráfico",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/andalucia/huelva/once-detenidos-13-toneladas-hachis-intervenidas-tres-golpes-consecutivos-narcotrafico-huelva_1_13731608.html",
-          "fecha": "2026-12-12T11:48:21+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9dc04185f4446672",
-      "medio_titular": "20minutos",
-      "titular": "Intervenidos más de 13.000 kilos de hachís en tres operaciones contra el narcotráfico en Huelva",
-      "titular_original": "Intervenidos más de 13.000 kilos de hachís en tres operaciones contra el narcotráfico en Huelva",
-      "metodo_titular": "original",
-      "fecha": "2026-12-12T11:43:10+00:00",
-      "actualizado": "2026-12-12T11:43:10+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Narcotráfico"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/andalucia/huelva/intervenidos-mas-13-000-kilos-hachis-tres-operaciones-contra-narcotrafico-costa-huelva_7072599_0.html",
-          "fecha": "2026-12-12T11:43:10+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8a75afe16ceb8d6d",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "Herida una mujer tras ser agredida con arma blanca por su ex pareja, ya detenido",
-      "titular_original": "Herida una mujer tras ser agredida con arma blanca por su ex pareja, ya detenido",
-      "metodo_titular": "original",
-      "fecha": "2026-12-12T10:23:21+00:00",
-      "actualizado": "2026-12-12T10:23:21+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/espana/2026/12/12/6b1d203ae9cf4a52148b4590.html",
-          "fecha": "2026-12-12T10:23:21+00:00"
-        }
-      ]
-    },
-    {
-      "id": "1b038341100b1134",
-      "medio_titular": "The Guardian — UK",
-      "titular": "El uso de pesticidas que matan a las abejas en el Reino Unido siendo aprobado ‘en secreto’, dicen los activistas",
-      "titular_original": "Use of bee-killing pesticides in UK being approved ‘in secret’, campaigners say",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-12T07:00:30+00:00",
-      "actualizado": "2026-12-12T07:00:30+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — UK",
-          "url": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
-          "fecha": "2026-12-12T07:00:30+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3fa08cb5ff14c82d",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Mapa de la criminalidad en la Comunidad Valenciana: los diez municipios en los que más aumentan los delitos este año",
-      "titular_original": "Mapa de la criminalidad en la Comunidad Valenciana: los diez municipios en los que más aumentan los delitos este año",
-      "metodo_titular": "original",
-      "fecha": "2026-12-12T03:30:00+00:00",
-      "actualizado": "2026-12-12T03:30:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261212/mapa-criminalidad-comunidad-valenciana-diez-municipios-aumentan-delitos-este-ano_490819.html",
-          "fecha": "2026-12-12T03:30:00+00:00"
         }
       ]
     },
