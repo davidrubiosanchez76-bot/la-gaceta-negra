@@ -1,43 +1,18 @@
 {
-  "actualizado": "2027-01-01T00:46:40+00:00",
-  "total": 505,
+  "actualizado": "2027-01-01T15:53:25+00:00",
+  "total": 503,
   "noticias": [
     {
-      "id": "f9b1b1ac87a05151",
+      "id": "84af558125f46eba",
       "medio_titular": "Infobae — RSS",
-      "titular": "Corrupción y crimen organizado: los políticos que terminaron en prisión durante 2026",
-      "titular_original": "Corrupción y crimen organizado: los políticos que terminaron en prisión durante 2026",
+      "titular": "Mataron a tiros a un policía de la Ciudad cuando salía de su casa en La Matanza: hay dos detenidos",
+      "titular_original": "Mataron a tiros a un policía de la Ciudad cuando salía de su casa en La Matanza: hay dos detenidos",
       "metodo_titular": "original",
-      "fecha": "2027-01-01T00:20:00+00:00",
-      "actualizado": "2027-01-01T00:20:00+00:00",
+      "fecha": "2027-01-01T15:45:12+00:00",
+      "actualizado": "2027-01-01T15:45:12+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
-      "temas": [
-        "Crimen organizado",
-        "Corrupción"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2027/01/01/corrupcion-y-crimen-organizado-los-politicos-que-terminaron-en-prision-durante-2026",
-          "fecha": "2027-01-01T00:20:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ac74125502974ab7",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Dictan un año de prisión preventiva contra 16 sospechosos de integrar una red criminal de extracción ilegal de oro en Costa Rica",
-      "titular_original": "Dictan un año de prisión preventiva contra 16 sospechosos de integrar una red criminal de extracción ilegal de oro en Costa Rica",
-      "metodo_titular": "original",
-      "fecha": "2026-12-31T23:30:33+00:00",
-      "actualizado": "2026-12-31T23:30:33+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "COSTA RICA",
       "temas": [
         "Investigación policial"
       ],
@@ -46,22 +21,46 @@
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/costa-rica/2026/12/31/dictan-un-ano-de-prision-preventiva-contra-16-sospechosos-de-integrar-una-red-criminal-de-extraccion-ilegal-de-oro-en-costa-rica",
-          "fecha": "2026-12-31T23:30:33+00:00"
+          "url": "https://www.infobae.com/sociedad/policiales/2027/01/01/mataron-a-tiros-a-un-policia-de-la-ciudad-cuando-salia-de-su-casa-en-la-matanza-hay-dos-detenidos",
+          "fecha": "2027-01-01T15:45:12+00:00"
         }
       ]
     },
     {
-      "id": "8ec66482f02ad51b",
+      "id": "bc6663d93d3ba851",
       "medio_titular": "Infobae — RSS",
-      "titular": "En una maderería y por la noche, así detuvieron al “Z”,  presunto asesino de Ximena Guzmán y Pepe Muñoz",
-      "titular_original": "En una maderería y por la noche, así detuvieron al “Z”,  presunto asesino de Ximena Guzmán y Pepe Muñoz",
+      "titular": "Un ciberataque dejó sin sistemas al mayor grupo de hospitales privados del Reino Unido",
+      "titular_original": "Un ciberataque dejó sin sistemas al mayor grupo de hospitales privados del Reino Unido",
       "metodo_titular": "original",
-      "fecha": "2026-12-31T23:26:08+00:00",
-      "actualizado": "2026-12-31T23:26:08+00:00",
+      "fecha": "2027-01-01T15:42:55+00:00",
+      "actualizado": "2027-01-01T15:42:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "REINO UNIDO",
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/tecno/2027/01/01/un-ciberataque-dejo-sin-sistemas-al-mayor-grupo-de-hospitales-privados-del-reino-unido",
+          "fecha": "2027-01-01T15:42:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a0a0e06b0bcc2f09",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Costa Rica igualó en 2026 el récord de víctimas colaterales por homicidios",
+      "titular_original": "Costa Rica igualó en 2026 el récord de víctimas colaterales por homicidios",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T15:24:09+00:00",
+      "actualizado": "2027-01-01T15:24:09+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
-      "pais": null,
+      "pais": "COSTA RICA",
       "temas": [
         "Homicidios y asesinatos"
       ],
@@ -70,8 +69,351 @@
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/31/frente-a-una-madereria-y-por-la-noche-asi-detuvieron-al-z-presunto-asesino-de-ximena-guzman-y-pepe-munoz",
-          "fecha": "2026-12-31T23:26:08+00:00"
+          "url": "https://www.infobae.com/costa-rica/2027/01/01/costa-rica-igualo-en-2026-el-record-de-victimas-colaterales-por-homicidios",
+          "fecha": "2027-01-01T15:24:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9e4f704e133962c9",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Detenidos cinco jóvenes de 15, 17 y 23 años por una presunta violación grupal a una adolescente en Mallorca",
+      "titular_original": "Detenidos cinco jóvenes de 15, 17 y 23 años por una presunta violación grupal a una adolescente en Mallorca",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T15:08:28+00:00",
+      "actualizado": "2027-01-01T15:08:28+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/baleares/20270101/detenidos-cinco-jovenes-15-17-23-anos-presunta-violacion-grupal-adolescente-mallorca_497211.html",
+          "fecha": "2027-01-01T15:08:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "99d77bdc007cbec6",
+      "medio_titular": "20minutos",
+      "titular": "Localizan un cuerpo en el río Urumea: podría ser el joven desaparecido en diciembre durante la borrasca Diane",
+      "titular_original": "Localizan un cuerpo en el río Urumea: podría ser el joven desaparecido en diciembre durante la borrasca Diane",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T14:26:25+00:00",
+      "actualizado": "2027-01-01T14:26:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/pais-vasco/localizan-un-cuerpo-rio-urumea-san-sebastian-podria-ser-joven-desaparecido-diciembre-durante-borrasca-diane_7079650_0.html",
+          "fecha": "2027-01-01T14:26:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "caee70f427f0512d",
+      "medio_titular": "20minutos",
+      "titular": "Cuatro menores y un adulto, detenidos por agresión sexual a una menor que estaba ebria en Sineu",
+      "titular_original": "Cuatro menores y un adulto, detenidos por agresión sexual a una menor que estaba ebria en Sineu",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T13:37:45+00:00",
+      "actualizado": "2027-01-01T13:37:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/baleares/cuatro-menores-un-adulto-detenidos-por-agresion-sexual-una-menor-ebria-sineu_7079642_0.html",
+          "fecha": "2027-01-01T13:37:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4b4b76b186790ed8",
+      "medio_titular": "The Guardian — World",
+      "titular": "Rusia violó el nuevo año de cesación del fuego matando a seis personas, dice Ucrania",
+      "titular_original": "Russia violated new year ceasefire killing six people, says Ukraine",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2027-01-01T13:26:36+00:00",
+      "actualizado": "2027-01-01T13:26:36+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+          "fecha": "2027-01-01T13:26:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c69f6d9264551b0b",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "La familia muerta a medida que continúan los ataques israelíes contra Gaza",
+      "titular_original": "Family killed as Israeli strikes on Gaza continue",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2027-01-01T12:49:00+00:00",
+      "actualizado": "2027-01-01T12:49:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2027-01-01T12:49:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "578fa46a2abdeb0a",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "Irán reitera su apoyo a Cuba frente a la presión y el \"terrorismo\" de EEUU en el 'Día de la Liberación'",
+      "titular_original": "Irán reitera su apoyo a Cuba frente a la presión y el \"terrorismo\" de EEUU en el 'Día de la Liberación'",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T11:53:20+00:00",
+      "actualizado": "2027-01-01T11:53:20+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Terrorismo y extremismo"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-iran-reitera-apoyo-cuba-frente-presion-terrorismo-eeuu-dia-liberacion-20270101125320.html",
+          "fecha": "2027-01-01T11:53:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2e0d3c3ec1bfb09b",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "ACNUR alerta de 4.400 migrantes muertos o desaparecidos en el mar en 2026 pese al descenso de llegadas",
+      "titular_original": "ACNUR alerta de 4.400 migrantes muertos o desaparecidos en el mar en 2026 pese al descenso de llegadas",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T11:19:08+00:00",
+      "actualizado": "2027-01-01T11:19:08+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-acnur-alerta-4400-migrantes-muertos-desaparecidos-mar-2026-pese-descenso-llegadas-20270101121908.html",
+          "fecha": "2027-01-01T11:19:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4291625d791b7a6e",
+      "medio_titular": "elDiario.es",
+      "titular": "Cinco detenidos, cuatro de ellos adolescentes, por una agresión sexual a una menor en Mallorca",
+      "titular_original": "Cinco detenidos, cuatro de ellos adolescentes, por una agresión sexual a una menor en Mallorca",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T10:50:23+00:00",
+      "actualizado": "2027-01-01T10:50:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/illes-balears/cinco-detenidos-cuatro-menores-agresion-sexual-menor-mallorca_1_13769198.html",
+          "fecha": "2027-01-01T10:50:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d6a1c042be85501a",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "22 detenidos por violencia de género en Cataluña en una Nochevieja sin grandes incidentes en toda España",
+      "titular_original": "22 detenidos por violencia de género en Cataluña en una Nochevieja sin grandes incidentes en toda España",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T10:48:22+00:00",
+      "actualizado": "2027-01-01T10:48:22+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Violencia en la pareja",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2027/01/01/6b3780dbe4d4d859588b458a.html",
+          "fecha": "2027-01-01T10:48:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2df5bf95c7eaf04f",
+      "medio_titular": "Mystery Tribune",
+      "titular": "Premio Edgar Grand Masters: La lista completa (1955–2026)",
+      "titular_original": "Edgar Award Grand Masters: The Complete List (1955–2026)",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2027-01-01T07:00:00+00:00",
+      "actualizado": "2027-01-01T07:00:00+00:00",
+      "categoria": "FICCIÓN NEGROCRIMINAL",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Premios y concursos",
+        "Ficción negrocriminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Mystery Tribune",
+          "url": "https://mysterytribune.com/edgar-award-grand-masters",
+          "fecha": "2027-01-01T07:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "66a9fece800c8821",
+      "medio_titular": "The Guardian — World",
+      "titular": "Madre de niña asesinada en la huelga de Melbourne jetski pide una mayor regulación de la artesanía de agua",
+      "titular_original": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2027-01-01T05:27:42+00:00",
+      "actualizado": "2027-01-01T05:27:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "AUSTRALIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
+          "fecha": "2027-01-01T05:27:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6afb8f36b10c1523",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "El fracaso de Igualdad: mismos feminicidios que en 2018 y el doble de violaciones",
+      "titular_original": "El fracaso de Igualdad: mismos feminicidios que en 2018 y el doble de violaciones",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T04:25:00+00:00",
+      "actualizado": "2027-01-01T04:25:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Agresiones sexuales"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/politica/2027-01-01/fracaso-igualdad-mismos-feminicidios-violaciones",
+          "fecha": "2027-01-01T04:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a797da1bd4ff57ab",
+      "medio_titular": "20minutos",
+      "titular": "El lujo, nuevo objeto del cibercrimen: grandes firmas deben proteger los datos de sus clientes",
+      "titular_original": "El lujo, nuevo objeto del cibercrimen: grandes firmas deben proteger los datos de sus clientes",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T04:00:00+00:00",
+      "actualizado": "2027-01-01T04:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/theluxonomist/empresas/lujo-nuevo-objeto-deseo-cibercrimen_7079448_0.html",
+          "fecha": "2027-01-01T04:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bc98283e842d0244",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Las claves de la investigación a la presunta banda criminal que protegía al PSOE de investigaciones judiciales",
+      "titular_original": "Las claves de la investigación a la presunta banda criminal que protegía al PSOE de investigaciones judiciales",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T03:30:00+00:00",
+      "actualizado": "2027-01-01T03:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Crimen organizado",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/20270101/claves-investigacion-presunta-banda-criminal-protegia-psoe-investigaciones-judiciales_496400.html",
+          "fecha": "2027-01-01T03:30:00+00:00"
         }
       ]
     },
@@ -120,6 +462,78 @@
           "medio": "Deutsche Welle — English",
           "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf",
           "fecha": "2026-12-31T21:01:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "898f7cc586f321d0",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Prisión sin fianza para la detenida por utilizar objetos robados a la pianista Rosa Capilla",
+      "titular_original": "Prisión sin fianza para la detenida por utilizar objetos robados a la pianista Rosa Capilla",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T20:15:04+00:00",
+      "actualizado": "2026-12-31T20:15:04+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/cataluna/20261231/prision-fianza-detenida-utilizar-objetos-robados-pianista-rosa-capilla_497091.html",
+          "fecha": "2026-12-31T20:15:04+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ac74125502974ab7",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Dictan un año de prisión preventiva contra 16 sospechosos de integrar una red criminal de extracción ilegal de oro en Costa Rica",
+      "titular_original": "Dictan un año de prisión preventiva contra 16 sospechosos de integrar una red criminal de extracción ilegal de oro en Costa Rica",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T23:30:33+00:00",
+      "actualizado": "2026-12-31T23:30:33+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "COSTA RICA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/costa-rica/2026/12/31/dictan-un-ano-de-prision-preventiva-contra-16-sospechosos-de-integrar-una-red-criminal-de-extraccion-ilegal-de-oro-en-costa-rica",
+          "fecha": "2026-12-31T23:30:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8ec66482f02ad51b",
+      "medio_titular": "Infobae — RSS",
+      "titular": "En una maderería y por la noche, así detuvieron al “Z”,  presunto asesino de Ximena Guzmán y Pepe Muñoz",
+      "titular_original": "En una maderería y por la noche, así detuvieron al “Z”,  presunto asesino de Ximena Guzmán y Pepe Muñoz",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T23:26:08+00:00",
+      "actualizado": "2026-12-31T23:26:08+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/31/frente-a-una-madereria-y-por-la-noche-asi-detuvieron-al-z-presunto-asesino-de-ximena-guzman-y-pepe-munoz",
+          "fecha": "2026-12-31T23:26:08+00:00"
         }
       ]
     },
@@ -265,6 +679,31 @@
           "medio": "Law & Crime",
           "url": "https://lawandcrime.com/crime/babysitter-kidnapped-1-year-old-boy-and-dressed-him-as-a-girl-to-convince-her-boyfriend-they-had-a-daughter-authorities",
           "fecha": "2026-12-31T15:45:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "17853a95c00c2c51",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Ricardo Martinelli, el expresidente de Panamá refugiado en Colombia, se declaró inocente tras la condena por lavado de dinero en el caso Odebrecht: “Las circunstancias me obligan a hacerlo”",
+      "titular_original": "Ricardo Martinelli, el expresidente de Panamá refugiado en Colombia, se declaró inocente tras la condena por lavado de dinero en el caso Odebrecht: “Las circunstancias me obligan a hacerlo”",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T15:21:26+00:00",
+      "actualizado": "2026-12-31T15:21:26+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes",
+        "Juicios"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/colombia/2026/12/31/ricardo-martinelli-el-expresidente-de-panama-refugiado-en-colombia-se-declaro-inocente-tras-la-condena-por-lavado-de-dinero-en-el-caso-odebrecht-las-circunstancias-me-obligan-a-hacerlo",
+          "fecha": "2026-12-31T15:21:26+00:00"
         }
       ]
     },
@@ -485,55 +924,6 @@
           "medio": "EL MUNDO — España",
           "url": "https://www.elmundo.es/espana/2026/12/31/6b3553b9e4d4d84a0c8b456f.html",
           "fecha": "2026-12-31T11:50:54+00:00"
-        }
-      ]
-    },
-    {
-      "id": "17853a95c00c2c51",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Ricardo Martinelli, el expresidente de Panamá refugiado en Colombia, se declaró inocente tras la condena por lavado de dinero en el caso Odebrecht: “Las circunstancias me obligan a hacerlo”",
-      "titular_original": "Ricardo Martinelli, el expresidente de Panamá refugiado en Colombia, se declaró inocente tras la condena por lavado de dinero en el caso Odebrecht: “Las circunstancias me obligan a hacerlo”",
-      "metodo_titular": "original",
-      "fecha": "2026-12-31T15:21:26+00:00",
-      "actualizado": "2026-12-31T15:21:26+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/colombia/2026/12/31/ricardo-martinelli-el-expresidente-de-panama-refugiado-en-colombia-se-declaro-inocente-tras-la-condena-por-lavado-de-dinero-en-el-caso-odebrecht-las-circunstancias-me-obligan-a-hacerlo",
-          "fecha": "2026-12-31T15:21:26+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9659657c2bbc2f4a",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Declaran culpable por «blanqueo de capitales» en el caso Odebrecht al expresidente panameño Ricardo Martinelli",
-      "titular_original": "Declaran culpable por «blanqueo de capitales» en el caso Odebrecht al expresidente panameño Ricardo Martinelli",
-      "metodo_titular": "original",
-      "fecha": "2026-12-31T11:37:29+00:00",
-      "actualizado": "2026-12-31T11:37:29+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/internacional/20261231/expresidente-ricardo-martinelli-declarado-culpable-caso-odebrecht-panama_496958.html",
-          "fecha": "2026-12-31T11:37:29+00:00"
         }
       ]
     },
@@ -10261,429 +10651,6 @@
       ]
     },
     {
-      "id": "35455cfc33f3231b",
-      "medio_titular": "Europa Press — Internacional",
-      "titular": "Delcy Rodríguez firma indulto presidencial para más de 1.000 procesados o condenados por violencia política en Venezuela",
-      "titular_original": "Delcy Rodríguez firma indulto presidencial para más de 1.000 procesados o condenados por violencia política en Venezuela",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T23:51:01+00:00",
-      "actualizado": "2026-12-14T23:51:01+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "VENEZUELA",
-      "temas": [
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Europa Press — Internacional",
-          "url": "https://www.europapress.es/internacional/noticia-delcy-rodriguez-firma-indulto-presidencial-mas-1000-procesados-condenados-violencia-politica-venezuela-20261215005101.html",
-          "fecha": "2026-12-14T23:51:01+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4f5765bd48b9d345",
-      "medio_titular": "THE OBJECTIVE — España",
-      "titular": "José Bono niega las acusaciones de corrupción: «Los corruptos son los medios»",
-      "titular_original": "José Bono niega las acusaciones de corrupción: «Los corruptos son los medios»",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T23:16:02+00:00",
-      "actualizado": "2026-12-14T23:16:02+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Corrupción"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "THE OBJECTIVE — España",
-          "url": "https://theobjective.com/espana/politica/2026-12-15/jose-bono-niega-corrupto-medios",
-          "fecha": "2026-12-14T23:16:02+00:00"
-        }
-      ]
-    },
-    {
-      "id": "343e701480390d9e",
-      "medio_titular": "BBC News — World",
-      "titular": "Un estudiante mató a una chica, luego fue declarado loco. Su madre está demandando respuestas",
-      "titular_original": "A schoolboy killed a girl, then was declared insane. Her mum is suing for answers",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-14T23:08:01+00:00",
-      "actualizado": "2026-12-14T23:08:01+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
-          "fecha": "2026-12-14T23:08:01+00:00"
-        }
-      ]
-    },
-    {
-      "id": "83b629d48eacb6ae",
-      "medio_titular": "BBC News — World",
-      "titular": "Adolescente se declara inocente del asesinato de chef en el ataque del metro de Nueva York",
-      "titular_original": "Teenager pleads not guilty to murder of chef in New York subway attack",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-14T22:25:15+00:00",
-      "actualizado": "2026-12-14T22:25:15+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
-      "pais": "ESTADOS UNIDOS",
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
-          "fecha": "2026-12-14T22:25:15+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3af690ea8b3a0550",
-      "medio_titular": "20minutos",
-      "titular": "Un ciberataque en pleno Cyber Monday afectó a 500.000 tarjetas de crédito en España",
-      "titular_original": "Un ciberataque en pleno Cyber Monday afectó a 500.000 tarjetas de crédito en España",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T21:18:23+00:00",
-      "actualizado": "2026-12-14T21:18:23+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/lainformacion/empresas/un-ciberataque-pleno-cyber-monday-afecto-500-000-tarjetas-credito-espana_7073450_0.html",
-          "fecha": "2026-12-14T21:18:23+00:00"
-        }
-      ]
-    },
-    {
-      "id": "5ebb801be7264f18",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Los datos de 500.000 tarjetas de bancos españoles, comprometidos por un ciberataque a Redsys",
-      "titular_original": "Los datos de 500.000 tarjetas de bancos españoles, comprometidos por un ciberataque a Redsys",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T21:06:28+00:00",
-      "actualizado": "2026-12-14T21:06:28+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/economia/20261214/datos-500000-tarjetas-bancos-espanoles-comprometidos-ciberataque-redsys-cyber-monday_491732.html",
-          "fecha": "2026-12-14T21:06:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2c2e02ae6d5e0862",
-      "medio_titular": "elDiario.es",
-      "titular": "Un ciberataque contra Redsys roba los datos de al menos medio millón de tarjetas de crédito españolas",
-      "titular_original": "Un ciberataque contra Redsys roba los datos de al menos medio millón de tarjetas de crédito españolas",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T20:59:55+00:00",
-      "actualizado": "2026-12-14T20:59:55+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/economia/ciberataque-plataforma-pagos-redsys-roba-datos-tres-millones-tarjetas-credito-espanolas_1_13736423.html",
-          "fecha": "2026-12-14T20:59:55+00:00"
-        }
-      ]
-    },
-    {
-      "id": "aa134d90d79336d8",
-      "medio_titular": "El Debate — Portada",
-      "titular": "La Policía investiga si las cloacas usaron a una mujer con problemas de salud mental para amenazar de muerte a la juez Biedma",
-      "titular_original": "La Policía investiga si las cloacas usaron a una mujer con problemas de salud mental para amenazar de muerte a la juez Biedma",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T19:00:26+00:00",
-      "actualizado": "2026-12-14T19:00:26+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/20261214/policia-investiga-cloacas-usaron-mujer-problemas-salud-mental-amenazar-muerte-juez-biedma_491712.html",
-          "fecha": "2026-12-14T19:00:26+00:00"
-        }
-      ]
-    },
-    {
-      "id": "bba8d64158889f2e",
-      "medio_titular": "Meduza — English",
-      "titular": "Escritos dedicados a soldados asesinados en Ucrania, museos de “operación militar especial”, y cursos de entrenamiento militar. Estas fotos muestran cómo la guerra está apretando su control en las aulas rusas",
-      "titular_original": "Desks dedicated to soldiers killed in Ukraine, ‘special military operation’ museums, and military training courses. These photos show how the war is tightening its grip on Russian classrooms.",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-14T18:54:08+00:00",
-      "actualizado": "2026-12-14T18:54:08+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "RUSIA",
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Meduza — English",
-          "url": "https://meduza.io/en/feature/2026/12/14/desks-dedicated-to-soldiers-killed-in-ukraine-special-military-operation-museums-and-military-training-courses-these-photos-show-how-the-war-is-tightening-its-grip-on-russian-classrooms",
-          "fecha": "2026-12-14T18:54:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e1f4d572efb317ab",
-      "medio_titular": "BBC News — World",
-      "titular": "Al menos 13 muertos en ataque armado en Colombia, dice el presidente",
-      "titular_original": "At least 13 killed in armed attack in Colombia, president says",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-14T18:16:02+00:00",
-      "actualizado": "2026-12-14T18:16:02+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "COLOMBIA",
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-          "fecha": "2026-12-14T18:16:02+00:00"
-        }
-      ]
-    },
-    {
-      "id": "3e9db27386166f97",
-      "medio_titular": "OKDIARIO — España",
-      "titular": "Anticorrupción rechaza que las joyas de Zapatero sean un «regalo personal» y pide al juez que considere la malversación",
-      "titular_original": "Anticorrupción rechaza que las joyas de Zapatero sean un «regalo personal» y pide al juez que considere la malversación",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T17:41:59+00:00",
-      "actualizado": "2026-12-14T17:41:59+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Corrupción"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "OKDIARIO — España",
-          "url": "https://okdiario.com/espana/anticorrupcion-rechaza-que-joyas-zapatero-sean-regalo-personal-pide-juez-que-considere-malversacion-21399779",
-          "fecha": "2026-12-14T17:41:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8881ecbd3be25e73",
-      "medio_titular": "elDiario.es",
-      "titular": "Los profesores en huelga detenidos por pedir a Ayuso que negocie: \"La única violencia la sufrimos nosotros\"",
-      "titular_original": "Los profesores en huelga detenidos por pedir a Ayuso que negocie: \"La única violencia la sufrimos nosotros\"",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T17:35:35+00:00",
-      "actualizado": "2026-12-14T17:35:35+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/sociedad/profesores-huelga-detenidos-pedir-ayuso-negocie-unica-violencia-sufrimos_1_13734379.html",
-          "fecha": "2026-12-14T17:35:35+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ee378ace6493f311",
-      "medio_titular": "Europa Press — España",
-      "titular": "Anticorrupción señala que las joyas de Zapatero no fueron un \"regalo personal\" e insiste en una presunta malversación",
-      "titular_original": "Anticorrupción señala que las joyas de Zapatero no fueron un \"regalo personal\" e insiste en una presunta malversación",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T17:10:56+00:00",
-      "actualizado": "2026-12-14T17:10:56+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Corrupción"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Europa Press — España",
-          "url": "https://www.europapress.es/nacional/noticia-anticorrupcion-senala-joyas-zapatero-no-fueron-regalo-personal-insiste-presunta-malversacion-20261214181056.html",
-          "fecha": "2026-12-14T17:10:56+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f38456ba919f4611",
-      "medio_titular": "20minutos",
-      "titular": "Detenido en Guadalajara un fugitivo por abusar de una menor en EEUU en 1998",
-      "titular_original": "Detenido en Guadalajara un fugitivo por abusar de una menor en EEUU en 1998",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T17:06:48+00:00",
-      "actualizado": "2026-12-14T17:06:48+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
-      "pais": "ESTADOS UNIDOS",
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/castilla-la-mancha/guadalajara/detenido-guadalajara-un-fugitivo-por-abusar-una-menor-eeuu-1998_7073346_0.html",
-          "fecha": "2026-12-14T17:06:48+00:00"
-        },
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/espana/2026/12/14/6b201a93fc6c83ee6b8b45a5.html",
-          "fecha": "2026-12-14T16:40:31+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e235e88d0f0d151f",
-      "medio_titular": "20minutos",
-      "titular": "Condenados once miembros de los Trinitarios por cibercrimen y usar timos como el del 'hijo en apuros'",
-      "titular_original": "Condenados once miembros de los Trinitarios por cibercrimen y usar timos como el del 'hijo en apuros'",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T16:53:22+00:00",
-      "actualizado": "2026-12-14T16:53:22+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia",
-        "Juicios",
-        "Estafas y fraudes",
-        "Timos y suplantaciones"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/andalucia/granada/condenados-granada-11-miembros-coro-717-los-trinitarios-por-cibercrimen-usar-timos-como-hijo-apuros_7073332_0.html",
-          "fecha": "2026-12-14T16:53:22+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4c6b232ba8fa8675",
-      "medio_titular": "elDiario.es",
-      "titular": "La Fiscalía ve “improcedente” la negativa del juez a investigar a Zapatero por malversación en el caso de las joyas",
-      "titular_original": "La Fiscalía ve “improcedente” la negativa del juez a investigar a Zapatero por malversación en el caso de las joyas",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T16:42:15+00:00",
-      "actualizado": "2026-12-14T16:42:15+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Corrupción",
-        "Juicios",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/politica/fiscalia-ve-improcedente-negativa-juez-investigar-zapatero-malversacion-caso-joyas_1_13735871.html",
-          "fecha": "2026-12-14T16:42:15+00:00"
-        }
-      ]
-    },
-    {
-      "id": "83d1611459fe0bbf",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Anticorrupción insiste en que se impute por malversación a Zapatero en el caso de las joyas",
-      "titular_original": "Anticorrupción insiste en que se impute por malversación a Zapatero en el caso de las joyas",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T16:41:29+00:00",
-      "actualizado": "2026-12-14T19:09:03+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Corrupción"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/20261214/fiscalia-anticorrupcion-insiste-impute-malversacion-zapatero-joyas_491725.html",
-          "fecha": "2026-12-14T19:09:03+00:00"
-        },
-        {
-          "medio": "THE OBJECTIVE — España",
-          "url": "https://theobjective.com/espana/tribunales/2026-12-14/anticorrupcion-insiste-que-se-impute-malversacion-zapatero-joyas",
-          "fecha": "2026-12-14T16:41:29+00:00"
-        }
-      ]
-    },
-    {
       "id": "b99c6e890d536567",
       "medio_titular": "Mystery Tribune",
       "titular": "Premios Mystery Tribune 2026: Elecciones de nuestros editores para la mejor ficción de crímenes del año, TV y cómics",
@@ -12454,31 +12421,6 @@
           "fecha": "2026-11-09T12:00:00+00:00"
         }
       ]
-    },
-    {
-      "id": "hist-lindsay-clancy-2026-11-02-08",
-      "titular": "Tras el juicio sin veredicto, la Fiscalía estudia un nuevo proceso contra Lindsay Clancy",
-      "titular_original": "Explainer-What’s next in the Lindsay Clancy murder case?",
-      "metodo_titular": "editorial",
-      "origen": "hemeroteca_manual",
-      "fecha": "2026-11-02T12:00:00+00:00",
-      "actualizado": "2026-11-02T12:00:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
-      "temas": [
-        "Juicios"
-      ],
-      "expedientes": [
-        "lindsay-clancy"
-      ],
-      "fuentes": [
-        {
-          "medio": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/world-news/explainerwhats-next-in-the-lindsay-clancy-murder-case-4993011",
-          "fecha": "2026-11-02T12:00:00+00:00"
-        }
-      ],
-      "pais": null
     },
     {
       "id": "gaceta-20261102-cs-04",

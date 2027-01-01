@@ -2,20 +2,38 @@
   "meses": [
     {
       "mes": "2027-01",
-      "total": 1,
+      "total": 20,
       "expedientes": [],
       "temas": [
+        "Agresiones sexuales",
+        "Ciberdelincuencia",
         "Corrupción",
-        "Crimen organizado"
+        "Crimen organizado",
+        "Desapariciones",
+        "Ficción negrocriminal",
+        "Homicidios y asesinatos",
+        "Investigación policial",
+        "Premios y concursos",
+        "Terrorismo y extremismo",
+        "Violencia en la pareja"
       ],
       "regiones": [
+        "ESPAÑA",
+        "ESTADOS UNIDOS",
+        "EUROPA",
         "MUNDO"
       ],
-      "paises": []
+      "paises": [
+        "AUSTRALIA",
+        "COSTA RICA",
+        "ESPAÑA",
+        "REINO UNIDO",
+        "RUSIA"
+      ]
     },
     {
       "mes": "2026-12",
-      "total": 825,
+      "total": 807,
       "expedientes": [
         "caso-epstein",
         "extremismo-nihilista-violento",

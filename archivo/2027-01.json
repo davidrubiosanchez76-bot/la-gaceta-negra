@@ -1,7 +1,470 @@
 {
   "mes": "2027-01",
-  "total": 1,
+  "total": 20,
   "noticias": [
+    {
+      "id": "84af558125f46eba",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Mataron a tiros a un policía de la Ciudad cuando salía de su casa en La Matanza: hay dos detenidos",
+      "titular_original": "Mataron a tiros a un policía de la Ciudad cuando salía de su casa en La Matanza: hay dos detenidos",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T15:45:12+00:00",
+      "actualizado": "2027-01-01T15:45:12+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/sociedad/policiales/2027/01/01/mataron-a-tiros-a-un-policia-de-la-ciudad-cuando-salia-de-su-casa-en-la-matanza-hay-dos-detenidos",
+          "fecha": "2027-01-01T15:45:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bc6663d93d3ba851",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Un ciberataque dejó sin sistemas al mayor grupo de hospitales privados del Reino Unido",
+      "titular_original": "Un ciberataque dejó sin sistemas al mayor grupo de hospitales privados del Reino Unido",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T15:42:55+00:00",
+      "actualizado": "2027-01-01T15:42:55+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "REINO UNIDO",
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/tecno/2027/01/01/un-ciberataque-dejo-sin-sistemas-al-mayor-grupo-de-hospitales-privados-del-reino-unido",
+          "fecha": "2027-01-01T15:42:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a0a0e06b0bcc2f09",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Costa Rica igualó en 2026 el récord de víctimas colaterales por homicidios",
+      "titular_original": "Costa Rica igualó en 2026 el récord de víctimas colaterales por homicidios",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T15:24:09+00:00",
+      "actualizado": "2027-01-01T15:24:09+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "COSTA RICA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/costa-rica/2027/01/01/costa-rica-igualo-en-2026-el-record-de-victimas-colaterales-por-homicidios",
+          "fecha": "2027-01-01T15:24:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9e4f704e133962c9",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Detenidos cinco jóvenes de 15, 17 y 23 años por una presunta violación grupal a una adolescente en Mallorca",
+      "titular_original": "Detenidos cinco jóvenes de 15, 17 y 23 años por una presunta violación grupal a una adolescente en Mallorca",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T15:08:28+00:00",
+      "actualizado": "2027-01-01T15:08:28+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/baleares/20270101/detenidos-cinco-jovenes-15-17-23-anos-presunta-violacion-grupal-adolescente-mallorca_497211.html",
+          "fecha": "2027-01-01T15:08:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f35d61da9c566e89",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Abelardo de la Espriella reaccionó al atentado perpetrado por el ELN en Pamplona, Norte de Santander: “El terrorismo no doblegará al estado colombiano”",
+      "titular_original": "Abelardo de la Espriella reaccionó al atentado perpetrado por el ELN en Pamplona, Norte de Santander: “El terrorismo no doblegará al estado colombiano”",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T15:06:57+00:00",
+      "actualizado": "2027-01-01T15:06:57+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Terrorismo y extremismo"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/colombia/2027/01/01/abelardo-de-la-espriella-reacciono-al-atentado-perpetrado-por-el-eln-en-pamplona-norte-de-santander-el-terrorismo-no-doblegara-al-estado-colombiano",
+          "fecha": "2027-01-01T15:06:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a536799abb71b567",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Así cerró 2026: lo que muestran los datos sobre mexicanos detenidos por ICE",
+      "titular_original": "Así cerró 2026: lo que muestran los datos sobre mexicanos detenidos por ICE",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T14:45:58+00:00",
+      "actualizado": "2027-01-01T14:45:58+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2027/01/01/asi-cerro-2026-lo-que-muestran-los-datos-sobre-mexicanos-detenidos-por-ice",
+          "fecha": "2027-01-01T14:45:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "99d77bdc007cbec6",
+      "medio_titular": "20minutos",
+      "titular": "Localizan un cuerpo en el río Urumea: podría ser el joven desaparecido en diciembre durante la borrasca Diane",
+      "titular_original": "Localizan un cuerpo en el río Urumea: podría ser el joven desaparecido en diciembre durante la borrasca Diane",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T14:26:25+00:00",
+      "actualizado": "2027-01-01T14:26:25+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/pais-vasco/localizan-un-cuerpo-rio-urumea-san-sebastian-podria-ser-joven-desaparecido-diciembre-durante-borrasca-diane_7079650_0.html",
+          "fecha": "2027-01-01T14:26:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": "caee70f427f0512d",
+      "medio_titular": "20minutos",
+      "titular": "Cuatro menores y un adulto, detenidos por agresión sexual a una menor que estaba ebria en Sineu",
+      "titular_original": "Cuatro menores y un adulto, detenidos por agresión sexual a una menor que estaba ebria en Sineu",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T13:37:45+00:00",
+      "actualizado": "2027-01-01T13:37:45+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/baleares/cuatro-menores-un-adulto-detenidos-por-agresion-sexual-una-menor-ebria-sineu_7079642_0.html",
+          "fecha": "2027-01-01T13:37:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4b4b76b186790ed8",
+      "medio_titular": "The Guardian — World",
+      "titular": "Rusia violó el nuevo año de cesación del fuego matando a seis personas, dice Ucrania",
+      "titular_original": "Russia violated new year ceasefire killing six people, says Ukraine",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2027-01-01T13:26:36+00:00",
+      "actualizado": "2027-01-01T13:26:36+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+          "fecha": "2027-01-01T13:26:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c69f6d9264551b0b",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "La familia muerta a medida que continúan los ataques israelíes contra Gaza",
+      "titular_original": "Family killed as Israeli strikes on Gaza continue",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2027-01-01T12:49:00+00:00",
+      "actualizado": "2027-01-01T12:49:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2027-01-01T12:49:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "578fa46a2abdeb0a",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "Irán reitera su apoyo a Cuba frente a la presión y el \"terrorismo\" de EEUU en el 'Día de la Liberación'",
+      "titular_original": "Irán reitera su apoyo a Cuba frente a la presión y el \"terrorismo\" de EEUU en el 'Día de la Liberación'",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T11:53:20+00:00",
+      "actualizado": "2027-01-01T11:53:20+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Terrorismo y extremismo"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-iran-reitera-apoyo-cuba-frente-presion-terrorismo-eeuu-dia-liberacion-20270101125320.html",
+          "fecha": "2027-01-01T11:53:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2e0d3c3ec1bfb09b",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "ACNUR alerta de 4.400 migrantes muertos o desaparecidos en el mar en 2026 pese al descenso de llegadas",
+      "titular_original": "ACNUR alerta de 4.400 migrantes muertos o desaparecidos en el mar en 2026 pese al descenso de llegadas",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T11:19:08+00:00",
+      "actualizado": "2027-01-01T11:19:08+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-acnur-alerta-4400-migrantes-muertos-desaparecidos-mar-2026-pese-descenso-llegadas-20270101121908.html",
+          "fecha": "2027-01-01T11:19:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4291625d791b7a6e",
+      "medio_titular": "elDiario.es",
+      "titular": "Cinco detenidos, cuatro de ellos adolescentes, por una agresión sexual a una menor en Mallorca",
+      "titular_original": "Cinco detenidos, cuatro de ellos adolescentes, por una agresión sexual a una menor en Mallorca",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T10:50:23+00:00",
+      "actualizado": "2027-01-01T10:50:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Agresiones sexuales",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/illes-balears/cinco-detenidos-cuatro-menores-agresion-sexual-menor-mallorca_1_13769198.html",
+          "fecha": "2027-01-01T10:50:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d6a1c042be85501a",
+      "medio_titular": "EL MUNDO — España",
+      "titular": "22 detenidos por violencia de género en Cataluña en una Nochevieja sin grandes incidentes en toda España",
+      "titular_original": "22 detenidos por violencia de género en Cataluña en una Nochevieja sin grandes incidentes en toda España",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T10:48:22+00:00",
+      "actualizado": "2027-01-01T10:48:22+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Violencia en la pareja",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "EL MUNDO — España",
+          "url": "https://www.elmundo.es/espana/2027/01/01/6b3780dbe4d4d859588b458a.html",
+          "fecha": "2027-01-01T10:48:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2df5bf95c7eaf04f",
+      "medio_titular": "Mystery Tribune",
+      "titular": "Premio Edgar Grand Masters: La lista completa (1955–2026)",
+      "titular_original": "Edgar Award Grand Masters: The Complete List (1955–2026)",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2027-01-01T07:00:00+00:00",
+      "actualizado": "2027-01-01T07:00:00+00:00",
+      "categoria": "FICCIÓN NEGROCRIMINAL",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Premios y concursos",
+        "Ficción negrocriminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Mystery Tribune",
+          "url": "https://mysterytribune.com/edgar-award-grand-masters",
+          "fecha": "2027-01-01T07:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "66a9fece800c8821",
+      "medio_titular": "The Guardian — World",
+      "titular": "Madre de niña asesinada en la huelga de Melbourne jetski pide una mayor regulación de la artesanía de agua",
+      "titular_original": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2027-01-01T05:27:42+00:00",
+      "actualizado": "2027-01-01T05:27:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "AUSTRALIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
+          "fecha": "2027-01-01T05:27:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6afb8f36b10c1523",
+      "medio_titular": "THE OBJECTIVE — España",
+      "titular": "El fracaso de Igualdad: mismos feminicidios que en 2018 y el doble de violaciones",
+      "titular_original": "El fracaso de Igualdad: mismos feminicidios que en 2018 y el doble de violaciones",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T04:25:00+00:00",
+      "actualizado": "2027-01-01T04:25:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja",
+        "Agresiones sexuales"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "THE OBJECTIVE — España",
+          "url": "https://theobjective.com/espana/politica/2027-01-01/fracaso-igualdad-mismos-feminicidios-violaciones",
+          "fecha": "2027-01-01T04:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a797da1bd4ff57ab",
+      "medio_titular": "20minutos",
+      "titular": "El lujo, nuevo objeto del cibercrimen: grandes firmas deben proteger los datos de sus clientes",
+      "titular_original": "El lujo, nuevo objeto del cibercrimen: grandes firmas deben proteger los datos de sus clientes",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T04:00:00+00:00",
+      "actualizado": "2027-01-01T04:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/theluxonomist/empresas/lujo-nuevo-objeto-deseo-cibercrimen_7079448_0.html",
+          "fecha": "2027-01-01T04:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bc98283e842d0244",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Las claves de la investigación a la presunta banda criminal que protegía al PSOE de investigaciones judiciales",
+      "titular_original": "Las claves de la investigación a la presunta banda criminal que protegía al PSOE de investigaciones judiciales",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T03:30:00+00:00",
+      "actualizado": "2027-01-01T03:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Crimen organizado",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/20270101/claves-investigacion-presunta-banda-criminal-protegia-psoe-investigaciones-judiciales_496400.html",
+          "fecha": "2027-01-01T03:30:00+00:00"
+        }
+      ]
+    },
     {
       "id": "f9b1b1ac87a05151",
       "medio_titular": "Infobae — RSS",
