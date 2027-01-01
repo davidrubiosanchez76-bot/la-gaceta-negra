@@ -1,8 +1,21 @@
 {
   "meses": [
     {
+      "mes": "2027-01",
+      "total": 1,
+      "expedientes": [],
+      "temas": [
+        "Corrupción",
+        "Crimen organizado"
+      ],
+      "regiones": [
+        "MUNDO"
+      ],
+      "paises": []
+    },
+    {
       "mes": "2026-12",
-      "total": 826,
+      "total": 825,
       "expedientes": [
         "caso-epstein",
         "extremismo-nihilista-violento",

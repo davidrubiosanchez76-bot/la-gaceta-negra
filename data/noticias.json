@@ -1,43 +1,43 @@
 {
-  "actualizado": "2026-12-31T15:22:30+00:00",
-  "total": 509,
+  "actualizado": "2027-01-01T00:46:40+00:00",
+  "total": 505,
   "noticias": [
     {
-      "id": "17853a95c00c2c51",
+      "id": "f9b1b1ac87a05151",
       "medio_titular": "Infobae — RSS",
-      "titular": "Ricardo Martinelli, el expresidente de Panamá refugiado en Colombia, se declaró inocente tras la condena por lavado de dinero en el caso Odebrecht: “Las circunstancias me obligan a hacerlo”",
-      "titular_original": "Ricardo Martinelli, el expresidente de Panamá refugiado en Colombia, se declaró inocente tras la condena por lavado de dinero en el caso Odebrecht: “Las circunstancias me obligan a hacerlo”",
+      "titular": "Corrupción y crimen organizado: los políticos que terminaron en prisión durante 2026",
+      "titular_original": "Corrupción y crimen organizado: los políticos que terminaron en prisión durante 2026",
       "metodo_titular": "original",
-      "fecha": "2026-12-31T15:21:26+00:00",
-      "actualizado": "2026-12-31T15:21:26+00:00",
+      "fecha": "2027-01-01T00:20:00+00:00",
+      "actualizado": "2027-01-01T00:20:00+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Estafas y fraudes",
-        "Juicios"
+        "Crimen organizado",
+        "Corrupción"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/colombia/2026/12/31/ricardo-martinelli-el-expresidente-de-panama-refugiado-en-colombia-se-declaro-inocente-tras-la-condena-por-lavado-de-dinero-en-el-caso-odebrecht-las-circunstancias-me-obligan-a-hacerlo",
-          "fecha": "2026-12-31T15:21:26+00:00"
+          "url": "https://www.infobae.com/mexico/2027/01/01/corrupcion-y-crimen-organizado-los-politicos-que-terminaron-en-prision-durante-2026",
+          "fecha": "2027-01-01T00:20:00+00:00"
         }
       ]
     },
     {
-      "id": "5909ca204ad5bda5",
+      "id": "ac74125502974ab7",
       "medio_titular": "Infobae — RSS",
-      "titular": "Trece detenidos por la Policía en operativo en la mayor universidad pública colombiana",
-      "titular_original": "Trece detenidos por la Policía en operativo en la mayor universidad pública colombiana",
+      "titular": "Dictan un año de prisión preventiva contra 16 sospechosos de integrar una red criminal de extracción ilegal de oro en Costa Rica",
+      "titular_original": "Dictan un año de prisión preventiva contra 16 sospechosos de integrar una red criminal de extracción ilegal de oro en Costa Rica",
       "metodo_titular": "original",
-      "fecha": "2026-12-31T15:02:41+00:00",
-      "actualizado": "2026-12-31T15:02:41+00:00",
+      "fecha": "2026-12-31T23:30:33+00:00",
+      "actualizado": "2026-12-31T23:30:33+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
-      "pais": null,
+      "pais": "COSTA RICA",
       "temas": [
         "Investigación policial"
       ],
@@ -46,8 +46,225 @@
       "fuentes": [
         {
           "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/agencias/2026/12/31/trece-detenidos-por-la-policia-en-operativo-en-la-mayor-universidad-publica-colombiana",
-          "fecha": "2026-12-31T15:02:41+00:00"
+          "url": "https://www.infobae.com/costa-rica/2026/12/31/dictan-un-ano-de-prision-preventiva-contra-16-sospechosos-de-integrar-una-red-criminal-de-extraccion-ilegal-de-oro-en-costa-rica",
+          "fecha": "2026-12-31T23:30:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8ec66482f02ad51b",
+      "medio_titular": "Infobae — RSS",
+      "titular": "En una maderería y por la noche, así detuvieron al “Z”,  presunto asesino de Ximena Guzmán y Pepe Muñoz",
+      "titular_original": "En una maderería y por la noche, así detuvieron al “Z”,  presunto asesino de Ximena Guzmán y Pepe Muñoz",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T23:26:08+00:00",
+      "actualizado": "2026-12-31T23:26:08+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2026/12/31/frente-a-una-madereria-y-por-la-noche-asi-detuvieron-al-z-presunto-asesino-de-ximena-guzman-y-pepe-munoz",
+          "fecha": "2026-12-31T23:26:08+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4ee6388a4bb5b25c",
+      "medio_titular": "The Guardian — UK",
+      "titular": "Mary Bell, que mató a dos chicos en 1968 cuando tenía 11 años, muere",
+      "titular_original": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-31T22:14:26+00:00",
+      "actualizado": "2026-12-31T22:14:26+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — UK",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+          "fecha": "2026-12-31T22:14:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f6b20982e521eab0",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "Pakistán: Dozens killed as Baloch rebels target army post",
+      "titular_original": "Pakistan: Dozens killed as Baloch rebels target army post",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-31T21:01:00+00:00",
+      "actualizado": "2026-12-31T21:01:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2026-12-31T21:01:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1f2edbe862dc821f",
+      "medio_titular": "The Guardian — World",
+      "titular": "Cuba libera disidente arrestado poco después del ataque de Estados Unidos a la base de La Habana",
+      "titular_original": "Cuba releases dissident arrested shortly after US attack on Havana base",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-31T18:24:38+00:00",
+      "actualizado": "2026-12-31T18:24:38+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "CUBA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+          "fecha": "2026-12-31T18:24:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b7b3964336eacc98",
+      "medio_titular": "20minutos",
+      "titular": "Prisión para la detenida por la muerte de la pianista Rosa Capilla tras un robo violento",
+      "titular_original": "Prisión para la detenida por la muerte de la pianista Rosa Capilla tras un robo violento",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T17:32:51+00:00",
+      "actualizado": "2026-12-31T17:32:51+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Robos y atracos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/cataluna/barcelona/prision-para-detenida-por-muerte-pianista-rosa-capilla-tras-un-robo-violento_7079564_0.html",
+          "fecha": "2026-12-31T17:32:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5e8b4f1a9efd0d0c",
+      "medio_titular": "20minutos",
+      "titular": "La mejor forma de evadirte del dia a día: Murdoku, 80 asesinatos y acertijos de lógica para resolver",
+      "titular_original": "La mejor forma de evadirte del dia a día: Murdoku, 80 asesinatos y acertijos de lógica para resolver",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T17:00:00+00:00",
+      "actualizado": "2026-12-31T17:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/ofertas-descuentos/mejor-forma-evadirte-dia-dia-murdoku-80-asesinatos-acertijos-logica-para-resolver_7079338_0.html",
+          "fecha": "2026-12-31T17:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1268e6afa887990a",
+      "medio_titular": "Meduza — English",
+      "titular": "Las tropas ucranianas lucharon junto con los rebeldes sudaneses acusados de matanzas masivas, informes de WSJ",
+      "titular_original": "Ukrainian troops fought alongside Sudanese rebels accused of mass killings, WSJ reports",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-31T16:18:49+00:00",
+      "actualizado": "2026-12-31T16:18:49+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/news/2026/12/31/ukrainian-troops-fought-alongside-sudanese-rebels-accused-of-mass-killings-wsj-reports",
+          "fecha": "2026-12-31T16:18:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": "66b6f6627dbc38f0",
+      "medio_titular": "20minutos",
+      "titular": "Odeon Multicines alerta de un ciberataque que pudo exponer datos de clientes de nueve cines en España",
+      "titular_original": "Odeon Multicines alerta de un ciberataque que pudo exponer datos de clientes de nueve cines en España",
+      "metodo_titular": "original",
+      "fecha": "2026-12-31T16:00:00+00:00",
+      "actualizado": "2026-12-31T16:00:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataque-odeon-multicines-datos-clientes-cines-espana_7079546_0.html",
+          "fecha": "2026-12-31T16:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "920ec006d5a63f2e",
+      "medio_titular": "Law & Crime",
+      "titular": "Babysitter secuestró a un niño de 1 año y lo vistió como una chica para convencer a su novio que tenía una hija: Autoridades",
+      "titular_original": "Babysitter kidnapped 1-year-old boy and dressed him as a girl to convince her boyfriend they had a daughter: Authorities",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2026-12-31T15:45:47+00:00",
+      "actualizado": "2026-12-31T15:45:47+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Violencia en la pareja"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Law & Crime",
+          "url": "https://lawandcrime.com/crime/babysitter-kidnapped-1-year-old-boy-and-dressed-him-as-a-girl-to-convince-her-boyfriend-they-had-a-daughter-authorities",
+          "fecha": "2026-12-31T15:45:47+00:00"
         }
       ]
     },
@@ -72,30 +289,6 @@
           "medio": "The Guardian — UK",
           "url": "https://www.theguardian.com/uk-news/2026/dec/31/mother-allegedly-killed-by-son-helped-women-flee-the-violence-of-men-say-family",
           "fecha": "2026-12-31T15:02:37+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7787981ec4f5b95d",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Buscan a cuatro adolescentes que desaparecieron el mismo día en Guadalajara",
-      "titular_original": "Buscan a cuatro adolescentes que desaparecieron el mismo día en Guadalajara",
-      "metodo_titular": "original",
-      "fecha": "2026-12-31T14:52:15+00:00",
-      "actualizado": "2026-12-31T14:52:15+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2026/12/31/buscan-a-cuatro-adolescentes-que-desaparecieron-el-mismo-dia-en-guadalajara",
-          "fecha": "2026-12-31T14:52:15+00:00"
         }
       ]
     },
@@ -159,8 +352,8 @@
       "region": "EUROPA",
       "pais": null,
       "temas": [
-        "Violencia en la pareja",
-        "Homicidios y asesinatos"
+        "Homicidios y asesinatos",
+        "Violencia en la pareja"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -296,26 +489,27 @@
       ]
     },
     {
-      "id": "fb1a6beb8ee1da17",
-      "medio_titular": "20minutos",
-      "titular": "Tres detenidos, uno de ellos menor, por apuñalar a un Papá Noel en la Nochebuena de la localidad de Cullera",
-      "titular_original": "Tres detenidos, uno de ellos menor, por apuñalar a un Papá Noel en la Nochebuena de la localidad de Cullera",
+      "id": "17853a95c00c2c51",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Ricardo Martinelli, el expresidente de Panamá refugiado en Colombia, se declaró inocente tras la condena por lavado de dinero en el caso Odebrecht: “Las circunstancias me obligan a hacerlo”",
+      "titular_original": "Ricardo Martinelli, el expresidente de Panamá refugiado en Colombia, se declaró inocente tras la condena por lavado de dinero en el caso Odebrecht: “Las circunstancias me obligan a hacerlo”",
       "metodo_titular": "original",
-      "fecha": "2026-12-31T11:47:40+00:00",
-      "actualizado": "2026-12-31T11:47:40+00:00",
+      "fecha": "2026-12-31T15:21:26+00:00",
+      "actualizado": "2026-12-31T15:21:26+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
       "pais": null,
       "temas": [
-        "Investigación policial"
+        "Estafas y fraudes",
+        "Juicios"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/comunidad-valenciana/valencia/tres-detenidos-uno-ellos-menor-acusados-apunalar-un-papa-noel-otro-hombre-durante-nochebuena-cullera_7079474_0.html",
-          "fecha": "2026-12-31T11:47:40+00:00"
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/colombia/2026/12/31/ricardo-martinelli-el-expresidente-de-panama-refugiado-en-colombia-se-declaro-inocente-tras-la-condena-por-lavado-de-dinero-en-el-caso-odebrecht-las-circunstancias-me-obligan-a-hacerlo",
+          "fecha": "2026-12-31T15:21:26+00:00"
         }
       ]
     },
@@ -394,7 +588,7 @@
     {
       "id": "1f5610e4a3394d05",
       "medio_titular": "The Guardian — UK",
-      "titular": "Epstein presuntamente traficante mujer del Reino Unido al rancho de Nuevo México, reporta",
+      "titular": "Epstein presuntamente traficante mujer del Reino Unido al rancho de Nuevo México, dice",
       "titular_original": "Epstein allegedly trafficked woman from UK to New Mexico ranch, report says",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-31T10:47:07+00:00",
@@ -442,30 +636,6 @@
       ]
     },
     {
-      "id": "f7e617d3b2681ca7",
-      "medio_titular": "20minutos",
-      "titular": "Detenido un hombre de 41 años por acoso continuado a 33 niñas en Zuera: las grababa con un móvil y usaba gafas inteligentes",
-      "titular_original": "Detenido un hombre de 41 años por acoso continuado a 33 niñas en Zuera: las grababa con un móvil y usaba gafas inteligentes",
-      "metodo_titular": "original",
-      "fecha": "2026-12-31T09:00:13+00:00",
-      "actualizado": "2026-12-31T09:00:13+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/aragon/zaragoza/detenido-un-hombre-41-anos-por-acoso-continuado-33-ninas-zuera-las-grababa-con-un-movil-usaba-gafas-inteligentes_7079377_0.html",
-          "fecha": "2026-12-31T09:00:13+00:00"
-        }
-      ]
-    },
-    {
       "id": "7d50a043a8e734ea",
       "medio_titular": "EL MUNDO — España",
       "titular": "Feijóo arrancará el 7 de enero una ronda de contactos con los partidos y excluye a Bildu \"por no condenar los años de sufrimiento por el terrorismo\"",
@@ -477,8 +647,8 @@
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
-        "Terrorismo y extremismo",
-        "Juicios"
+        "Juicios",
+        "Terrorismo y extremismo"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -539,30 +709,6 @@
       ]
     },
     {
-      "id": "3fb7034b3f54c0ff",
-      "medio_titular": "20minutos",
-      "titular": "Un ciberataque pone en riesgo las claves con las que las empresas gestionan los dispositivos",
-      "titular_original": "Un ciberataque pone en riesgo las claves con las que las empresas gestionan los dispositivos",
-      "metodo_titular": "original",
-      "fecha": "2026-12-31T04:00:00+00:00",
-      "actualizado": "2026-12-31T04:00:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataque-citrix-robo-datos-contrasenas-dispositivos-empresas_7079219_0.html",
-          "fecha": "2026-12-31T04:00:00+00:00"
-        }
-      ]
-    },
-    {
       "id": "e07299b56f66cb73",
       "medio_titular": "The Guardian — World",
       "titular": "Conductor Ute acusado de asesinato después de presunto golpe y fuga que mató a motorista en NSW",
@@ -584,32 +730,6 @@
           "medio": "The Guardian — World",
           "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
           "fecha": "2026-12-31T03:56:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": "b17617f6bc80379e",
-      "medio_titular": "The Guardian — World",
-      "titular": "“Un día de cálculo”: un informe histórico condena los fracasos para investigar abusos en el rancho Nuevo México de Epstein",
-      "titular_original": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-31T01:09:30+00:00",
-      "actualizado": "2026-12-31T01:09:30+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [
-        "caso-epstein"
-      ],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
-          "fecha": "2026-12-31T01:09:30+00:00"
         }
       ]
     },
@@ -862,7 +982,7 @@
     {
       "id": "1acb1cc25eeade69",
       "medio_titular": "The Guardian — UK",
-      "titular": "Son acusado de asesinato de madre tras cuerpo encontrado en el sur de Londres",
+      "titular": "Son acusado de asesinato de madre después del cuerpo encontrado en el sur de Londres",
       "titular_original": "Son charged with murder of mother after body found in south London home",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-30T18:01:00+00:00",
@@ -1578,7 +1698,7 @@
     {
       "id": "4ab32de2ee07dd8a",
       "medio_titular": "The Guardian — World",
-      "titular": "Tres muertos como ni el este golpea la costa este de Estados Unidos mientras que poderosas tormentas apuntan hacia el oeste",
+      "titular": "Tres muertos como ni el este golpea la costa este de Estados Unidos mientras las tormentas poderosas apuntan hacia el oeste",
       "titular_original": "Three killed as nor’easter hits US east coast while powerful storms target west",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-29T18:57:36+00:00",
@@ -1893,7 +2013,7 @@
     {
       "id": "ab3738950dba258e",
       "medio_titular": "ANSA — English",
-      "titular": "Un muerto, uno herido en tiroteo en las afueras de Roma",
+      "titular": "Uno muerto, otro herido en tiroteo en las afueras de Roma",
       "titular_original": "One dead, one wounded in shooting on outskirts of Rome",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-29T10:23:49+00:00",
@@ -1989,7 +2109,7 @@
     {
       "id": "da1678d1f384f4f0",
       "medio_titular": "The Guardian — World",
-      "titular": "‘Alojado por todos’: el hombre y la niña asesinadas por jetski en la playa de Melbourne lloraban mientras la policía investigaba las muertes",
+      "titular": "‘Alojado por todos’: el hombre y la chica asesinadas por jetski en la playa de Melbourne lloraban mientras la policía investigaba las muertes",
       "titular_original": "‘Loved by everyone’: man and girl killed by jetski at Melbourne beach mourned as police investigate deaths",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-29T01:33:04+00:00",
@@ -2702,7 +2822,7 @@
     {
       "id": "412d2382b08a7c2d",
       "medio_titular": "Law & Crime",
-      "titular": "'No expresó emoción': el padrastro de 19 años mató a una niña de 3 años en el día de Navidad, la oficina del sheriff dice",
+      "titular": "'No expresaba emoción': el padrastro de 19 años mató a una niña de 3 años en el día de Navidad, la oficina del sheriff dice",
       "titular_original": "'Did not express emotion': 19-year-old stepfather killed 3-year-old girl on Christmas Day, sheriff's office says",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-27T19:41:03+00:00",
@@ -2852,7 +2972,7 @@
     {
       "id": "e780277b7ec9ee87",
       "medio_titular": "The Guardian — World",
-      "titular": "Las autoridades de Colorado detienen a un hombre de 75 años más de 1970 por asesinato de adolescente",
+      "titular": "Las autoridades de Colorado detienen a un hombre de 75 años más de 1970 por asesinato de una adolescente",
       "titular_original": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-27T16:38:26+00:00",
@@ -4472,7 +4592,7 @@
     {
       "id": "80380722d29bcb23",
       "medio_titular": "Law & Crime",
-      "titular": "Papá conduciendo a casa de Walmart asesinado en \"explosión\" ardiente por corredor de la calle con chica de 8 años en su coche, conductor aprende el destino",
+      "titular": "Papá conduciendo a casa de Walmart asesinado en \"explosión\" ardiente por corredor de la calle con una chica de 8 años en su coche, el conductor aprende el destino",
       "titular_original": "Dad driving home from Walmart killed in fiery 'explosion' by street racer with 8-year-old girl in his car, driver learns fate",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-23T20:21:06+00:00",
@@ -4623,7 +4743,7 @@
     {
       "id": "9b49a92300032dd7",
       "medio_titular": "ANSA — English",
-      "titular": "Hombre que mató a una hija de 22 años cerca de Pescara había matado a su esposa en Liguria",
+      "titular": "Hombre que mató a 22 hijas cerca de Pescara había matado a su esposa en Liguria",
       "titular_original": "Man who killed 22-yr-old daughter near Pescara had previously killed wife in Liguria",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-23T13:39:58+00:00",
@@ -6691,7 +6811,7 @@
     {
       "id": "da380ac11dbcde9a",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Thomas Massie en la ‘mafia’ de Trump, los archivos Epstein y el futuro del partido republicano",
+      "titular": "Thomas Massie en la ‘mafia’ de Trump, los archivos de Epstein y el futuro del partido republicano",
       "titular_original": "Thomas Massie on the Trump ‘mafia’, the Epstein files and the future of the Republican party",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-19T11:00:34+00:00",
@@ -6746,7 +6866,7 @@
     {
       "id": "e8e49365252838c0",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Trump afirma que su voto de Epstein fue “popular” con legisladores republicanos que lo llamaron a agradecer – como sucedió",
+      "titular": "Trump afirma que su voto de Epstein fue \"popular\" con legisladores republicanos que llamaron para darle las gracias – como sucedió",
       "titular_original": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – as it happened",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-19T02:55:44+00:00",
@@ -6772,7 +6892,7 @@
     {
       "id": "f0c77a59520cdfed",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Deeply conservador Oklahoma se convierte en el primer estado en demandar a la administración Trump sobre archivos Epstein",
+      "titular": "Oklahoma profundamente conservadora se convierte en el primer estado en demandar a la administración Trump sobre archivos Epstein",
       "titular_original": "Deeply conservative Oklahoma becomes first state to sue Trump administration over Epstein files",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-19T02:25:50+00:00",
@@ -7510,7 +7630,7 @@
     {
       "id": "b076583f66ecac22",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Trump se convierte una vez más en su propio peor enemigo con el veto inexplicable de Epstein",
+      "titular": "Trump vuelve a ser su peor enemigo con el veto inexplicable de Epstein",
       "titular_original": "Trump once again becomes his own worst enemy with inexplicable Epstein veto",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-17T23:11:40+00:00",
@@ -8344,7 +8464,7 @@
     {
       "id": "a9b15d22e4e44d70",
       "medio_titular": "The Guardian — World",
-      "titular": "Fiscales de la UE allanan Madrid HQ del partido Vox de extrema derecha en medio de investigación de fraude",
+      "titular": "Fiscales de la UE allanan el cuartel general del partido Vox de extrema derecha en medio de investigación de fraude",
       "titular_original": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-17T11:23:09+00:00",
@@ -8419,7 +8539,7 @@
     {
       "id": "b9ee7a2270d2e285",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "El presidente estadounidense Donald Trump veta Epstein",
+      "titular": "El presidente de EE.UU. Donald Trump veta Epstein",
       "titular_original": "US President Donald Trump vetoes Epstein files bill",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-17T07:06:00+00:00",
@@ -8496,7 +8616,7 @@
     {
       "id": "474430c754c500a3",
       "medio_titular": "The Guardian — UK",
-      "titular": "Bajar el bar para la indemnización de los condenados injustamente, dice la Comisión de Derecho",
+      "titular": "Bajar el bar para la indemnización de los condenados injustamente, dice la Comisión Jurídica",
       "titular_original": "Lower the bar for compensation for those wrongfully convicted, says Law Commission",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-17T00:01:58+00:00",
@@ -9060,7 +9180,7 @@
     {
       "id": "0c5d20830e5b2034",
       "medio_titular": "Forensic Focus",
-      "titular": "Forenses del vehículo: Cómo un IMEI del coche, Bluetooth y datos del GPS resuelven los crímenes",
+      "titular": "Forenses del vehículo: Cómo el IMEI de un coche, Bluetooth y datos del GPS resuelven los crímenes",
       "titular_original": "Vehicle Forensics: How a Car’s IMEI, Bluetooth and GPS Data Solve Crimes",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-16T14:35:27+00:00",
@@ -10335,7 +10455,7 @@
     {
       "id": "bba8d64158889f2e",
       "medio_titular": "Meduza — English",
-      "titular": "Escritos dedicados a soldados asesinados en Ucrania, museos de “operación militar especial” y cursos de entrenamiento militar. Estas fotos muestran cómo la guerra está apretando su control en las aulas rusas",
+      "titular": "Escritos dedicados a soldados asesinados en Ucrania, museos de “operación militar especial”, y cursos de entrenamiento militar. Estas fotos muestran cómo la guerra está apretando su control en las aulas rusas",
       "titular_original": "Desks dedicated to soldiers killed in Ukraine, ‘special military operation’ museums, and military training courses. These photos show how the war is tightening its grip on Russian classrooms.",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-14T18:54:08+00:00",
@@ -10564,31 +10684,6 @@
       ]
     },
     {
-      "id": "dadf050b8902d23e",
-      "medio_titular": "THE OBJECTIVE — España",
-      "titular": "Condenado a 22 años por asesinar a una mujer y ocultar su cadáver durante semanas en Gijón",
-      "titular_original": "Condenado a 22 años por asesinar a una mujer y ocultar su cadáver durante semanas en Gijón",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T15:22:41+00:00",
-      "actualizado": "2026-12-14T15:22:41+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "THE OBJECTIVE — España",
-          "url": "https://theobjective.com/espana/tribunales/2026-12-14/condenado-22-anos-asesinar-mujer-ocultar-cadaver-gijon",
-          "fecha": "2026-12-14T15:22:41+00:00"
-        }
-      ]
-    },
-    {
       "id": "b99c6e890d536567",
       "medio_titular": "Mystery Tribune",
       "titular": "Premios Mystery Tribune 2026: Elecciones de nuestros editores para la mejor ficción de crímenes del año, TV y cómics",
@@ -10610,202 +10705,6 @@
           "medio": "Mystery Tribune",
           "url": "https://mysterytribune.com/mystery-tribune-awards-2026",
           "fecha": "2026-12-14T14:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8f144d923b2c4c42",
-      "medio_titular": "Meduza — English",
-      "titular": "El Equipo de Inteligencia de Conflictos revela la escala de uno de los ataques más mortíferos de Ucrania contra las tropas rusas. El ataque de 2023 mató al menos a 86 soldados mientras esperaban el discurso de su comandante",
-      "titular_original": "Conflict Intelligence Team reveals the scale of one of Ukraine’s deadliest strikes on Russian troops. The 2023 attack killed at least 86 soldiers as they waited for their commander’s speech.",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-14T12:28:09+00:00",
-      "actualizado": "2026-12-14T12:28:09+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "RUSIA",
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Meduza — English",
-          "url": "https://meduza.io/en/feature/2026/12/14/conflict-intelligence-team-reveals-the-scale-of-one-of-ukraine-s-deadliest-strikes-on-russian-troops-the-2023-attack-killed-at-least-86-soldiers-as-they-waited-for-their-commander-s-speech",
-          "fecha": "2026-12-14T12:28:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "7593be24a84c50d6",
-      "medio_titular": "OKDIARIO — España",
-      "titular": "La Guardia Civil detiene a un concejal del PSOE de Zaragoza y realiza varios registros por el ‘caso Forestalia’",
-      "titular_original": "La Guardia Civil detiene a un concejal del PSOE de Zaragoza y realiza varios registros por el ‘caso Forestalia’",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T11:45:13+00:00",
-      "actualizado": "2026-12-14T11:45:13+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "OKDIARIO — España",
-          "url": "https://okdiario.com/espana/guardia-civil-detiene-concejal-del-psoe-zaragoza-realiza-varios-registros-caso-forestalia-21396235",
-          "fecha": "2026-12-14T11:45:13+00:00"
-        }
-      ]
-    },
-    {
-      "id": "243c118097131537",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "La Guardia Civil detiene a dos altos cargos del PSOE aragonés por cobrar 3,2 millones de soborno por parte de Forestalia",
-      "titular_original": "La Guardia Civil detiene a dos altos cargos del PSOE aragonés por cobrar 3,2 millones de soborno por parte de Forestalia",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T11:34:30+00:00",
-      "actualizado": "2026-12-14T11:34:30+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Corrupción",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/aragon/2026/12/14/6b1fc974fdddffdf568b4599.html",
-          "fecha": "2026-12-14T11:34:30+00:00"
-        }
-      ]
-    },
-    {
-      "id": "fef741b451b70d73",
-      "medio_titular": "ANSA — English",
-      "titular": "Notorio gángster de un ojo Carminati arrestado de nuevo en caso de extorsión",
-      "titular_original": "Notorious one-eyed gangster Carminati arrested again in extortion case",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-14T11:29:41+00:00",
-      "actualizado": "2026-12-14T11:29:41+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "ANSA — English",
-          "url": "https://www.ansa.it/english/news/general_news/2026/12/14/notorious-one-eyed-gangster-carminati-arrested-again-in-extortion-case_0d831e85-bff6-4f5e-be7f-8a045007e3d1.html",
-          "fecha": "2026-12-14T11:29:41+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6ee070850e063829",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "El 42% de los chicos jóvenes no ve la violencia de género como un problema muy grave y normaliza el control en pareja",
-      "titular_original": "El 42% de los chicos jóvenes no ve la violencia de género como un problema muy grave y normaliza el control en pareja",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T10:56:36+00:00",
-      "actualizado": "2026-12-14T10:56:36+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Violencia en la pareja"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/espana/2026/12/14/6b1fca1ee9cf4a92788b4589.html",
-          "fecha": "2026-12-14T10:56:36+00:00"
-        }
-      ]
-    },
-    {
-      "id": "628648eba7335cf6",
-      "medio_titular": "NPR — Noticias",
-      "titular": "Padre recuerda a su hijo muerto en Milwaukee tiroteo en mezquita",
-      "titular_original": "Father remembers son killed in Milwaukee mosque shooting",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-14T09:16:45+00:00",
-      "actualizado": "2026-12-14T09:16:45+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "NPR — Noticias",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-6077427/father-remembers-son-killed-in-milwaukee-mosque-shooting",
-          "fecha": "2026-12-14T09:16:45+00:00"
-        }
-      ]
-    },
-    {
-      "id": "efbeddc990afc14d",
-      "medio_titular": "OKDIARIO — España",
-      "titular": "La Guardia Civil desarticula en Carmona un grupo criminal dedicado al robo y despiece de vehículos",
-      "titular_original": "La Guardia Civil desarticula en Carmona un grupo criminal dedicado al robo y despiece de vehículos",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T09:06:48+00:00",
-      "actualizado": "2026-12-14T09:06:48+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": "ESPAÑA",
-      "temas": [
-        "Robos y atracos",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "OKDIARIO — España",
-          "url": "https://okdiario.com/andalucia/guardia-civil-desarticula-carmona-grupo-criminal-dedicado-robo-despiece-vehiculos-21394485",
-          "fecha": "2026-12-14T09:06:48+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0826072b80e795c6",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "Detienen a un hombre en Talavera por contratar a un sicario para asesinar a su hermano tras una disputa por la herencia",
-      "titular_original": "Detienen a un hombre en Talavera por contratar a un sicario para asesinar a su hermano tras una disputa por la herencia",
-      "metodo_titular": "original",
-      "fecha": "2026-12-14T08:49:00+00:00",
-      "actualizado": "2026-12-14T08:49:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Crimen organizado",
-        "Homicidios y asesinatos",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/espana/2026/12/14/6b1fad2afc6c834c298b4575.html",
-          "fecha": "2026-12-14T08:49:00+00:00"
         }
       ]
     },
@@ -11225,7 +11124,7 @@
     {
       "id": "2ac12b1ad8c84154",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Jimmy Kimmel en nuevos archivos de Epstein actúan: \"El DoJ trata estos como tarjetas de Navidad de un compañero de trabajo\"",
+      "titular": "Jimmy Kimmel en los nuevos archivos de Epstein actúan: ‘El DoJ trata estos como tarjetas de Navidad de un compañero de trabajo’",
       "titular_original": "Jimmy Kimmel on new Epstein files act: ‘The DoJ treats these like Christmas cards from a co-worker’",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-03T15:45:21+00:00",
@@ -11277,7 +11176,7 @@
     {
       "id": "869fdffac7796cbf",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "Congreso de EE.UU. busca más liberación de archivos Epstein",
+      "titular": "Congreso de EE.UU. busca más liberación de archivos de Epstein",
       "titular_original": "US Congress seeks further 'Epstein files' release",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-02T19:43:00+00:00",
@@ -11535,7 +11434,7 @@
     {
       "id": "79582c328d349801",
       "medio_titular": "Forensic Focus",
-      "titular": "Automatización de flujos de trabajo forenses: Atola TaskForce 2 API web + Autopsia",
+      "titular": "Automatización de flujos de trabajo forenses: Atola TaskForce 2 Web API + Autopsia",
       "titular_original": "Automating Forensic Workflows: Atola TaskForce 2 Web API + Autopsy",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-26T12:31:26+00:00",
@@ -11705,7 +11604,7 @@
     {
       "id": "8e9c790a528c5870",
       "medio_titular": "CrimeReads",
-      "titular": "La Marina de los Estados Unidos retira el pavo real, el tipo que Robert Redford llevaba en tres días del Cóndor",
+      "titular": "La Marina de los Estados Unidos retira el pavo real, el tipo que Robert Redford usó en tres días del Cóndor",
       "titular_original": "The U.S. Navy is retiring the peacoat—the kind that Robert Redford wore in Three Days of the Condor",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-24T22:50:48+00:00",
@@ -11874,7 +11773,7 @@
     {
       "id": "6bca7cd3efc630a7",
       "medio_titular": "CrimeReads",
-      "titular": "Sara Paretsky en idiomas inventando y sintiendo parentesco con personajes mayores",
+      "titular": "Sara Paretsky en el invento de idiomas y el sentimiento de parentesco con personajes mayores",
       "titular_original": "Sara Paretsky on inventing languages and feeling kinship with older characters",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-23T09:09:20+00:00",
