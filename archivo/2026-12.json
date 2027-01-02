@@ -1,6 +1,6 @@
 {
   "mes": "2026-12",
-  "total": 796,
+  "total": 778,
   "noticias": [
     {
       "id": "ac74125502974ab7",
@@ -271,7 +271,7 @@
     {
       "id": "920ec006d5a63f2e",
       "medio_titular": "Law & Crime",
-      "titular": "Babysitter secuestró a un niño de 1 año y lo vistió como una chica para convencer a su novio que tenía una hija:",
+      "titular": "Babysitter secuestró a un niño de 1 año y lo vistió como una chica para convencer a su novio que tenía una hija: Autoridades",
       "titular_original": "Babysitter kidnapped 1-year-old boy and dressed him as a girl to convince her boyfriend they had a daughter: Authorities",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-31T15:45:47+00:00",
@@ -344,7 +344,7 @@
     {
       "id": "e439ec3c3c042b5d",
       "medio_titular": "The Guardian — UK",
-      "titular": "Madre supuestamente asesinada por el hijo ayudó a las mujeres a ‘volar la violencia de los hombres’, dicen familia",
+      "titular": "Madre supuestamente asesinada por hijo ayudó a las mujeres a ‘volar la violencia de los hombres’, dicen familia",
       "titular_original": "Mother allegedly killed by son helped women ‘flee the violence of men’, say family",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-31T15:02:37+00:00",
@@ -1048,7 +1048,7 @@
     {
       "id": "e07299b56f66cb73",
       "medio_titular": "The Guardian — World",
-      "titular": "Conductor Ute acusado de asesinato después de presunto golpe y fuga que mató a motociclista en NSW",
+      "titular": "Conductor Ute acusado de asesinato después de presunto golpe y fuga que mató a motorista en NSW",
       "titular_original": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-31T03:56:28+00:00",
@@ -1121,7 +1121,7 @@
     {
       "id": "b17617f6bc80379e",
       "medio_titular": "The Guardian — World",
-      "titular": "“Un día de cálculo”: un informe histórico condena los fracasos para investigar los abusos en el rancho Nuevo México de Epstein",
+      "titular": "“Un día de cálculo”: un informe histórico condena los fracasos para investigar los abusos en el rancho de Epstein en Nuevo México",
       "titular_original": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-31T01:09:30+00:00",
@@ -1376,9 +1376,9 @@
       "region": "ESPAÑA",
       "pais": "ESPAÑA",
       "temas": [
-        "Investigación policial",
+        "Narcotráfico",
         "Juicios",
-        "Narcotráfico"
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -1489,7 +1489,7 @@
     {
       "id": "1acb1cc25eeade69",
       "medio_titular": "The Guardian — UK",
-      "titular": "Son acusado de asesinato de madre tras cuerpo encontrado en el sur de Londres",
+      "titular": "Son acusado de asesinato de madre después del cuerpo encontrado en el sur de Londres",
       "titular_original": "Son charged with murder of mother after body found in south London home",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-30T18:01:00+00:00",
@@ -2549,7 +2549,7 @@
     {
       "id": "a7ad494d9bf9ad44",
       "medio_titular": "BBC News — World",
-      "titular": "'Rig and die': La polémica consigna de las redes sociales de Nigeria contra el fraude electoral",
+      "titular": "'Rig and die': El controvertido lema de las redes sociales de Nigeria contra el fraude electoral",
       "titular_original": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-30T03:31:51+00:00",
@@ -3797,7 +3797,7 @@
     {
       "id": "ab3738950dba258e",
       "medio_titular": "ANSA — English",
-      "titular": "Un muerto, uno herido en tiroteo en las afueras de Roma",
+      "titular": "Uno muerto, otro herido en tiroteo en las afueras de Roma",
       "titular_original": "One dead, one wounded in shooting on outskirts of Rome",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-29T10:23:49+00:00",
@@ -4208,7 +4208,7 @@
     {
       "id": "29ed7cca8d31aa27",
       "medio_titular": "The Guardian — World",
-      "titular": "Una persona asesinada y otras heridas en el asesinato del templo de Sikh California",
+      "titular": "Una persona asesinada y otras heridas en el templo de Sikh California",
       "titular_original": "One person killed and others injured in California Sikh temple shooting",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-29T00:34:30+00:00",
@@ -5214,7 +5214,7 @@
     {
       "id": "412d2382b08a7c2d",
       "medio_titular": "Law & Crime",
-      "titular": "'No expresó emoción': el padrastro de 19 años mató a una niña de 3 años en el día de Navidad, la oficina del sheriff dice",
+      "titular": "'No expresaba emoción': el padrastro de 19 años mató a una niña de 3 años en el día de Navidad, la oficina del sheriff dice",
       "titular_original": "'Did not express emotion': 19-year-old stepfather killed 3-year-old girl on Christmas Day, sheriff's office says",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-27T19:41:03+00:00",
@@ -5436,7 +5436,7 @@
     {
       "id": "e780277b7ec9ee87",
       "medio_titular": "The Guardian — World",
-      "titular": "Las autoridades de Colorado detienen a un hombre de 75 años más de 1970 por asesinato de adolescente",
+      "titular": "Las autoridades de Colorado detienen a un hombre de 75 años más de 1970 por asesinato de una adolescente",
       "titular_original": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-27T16:38:26+00:00",
@@ -5607,7 +5607,7 @@
     {
       "id": "c066ede1b95f8344",
       "medio_titular": "The Guardian — World",
-      "titular": "La policía de Oregon confirma que hay video de oficial disparando a la mujer muerta en el estacionamiento",
+      "titular": "La policía de Oregon confirma que hay video de oficial que dispara a la mujer muerta en el estacionamiento",
       "titular_original": "Oregon police confirm there is video of officer shooting woman dead in parking lot",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-27T14:30:26+00:00",
@@ -8750,7 +8750,7 @@
     {
       "id": "9b49a92300032dd7",
       "medio_titular": "ANSA — English",
-      "titular": "Hombre que mató a una hija de 22 años cerca de Pescara había matado a su esposa en Liguria",
+      "titular": "Hombre que mató a 22 hijas cerca de Pescara había matado a su esposa en Liguria",
       "titular_original": "Man who killed 22-yr-old daughter near Pescara had previously killed wife in Liguria",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-23T13:39:58+00:00",
@@ -13023,7 +13023,7 @@
     {
       "id": "da380ac11dbcde9a",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Thomas Massie en la ‘mafia’ de Trump, los archivos Epstein y el futuro del partido republicano",
+      "titular": "Thomas Massie en la ‘mafia’ de Trump, los archivos de Epstein y el futuro del partido republicano",
       "titular_original": "Thomas Massie on the Trump ‘mafia’, the Epstein files and the future of the Republican party",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-19T11:00:34+00:00",
@@ -13298,7 +13298,7 @@
     {
       "id": "f0c77a59520cdfed",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Deeply conservador Oklahoma se convierte en el primer estado en demandar a la administración Trump sobre archivos Epstein",
+      "titular": "Oklahoma profundamente conservadora se convierte en el primer estado en demandar a la administración Trump sobre archivos Epstein",
       "titular_original": "Deeply conservative Oklahoma becomes first state to sue Trump administration over Epstein files",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-19T02:25:50+00:00",
@@ -14660,32 +14660,6 @@
       ]
     },
     {
-      "id": "709f61d228021c87",
-      "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Los sobrevivientes de Epstein demandan a DOJ y Todd Blanche como ley se convierte en ley; Trump se duplica en decisión de veto – como sucedió",
-      "titular_original": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – as it happened",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-18T02:51:37+00:00",
-      "actualizado": "2026-12-18T02:51:37+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Actualidad criminal"
-      ],
-      "expedientes": [
-        "caso-epstein"
-      ],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — Caso Epstein",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-          "fecha": "2026-12-18T02:51:37+00:00"
-        }
-      ]
-    },
-    {
       "id": "8d491fe7c8a2807b",
       "medio_titular": "EL MUNDO — España",
       "titular": "Vuelco en el caso Álvaro por el testimonio de un testigo que habló con el detenido: \"Estuve con él esa noche y tuvimos problemas\"",
@@ -14960,7 +14934,7 @@
     {
       "id": "8e19f0754e75b94e",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Los archivos de Epstein muestran: el intento de Trump de bloquear la liberación desestimada – Los últimos",
+      "titular": "Los archivos de Epstein se muestran: el intento de Trump de bloquear la liberación descarrilada – Los últimos",
       "titular_original": "Epstein files showdown: Trump’s attempt to block release overruled – The Latest",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-17T18:22:22+00:00",
@@ -15715,7 +15689,7 @@
     {
       "id": "a9b15d22e4e44d70",
       "medio_titular": "The Guardian — World",
-      "titular": "Fiscales de la UE allanan Madrid HQ del partido Vox de extrema derecha en medio de investigación de fraude",
+      "titular": "Fiscales de la UE allanan el cuartel general del partido Vox de extrema derecha en medio de investigación de fraude",
       "titular_original": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-17T11:23:09+00:00",
@@ -16189,7 +16163,7 @@
     {
       "id": "b9ee7a2270d2e285",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "El presidente estadounidense Donald Trump veta Epstein",
+      "titular": "El presidente de EE.UU. Donald Trump veta Epstein",
       "titular_original": "US President Donald Trump vetoes Epstein files bill",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-17T07:06:00+00:00",
@@ -16439,7 +16413,7 @@
     {
       "id": "474430c754c500a3",
       "medio_titular": "The Guardian — UK",
-      "titular": "Bajar el bar para la indemnización de los condenados injustamente, dice la Comisión de Derecho",
+      "titular": "Bajar el bar para la indemnización de los condenados injustamente, dice la Comisión Jurídica",
       "titular_original": "Lower the bar for compensation for those wrongfully convicted, says Law Commission",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-17T00:01:58+00:00",
@@ -17358,7 +17332,7 @@
     {
       "id": "0c5d20830e5b2034",
       "medio_titular": "Forensic Focus",
-      "titular": "Forenses del vehículo: Cómo un IMEI del coche, Bluetooth y datos del GPS resuelven los crímenes",
+      "titular": "Forenses del vehículo: Cómo el IMEI de un coche, Bluetooth y datos del GPS resuelven los crímenes",
       "titular_original": "Vehicle Forensics: How a Car’s IMEI, Bluetooth and GPS Data Solve Crimes",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-16T14:35:27+00:00",
@@ -18674,105 +18648,6 @@
       ]
     },
     {
-      "id": "4bbdac9e405c6c56",
-      "medio_titular": "El Debate — Portada",
-      "titular": "El consejero de Agricultura pide «un control serio en fronteras» y parar la miel fraudulenta que condena a los apicultores españoles",
-      "titular_original": "El consejero de Agricultura pide «un control serio en fronteras» y parar la miel fraudulenta que condena a los apicultores españoles",
-      "metodo_titular": "original",
-      "fecha": "2026-12-15T13:09:56+00:00",
-      "actualizado": "2026-12-15T13:09:56+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/castilla-y-leon/20261215/consejero-agricultura-pide-control-serio-fronteras-parar-miel-fraudulenta-condena-apicultores-espanoles_491939.html",
-          "fecha": "2026-12-15T13:09:56+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4807d483736de501",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "La Fiscalía pide 56 años y medio de prisión y una multa de más de 15 millones para José Luis Moreno por delitos de estafa y falsedad documental",
-      "titular_original": "La Fiscalía pide 56 años y medio de prisión y una multa de más de 15 millones para José Luis Moreno por delitos de estafa y falsedad documental",
-      "metodo_titular": "original",
-      "fecha": "2026-12-15T12:52:34+00:00",
-      "actualizado": "2026-12-15T12:52:34+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/espana/2026/12/15/6b212ef7e4d4d8152b8b45ab.html",
-          "fecha": "2026-12-15T12:52:34+00:00"
-        }
-      ]
-    },
-    {
-      "id": "60c5985329492efc",
-      "medio_titular": "elDiario.es",
-      "titular": "Qué se sabe del ciberataque a Redsys: por qué no se comunicó antes, cómo saber si tu tarjeta está afectada y qué hacer",
-      "titular_original": "Qué se sabe del ciberataque a Redsys: por qué no se comunicó antes, cómo saber si tu tarjeta está afectada y qué hacer",
-      "metodo_titular": "original",
-      "fecha": "2026-12-15T12:46:45+00:00",
-      "actualizado": "2026-12-15T12:46:45+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/tecnologia/ciberataque-redsys-no-comunico-si-tarjeta-afectada_1_13737392.html",
-          "fecha": "2026-12-15T12:46:45+00:00"
-        }
-      ]
-    },
-    {
-      "id": "78aab3fefc5a6df9",
-      "medio_titular": "NPR — Noticias",
-      "titular": "G20 comienza con ausencias notables. Y, adolescente a ser acusado como adulto en Liang matando",
-      "titular_original": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-15T12:31:01+00:00",
-      "actualizado": "2026-12-15T12:31:01+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "NPR — Noticias",
-          "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
-          "fecha": "2026-12-15T12:31:01+00:00"
-        }
-      ]
-    },
-    {
       "id": "seleccion-20261215-helena-jubany-juicio",
       "medio_titular": "Europa Press — Catalunya",
       "titular": "El juicio por el asesinato de Helena Jubany está previsto del 20 de septiembre al 15 de octubre de 2027",
@@ -18806,153 +18681,6 @@
       ]
     },
     {
-      "id": "211b509c111b77d1",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "Detenidos un concejal del PP de Ribeira y el hijo de Laureano Oubiña en la operación contra el narcotraficante Sito Miñanco",
-      "titular_original": "Detenidos un concejal del PP de Ribeira y el hijo de Laureano Oubiña en la operación contra el narcotraficante Sito Miñanco",
-      "metodo_titular": "original",
-      "fecha": "2026-12-15T11:57:39+00:00",
-      "actualizado": "2026-12-15T11:57:39+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Narcotráfico",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/galicia/2026/12/15/6b210018fdddff73658b4585.html",
-          "fecha": "2026-12-15T11:57:39+00:00"
-        }
-      ]
-    },
-    {
-      "id": "81c85b902dabf70f",
-      "medio_titular": "20minutos",
-      "titular": "La Fiscalía pide 56 años y medio de cárcel para José Luis Moreno por usar su fama para \"generar confianza\" en los bancos y defraudar",
-      "titular_original": "La Fiscalía pide 56 años y medio de cárcel para José Luis Moreno por usar su fama para \"generar confianza\" en los bancos y defraudar",
-      "metodo_titular": "original",
-      "fecha": "2026-12-15T11:40:20+00:00",
-      "actualizado": "2026-12-15T11:40:20+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/gente/fiscalia-pide-para-jose-luis-moreno-56-anos-medio-carcel-por-usar-su-fama-para-generar-confianza-bancos-defraudar_7073681_0.html",
-          "fecha": "2026-12-15T11:40:20+00:00"
-        }
-      ]
-    },
-    {
-      "id": "fdd657138139181e",
-      "medio_titular": "20minutos",
-      "titular": "Otro ciberataque golpea al sistema de pagos y obliga a Indra a apagar su plataforma",
-      "titular_original": "Otro ciberataque golpea al sistema de pagos y obliga a Indra a apagar su plataforma",
-      "metodo_titular": "original",
-      "fecha": "2026-12-15T11:37:33+00:00",
-      "actualizado": "2026-12-15T11:37:33+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/tecnologia/ciberseguridad/otro-ciberataque-golpea-sistema-pagos-espanol-tras-redsys-obliga-indra-desconectar-plataforma_7073680_0.html",
-          "fecha": "2026-12-15T11:37:33+00:00"
-        }
-      ]
-    },
-    {
-      "id": "58bb3baa033824c4",
-      "medio_titular": "BBC News — World",
-      "titular": "La primera corte de Sudáfrica rechaza la ley de violación en sentencia histórica sobre consentimiento",
-      "titular_original": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-15T11:32:52+00:00",
-      "actualizado": "2026-12-15T11:32:52+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Agresiones sexuales",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-          "fecha": "2026-12-15T11:32:52+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4c27ddc09e8fdc1a",
-      "medio_titular": "elDiario.es",
-      "titular": "Rueda elude las preguntas en el Parlamento sobre la detención por narcotráfico de un concejal del PP en Ribeira",
-      "titular_original": "Rueda elude las preguntas en el Parlamento sobre la detención por narcotráfico de un concejal del PP en Ribeira",
-      "metodo_titular": "original",
-      "fecha": "2026-12-15T11:26:08+00:00",
-      "actualizado": "2026-12-15T11:26:08+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Narcotráfico"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/galicia/rueda-elude-preguntas-parlamento-detencion-narcotrafico-concejal-pp-ribeira_1_13737372.html",
-          "fecha": "2026-12-15T11:26:08+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6b275a15e7eddc37",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "El concejal del PSOE detenido por el 'Caso Forestalia' se niega a entregar su acta en el Ayuntamiento de Zaragoza y se quedará como edil no adscrito",
-      "titular_original": "El concejal del PSOE detenido por el 'Caso Forestalia' se niega a entregar su acta en el Ayuntamiento de Zaragoza y se quedará como edil no adscrito",
-      "metodo_titular": "original",
-      "fecha": "2026-12-15T11:13:59+00:00",
-      "actualizado": "2026-12-15T11:13:59+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/aragon/2026/12/15/6b21166ae9cf4ad0218b4583.html",
-          "fecha": "2026-12-15T11:13:59+00:00"
-        }
-      ]
-    },
-    {
       "id": "0915073092a2d841",
       "medio_titular": "Forensic Focus",
       "titular": "¿Es este video auténtico? Una aplicación práctica de las tecnologías forenses de vídeo",
@@ -18973,180 +18701,6 @@
           "medio": "Forensic Focus",
           "url": "https://www.forensicfocus.com/articles/is-this-video-authentic-a-practical-application-of-video-forensic-technologies",
           "fecha": "2026-12-15T11:10:20+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a511fcf4984a0ec8",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Otro ciberataque obliga a Indra a desconectar su plataforma de pagos tras el caso Redsys",
-      "titular_original": "Otro ciberataque obliga a Indra a desconectar su plataforma de pagos tras el caso Redsys",
-      "metodo_titular": "original",
-      "fecha": "2026-12-15T11:08:09+00:00",
-      "actualizado": "2026-12-15T11:24:45+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/economia/20261215/ciberataque-indra-afecta-plataforma-pagos_491878.html",
-          "fecha": "2026-12-15T11:24:45+00:00"
-        },
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/tecnologia/ciberataque-obliga-indra-desconectar-plataforma-pagos-caso-redsys_1_13737226.html",
-          "fecha": "2026-12-15T11:08:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9f11d4b08e4bfbf1",
-      "medio_titular": "elDiario.es",
-      "titular": "El PP suspende de militancia y amenaza con la expulsión al concejal detenido en la misma operación que Sito Miñanco",
-      "titular_original": "El PP suspende de militancia y amenaza con la expulsión al concejal detenido en la misma operación que Sito Miñanco",
-      "metodo_titular": "original",
-      "fecha": "2026-12-15T11:03:54+00:00",
-      "actualizado": "2026-12-15T11:03:54+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/galicia/pp-suspende-militancia-amenaza-expulsion-concejal-detenido-operacion-sito-minanco_1_13737167.html",
-          "fecha": "2026-12-15T11:03:54+00:00"
-        }
-      ]
-    },
-    {
-      "id": "453e521b1e52beb2",
-      "medio_titular": "elDiario.es",
-      "titular": "El exalcalde de Fontanar inhabilitado por malversación es ahora archivero en otro pueblo: “Tiene derecho a la reinserción”",
-      "titular_original": "El exalcalde de Fontanar inhabilitado por malversación es ahora archivero en otro pueblo: “Tiene derecho a la reinserción”",
-      "metodo_titular": "original",
-      "fecha": "2026-12-15T11:02:59+00:00",
-      "actualizado": "2026-12-15T11:02:59+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Corrupción"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/castilla-la-mancha/provincias/guadalajara/exalcalde-fontanar-inhabilitado-malversacion-ahora-archivero-pueblo-derecho-reinsercion_1_13737186.html",
-          "fecha": "2026-12-15T11:02:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6c8edb31daa7b19f",
-      "medio_titular": "El Debate — Portada",
-      "titular": "El PP suspende de militancia al concejal detenido en una operación contra el narcotráfico y será cesado de sus cargos",
-      "titular_original": "El PP suspende de militancia al concejal detenido en una operación contra el narcotráfico y será cesado de sus cargos",
-      "metodo_titular": "original",
-      "fecha": "2026-12-15T11:00:46+00:00",
-      "actualizado": "2026-12-15T11:00:46+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Narcotráfico",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/espana/galicia/20261215/pp-suspende-militancia-concejal-detenido-operacion-contra-narcotrafico-sera-cesado-cargos_491865.html",
-          "fecha": "2026-12-15T11:00:46+00:00"
-        }
-      ]
-    },
-    {
-      "id": "f954fb2cd2b874d2",
-      "medio_titular": "20minutos",
-      "titular": "Los niños con cáncer siguen siendo 'huérfanos terapéuticos' ante los ensayos: \"Curamos a 84 de cada 100 niños, pero no son suficientes\"",
-      "titular_original": "Los niños con cáncer siguen siendo 'huérfanos terapéuticos' ante los ensayos: \"Curamos a 84 de cada 100 niños, pero no son suficientes\"",
-      "metodo_titular": "original",
-      "fecha": "2026-12-15T10:49:54+00:00",
-      "actualizado": "2026-12-15T10:49:54+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Agresiones sexuales"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "20minutos",
-          "url": "https://www.20minutos.es/salud/ninos-cancer-huerfanos-terapeuticos-ensayos-clinicos_7073628_0.html",
-          "fecha": "2026-12-15T10:49:54+00:00"
-        }
-      ]
-    },
-    {
-      "id": "433747ad62bcaa07",
-      "medio_titular": "El Debate — Portada",
-      "titular": "Qué hacer si me he visto afectado por el ciberataque masivo a tarjetas de crédito",
-      "titular_original": "Qué hacer si me he visto afectado por el ciberataque masivo a tarjetas de crédito",
-      "metodo_titular": "original",
-      "fecha": "2026-12-15T10:26:29+00:00",
-      "actualizado": "2026-12-15T10:26:29+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "El Debate — Portada",
-          "url": "https://www.eldebate.com/economia/20261215/hacer-me-he-visto-afectado-ciberataque-masivo-tarjetas-credito_491769.html",
-          "fecha": "2026-12-15T10:26:29+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2c61786d0769630b",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "Detienen a un hombre por la muerte del joven Álvaro Pérez, encontrado en enero en una finca de Ciudad Rodrigo (Salamanca)",
-      "titular_original": "Detienen a un hombre por la muerte del joven Álvaro Pérez, encontrado en enero en una finca de Ciudad Rodrigo (Salamanca)",
-      "metodo_titular": "original",
-      "fecha": "2026-12-15T09:24:16+00:00",
-      "actualizado": "2026-12-15T09:24:16+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/espana/2026/12/15/6b210677e9cf4a1a7a8b4586.html",
-          "fecha": "2026-12-15T09:24:16+00:00"
         }
       ]
     },
@@ -19621,7 +19175,7 @@
     {
       "id": "2ac12b1ad8c84154",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Jimmy Kimmel en nuevos archivos de Epstein actúan: \"El DoJ trata estos como tarjetas de Navidad de un compañero de trabajo\"",
+      "titular": "Jimmy Kimmel en los nuevos archivos de Epstein actúan: ‘El DoJ trata estos como tarjetas de Navidad de un compañero de trabajo’",
       "titular_original": "Jimmy Kimmel on new Epstein files act: ‘The DoJ treats these like Christmas cards from a co-worker’",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-03T15:45:21+00:00",
@@ -19673,7 +19227,7 @@
     {
       "id": "869fdffac7796cbf",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "Congreso de EE.UU. busca más liberación de archivos Epstein",
+      "titular": "Congreso de EE.UU. busca más liberación de archivos de Epstein",
       "titular_original": "US Congress seeks further 'Epstein files' release",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-02T19:43:00+00:00",

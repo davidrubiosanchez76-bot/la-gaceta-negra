@@ -1,7 +1,371 @@
 {
   "mes": "2027-01",
-  "total": 30,
+  "total": 47,
   "noticias": [
+    {
+      "id": "66ac877775577a81",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Marina golpea al Cártel de Zicuirán en Michoacán: abaten a jefe de sicarios de “El Migueladas” en La Huacana",
+      "titular_original": "Marina golpea al Cártel de Zicuirán en Michoacán: abaten a jefe de sicarios de “El Migueladas” en La Huacana",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T14:33:51+00:00",
+      "actualizado": "2027-01-02T14:33:51+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Crimen organizado"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2027/01/02/marina-golpea-al-cartel-de-zicuiran-en-michoacan-abaten-a-jefe-de-sicarios-de-el-migueladas-en-la-huacana",
+          "fecha": "2027-01-02T14:33:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3b40723d6be4016f",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Fue detenido el manifestante que  arrojó pintura roja sobre ‘La noche estrellada’ de van Gogh en el MoMA de Nueva York",
+      "titular_original": "Fue detenido el manifestante que  arrojó pintura roja sobre ‘La noche estrellada’ de van Gogh en el MoMA de Nueva York",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T14:32:57+00:00",
+      "actualizado": "2027-01-02T14:32:57+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/cultura/2027/01/02/fue-detenido-el-manifestante-que-arrojo-pintura-roja-sobre-la-noche-estrellada-de-van-gogh-en-el-moma-de-nueva-york",
+          "fecha": "2027-01-02T14:32:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6722594321f7c086",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Costa Rica supera promedio internacional al vincular la lucha anticorrupción en su estrategia contra el crimen organizado",
+      "titular_original": "Costa Rica supera promedio internacional al vincular la lucha anticorrupción en su estrategia contra el crimen organizado",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T14:21:34+00:00",
+      "actualizado": "2027-01-02T14:21:34+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "COSTA RICA",
+      "temas": [
+        "Crimen organizado",
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/costa-rica/2027/01/02/costa-rica-supera-promedio-internacional-al-vincular-la-lucha-anticorrupcion-en-su-estrategia-contra-el-crimen-organizado",
+          "fecha": "2027-01-02T14:21:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2e15873c1aba67bb",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Siete detenidos en R.Unido por el robo de 52 perros criados para la investigación médica",
+      "titular_original": "Siete detenidos en R.Unido por el robo de 52 perros criados para la investigación médica",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T14:01:58+00:00",
+      "actualizado": "2027-01-02T14:01:58+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Robos y atracos",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2027/01/02/siete-detenidos-en-runido-por-el-robo-de-52-perros-criados-para-la-investigacion-medica",
+          "fecha": "2027-01-02T14:01:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "56d59a7d913f9bca",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Fingió estar a punto de morir para escapar de una golpiza, extorsión y secuestro tras una cita por app en el Seminole Hard Rock de Florida",
+      "titular_original": "Fingió estar a punto de morir para escapar de una golpiza, extorsión y secuestro tras una cita por app en el Seminole Hard Rock de Florida",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T14:01:44+00:00",
+      "actualizado": "2027-01-02T14:01:44+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/estados-unidos/2027/01/02/fingio-estar-a-punto-de-morir-para-escapar-de-una-golpiza-extorsion-y-secuestro-tras-una-cita-por-app-en-el-seminole-hard-rock-de-florida",
+          "fecha": "2027-01-02T14:01:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "718fa83626c7f7ac",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Una investigación por narcotráfico destapa una nueva trama de falsificación de títulos de estibadores y deja 31 detenidos en Algeciras",
+      "titular_original": "Una investigación por narcotráfico destapa una nueva trama de falsificación de títulos de estibadores y deja 31 detenidos en Algeciras",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T13:45:44+00:00",
+      "actualizado": "2027-01-02T13:45:44+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Narcotráfico",
+        "Estafas y fraudes",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/espana/2027/01/02/una-investigacion-por-narcotrafico-destapa-una-nueva-trama-de-falsificacion-de-titulos-de-estibadores-y-deja-31-detenidos-en-algeciras",
+          "fecha": "2027-01-02T13:45:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ae4657607d8759ae",
+      "medio_titular": "20minutos",
+      "titular": "Dos detenidos por cometer cinco delitos en Madrid y Toledo con el \"método de la siembra\"",
+      "titular_original": "Dos detenidos por cometer cinco delitos en Madrid y Toledo con el \"método de la siembra\"",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T12:35:56+00:00",
+      "actualizado": "2027-01-02T12:35:56+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/madrid/dos-detenidos-por-cometer-cinco-delitos-madrid-toledo-con-metodo-siembra_7079764_0.html",
+          "fecha": "2027-01-02T12:35:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1714d4e9ca224818",
+      "medio_titular": "20minutos",
+      "titular": "Detenidas dos mujeres por intentar introducir droga en la prisión de Sevilla I",
+      "titular_original": "Detenidas dos mujeres por intentar introducir droga en la prisión de Sevilla I",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T12:27:33+00:00",
+      "actualizado": "2027-01-02T12:27:33+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/sevilla/detenidas-dos-mujeres-por-intentar-introducir-droga-prision-sevilla-i_7079760_0.html",
+          "fecha": "2027-01-02T12:27:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f36a1c1578302103",
+      "medio_titular": "Europa Press — España",
+      "titular": "Frente Amplio pide a Feijóo y Abascal defender la legalidad ante la \"guerra ilegal\" de los \"criminales\" Trump y Eisenkot",
+      "titular_original": "Frente Amplio pide a Feijóo y Abascal defender la legalidad ante la \"guerra ilegal\" de los \"criminales\" Trump y Eisenkot",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T10:40:44+00:00",
+      "actualizado": "2027-01-02T10:40:44+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — España",
+          "url": "https://www.europapress.es/nacional/noticia-frente-amplio-pide-feijoo-abascal-defender-legalidad-guerra-ilegal-criminales-trump-eisenkot-20270102114044.html",
+          "fecha": "2027-01-02T10:40:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "092824cb7a402547",
+      "medio_titular": "20minutos",
+      "titular": "Detenidas 31 personas que falsificaron títulos para trabajar en el puerto de Algeciras",
+      "titular_original": "Detenidas 31 personas que falsificaron títulos para trabajar en el puerto de Algeciras",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T10:38:48+00:00",
+      "actualizado": "2027-01-02T10:38:48+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/cadiz/detenidas-31-personas-que-falsificaron-titulos-para-trabajar-puerto-algeciras_7079746_0.html",
+          "fecha": "2027-01-02T10:38:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e073fe851f0c04d5",
+      "medio_titular": "El Debate — Portada",
+      "titular": "La Casa Blanca desclasifica documentos donde se afirma que Irán preparaba asesinar a Donald Trump y a su familia",
+      "titular_original": "La Casa Blanca desclasifica documentos donde se afirma que Irán preparaba asesinar a Donald Trump y a su familia",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T08:42:42+00:00",
+      "actualizado": "2027-01-02T08:42:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/internacional/20270102/casa-blanca-desclasifica-documentos-donde-afirma-iran-preparaba-asesinar-donal-trump-familia_497299.html",
+          "fecha": "2027-01-02T08:42:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "894d17ca1e1bbab9",
+      "medio_titular": "20minutos",
+      "titular": "La UE empieza 2027 con la amenaza de Putin más viva que nunca: misiles, ciberataques, sin paz en Ucrania... y con miedo a las urnas",
+      "titular_original": "La UE empieza 2027 con la amenaza de Putin más viva que nunca: misiles, ciberataques, sin paz en Ucrania... y con miedo a las urnas",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T07:14:41+00:00",
+      "actualizado": "2027-01-02T07:14:41+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/internacional/ue-empieza-2027-con-amenaza-putin-mas-viva-que-nunca-misiles-ciberataques-sin-paz-ucrania-con-miedo-las-urnas_7078191_0.html",
+          "fecha": "2027-01-02T07:14:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": "96a9f6babc9972e5",
+      "medio_titular": "elDiario.es",
+      "titular": "Última hora del ataque a Irán, en directo | El ataque de EEUU e Israel para asesinar al líder supremo iraní desata una escalada en Oriente Próximo",
+      "titular_original": "Última hora del ataque a Irán, en directo | El ataque de EEUU e Israel para asesinar al líder supremo iraní desata una escalada en Oriente Próximo",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T06:49:53+00:00",
+      "actualizado": "2027-01-02T06:49:53+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/internacional/ultima-hora-ataque-eeuu-e-israel-iran-directo_133_13769820.html",
+          "fecha": "2027-01-02T06:49:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "627830e54b2db784",
+      "medio_titular": "El Debate — Portada",
+      "titular": "La estafa de las buenas intenciones",
+      "titular_original": "La estafa de las buenas intenciones",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T03:30:00+00:00",
+      "actualizado": "2027-01-02T03:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/cultura/20270102/estafa-buenas-intenciones_496951.html",
+          "fecha": "2027-01-02T03:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "318c481ca5812eda",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Los cinco informes de la UCO que han marcado un punto de inflexión contra la corrupción socialista",
+      "titular_original": "Los cinco informes de la UCO que han marcado un punto de inflexión contra la corrupción socialista",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T03:30:00+00:00",
+      "actualizado": "2027-01-02T03:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/20270102/cinco-informes-uco-han-marcado-punto-inflexion-contra-corrupcion-socialista_496846.html",
+          "fecha": "2027-01-02T03:30:00+00:00"
+        }
+      ]
+    },
     {
       "id": "a570fc5368534adc",
       "medio_titular": "Infobae — RSS",
@@ -119,6 +483,55 @@
           "medio": "The Guardian — World",
           "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
           "fecha": "2027-01-01T21:54:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "67826bd031465b19",
+      "medio_titular": "elDiario.es",
+      "titular": "Antifraude multa con 300.000 euros a la empresa pública de Almussafes que represalió a la trabajadora que denunció al alcalde por acoso",
+      "titular_original": "Antifraude multa con 300.000 euros a la empresa pública de Almussafes que represalió a la trabajadora que denunció al alcalde por acoso",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T20:54:39+00:00",
+      "actualizado": "2027-01-01T20:54:39+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/comunitat-valenciana/antifraude-multa-300-000-euros-empresa-publica-almussafes-represalio-trabajadora-denuncio-alcalde-acoso_1_13768047.html",
+          "fecha": "2027-01-01T20:54:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5d40435f699e06a2",
+      "medio_titular": "elDiario.es",
+      "titular": "El 'annus horribilis' de Tubos Reunidos: la histórica empresa vasca se hunde por la deuda y una investigación de corrupción",
+      "titular_original": "El 'annus horribilis' de Tubos Reunidos: la histórica empresa vasca se hunde por la deuda y una investigación de corrupción",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T20:45:57+00:00",
+      "actualizado": "2027-01-01T20:45:57+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/euskadi/annus-horribilis-tubos-reunidos-historica-empresa-vasca-hunde-deuda-investigacion-corrupcion_1_13768146.html",
+          "fecha": "2027-01-01T20:45:57+00:00"
         }
       ]
     },
@@ -463,7 +876,7 @@
     {
       "id": "c69f6d9264551b0b",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "La familia muerta mientras los ataques israelíes contra Gaza continúan",
+      "titular": "La familia muerta a medida que continúan los ataques israelíes contra Gaza",
       "titular_original": "Family killed as Israeli strikes on Gaza continue",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2027-01-01T12:49:00+00:00",
@@ -610,7 +1023,7 @@
     {
       "id": "66a9fece800c8821",
       "medio_titular": "The Guardian — World",
-      "titular": "Madre de niña asesinada en la huelga de Melbourne jetski pide una mayor regulación de la artesanía del agua",
+      "titular": "Madre de niña asesinada en la huelga de Melbourne jetski pide una mayor regulación de la artesanía de agua",
       "titular_original": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2027-01-01T05:27:42+00:00",
@@ -643,8 +1056,8 @@
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
-        "Agresiones sexuales",
-        "Violencia en la pareja"
+        "Violencia en la pareja",
+        "Agresiones sexuales"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],

@@ -1,18 +1,187 @@
 {
-  "actualizado": "2027-01-02T00:47:50+00:00",
-  "total": 501,
+  "actualizado": "2027-01-02T14:37:16+00:00",
+  "total": 508,
   "noticias": [
     {
-      "id": "a570fc5368534adc",
+      "id": "66ac877775577a81",
       "medio_titular": "Infobae — RSS",
-      "titular": "México cierra 2026 con 47 homicidios dolosos en el último día del año: el total anual llega a más de 16 mil víctimas",
-      "titular_original": "México cierra 2026 con 47 homicidios dolosos en el último día del año: el total anual llega a más de 16 mil víctimas",
+      "titular": "Marina golpea al Cártel de Zicuirán en Michoacán: abaten a jefe de sicarios de “El Migueladas” en La Huacana",
+      "titular_original": "Marina golpea al Cártel de Zicuirán en Michoacán: abaten a jefe de sicarios de “El Migueladas” en La Huacana",
       "metodo_titular": "original",
-      "fecha": "2027-01-02T00:37:26+00:00",
-      "actualizado": "2027-01-02T00:37:26+00:00",
+      "fecha": "2027-01-02T14:33:51+00:00",
+      "actualizado": "2027-01-02T14:33:51+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
-      "pais": "MÉXICO",
+      "pais": null,
+      "temas": [
+        "Crimen organizado"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2027/01/02/marina-golpea-al-cartel-de-zicuiran-en-michoacan-abaten-a-jefe-de-sicarios-de-el-migueladas-en-la-huacana",
+          "fecha": "2027-01-02T14:33:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3b40723d6be4016f",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Fue detenido el manifestante que  arrojó pintura roja sobre ‘La noche estrellada’ de van Gogh en el MoMA de Nueva York",
+      "titular_original": "Fue detenido el manifestante que  arrojó pintura roja sobre ‘La noche estrellada’ de van Gogh en el MoMA de Nueva York",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T14:32:57+00:00",
+      "actualizado": "2027-01-02T14:32:57+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/cultura/2027/01/02/fue-detenido-el-manifestante-que-arrojo-pintura-roja-sobre-la-noche-estrellada-de-van-gogh-en-el-moma-de-nueva-york",
+          "fecha": "2027-01-02T14:32:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6722594321f7c086",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Costa Rica supera promedio internacional al vincular la lucha anticorrupción en su estrategia contra el crimen organizado",
+      "titular_original": "Costa Rica supera promedio internacional al vincular la lucha anticorrupción en su estrategia contra el crimen organizado",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T14:21:34+00:00",
+      "actualizado": "2027-01-02T14:21:34+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "COSTA RICA",
+      "temas": [
+        "Crimen organizado",
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/costa-rica/2027/01/02/costa-rica-supera-promedio-internacional-al-vincular-la-lucha-anticorrupcion-en-su-estrategia-contra-el-crimen-organizado",
+          "fecha": "2027-01-02T14:21:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ae4657607d8759ae",
+      "medio_titular": "20minutos",
+      "titular": "Dos detenidos por cometer cinco delitos en Madrid y Toledo con el \"método de la siembra\"",
+      "titular_original": "Dos detenidos por cometer cinco delitos en Madrid y Toledo con el \"método de la siembra\"",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T12:35:56+00:00",
+      "actualizado": "2027-01-02T12:35:56+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/madrid/dos-detenidos-por-cometer-cinco-delitos-madrid-toledo-con-metodo-siembra_7079764_0.html",
+          "fecha": "2027-01-02T12:35:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1714d4e9ca224818",
+      "medio_titular": "20minutos",
+      "titular": "Detenidas dos mujeres por intentar introducir droga en la prisión de Sevilla I",
+      "titular_original": "Detenidas dos mujeres por intentar introducir droga en la prisión de Sevilla I",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T12:27:33+00:00",
+      "actualizado": "2027-01-02T12:27:33+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": "ESPAÑA",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/sevilla/detenidas-dos-mujeres-por-intentar-introducir-droga-prision-sevilla-i_7079760_0.html",
+          "fecha": "2027-01-02T12:27:33+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f36a1c1578302103",
+      "medio_titular": "Europa Press — España",
+      "titular": "Frente Amplio pide a Feijóo y Abascal defender la legalidad ante la \"guerra ilegal\" de los \"criminales\" Trump y Eisenkot",
+      "titular_original": "Frente Amplio pide a Feijóo y Abascal defender la legalidad ante la \"guerra ilegal\" de los \"criminales\" Trump y Eisenkot",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T10:40:44+00:00",
+      "actualizado": "2027-01-02T10:40:44+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESPAÑA",
+      "pais": null,
+      "temas": [
+        "Actualidad criminal"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — España",
+          "url": "https://www.europapress.es/nacional/noticia-frente-amplio-pide-feijoo-abascal-defender-legalidad-guerra-ilegal-criminales-trump-eisenkot-20270102114044.html",
+          "fecha": "2027-01-02T10:40:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "092824cb7a402547",
+      "medio_titular": "20minutos",
+      "titular": "Detenidas 31 personas que falsificaron títulos para trabajar en el puerto de Algeciras",
+      "titular_original": "Detenidas 31 personas que falsificaron títulos para trabajar en el puerto de Algeciras",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T10:38:48+00:00",
+      "actualizado": "2027-01-02T10:38:48+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/andalucia/cadiz/detenidas-31-personas-que-falsificaron-titulos-para-trabajar-puerto-algeciras_7079746_0.html",
+          "fecha": "2027-01-02T10:38:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e073fe851f0c04d5",
+      "medio_titular": "El Debate — Portada",
+      "titular": "La Casa Blanca desclasifica documentos donde se afirma que Irán preparaba asesinar a Donald Trump y a su familia",
+      "titular_original": "La Casa Blanca desclasifica documentos donde se afirma que Irán preparaba asesinar a Donald Trump y a su familia",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T08:42:42+00:00",
+      "actualizado": "2027-01-02T08:42:42+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
       "temas": [
         "Homicidios y asesinatos"
       ],
@@ -20,9 +189,298 @@
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/mexico/2027/01/02/mexico-cierra-2026-con-47-homicidios-dolosos-en-el-ultimo-dia-del-ano-el-total-anual-llega-a-mas-de-16-mil-victimas",
-          "fecha": "2027-01-02T00:37:26+00:00"
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/internacional/20270102/casa-blanca-desclasifica-documentos-donde-afirma-iran-preparaba-asesinar-donal-trump-familia_497299.html",
+          "fecha": "2027-01-02T08:42:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "96a9f6babc9972e5",
+      "medio_titular": "elDiario.es",
+      "titular": "Última hora del ataque a Irán, en directo | El ataque de EEUU e Israel para asesinar al líder supremo iraní desata una escalada en Oriente Próximo",
+      "titular_original": "Última hora del ataque a Irán, en directo | El ataque de EEUU e Israel para asesinar al líder supremo iraní desata una escalada en Oriente Próximo",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T06:49:53+00:00",
+      "actualizado": "2027-01-02T06:49:53+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": "ESTADOS UNIDOS",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/internacional/ultima-hora-ataque-eeuu-e-israel-iran-directo_133_13769820.html",
+          "fecha": "2027-01-02T06:49:53+00:00"
+        }
+      ]
+    },
+    {
+      "id": "627830e54b2db784",
+      "medio_titular": "El Debate — Portada",
+      "titular": "La estafa de las buenas intenciones",
+      "titular_original": "La estafa de las buenas intenciones",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T03:30:00+00:00",
+      "actualizado": "2027-01-02T03:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/cultura/20270102/estafa-buenas-intenciones_496951.html",
+          "fecha": "2027-01-02T03:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "318c481ca5812eda",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Los cinco informes de la UCO que han marcado un punto de inflexión contra la corrupción socialista",
+      "titular_original": "Los cinco informes de la UCO que han marcado un punto de inflexión contra la corrupción socialista",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T03:30:00+00:00",
+      "actualizado": "2027-01-02T03:30:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/20270102/cinco-informes-uco-han-marcado-punto-inflexion-contra-corrupcion-socialista_496846.html",
+          "fecha": "2027-01-02T03:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c44d3aebddb45e4f",
+      "medio_titular": "The Guardian — World",
+      "titular": "\"Making a Murderer\" la sentencia de vida de Brendan Dassey conmutada por el gobernador de Wisconsin",
+      "titular_original": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2027-01-01T21:54:17+00:00",
+      "actualizado": "2027-01-01T21:54:17+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+          "fecha": "2027-01-01T21:54:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "67826bd031465b19",
+      "medio_titular": "elDiario.es",
+      "titular": "Antifraude multa con 300.000 euros a la empresa pública de Almussafes que represalió a la trabajadora que denunció al alcalde por acoso",
+      "titular_original": "Antifraude multa con 300.000 euros a la empresa pública de Almussafes que represalió a la trabajadora que denunció al alcalde por acoso",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T20:54:39+00:00",
+      "actualizado": "2027-01-01T20:54:39+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Estafas y fraudes"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/comunitat-valenciana/antifraude-multa-300-000-euros-empresa-publica-almussafes-represalio-trabajadora-denuncio-alcalde-acoso_1_13768047.html",
+          "fecha": "2027-01-01T20:54:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5d40435f699e06a2",
+      "medio_titular": "elDiario.es",
+      "titular": "El 'annus horribilis' de Tubos Reunidos: la histórica empresa vasca se hunde por la deuda y una investigación de corrupción",
+      "titular_original": "El 'annus horribilis' de Tubos Reunidos: la histórica empresa vasca se hunde por la deuda y una investigación de corrupción",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T20:45:57+00:00",
+      "actualizado": "2027-01-01T20:45:57+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Corrupción",
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "elDiario.es",
+          "url": "https://www.eldiario.es/euskadi/annus-horribilis-tubos-reunidos-historica-empresa-vasca-hunde-deuda-investigacion-corrupcion_1_13768146.html",
+          "fecha": "2027-01-01T20:45:57+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ed33db845db335b0",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "Asesinato de niñas romaníes de 9 años Hungría",
+      "titular_original": "Murder of 9-year-old Roma girl shocks Hungary",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2027-01-01T20:03:00+00:00",
+      "actualizado": "2027-01-01T20:03:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "ITALIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2027-01-01T20:03:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2fb418a9c095b10b",
+      "medio_titular": "Meduza — English",
+      "titular": "El ejército estadounidense no ha registrado huelgas de largo alcance durante Rusia y la tregua del Año Nuevo de Ucrania, pero Kyiv dice que los ataques rusos han matado a seis civiles",
+      "titular_original": "The U.S. military has recorded no long-range strikes during Russia and Ukraine’s New Year’s truce, but Kyiv says Russian attacks have still killed six civilians",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2027-01-01T16:07:02+00:00",
+      "actualizado": "2027-01-01T16:07:02+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians",
+          "fecha": "2027-01-01T16:07:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4b4b76b186790ed8",
+      "medio_titular": "The Guardian — World",
+      "titular": "Rusia violó el nuevo año de cesación del fuego matando a seis personas, dice Ucrania",
+      "titular_original": "Russia violated new year ceasefire killing six people, says Ukraine",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2027-01-01T13:26:36+00:00",
+      "actualizado": "2027-01-01T13:26:36+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+          "fecha": "2027-01-01T13:26:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c69f6d9264551b0b",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "La familia muerta a medida que continúan los ataques israelíes contra Gaza",
+      "titular_original": "Family killed as Israeli strikes on Gaza continue",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2027-01-01T12:49:00+00:00",
+      "actualizado": "2027-01-01T12:49:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2027-01-01T12:49:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "578fa46a2abdeb0a",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "Irán reitera su apoyo a Cuba frente a la presión y el \"terrorismo\" de EEUU en el 'Día de la Liberación'",
+      "titular_original": "Irán reitera su apoyo a Cuba frente a la presión y el \"terrorismo\" de EEUU en el 'Día de la Liberación'",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T11:53:20+00:00",
+      "actualizado": "2027-01-01T11:53:20+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "ESTADOS UNIDOS",
+      "pais": null,
+      "temas": [
+        "Terrorismo y extremismo"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-iran-reitera-apoyo-cuba-frente-presion-terrorismo-eeuu-dia-liberacion-20270101125320.html",
+          "fecha": "2027-01-01T11:53:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2e0d3c3ec1bfb09b",
+      "medio_titular": "Europa Press — Internacional",
+      "titular": "ACNUR alerta de 4.400 migrantes muertos o desaparecidos en el mar en 2026 pese al descenso de llegadas",
+      "titular_original": "ACNUR alerta de 4.400 migrantes muertos o desaparecidos en el mar en 2026 pese al descenso de llegadas",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T11:19:08+00:00",
+      "actualizado": "2027-01-01T11:19:08+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Europa Press — Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-acnur-alerta-4400-migrantes-muertos-desaparecidos-mar-2026-pese-descenso-llegadas-20270101121908.html",
+          "fecha": "2027-01-01T11:19:08+00:00"
         }
       ]
     },
@@ -75,50 +533,26 @@
       ]
     },
     {
-      "id": "c44d3aebddb45e4f",
-      "medio_titular": "The Guardian — World",
-      "titular": "\"Making a Murderer\" la sentencia de vida de Brendan Dassey conmutada por el gobernador de Wisconsin",
-      "titular_original": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2027-01-01T21:54:17+00:00",
-      "actualizado": "2027-01-01T21:54:17+00:00",
+      "id": "7a774fdec5aa9f95",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Detienen en México a ocho presuntos integrantes de facciones del Cartel de Sinaloa",
+      "titular_original": "Detienen en México a ocho presuntos integrantes de facciones del Cartel de Sinaloa",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T23:00:17+00:00",
+      "actualizado": "2027-01-01T23:00:17+00:00",
       "categoria": "TRUE CRIME",
       "region": "MUNDO",
-      "pais": null,
+      "pais": "MÉXICO",
       "temas": [
-        "Homicidios y asesinatos"
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
       "fuentes": [
         {
-          "medio": "The Guardian — World",
-          "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
-          "fecha": "2027-01-01T21:54:17+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ed33db845db335b0",
-      "medio_titular": "Deutsche Welle — English",
-      "titular": "Asesinato de niñas romaníes de 9 años Hungría",
-      "titular_original": "Murder of 9-year-old Roma girl shocks Hungary",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2027-01-01T20:03:00+00:00",
-      "actualizado": "2027-01-01T20:03:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "ITALIA",
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Deutsche Welle — English",
-          "url": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-all-1573-rdf",
-          "fecha": "2027-01-01T20:03:00+00:00"
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2027/01/01/detienen-en-mexico-a-ocho-presuntos-integrantes-de-facciones-del-cartel-de-sinaloa",
+          "fecha": "2027-01-01T23:00:17+00:00"
         }
       ]
     },
@@ -143,30 +577,6 @@
           "medio": "20minutos",
           "url": "https://www.20minutos.es/tecnologia/michelin-victima-un-ciberataque-que-puede-afectar-sus-servicios_7079681_0.html",
           "fecha": "2027-01-01T18:06:23+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2fb418a9c095b10b",
-      "medio_titular": "Meduza — English",
-      "titular": "El ejército estadounidense no ha registrado huelgas de largo alcance durante Rusia y la tregua del Año Nuevo de Ucrania, pero Kyiv dice que los ataques rusos han matado a seis civiles",
-      "titular_original": "The U.S. military has recorded no long-range strikes during Russia and Ukraine’s New Year’s truce, but Kyiv says Russian attacks have still killed six civilians",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2027-01-01T16:07:02+00:00",
-      "actualizado": "2027-01-01T16:07:02+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "RUSIA",
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Meduza — English",
-          "url": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians",
-          "fecha": "2027-01-01T16:07:02+00:00"
         }
       ]
     },
@@ -293,102 +703,6 @@
       ]
     },
     {
-      "id": "4b4b76b186790ed8",
-      "medio_titular": "The Guardian — World",
-      "titular": "Rusia violó el nuevo año de cesación del fuego matando a seis personas, dice Ucrania",
-      "titular_original": "Russia violated new year ceasefire killing six people, says Ukraine",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2027-01-01T13:26:36+00:00",
-      "actualizado": "2027-01-01T13:26:36+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": "RUSIA",
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "The Guardian — World",
-          "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
-          "fecha": "2027-01-01T13:26:36+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c69f6d9264551b0b",
-      "medio_titular": "Deutsche Welle — English",
-      "titular": "La familia muerta mientras los ataques israelíes contra Gaza continúan",
-      "titular_original": "Family killed as Israeli strikes on Gaza continue",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2027-01-01T12:49:00+00:00",
-      "actualizado": "2027-01-01T12:49:00+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "EUROPA",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Deutsche Welle — English",
-          "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
-          "fecha": "2027-01-01T12:49:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "578fa46a2abdeb0a",
-      "medio_titular": "Europa Press — Internacional",
-      "titular": "Irán reitera su apoyo a Cuba frente a la presión y el \"terrorismo\" de EEUU en el 'Día de la Liberación'",
-      "titular_original": "Irán reitera su apoyo a Cuba frente a la presión y el \"terrorismo\" de EEUU en el 'Día de la Liberación'",
-      "metodo_titular": "original",
-      "fecha": "2027-01-01T11:53:20+00:00",
-      "actualizado": "2027-01-01T11:53:20+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
-      "pais": null,
-      "temas": [
-        "Terrorismo y extremismo"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Europa Press — Internacional",
-          "url": "https://www.europapress.es/internacional/noticia-iran-reitera-apoyo-cuba-frente-presion-terrorismo-eeuu-dia-liberacion-20270101125320.html",
-          "fecha": "2027-01-01T11:53:20+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2e0d3c3ec1bfb09b",
-      "medio_titular": "Europa Press — Internacional",
-      "titular": "ACNUR alerta de 4.400 migrantes muertos o desaparecidos en el mar en 2026 pese al descenso de llegadas",
-      "titular_original": "ACNUR alerta de 4.400 migrantes muertos o desaparecidos en el mar en 2026 pese al descenso de llegadas",
-      "metodo_titular": "original",
-      "fecha": "2027-01-01T11:19:08+00:00",
-      "actualizado": "2027-01-01T11:19:08+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Desapariciones"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Europa Press — Internacional",
-          "url": "https://www.europapress.es/internacional/noticia-acnur-alerta-4400-migrantes-muertos-desaparecidos-mar-2026-pese-descenso-llegadas-20270101121908.html",
-          "fecha": "2027-01-01T11:19:08+00:00"
-        }
-      ]
-    },
-    {
       "id": "4291625d791b7a6e",
       "medio_titular": "elDiario.es",
       "titular": "Cinco detenidos, cuatro de ellos adolescentes, por una agresión sexual a una menor en Mallorca",
@@ -466,7 +780,7 @@
     {
       "id": "66a9fece800c8821",
       "medio_titular": "The Guardian — World",
-      "titular": "Madre de niña asesinada en la huelga de Melbourne jetski pide una mayor regulación de la artesanía del agua",
+      "titular": "Madre de niña asesinada en la huelga de Melbourne jetski pide una mayor regulación de la artesanía de agua",
       "titular_original": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2027-01-01T05:27:42+00:00",
@@ -488,30 +802,6 @@
       ]
     },
     {
-      "id": "7a774fdec5aa9f95",
-      "medio_titular": "Infobae — RSS",
-      "titular": "Detienen en México a ocho presuntos integrantes de facciones del Cartel de Sinaloa",
-      "titular_original": "Detienen en México a ocho presuntos integrantes de facciones del Cartel de Sinaloa",
-      "metodo_titular": "original",
-      "fecha": "2027-01-01T23:00:17+00:00",
-      "actualizado": "2027-01-01T23:00:17+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": "MÉXICO",
-      "temas": [
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "Infobae — RSS",
-          "url": "https://www.infobae.com/america/agencias/2027/01/01/detienen-en-mexico-a-ocho-presuntos-integrantes-de-facciones-del-cartel-de-sinaloa",
-          "fecha": "2027-01-01T23:00:17+00:00"
-        }
-      ]
-    },
-    {
       "id": "6afb8f36b10c1523",
       "medio_titular": "THE OBJECTIVE — España",
       "titular": "El fracaso de Igualdad: mismos feminicidios que en 2018 y el doble de violaciones",
@@ -523,8 +813,8 @@
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
-        "Agresiones sexuales",
-        "Violencia en la pareja"
+        "Violencia en la pareja",
+        "Agresiones sexuales"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -805,7 +1095,7 @@
     {
       "id": "920ec006d5a63f2e",
       "medio_titular": "Law & Crime",
-      "titular": "Babysitter secuestró a un niño de 1 año y lo vistió como una chica para convencer a su novio que tenía una hija:",
+      "titular": "Babysitter secuestró a un niño de 1 año y lo vistió como una chica para convencer a su novio que tenía una hija: Autoridades",
       "titular_original": "Babysitter kidnapped 1-year-old boy and dressed him as a girl to convince her boyfriend they had a daughter: Authorities",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-31T15:45:47+00:00",
@@ -854,7 +1144,7 @@
     {
       "id": "e439ec3c3c042b5d",
       "medio_titular": "The Guardian — UK",
-      "titular": "Madre supuestamente asesinada por el hijo ayudó a las mujeres a ‘volar la violencia de los hombres’, dicen familia",
+      "titular": "Madre supuestamente asesinada por hijo ayudó a las mujeres a ‘volar la violencia de los hombres’, dicen familia",
       "titular_original": "Mother allegedly killed by son helped women ‘flee the violence of men’, say family",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-31T15:02:37+00:00",
@@ -1220,7 +1510,7 @@
     {
       "id": "e07299b56f66cb73",
       "medio_titular": "The Guardian — World",
-      "titular": "Conductor Ute acusado de asesinato después de presunto golpe y fuga que mató a motociclista en NSW",
+      "titular": "Conductor Ute acusado de asesinato después de presunto golpe y fuga que mató a motorista en NSW",
       "titular_original": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-31T03:56:28+00:00",
@@ -1378,9 +1668,9 @@
       "region": "ESPAÑA",
       "pais": "ESPAÑA",
       "temas": [
-        "Investigación policial",
+        "Narcotráfico",
         "Juicios",
-        "Narcotráfico"
+        "Investigación policial"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -1491,7 +1781,7 @@
     {
       "id": "1acb1cc25eeade69",
       "medio_titular": "The Guardian — UK",
-      "titular": "Son acusado de asesinato de madre tras cuerpo encontrado en el sur de Londres",
+      "titular": "Son acusado de asesinato de madre después del cuerpo encontrado en el sur de Londres",
       "titular_original": "Son charged with murder of mother after body found in south London home",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-30T18:01:00+00:00",
@@ -1988,7 +2278,7 @@
     {
       "id": "a7ad494d9bf9ad44",
       "medio_titular": "BBC News — World",
-      "titular": "'Rig and die': La polémica consigna de las redes sociales de Nigeria contra el fraude electoral",
+      "titular": "'Rig and die': El controvertido lema de las redes sociales de Nigeria contra el fraude electoral",
       "titular_original": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-30T03:31:51+00:00",
@@ -2522,7 +2812,7 @@
     {
       "id": "ab3738950dba258e",
       "medio_titular": "ANSA — English",
-      "titular": "Un muerto, uno herido en tiroteo en las afueras de Roma",
+      "titular": "Uno muerto, otro herido en tiroteo en las afueras de Roma",
       "titular_original": "One dead, one wounded in shooting on outskirts of Rome",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-29T10:23:49+00:00",
@@ -3331,7 +3621,7 @@
     {
       "id": "412d2382b08a7c2d",
       "medio_titular": "Law & Crime",
-      "titular": "'No expresó emoción': el padrastro de 19 años mató a una niña de 3 años en el día de Navidad, la oficina del sheriff dice",
+      "titular": "'No expresaba emoción': el padrastro de 19 años mató a una niña de 3 años en el día de Navidad, la oficina del sheriff dice",
       "titular_original": "'Did not express emotion': 19-year-old stepfather killed 3-year-old girl on Christmas Day, sheriff's office says",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-27T19:41:03+00:00",
@@ -3481,7 +3771,7 @@
     {
       "id": "e780277b7ec9ee87",
       "medio_titular": "The Guardian — World",
-      "titular": "Las autoridades de Colorado detienen a un hombre de 75 años más de 1970 por asesinato de adolescente",
+      "titular": "Las autoridades de Colorado detienen a un hombre de 75 años más de 1970 por asesinato de una adolescente",
       "titular_original": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-27T16:38:26+00:00",
@@ -3603,7 +3893,7 @@
     {
       "id": "c066ede1b95f8344",
       "medio_titular": "The Guardian — World",
-      "titular": "La policía de Oregon confirma que hay video de oficial disparando a la mujer muerta en el estacionamiento",
+      "titular": "La policía de Oregon confirma que hay video de oficial que dispara a la mujer muerta en el estacionamiento",
       "titular_original": "Oregon police confirm there is video of officer shooting woman dead in parking lot",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-27T14:30:26+00:00",
@@ -5252,7 +5542,7 @@
     {
       "id": "9b49a92300032dd7",
       "medio_titular": "ANSA — English",
-      "titular": "Hombre que mató a una hija de 22 años cerca de Pescara había matado a su esposa en Liguria",
+      "titular": "Hombre que mató a 22 hijas cerca de Pescara había matado a su esposa en Liguria",
       "titular_original": "Man who killed 22-yr-old daughter near Pescara had previously killed wife in Liguria",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-23T13:39:58+00:00",
@@ -7320,7 +7610,7 @@
     {
       "id": "da380ac11dbcde9a",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Thomas Massie en la ‘mafia’ de Trump, los archivos Epstein y el futuro del partido republicano",
+      "titular": "Thomas Massie en la ‘mafia’ de Trump, los archivos de Epstein y el futuro del partido republicano",
       "titular_original": "Thomas Massie on the Trump ‘mafia’, the Epstein files and the future of the Republican party",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-19T11:00:34+00:00",
@@ -7401,7 +7691,7 @@
     {
       "id": "f0c77a59520cdfed",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Deeply conservador Oklahoma se convierte en el primer estado en demandar a la administración Trump sobre archivos Epstein",
+      "titular": "Oklahoma profundamente conservadora se convierte en el primer estado en demandar a la administración Trump sobre archivos Epstein",
       "titular_original": "Deeply conservative Oklahoma becomes first state to sue Trump administration over Epstein files",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-19T02:25:50+00:00",
@@ -8411,7 +8701,7 @@
     {
       "id": "8e19f0754e75b94e",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Los archivos de Epstein muestran: el intento de Trump de bloquear la liberación desestimada – Los últimos",
+      "titular": "Los archivos de Epstein se muestran: el intento de Trump de bloquear la liberación descarrilada – Los últimos",
       "titular_original": "Epstein files showdown: Trump’s attempt to block release overruled – The Latest",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-17T18:22:22+00:00",
@@ -8947,7 +9237,7 @@
     {
       "id": "a9b15d22e4e44d70",
       "medio_titular": "The Guardian — World",
-      "titular": "Fiscales de la UE allanan Madrid HQ del partido Vox de extrema derecha en medio de investigación de fraude",
+      "titular": "Fiscales de la UE allanan el cuartel general del partido Vox de extrema derecha en medio de investigación de fraude",
       "titular_original": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-17T11:23:09+00:00",
@@ -9022,7 +9312,7 @@
     {
       "id": "b9ee7a2270d2e285",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "El presidente estadounidense Donald Trump veta Epstein",
+      "titular": "El presidente de EE.UU. Donald Trump veta Epstein",
       "titular_original": "US President Donald Trump vetoes Epstein files bill",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-17T07:06:00+00:00",
@@ -9099,7 +9389,7 @@
     {
       "id": "474430c754c500a3",
       "medio_titular": "The Guardian — UK",
-      "titular": "Bajar el bar para la indemnización de los condenados injustamente, dice la Comisión de Derecho",
+      "titular": "Bajar el bar para la indemnización de los condenados injustamente, dice la Comisión Jurídica",
       "titular_original": "Lower the bar for compensation for those wrongfully convicted, says Law Commission",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-17T00:01:58+00:00",
@@ -9663,7 +9953,7 @@
     {
       "id": "0c5d20830e5b2034",
       "medio_titular": "Forensic Focus",
-      "titular": "Forenses del vehículo: Cómo un IMEI del coche, Bluetooth y datos del GPS resuelven los crímenes",
+      "titular": "Forenses del vehículo: Cómo el IMEI de un coche, Bluetooth y datos del GPS resuelven los crímenes",
       "titular_original": "Vehicle Forensics: How a Car’s IMEI, Bluetooth and GPS Data Solve Crimes",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-16T14:35:27+00:00",
@@ -10419,80 +10709,6 @@
       ]
     },
     {
-      "id": "4807d483736de501",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "La Fiscalía pide 56 años y medio de prisión y una multa de más de 15 millones para José Luis Moreno por delitos de estafa y falsedad documental",
-      "titular_original": "La Fiscalía pide 56 años y medio de prisión y una multa de más de 15 millones para José Luis Moreno por delitos de estafa y falsedad documental",
-      "metodo_titular": "original",
-      "fecha": "2026-12-15T12:52:34+00:00",
-      "actualizado": "2026-12-15T12:52:34+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Estafas y fraudes",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/espana/2026/12/15/6b212ef7e4d4d8152b8b45ab.html",
-          "fecha": "2026-12-15T12:52:34+00:00"
-        }
-      ]
-    },
-    {
-      "id": "60c5985329492efc",
-      "medio_titular": "elDiario.es",
-      "titular": "Qué se sabe del ciberataque a Redsys: por qué no se comunicó antes, cómo saber si tu tarjeta está afectada y qué hacer",
-      "titular_original": "Qué se sabe del ciberataque a Redsys: por qué no se comunicó antes, cómo saber si tu tarjeta está afectada y qué hacer",
-      "metodo_titular": "original",
-      "fecha": "2026-12-15T12:46:45+00:00",
-      "actualizado": "2026-12-15T12:46:45+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Ciberdelincuencia"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "elDiario.es",
-          "url": "https://www.eldiario.es/tecnologia/ciberataque-redsys-no-comunico-si-tarjeta-afectada_1_13737392.html",
-          "fecha": "2026-12-15T12:46:45+00:00"
-        }
-      ]
-    },
-    {
-      "id": "78aab3fefc5a6df9",
-      "medio_titular": "NPR — Noticias",
-      "titular": "G20 comienza con ausencias notables. Y, adolescente a ser acusado como adulto en Liang matando",
-      "titular_original": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-15T12:31:01+00:00",
-      "actualizado": "2026-12-15T12:31:01+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESTADOS UNIDOS",
-      "pais": null,
-      "temas": [
-        "Homicidios y asesinatos",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "NPR — Noticias",
-          "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
-          "fecha": "2026-12-15T12:31:01+00:00"
-        }
-      ]
-    },
-    {
       "id": "seleccion-20261215-helena-jubany-juicio",
       "medio_titular": "Europa Press — Catalunya",
       "titular": "El juicio por el asesinato de Helena Jubany está previsto del 20 de septiembre al 15 de octubre de 2027",
@@ -10522,56 +10738,6 @@
           "medio": "La Vanguardia — Sucesos (contexto ADN)",
           "url": "https://www.lavanguardia.com/sucesos/20261016/11660717/acusado-asesinato-helena-jubany-alega-muestra-adn-incrimina-contaminada.html",
           "fecha": "2026-10-16T12:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "211b509c111b77d1",
-      "medio_titular": "EL MUNDO — España",
-      "titular": "Detenidos un concejal del PP de Ribeira y el hijo de Laureano Oubiña en la operación contra el narcotraficante Sito Miñanco",
-      "titular_original": "Detenidos un concejal del PP de Ribeira y el hijo de Laureano Oubiña en la operación contra el narcotraficante Sito Miñanco",
-      "metodo_titular": "original",
-      "fecha": "2026-12-15T11:57:39+00:00",
-      "actualizado": "2026-12-15T11:57:39+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "ESPAÑA",
-      "pais": null,
-      "temas": [
-        "Narcotráfico",
-        "Investigación policial"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "EL MUNDO — España",
-          "url": "https://www.elmundo.es/galicia/2026/12/15/6b210018fdddff73658b4585.html",
-          "fecha": "2026-12-15T11:57:39+00:00"
-        }
-      ]
-    },
-    {
-      "id": "58bb3baa033824c4",
-      "medio_titular": "BBC News — World",
-      "titular": "La primera corte de Sudáfrica rechaza la ley de violación en sentencia histórica sobre consentimiento",
-      "titular_original": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "metodo_titular": "traduccion_automatica",
-      "fecha": "2026-12-15T11:32:52+00:00",
-      "actualizado": "2026-12-15T11:32:52+00:00",
-      "categoria": "TRUE CRIME",
-      "region": "MUNDO",
-      "pais": null,
-      "temas": [
-        "Agresiones sexuales",
-        "Juicios"
-      ],
-      "expedientes": [],
-      "etiquetas_de_deteccion": [],
-      "fuentes": [
-        {
-          "medio": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-          "fecha": "2026-12-15T11:32:52+00:00"
         }
       ]
     },
@@ -11040,7 +11206,7 @@
     {
       "id": "2ac12b1ad8c84154",
       "medio_titular": "The Guardian — Caso Epstein",
-      "titular": "Jimmy Kimmel en nuevos archivos de Epstein actúan: \"El DoJ trata estos como tarjetas de Navidad de un compañero de trabajo\"",
+      "titular": "Jimmy Kimmel en los nuevos archivos de Epstein actúan: ‘El DoJ trata estos como tarjetas de Navidad de un compañero de trabajo’",
       "titular_original": "Jimmy Kimmel on new Epstein files act: ‘The DoJ treats these like Christmas cards from a co-worker’",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-03T15:45:21+00:00",
@@ -11092,7 +11258,7 @@
     {
       "id": "869fdffac7796cbf",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "Congreso de EE.UU. busca más liberación de archivos Epstein",
+      "titular": "Congreso de EE.UU. busca más liberación de archivos de Epstein",
       "titular_original": "US Congress seeks further 'Epstein files' release",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-12-02T19:43:00+00:00",
@@ -11520,7 +11686,7 @@
     {
       "id": "8e9c790a528c5870",
       "medio_titular": "CrimeReads",
-      "titular": "La Marina de los Estados Unidos retira el pavo real, el tipo que Robert Redford llevaba en tres días del Cóndor",
+      "titular": "La Marina de los Estados Unidos retira el pavo real, el tipo que Robert Redford usó en tres días del Cóndor",
       "titular_original": "The U.S. Navy is retiring the peacoat—the kind that Robert Redford wore in Three Days of the Condor",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-24T22:50:48+00:00",
@@ -11689,7 +11855,7 @@
     {
       "id": "6bca7cd3efc630a7",
       "medio_titular": "CrimeReads",
-      "titular": "Sara Paretsky en idiomas inventando y sintiendo parentesco con personajes mayores",
+      "titular": "Sara Paretsky en el invento de idiomas y el sentimiento de parentesco con personajes mayores",
       "titular_original": "Sara Paretsky on inventing languages and feeling kinship with older characters",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2026-11-23T09:09:20+00:00",
