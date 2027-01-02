@@ -2,7 +2,7 @@
   "meses": [
     {
       "mes": "2027-01",
-      "total": 20,
+      "total": 30,
       "expedientes": [],
       "temas": [
         "Agresiones sexuales",
@@ -27,13 +27,15 @@
         "AUSTRALIA",
         "COSTA RICA",
         "ESPAÑA",
+        "ITALIA",
+        "MÉXICO",
         "REINO UNIDO",
         "RUSIA"
       ]
     },
     {
       "mes": "2026-12",
-      "total": 807,
+      "total": 796,
       "expedientes": [
         "caso-epstein",
         "extremismo-nihilista-violento",

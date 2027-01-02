@@ -1,7 +1,247 @@
 {
   "mes": "2027-01",
-  "total": 20,
+  "total": 30,
   "noticias": [
+    {
+      "id": "a570fc5368534adc",
+      "medio_titular": "Infobae — RSS",
+      "titular": "México cierra 2026 con 47 homicidios dolosos en el último día del año: el total anual llega a más de 16 mil víctimas",
+      "titular_original": "México cierra 2026 con 47 homicidios dolosos en el último día del año: el total anual llega a más de 16 mil víctimas",
+      "metodo_titular": "original",
+      "fecha": "2027-01-02T00:37:26+00:00",
+      "actualizado": "2027-01-02T00:37:26+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/mexico/2027/01/02/mexico-cierra-2026-con-47-homicidios-dolosos-en-el-ultimo-dia-del-ano-el-total-anual-llega-a-mas-de-16-mil-victimas",
+          "fecha": "2027-01-02T00:37:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c0f3a9d74b2a255e",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Israel intentó asesinar al líder supremo de Irán, Mojtaba Jameneí, según Axios",
+      "titular_original": "Israel intentó asesinar al líder supremo de Irán, Mojtaba Jameneí, según Axios",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T23:30:28+00:00",
+      "actualizado": "2027-01-01T23:30:28+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2027/01/01/israel-intento-asesinar-al-lider-supremo-de-iran-mojtaba-jamenei-segun-axios",
+          "fecha": "2027-01-01T23:30:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2a0a2c0ca8e9bebc",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Tragedia en Año Nuevo: hallan muertos a madre e hijo reportados como desaparecidos en el embalse de La Fe en Antioquia",
+      "titular_original": "Tragedia en Año Nuevo: hallan muertos a madre e hijo reportados como desaparecidos en el embalse de La Fe en Antioquia",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T23:29:19+00:00",
+      "actualizado": "2027-01-01T23:29:19+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/colombia/2027/01/01/tragedia-en-ano-nuevo-hallan-muertos-a-madre-e-hijo-reportados-como-desaparecidos-en-el-embalse-de-la-fe-en-antioquia",
+          "fecha": "2027-01-01T23:29:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7a774fdec5aa9f95",
+      "medio_titular": "Infobae — RSS",
+      "titular": "Detienen en México a ocho presuntos integrantes de facciones del Cartel de Sinaloa",
+      "titular_original": "Detienen en México a ocho presuntos integrantes de facciones del Cartel de Sinaloa",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T23:00:17+00:00",
+      "actualizado": "2027-01-01T23:00:17+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": "MÉXICO",
+      "temas": [
+        "Investigación policial"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Infobae — RSS",
+          "url": "https://www.infobae.com/america/agencias/2027/01/01/detienen-en-mexico-a-ocho-presuntos-integrantes-de-facciones-del-cartel-de-sinaloa",
+          "fecha": "2027-01-01T23:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c44d3aebddb45e4f",
+      "medio_titular": "The Guardian — World",
+      "titular": "\"Making a Murderer\" la sentencia de vida de Brendan Dassey conmutada por el gobernador de Wisconsin",
+      "titular_original": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2027-01-01T21:54:17+00:00",
+      "actualizado": "2027-01-01T21:54:17+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "The Guardian — World",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+          "fecha": "2027-01-01T21:54:17+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ed33db845db335b0",
+      "medio_titular": "Deutsche Welle — English",
+      "titular": "Asesinato de niñas romaníes de 9 años Hungría",
+      "titular_original": "Murder of 9-year-old Roma girl shocks Hungary",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2027-01-01T20:03:00+00:00",
+      "actualizado": "2027-01-01T20:03:00+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "ITALIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Deutsche Welle — English",
+          "url": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-all-1573-rdf",
+          "fecha": "2027-01-01T20:03:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d0f9a4abaaad2c7c",
+      "medio_titular": "20minutos",
+      "titular": "Michelin se suma a la ola de ciberataques tras ser víctima de un hackeo que puede afectar a sus servicios",
+      "titular_original": "Michelin se suma a la ola de ciberataques tras ser víctima de un hackeo que puede afectar a sus servicios",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T18:06:23+00:00",
+      "actualizado": "2027-01-01T18:06:23+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Ciberdelincuencia"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/michelin-victima-un-ciberataque-que-puede-afectar-sus-servicios_7079681_0.html",
+          "fecha": "2027-01-01T18:06:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2fb418a9c095b10b",
+      "medio_titular": "Meduza — English",
+      "titular": "El ejército estadounidense no ha registrado huelgas de largo alcance durante Rusia y la tregua del Año Nuevo de Ucrania, pero Kyiv dice que los ataques rusos han matado a seis civiles",
+      "titular_original": "The U.S. military has recorded no long-range strikes during Russia and Ukraine’s New Year’s truce, but Kyiv says Russian attacks have still killed six civilians",
+      "metodo_titular": "traduccion_automatica",
+      "fecha": "2027-01-01T16:07:02+00:00",
+      "actualizado": "2027-01-01T16:07:02+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "EUROPA",
+      "pais": "RUSIA",
+      "temas": [
+        "Homicidios y asesinatos"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "Meduza — English",
+          "url": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians",
+          "fecha": "2027-01-01T16:07:02+00:00"
+        }
+      ]
+    },
+    {
+      "id": "257d24dec3db6d52",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Localizan un cuerpo en el río Urumea de San Sebastián, que podría corresponder a un joven desaparecido hace dos semanas",
+      "titular_original": "Localizan un cuerpo en el río Urumea de San Sebastián, que podría corresponder a un joven desaparecido hace dos semanas",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T15:58:39+00:00",
+      "actualizado": "2027-01-01T15:58:39+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/20270101/localizan-cuerpo-rio-urumea-san-sebastian-podria-corresponder-joven-desaparecido-hace-dos-semanas_497225.html",
+          "fecha": "2027-01-01T15:58:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7bcbad93d0fead9f",
+      "medio_titular": "El Debate — Portada",
+      "titular": "Buscan a Isis Nayen, una mujer de 37 años desaparecida en Vigo desde el lunes",
+      "titular_original": "Buscan a Isis Nayen, una mujer de 37 años desaparecida en Vigo desde el lunes",
+      "metodo_titular": "original",
+      "fecha": "2027-01-01T15:52:14+00:00",
+      "actualizado": "2027-01-01T15:52:14+00:00",
+      "categoria": "TRUE CRIME",
+      "region": "MUNDO",
+      "pais": null,
+      "temas": [
+        "Desapariciones"
+      ],
+      "expedientes": [],
+      "etiquetas_de_deteccion": [],
+      "fuentes": [
+        {
+          "medio": "El Debate — Portada",
+          "url": "https://www.eldebate.com/espana/galicia/20270101/buscan-isis-nayen-mujer-37-anos-desaparecida-vigo-desde-lunes_497213.html",
+          "fecha": "2027-01-01T15:52:14+00:00"
+        }
+      ]
+    },
     {
       "id": "84af558125f46eba",
       "medio_titular": "Infobae — RSS",
@@ -223,7 +463,7 @@
     {
       "id": "c69f6d9264551b0b",
       "medio_titular": "Deutsche Welle — English",
-      "titular": "La familia muerta a medida que continúan los ataques israelíes contra Gaza",
+      "titular": "La familia muerta mientras los ataques israelíes contra Gaza continúan",
       "titular_original": "Family killed as Israeli strikes on Gaza continue",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2027-01-01T12:49:00+00:00",
@@ -329,8 +569,8 @@
       "region": "ESPAÑA",
       "pais": "ESPAÑA",
       "temas": [
-        "Violencia en la pareja",
-        "Investigación policial"
+        "Investigación policial",
+        "Violencia en la pareja"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
@@ -370,7 +610,7 @@
     {
       "id": "66a9fece800c8821",
       "medio_titular": "The Guardian — World",
-      "titular": "Madre de niña asesinada en la huelga de Melbourne jetski pide una mayor regulación de la artesanía de agua",
+      "titular": "Madre de niña asesinada en la huelga de Melbourne jetski pide una mayor regulación de la artesanía del agua",
       "titular_original": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
       "metodo_titular": "traduccion_automatica",
       "fecha": "2027-01-01T05:27:42+00:00",
@@ -403,8 +643,8 @@
       "region": "ESPAÑA",
       "pais": null,
       "temas": [
-        "Violencia en la pareja",
-        "Agresiones sexuales"
+        "Agresiones sexuales",
+        "Violencia en la pareja"
       ],
       "expedientes": [],
       "etiquetas_de_deteccion": [],
